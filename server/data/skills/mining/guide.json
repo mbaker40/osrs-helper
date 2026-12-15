@@ -1,0 +1,187 @@
+{
+  "skill": "mining",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 37,
+        "method": "Do the six Mining XP quests",
+        "requirements": [
+          "Doric's Quest",
+          "The Dig Site",
+          "Plague City",
+          "The Giant Dwarf",
+          "The Lost Tribe",
+          "Another Slice of H.A.M."
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 27,525 XP and skip the slow early rocks.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 37,
+        "toLevel": 60,
+        "method": "Powermine iron at a three-rock triangle",
+        "requirements": [],
+        "xpPerHourLow": 45000,
+        "xpPerHourHigh": 55000,
+        "gpPerHour": null,
+        "notes": "Drop every ore; Varrock armour 1 gives a 10% chance of a second ore.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 70,
+        "method": "Powermine iron in the Mining Guild",
+        "requirements": [],
+        "xpPerHourLow": 70000,
+        "xpPerHourHigh": 80000,
+        "gpPerHour": null,
+        "notes": "Rocks in the guild's members' area respawn in half the time, so there is no waiting.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 85,
+        "method": "Volcanic Mine",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 68000,
+        "xpPerHourHigh": 76000,
+        "gpPerHour": null,
+        "notes": "Fossil Island minigame; rates assume a dragon pickaxe and a 3-5 player team, so bring food and numulite.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Volcanic Mine",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 76000,
+        "xpPerHourHigh": 84000,
+        "gpPerHour": null,
+        "notes": "Same method; a crystal pickaxe reaches 94,000 at 99.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Mine copper or tin rocks",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No AFK option this low; Lumbridge Swamp mine has both rocks.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 30,
+        "method": "Mine iron at a three-rock triangle",
+        "requirements": [],
+        "xpPerHourLow": 45000,
+        "xpPerHourHigh": 55000,
+        "gpPerHour": null,
+        "notes": "Still no AFK option, so this is the least-effort pick until Motherlode Mine.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "Motherlode Mine",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Skills necklace to the Mining Guild, then mine ore veins and feed the pay-dirt to the hopper.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 99,
+        "method": "Mine crashed stars",
+        "requirements": [],
+        "xpPerHourLow": 23500,
+        "xpPerHourHigh": 31500,
+        "gpPerHour": null,
+        "notes": "Use a RuneLite star-finding plugin for the next star and click once each time the star drops a tier.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Mine copper or tin rocks",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No profitable method this low; Lumbridge Swamp mine has both rocks.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 40,
+        "method": "Mine and bank iron ore",
+        "requirements": [],
+        "xpPerHourLow": 59500,
+        "xpPerHourHigh": 59500,
+        "gpPerHour": 118373,
+        "notes": "Figures assume the Mining Guild, which needs 60 Mining.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Mining_iron_ore"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 75,
+        "method": "Mine gem rocks under Shilo Village",
+        "requirements": [
+          "Shilo Village",
+          "Karamja Diary (medium)",
+          "Charged amulet of glory"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 61750,
+        "gpPerHour": 239026,
+        "notes": "The underground mine has a deposit box; a gem bag cuts banking.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Mining_gemstones"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 99,
+        "method": "Blast Mine",
+        "requirements": [
+          "Dynamite",
+          "Chisel",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 65000,
+        "xpPerHourHigh": 101000,
+        "gpPerHour": 527695,
+        "notes": "Runite ore from level 75 makes most of the profit.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Blast_mining"
+      }
+    ]
+  }
+}

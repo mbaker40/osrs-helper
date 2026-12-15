@@ -1,0 +1,884 @@
+{
+  "skill": "runecraft",
+  "syncedAt": "2026-12-15T17:33:39.404Z",
+  "sources": [
+    {
+      "label": "Rewards Guardian",
+      "url": "https://oldschool.runescape.wiki/w/Rewards_Guardian?action=raw"
+    },
+    {
+      "label": "dropsline bucket (cross-check)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('dropsline').select('page_name'%2C'item_name'%2C'drop_json').where('page_name'%2C'Rewards%20Guardian').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Rare reward table",
+      "note": "The rare reward table is rolled separately from the main reward table.",
+      "unique": true
+    },
+    {
+      "name": "Essence pouches",
+      "note": "There is a 15/140 chance of receiving a pouch that the player does not own. If a player owns them all, the main reward table is rolled without the pouch in it. Pouches are prepacked with 2, 4, 6, or 8 pure essence in proportion to its size.",
+      "unique": false
+    },
+    {
+      "name": "Runes",
+      "note": "If the player does not have the Runecraft level to craft a given rune, the quantity is lowered if received.",
+      "unique": false
+    },
+    {
+      "name": "Talismans",
+      "note": "There is a 16/140 chance of rolling the talisman drop table, or 16/125 if players own all essence pouches or a colossal pouch.",
+      "unique": false
+    },
+    {
+      "name": "Other",
+      "note": "",
+      "unique": false
+    },
+    {
+      "name": "Tertiary",
+      "note": "",
+      "unique": true
+    }
+  ],
+  "rewards": [
+    {
+      "id": "rift-atlaxs-diary",
+      "name": "Atlax's diary",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 20
+      },
+      "altRarity": null,
+      "notes": [
+        "Only rolled if the player hasn't received one before."
+      ],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-catalytic-talisman",
+      "name": "Catalytic talisman",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 200
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": 26798
+    },
+    {
+      "id": "rift-abyssal-needle",
+      "name": "Abyssal needle",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 300
+      },
+      "altRarity": null,
+      "notes": [
+        "Only rolled if the player hasn't received one before."
+      ],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-abyssal-lantern",
+      "name": "Abyssal lantern",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 700
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-abyssal-red-dye",
+      "name": "Abyssal red dye",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 1200
+      },
+      "altRarity": null,
+      "notes": [
+        "There is a 1/400 chance of receiving a dye, and each can be exchanged for other colours by speaking to Apprentice Felix."
+      ],
+      "exclusiveGroup": "dye",
+      "itemId": null
+    },
+    {
+      "id": "rift-abyssal-green-dye",
+      "name": "Abyssal green dye",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 1200
+      },
+      "altRarity": null,
+      "notes": [
+        "There is a 1/400 chance of receiving a dye, and each can be exchanged for other colours by speaking to Apprentice Felix."
+      ],
+      "exclusiveGroup": "dye",
+      "itemId": null
+    },
+    {
+      "id": "rift-abyssal-blue-dye",
+      "name": "Abyssal blue dye",
+      "section": "Rare reward table",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 1200
+      },
+      "altRarity": null,
+      "notes": [
+        "There is a 1/400 chance of receiving a dye, and each can be exchanged for other colours by speaking to Apprentice Felix."
+      ],
+      "exclusiveGroup": "dye",
+      "itemId": null
+    },
+    {
+      "id": "rift-small-pouch",
+      "name": "Small pouch",
+      "section": "Essence pouches",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 15,
+        "den": 140
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-medium-pouch",
+      "name": "Medium pouch",
+      "section": "Essence pouches",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 15,
+        "den": 140
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-large-pouch",
+      "name": "Large pouch",
+      "section": "Essence pouches",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 15,
+        "den": 140
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-giant-pouch",
+      "name": "Giant pouch",
+      "section": "Essence pouches",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 15,
+        "den": 140
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-air-rune",
+      "name": "Air rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 400,
+      "quantityMax": 500,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 556
+    },
+    {
+      "id": "rift-water-rune",
+      "name": "Water rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 400,
+      "quantityMax": 500,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 555
+    },
+    {
+      "id": "rift-earth-rune",
+      "name": "Earth rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 400,
+      "quantityMax": 500,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 557
+    },
+    {
+      "id": "rift-fire-rune",
+      "name": "Fire rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 400,
+      "quantityMax": 500,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 554
+    },
+    {
+      "id": "rift-mind-rune",
+      "name": "Mind rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 250,
+      "quantityMax": 400,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 558
+    },
+    {
+      "id": "rift-body-rune",
+      "name": "Body rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 80,
+      "quantityMax": 150,
+      "noted": false,
+      "rarity": {
+        "num": 4,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 4,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 559
+    },
+    {
+      "id": "rift-chaos-rune",
+      "name": "Chaos rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 61,
+      "quantityMax": 150,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 562
+    },
+    {
+      "id": "rift-cosmic-rune",
+      "name": "Cosmic rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 20,
+      "quantityMax": 30,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 564
+    },
+    {
+      "id": "rift-nature-rune",
+      "name": "Nature rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 28,
+      "quantityMax": 150,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 561
+    },
+    {
+      "id": "rift-law-rune",
+      "name": "Law rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 5,
+      "quantityMax": 120,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 563
+    },
+    {
+      "id": "rift-death-rune",
+      "name": "Death rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 5,
+      "quantityMax": 120,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 560
+    },
+    {
+      "id": "rift-blood-rune",
+      "name": "Blood rune",
+      "section": "Runes",
+      "unique": false,
+      "quantityMin": 5,
+      "quantityMax": 120,
+      "noted": false,
+      "rarity": {
+        "num": 10,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 10,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 565
+    },
+    {
+      "id": "rift-air-talisman",
+      "name": "Air talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 48,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 48,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1438
+    },
+    {
+      "id": "rift-water-talisman",
+      "name": "Water talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 48,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 48,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1444
+    },
+    {
+      "id": "rift-earth-talisman",
+      "name": "Earth talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 48,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 48,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1440
+    },
+    {
+      "id": "rift-fire-talisman",
+      "name": "Fire talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 48,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 48,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1442
+    },
+    {
+      "id": "rift-mind-talisman",
+      "name": "Mind talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 64,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 64,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1448
+    },
+    {
+      "id": "rift-body-talisman",
+      "name": "Body talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 64,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 64,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1446
+    },
+    {
+      "id": "rift-chaos-talisman",
+      "name": "Chaos talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 64,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 64,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1452
+    },
+    {
+      "id": "rift-cosmic-talisman",
+      "name": "Cosmic talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 64,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 64,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1454
+    },
+    {
+      "id": "rift-nature-talisman",
+      "name": "Nature talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 64,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 64,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1462
+    },
+    {
+      "id": "rift-elemental-talisman",
+      "name": "Elemental talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 16,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 16,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 5516
+    },
+    {
+      "id": "rift-law-talisman",
+      "name": "Law talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 16,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 16,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch.",
+        "If the player has not completed Troll Stronghold, this drop will be replaced with an air talisman."
+      ],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-death-talisman",
+      "name": "Death talisman",
+      "section": "Talismans",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": true,
+      "rarity": {
+        "num": 16,
+        "den": 4900
+      },
+      "altRarity": {
+        "num": 16,
+        "den": 4375
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch.",
+        "If the player has not completed Mourning's End Part II, this drop will be replaced with an air talisman."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1456
+    },
+    {
+      "id": "rift-abyssal-pearls",
+      "name": "Abyssal pearls",
+      "section": "Other",
+      "unique": false,
+      "quantityMin": 14,
+      "quantityMax": 16,
+      "noted": false,
+      "rarity": {
+        "num": 18,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 18,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-intricate-pouch",
+      "name": "Intricate pouch",
+      "section": "Other",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 5,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 5,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": null
+    },
+    {
+      "id": "rift-abyssal-ashes",
+      "name": "Abyssal ashes",
+      "section": "Other",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 1,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 25775
+    },
+    {
+      "id": "rift-needle",
+      "name": "Needle",
+      "section": "Other",
+      "unique": false,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 140
+      },
+      "altRarity": {
+        "num": 1,
+        "den": 125
+      },
+      "notes": [
+        "The drop rates are increased if players own all essence pouches or a colossal pouch."
+      ],
+      "exclusiveGroup": null,
+      "itemId": 1733
+    },
+    {
+      "id": "rift-abyssal-protector",
+      "name": "Abyssal protector",
+      "section": "Tertiary",
+      "unique": true,
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "noted": false,
+      "rarity": {
+        "num": 1,
+        "den": 4000
+      },
+      "altRarity": null,
+      "notes": [],
+      "exclusiveGroup": null,
+      "itemId": null
+    }
+  ]
+}

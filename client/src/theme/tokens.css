@@ -1,0 +1,170 @@
+/*
+ * Design tokens. Three tiers:
+ *   1. base      – raw ramps (stone, gold, status hues). Never used directly by components.
+ *   2. semantic  – what a colour is for (--color-*). Components use these.
+ *   3. component – only where a component needs its own knob (--nav-*, --table-*, …).
+ * Dark only. Contrast ratios for the semantic pairs are asserted in tokens.test.ts; change a value
+ * here and that test tells you whether text still clears 4.5:1 and UI marks 3:1.
+ * The ramps are mirrored as Mantine colour tuples in theme.ts (the same test keeps them in sync).
+ */
+
+/* RuneScape UF is a pixel face drawn on a 16px grid: only use it at 16, 32 or 48px. */
+@font-face {
+  font-family: 'RuneScape UF';
+  src: url('../fonts/RuneScape-Plain-12.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'RuneScape UF';
+  src: url('../fonts/RuneScape-Bold-12.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- 1. base ---------- */
+  --stone-0: #ece0c4;
+  --stone-1: #dccfb0;
+  --stone-2: #c4b594;
+  --stone-3: #a39272;
+  --stone-4: #8a7a5c;
+  --stone-5: #5c4e39;
+  --stone-6: #3f3526;
+  --stone-7: #2f281d;
+  --stone-8: #251f17;
+  --stone-9: #1c1812;
+  --stone-10: #14110d;
+
+  --gold-0: #fff9e0;
+  --gold-1: #fff0b3;
+  --gold-2: #ffe680;
+  --gold-3: #ffdb4d;
+  --gold-4: #ffd024;
+  --gold-5: #f5bd0a;
+  --gold-6: #d9a305;
+  --gold-7: #b38503;
+  --gold-8: #8c6802;
+  --gold-9: #664b01;
+
+  --orange-4: #ff981f;
+
+  --green-3: #8fe39a;
+  --green-5: #4fb85f;
+  --green-9: #18301c;
+  --amber-3: #ffc76b;
+  --amber-5: #e89b2c;
+  --amber-9: #3a2a0e;
+  --red-3: #ff9f96;
+  --red-5: #ee6b60;
+  --red-9: #401a16;
+  --blue-3: #9ccaff;
+  --blue-5: #5ba3e8;
+  --blue-9: #14293f;
+
+  /* ---------- 2. semantic ---------- */
+  --color-bg: var(--stone-10);
+  /* Each layer stacked on the one below steps one surface lighter. */
+  --color-surface-1: var(--stone-9);
+  --color-surface-2: var(--stone-8);
+  --color-surface-3: var(--stone-7);
+  /* Control outlines, table rules, progress tracks: 3:1 against every surface. */
+  --color-border: var(--stone-4);
+  /* Decorative separators only (panel edges, dividers); not relied on to find a control. */
+  --color-border-subtle: var(--stone-6);
+  --color-text: var(--stone-0);
+  --color-text-muted: var(--stone-2);
+  --color-text-disabled: var(--stone-4);
+  --color-accent: var(--gold-4);
+  --color-accent-fill: var(--gold-5);
+  --color-on-accent: var(--stone-10);
+  /* Second heading tier (h3), the in-game orange. */
+  --color-heading-2: var(--orange-4);
+  --color-focus: var(--gold-4);
+
+  /* Status: base = icons, borders and marks; -muted = tinted background; -emphasis = text. */
+  --color-success: var(--green-5);
+  --color-success-muted: var(--green-9);
+  --color-success-emphasis: var(--green-3);
+  --color-warning: var(--amber-5);
+  --color-warning-muted: var(--amber-9);
+  --color-warning-emphasis: var(--amber-3);
+  --color-danger: var(--red-5);
+  --color-danger-muted: var(--red-9);
+  --color-danger-emphasis: var(--red-3);
+  --color-info: var(--blue-5);
+  --color-info-muted: var(--blue-9);
+  --color-info-emphasis: var(--blue-3);
+
+  /* ---------- spacing (4px base) ----------
+   * 2–8 inside components, 12–24 between components and as card padding, 32–64 between sections. */
+  --space-0: 0;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* ---------- radii ---------- */
+  --radius-0: 0;
+  --radius-2: 2px;
+  --radius-4: 4px;
+
+  /* ---------- type ---------- */
+  --font-pixel: 'RuneScape UF', ui-sans-serif, system-ui, sans-serif;
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Pixel face: size / line height. */
+  --type-display-size: 48px;
+  --type-display-lh: 56px;
+  --type-title-size: 32px;
+  --type-title-lh: 40px;
+  --type-label-size: 16px;
+  --type-label-lh: 24px;
+  /* Sans. */
+  --type-body-size: 14px;
+  --type-body-lh: 20px;
+  --type-small-size: 12px;
+  --type-small-lh: 16px;
+  --prose-max: 75ch;
+
+  /* ---------- layout ----------
+   * Breakpoints (media queries cannot read custom properties; the same numbers are in
+   * postcss.config.cjs and theme.ts): 640 / 1024 / 1280 / 1600. */
+  --page-gutter: var(--space-16);
+  --content-max: 1280px;
+  --sidebar-width: 256px;
+  --topbar-height: 48px;
+  --control-height: 32px;
+  --target-min: 24px;
+
+  /* ---------- 3. component ---------- */
+  --nav-item-height: 32px;
+  --nav-item-height-touch: 48px;
+  --nav-active-bar: 4px;
+  --table-row-height: 32px;
+  --table-header-height: 40px;
+  --focus-ring: 2px solid var(--color-focus);
+  --focus-offset: 2px;
+  /* Bevel: light top-left edge, dark bottom-right, as on the game's stone panels. */
+  --bevel-light: var(--stone-5);
+  --bevel-dark: #0a0806;
+  --motion-fast: 120ms;
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --page-gutter: var(--space-24);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+  }
+}

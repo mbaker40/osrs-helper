@@ -39,7 +39,7 @@ Apollo Server ── buildPlan() ── curated data (server/src/data)
    └── WikiSource     → oldschool.runescape.wiki Bucket API     (6 h)
 ```
 
-- **Progress lives in the browser.** Ticks, levels and account settings are saved in `localStorage` under `osrs-helper:v1`. Settings → _Back up your progress_ gives a code you can paste on another device. If you change the saved shape, bump `version` and extend `migrate()` in `client/src/state/store.ts`.
+- **Progress lives in the browser.** Profiles (one per OSRS account), levels, goals and ticks are saved in `localStorage` under `osrs-helper:v2`; a `v1` save from the Sailing-only planner is migrated on first load and left in place. Settings → _Back up_ gives an `OSRSH2:` code you can paste on another device (`OSRSH1:` codes still import). If you change the saved shape, bump `version` and add a migration in `client/src/state/store.ts`.
 - **The server is stateless.** The client sends its ticks with every `plan` query; `buildPlan()` in `server/src/logic/plan.ts` is a pure function, which keeps it easy to test.
 - **Ticks drive the plan.** Check ids look like `skiff-helm-3` (boat, part, tier) or `sloopA-salv` (facility). A higher built tier counts for lower requirements, and a gale catcher counts as a wind catcher. These ids are stored in people's browsers, so never rename them.
 
@@ -59,6 +59,12 @@ After a game update:
 
 The wiki asks API users to send a descriptive User-Agent; set `OSRS_HELPER_USER_AGENT` if you fork this.
 
+## Client
+
+- **Shell and routes** are in `client/src/app/` (`router.tsx`, `RootLayout.tsx`, `Sidebar.tsx`, `TopBar.tsx`, `CommandPalette.tsx`): `/` and `/player/*` for the player, `/skills/:skillId/:tab?` for a skill hub, `/ge` and `/ge/item/:itemId` for the Grand Exchange, `/settings`. Pages are in `client/src/pages/`; add one to `router.tsx` and `app/navigation.ts`.
+- **Skill hubs** share `client/src/hubs/SkillHubPage.tsx`. Standard tabs are in `hubs/tabs/`; a skill's unique tabs are registered in `hubs/registry.ts`. Every tab gets `{ hub, profile }` (`HubTabProps` in `hubs/types.ts`).
+- **Shared primitives** (`Panel`, `PageHeader`, `StatTile`, `ProgressBar`, `DataTable`, `EmptyState`, `ErrorState`, `SkillIcon`, `Gp`, `Level`, `WikiLink`) are in `client/src/components/`.
+
 ## Design
 
-The look nods to the classic game interface: carved-stone panels with bevelled edges, gold lettering with a hard shadow, orange tabs. Headings and controls use Pixelify Sans; anything you read closely (tables, numbers, notes) uses Source Sans 3. Numbers inside headings use the plain face too, because pixel digits are hard to tell apart. Theme tokens are in `client/src/theme.ts` and `client/src/theme.css`.
+A refined take on the classic game interface: warm stone surfaces, parchment text, gold lettering, dark only. Headings, navigation, tabs, buttons and big numbers use the game's pixel font, RuneScape UF (self-hosted in `client/src/fonts`), only at 16, 32 and 48px; tables, body copy and inputs use the system sans at 14/20 with tabular figures. Tokens (colour tiers, spacing, type, radii) are CSS custom properties in `client/src/theme/tokens.css`; `client/src/theme/theme.ts` maps Mantine onto them. `tokens.test.ts` asserts the contrast ratios (text 4.5:1, UI marks 3:1), so change colours there and run the tests.

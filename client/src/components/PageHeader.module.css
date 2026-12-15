@@ -1,0 +1,43 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  margin-bottom: var(--space-24);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-12) var(--space-24);
+}
+.heading {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-12);
+  min-width: 0;
+}
+.icon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  /* Lines the icon up with the 40px title line. */
+  min-height: var(--type-title-lh);
+}
+.text {
+  min-width: 0;
+}
+.text h1 {
+  overflow-wrap: anywhere;
+}
+.description {
+  max-width: var(--prose-max);
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-8);
+}

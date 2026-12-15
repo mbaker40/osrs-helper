@@ -1,0 +1,52 @@
+/** The app's pages, shared by the sidebar and the command palette. Skills come from the server. */
+export interface NavPage {
+  to: string;
+  label: string;
+  /** Match the path exactly (only for "/"). */
+  end?: boolean;
+  /** Extra words the command palette matches on. */
+  keywords?: string[];
+}
+
+export interface NavSection {
+  title: string;
+  pages: NavPage[];
+}
+
+export const PLAYER_SECTION: NavSection = {
+  title: 'Player',
+  pages: [
+    { to: '/', label: 'Overview', end: true, keywords: ['home', 'levels', 'stats'] },
+    { to: '/player/max', label: 'Path to max', keywords: ['99', 'maxing', 'goals'] },
+    { to: '/player/quests', label: 'Quests & diaries', keywords: ['achievement', 'quest cape'] },
+    {
+      to: '/player/activities',
+      label: 'Bosses & activities',
+      keywords: ['kc', 'clues', 'minigames'],
+    },
+  ],
+};
+
+export const GE_SECTION: NavSection = {
+  title: 'Grand Exchange',
+  pages: [{ to: '/ge', label: 'Item prices', keywords: ['ge', 'grand exchange', 'market'] }],
+};
+
+export const TOOLS_SECTION: NavSection = {
+  title: 'Tools',
+  pages: [
+    { to: '/settings', label: 'Settings', keywords: ['profiles', 'backup', 'restore', 'data'] },
+  ],
+};
+
+export const SKILL_CATEGORIES = [
+  { id: 'COMBAT', label: 'Combat' },
+  { id: 'GATHERING', label: 'Gathering' },
+  { id: 'ARTISAN', label: 'Artisan' },
+  { id: 'SUPPORT', label: 'Support' },
+] as const;
+
+export const skillPath = (skillId: string, tab?: string) =>
+  tab && tab !== 'overview' ? `/skills/${skillId}/${tab}` : `/skills/${skillId}`;
+
+export const itemPath = (itemId: number) => `/ge/item/${itemId}`;

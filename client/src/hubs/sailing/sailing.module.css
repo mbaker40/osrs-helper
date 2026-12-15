@@ -1,0 +1,172 @@
+/* Layout for Sailing's unique tabs (Boats, Crew, Shopping). Tokens only. */
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(152px, 1fr));
+  gap: var(--space-12);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 448px), 1fr));
+  align-items: start;
+  gap: var(--space-16);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8) var(--space-16);
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+.lead + .lead {
+  margin-top: var(--space-8);
+}
+.gap {
+  margin-top: var(--space-12);
+}
+
+/* ---------- status: always a mark and words, colour only reinforces ---------- */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+.status svg {
+  flex: none;
+}
+.status[data-tone='success'] {
+  color: var(--color-success-emphasis);
+}
+.status[data-tone='warning'] {
+  color: var(--color-warning-emphasis);
+}
+.status[data-tone='danger'] {
+  color: var(--color-danger-emphasis);
+}
+.status[data-tone='info'] {
+  color: var(--color-info-emphasis);
+}
+
+/* ---------- boats ---------- */
+.parts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-12) var(--space-16);
+  border-top: 1px solid var(--color-border-subtle);
+}
+.partHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-12);
+}
+.partInfo {
+  color: var(--color-text-muted);
+}
+.boatIntro {
+  padding: var(--space-12) var(--space-16);
+  color: var(--color-text-muted);
+}
+.control {
+  max-width: 256px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: var(--space-4) var(--space-12);
+  margin: 0;
+}
+.facts dt {
+  color: var(--color-text-muted);
+}
+.facts dd {
+  margin: 0;
+}
+.strong {
+  font-weight: 600;
+}
+
+.materials summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  min-height: var(--target-min);
+  width: fit-content;
+  max-width: 100%;
+  color: var(--color-accent);
+  cursor: pointer;
+  border-radius: var(--radius-2);
+}
+.materials summary::marker {
+  color: var(--color-text-muted);
+}
+.materials[open] summary {
+  margin-bottom: var(--space-8);
+}
+.materialsNote {
+  margin-top: var(--space-8);
+  color: var(--color-text-muted);
+}
+
+/* ---------- level gate ---------- */
+.gateForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-12);
+  margin-top: var(--space-16);
+}
+
+/* ---------- crew ---------- */
+.subdues {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-8) var(--space-16);
+  padding: var(--space-12) var(--space-16);
+  border-top: 1px solid var(--color-border-subtle);
+}
+.panelText {
+  padding: var(--space-12) var(--space-16);
+}
+
+/* ---------- shopping ---------- */
+.usedBy summary {
+  min-height: var(--target-min);
+  width: fit-content;
+  color: var(--color-accent);
+  cursor: pointer;
+  white-space: nowrap;
+  border-radius: var(--radius-2);
+}
+.usedBy ul {
+  margin: var(--space-4) 0;
+  padding-left: var(--space-16);
+  color: var(--color-text-muted);
+}

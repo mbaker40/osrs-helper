@@ -1,0 +1,623 @@
+{
+  "skill": "runecraft",
+  "syncedAt": "2026-12-15T17:33:39.404Z",
+  "sources": [
+    {
+      "label": "Runecraft",
+      "url": "https://oldschool.runescape.wiki/w/Runecraft?action=raw"
+    },
+    {
+      "label": "skills/runecraft/actions.json (recipe bucket)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Runecraft').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "essences": [
+    {
+      "name": "Dark essence block",
+      "itemId": null
+    },
+    {
+      "name": "Pure essence",
+      "itemId": 7936
+    },
+    {
+      "name": "Rune essence",
+      "itemId": 1436
+    }
+  ],
+  "runes": [
+    {
+      "id": "air-rune",
+      "name": "Air rune",
+      "variant": null,
+      "itemId": 556,
+      "level": 1,
+      "xpLow": 5,
+      "xpHigh": 5,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Air Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        1,
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77,
+        88,
+        99
+      ],
+      "note": ""
+    },
+    {
+      "id": "mind-rune",
+      "name": "Mind rune",
+      "variant": null,
+      "itemId": 558,
+      "level": 2,
+      "xpLow": 5.5,
+      "xpHigh": 5.5,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Mind Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        2,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84,
+        98
+      ],
+      "note": ""
+    },
+    {
+      "id": "water-rune",
+      "name": "Water rune",
+      "variant": null,
+      "itemId": 555,
+      "level": 5,
+      "xpLow": 6,
+      "xpHigh": 6,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Water Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        5,
+        19,
+        38,
+        57,
+        76,
+        95
+      ],
+      "note": ""
+    },
+    {
+      "id": "mist-rune",
+      "name": "Mist rune",
+      "variant": null,
+      "itemId": 4695,
+      "level": 6,
+      "xpLow": 8,
+      "xpHigh": 8.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Air Altar",
+        "Water Altar"
+      ],
+      "alsoUses": [
+        "Air rune",
+        "Air talisman",
+        "Water rune",
+        "Water talisman"
+      ],
+      "multipleLevels": [
+        6
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "earth-rune",
+      "name": "Earth rune",
+      "variant": null,
+      "itemId": 557,
+      "level": 9,
+      "xpLow": 6.5,
+      "xpHigh": 6.5,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Earth Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        9,
+        26,
+        52,
+        78,
+        104
+      ],
+      "note": "Players can only craft five earth runes per essence with a base Runecraft level of 99 and a +5 boost from an orange spicy stew. Earth runes are currently the only runes with a multiple-rune crafting level requirement higher than 99 that is reachable with existing boosts."
+    },
+    {
+      "id": "dust-rune",
+      "name": "Dust rune",
+      "variant": null,
+      "itemId": 4696,
+      "level": 10,
+      "xpLow": 8.3,
+      "xpHigh": 9,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Air Altar",
+        "Earth Altar"
+      ],
+      "alsoUses": [
+        "Air rune",
+        "Air talisman",
+        "Earth rune",
+        "Earth talisman"
+      ],
+      "multipleLevels": [
+        10
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "mud-rune",
+      "name": "Mud rune",
+      "variant": null,
+      "itemId": 4698,
+      "level": 13,
+      "xpLow": 9.3,
+      "xpHigh": 9.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Earth Altar",
+        "Water Altar"
+      ],
+      "alsoUses": [
+        "Earth rune",
+        "Earth talisman",
+        "Water rune",
+        "Water talisman"
+      ],
+      "multipleLevels": [
+        13
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "fire-rune",
+      "name": "Fire rune",
+      "variant": null,
+      "itemId": 554,
+      "level": 14,
+      "xpLow": 7,
+      "xpHigh": 7,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Fire Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        14,
+        35,
+        70
+      ],
+      "note": ""
+    },
+    {
+      "id": "smoke-rune",
+      "name": "Smoke rune",
+      "variant": null,
+      "itemId": 4697,
+      "level": 15,
+      "xpLow": 8.5,
+      "xpHigh": 9.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Air Altar",
+        "Fire Altar"
+      ],
+      "alsoUses": [
+        "Air rune",
+        "Air talisman",
+        "Fire rune",
+        "Fire talisman"
+      ],
+      "multipleLevels": [
+        15
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "steam-rune",
+      "name": "Steam rune",
+      "variant": null,
+      "itemId": 4694,
+      "level": 19,
+      "xpLow": 9.3,
+      "xpHigh": 10,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Fire Altar",
+        "Water Altar"
+      ],
+      "alsoUses": [
+        "Fire rune",
+        "Fire talisman",
+        "Water rune",
+        "Water talisman"
+      ],
+      "multipleLevels": [
+        19
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "body-rune",
+      "name": "Body rune",
+      "variant": null,
+      "itemId": 559,
+      "level": 20,
+      "xpLow": 7.5,
+      "xpHigh": 7.5,
+      "members": false,
+      "essence": [
+        "Rune essence",
+        "Pure essence"
+      ],
+      "altars": [
+        "Body Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        20,
+        46,
+        92
+      ],
+      "note": ""
+    },
+    {
+      "id": "lava-rune",
+      "name": "Lava rune",
+      "variant": null,
+      "itemId": 4699,
+      "level": 23,
+      "xpLow": 10,
+      "xpHigh": 10.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Earth Altar",
+        "Fire Altar"
+      ],
+      "alsoUses": [
+        "Earth rune",
+        "Earth talisman",
+        "Fire rune",
+        "Fire talisman"
+      ],
+      "multipleLevels": [
+        23
+      ],
+      "note": "The experience gained from creating this rune changes based on which altar you use to create them. Note a 50% chance of failure, so this is the experience per rune created, not per essence used."
+    },
+    {
+      "id": "cosmic-rune",
+      "name": "Cosmic rune",
+      "variant": null,
+      "itemId": 564,
+      "level": 27,
+      "xpLow": 8,
+      "xpHigh": 8,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Cosmic Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        27,
+        59
+      ],
+      "note": ""
+    },
+    {
+      "id": "sunfire-rune",
+      "name": "Sunfire rune",
+      "variant": null,
+      "itemId": 28929,
+      "level": 33,
+      "xpLow": 9,
+      "xpHigh": 9,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Shrine of Ralos"
+      ],
+      "alsoUses": [
+        "Fire rune",
+        "Sunfire splinters"
+      ],
+      "multipleLevels": [
+        33,
+        49,
+        98
+      ],
+      "note": ""
+    },
+    {
+      "id": "chaos-rune",
+      "name": "Chaos rune",
+      "variant": null,
+      "itemId": 562,
+      "level": 35,
+      "xpLow": 8.5,
+      "xpHigh": 8.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Chaos Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        35,
+        74
+      ],
+      "note": ""
+    },
+    {
+      "id": "astral-rune",
+      "name": "Astral rune",
+      "variant": null,
+      "itemId": 9075,
+      "level": 40,
+      "xpLow": 8.7,
+      "xpHigh": 8.7,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Astral Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        40,
+        82
+      ],
+      "note": ""
+    },
+    {
+      "id": "nature-rune",
+      "name": "Nature rune",
+      "variant": null,
+      "itemId": 561,
+      "level": 44,
+      "xpLow": 9,
+      "xpHigh": 9,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Nature Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        44,
+        91
+      ],
+      "note": ""
+    },
+    {
+      "id": "law-rune",
+      "name": "Law rune",
+      "variant": null,
+      "itemId": 563,
+      "level": 54,
+      "xpLow": 9.5,
+      "xpHigh": 9.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Law Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        54,
+        95
+      ],
+      "note": ""
+    },
+    {
+      "id": "death-rune",
+      "name": "Death rune",
+      "variant": null,
+      "itemId": 560,
+      "level": 65,
+      "xpLow": 10,
+      "xpHigh": 10,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Death Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        65,
+        99
+      ],
+      "note": ""
+    },
+    {
+      "id": "blood-rune",
+      "name": "Blood rune",
+      "variant": null,
+      "itemId": 565,
+      "level": 77,
+      "xpLow": 10.5,
+      "xpHigh": 10.5,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Blood Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        77
+      ],
+      "note": ""
+    },
+    {
+      "id": "blood-rune-kourend",
+      "name": "Blood rune",
+      "variant": "Kourend",
+      "itemId": 565,
+      "level": 77,
+      "xpLow": 23.8,
+      "xpHigh": 23.8,
+      "members": true,
+      "essence": [
+        "Dark essence block"
+      ],
+      "altars": [
+        "Blood Altar (Kourend)"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        77
+      ],
+      "note": ""
+    },
+    {
+      "id": "soul-rune",
+      "name": "Soul rune",
+      "variant": null,
+      "itemId": 566,
+      "level": 90,
+      "xpLow": 29.7,
+      "xpHigh": 29.7,
+      "members": true,
+      "essence": [
+        "Dark essence block"
+      ],
+      "altars": [
+        "Soul Altar (Kourend)"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        90
+      ],
+      "note": ""
+    },
+    {
+      "id": "aether-rune",
+      "name": "Aether rune",
+      "variant": null,
+      "itemId": 30843,
+      "level": 90,
+      "xpLow": 20,
+      "xpHigh": 20,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Cosmic Altar"
+      ],
+      "alsoUses": [
+        "Aether catalyst",
+        "Soul rune"
+      ],
+      "multipleLevels": [
+        90
+      ],
+      "note": ""
+    },
+    {
+      "id": "wrath-rune",
+      "name": "Wrath rune",
+      "variant": null,
+      "itemId": 21880,
+      "level": 95,
+      "xpLow": 8,
+      "xpHigh": 8,
+      "members": true,
+      "essence": [
+        "Pure essence"
+      ],
+      "altars": [
+        "Wrath Altar"
+      ],
+      "alsoUses": [],
+      "multipleLevels": [
+        95
+      ],
+      "note": ""
+    }
+  ]
+}

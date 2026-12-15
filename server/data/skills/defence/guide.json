@@ -1,0 +1,157 @@
+{
+  "skill": "defence",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 31,
+        "method": "Early Defence quests",
+        "requirements": [
+          "Attack 20 and Merlin's Crystal for Holy Grail",
+          "32 Quest points for Dragon Slayer I"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Holy Grail gives 15,300 Defence XP, enough for level 31 with no training, and Dragon Slayer I adds 18,650.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 31,
+        "toLevel": 99,
+        "method": "Black chinchompas on Long fuse, maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Ranged 65"
+        ],
+        "xpPerHourLow": 207525,
+        "xpPerHourHigh": 420000,
+        "gpPerHour": -5481842,
+        "notes": "37.5% of the wiki's Medium fuse Ranged rate at Ranged 65 is the low end, Wise Old Man's 420,000 for chinning in Kruk's Dungeon is the top, and the cost is 75% of the Medium fuse cost.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Sand Crabs or Ammonite Crabs",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Hosidius south coast or the Avium Savannah, or Ammonite Crabs with 100 Hitpoints; leave the area to reset aggression every ten minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it burrows once every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 99,
+        "method": "Nightmare Zone with absorptions",
+        "requirements": [
+          "Five Nightmare Zone quests"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 105000,
+        "gpPerHour": null,
+        "notes": "Customisable normal rumble with absorption potions; click once every 20 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 31,
+        "method": "Early Defence quests",
+        "requirements": [
+          "Attack 20 and Merlin's Crystal for Holy Grail",
+          "32 Quest points for Dragon Slayer I"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The wiki advises against melee training for profit at low levels, so this repeats the quest route.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 31,
+        "toLevel": 50,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The 16 players who dealt the most damage can mine the crab for gems.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 55,
+        "method": "Scurrius",
+        "requirements": [
+          "Prayer 40"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 100000,
+        "gpPerHour": null,
+        "notes": "Drops cover the cost of supplies; the figure assumes base 70 combat stats.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 80,
+        "method": "Sulphur Naguas",
+        "requirements": [
+          "Perilous Moons (partial)",
+          "Slayer 48",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 75000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "Decent profit from noted ores and runes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Gargoyles",
+        "requirements": [
+          "Slayer 75",
+          "Rock hammer",
+          "Priest in Peril"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": 700000,
+        "notes": "The profit figure is the wiki minimum; XP is substantially lower than the other options.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      }
+    ]
+  }
+}

@@ -8,7 +8,13 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
-    "check-data": "tsx scripts/check-data.ts"
+    "check-data": "tsx scripts/check-data.ts",
+    "sync:skill": "tsx scripts/sync-skill.ts",
+    "sync:shared": "tsx scripts/sync-shared.ts",
+    "sync:defence": "tsx scripts/sync-defence.ts",
+    "sync:runecraft": "tsx scripts/sync-runecraft.ts",
+    "sync:icons": "tsx scripts/sync-icons.ts",
+    "validate:editorial": "tsx scripts/validate-editorial.ts"
   },
   "dependencies": {
     "@apollo/server": "^6.0.0",
@@ -16,6 +22,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "fengari": "^0.1.5",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"

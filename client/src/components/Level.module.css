@@ -1,0 +1,20 @@
+.level {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.level[data-variant='pixel'] {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-accent);
+  text-shadow: 1px 1px 0 #000;
+}
+.level[data-met='true'] {
+  color: var(--color-success-emphasis);
+}
+.level[data-met='false'] {
+  color: var(--color-danger-emphasis);
+}
+.of {
+  color: var(--color-text-muted);
+}

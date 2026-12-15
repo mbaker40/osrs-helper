@@ -1,0 +1,3219 @@
+{
+  "syncedAt": "2026-12-15T05:59:54.804Z",
+  "sources": [
+    {
+      "label": "Ardougne Diary",
+      "url": "https://oldschool.runescape.wiki/w/Ardougne_Diary"
+    },
+    {
+      "label": "Desert Diary",
+      "url": "https://oldschool.runescape.wiki/w/Desert_Diary"
+    },
+    {
+      "label": "Falador Diary",
+      "url": "https://oldschool.runescape.wiki/w/Falador_Diary"
+    },
+    {
+      "label": "Fremennik Diary",
+      "url": "https://oldschool.runescape.wiki/w/Fremennik_Diary"
+    },
+    {
+      "label": "Kandarin Diary",
+      "url": "https://oldschool.runescape.wiki/w/Kandarin_Diary"
+    },
+    {
+      "label": "Karamja Diary",
+      "url": "https://oldschool.runescape.wiki/w/Karamja_Diary"
+    },
+    {
+      "label": "Kourend & Kebos Diary",
+      "url": "https://oldschool.runescape.wiki/w/Kourend_%26_Kebos_Diary"
+    },
+    {
+      "label": "Lumbridge & Draynor Diary",
+      "url": "https://oldschool.runescape.wiki/w/Lumbridge_%26_Draynor_Diary"
+    },
+    {
+      "label": "Morytania Diary",
+      "url": "https://oldschool.runescape.wiki/w/Morytania_Diary"
+    },
+    {
+      "label": "Varrock Diary",
+      "url": "https://oldschool.runescape.wiki/w/Varrock_Diary"
+    },
+    {
+      "label": "Western Provinces Diary",
+      "url": "https://oldschool.runescape.wiki/w/Western_Provinces_Diary"
+    },
+    {
+      "label": "Wilderness Diary",
+      "url": "https://oldschool.runescape.wiki/w/Wilderness_Diary"
+    }
+  ],
+  "tiers": [
+    {
+      "area": "Ardougne",
+      "tier": "Easy",
+      "wikiPage": "Ardougne Diary",
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 5
+        }
+      ],
+      "questReqs": [
+        "Biohazard",
+        "Rune Mysteries"
+      ]
+    },
+    {
+      "area": "Ardougne",
+      "tier": "Medium",
+      "wikiPage": "Ardougne Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 38
+        },
+        {
+          "skill": "ranged",
+          "level": 25
+        },
+        {
+          "skill": "magic",
+          "level": 51
+        },
+        {
+          "skill": "crafting",
+          "level": 49
+        },
+        {
+          "skill": "smithing",
+          "level": 1
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 36
+        },
+        {
+          "skill": "agility",
+          "level": 39
+        },
+        {
+          "skill": "thieving",
+          "level": 38
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "farming",
+          "level": 31
+        },
+        {
+          "skill": "construction",
+          "level": 10
+        }
+      ],
+      "questReqs": [
+        "Enlightened Journey",
+        "Rune Mysteries",
+        "The Hand in the Sand",
+        "Tower of Life",
+        "Underground Pass"
+      ]
+    },
+    {
+      "area": "Ardougne",
+      "tier": "Hard",
+      "wikiPage": "Ardougne Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 60
+        },
+        {
+          "skill": "prayer",
+          "level": 42
+        },
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "runecraft",
+          "level": 65
+        },
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "mining",
+          "level": 52
+        },
+        {
+          "skill": "smithing",
+          "level": 68
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 56
+        },
+        {
+          "skill": "herblore",
+          "level": 45
+        },
+        {
+          "skill": "thieving",
+          "level": 72
+        },
+        {
+          "skill": "fletching",
+          "level": 5
+        },
+        {
+          "skill": "farming",
+          "level": 70
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 59
+        }
+      ],
+      "questReqs": [
+        "Enlightened Journey",
+        "Legends' Quest",
+        "Monkey Madness I",
+        "Mourning's End Part II",
+        "Rune Mysteries",
+        "The Hand in the Sand",
+        "Tower of Life",
+        "Watchtower"
+      ]
+    },
+    {
+      "area": "Ardougne",
+      "tier": "Elite",
+      "wikiPage": "Ardougne Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 60
+        },
+        {
+          "skill": "prayer",
+          "level": 42
+        },
+        {
+          "skill": "magic",
+          "level": 94
+        },
+        {
+          "skill": "runecraft",
+          "level": 65
+        },
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "mining",
+          "level": 52
+        },
+        {
+          "skill": "smithing",
+          "level": 91
+        },
+        {
+          "skill": "fishing",
+          "level": 81
+        },
+        {
+          "skill": "cooking",
+          "level": 91
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 90
+        },
+        {
+          "skill": "herblore",
+          "level": 45
+        },
+        {
+          "skill": "thieving",
+          "level": 82
+        },
+        {
+          "skill": "fletching",
+          "level": 69
+        },
+        {
+          "skill": "farming",
+          "level": 85
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 59
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I",
+        "Enlightened Journey",
+        "Haunted Mine",
+        "Legends' Quest",
+        "Monkey Madness I",
+        "Mourning's End Part II",
+        "Rune Mysteries",
+        "The Hand in the Sand",
+        "Tower of Life",
+        "Watchtower"
+      ]
+    },
+    {
+      "area": "Desert",
+      "tier": "Easy",
+      "wikiPage": "Desert Diary",
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 21
+        },
+        {
+          "skill": "hunter",
+          "level": 5
+        }
+      ],
+      "questReqs": []
+    },
+    {
+      "area": "Desert",
+      "tier": "Medium",
+      "wikiPage": "Desert Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 37
+        },
+        {
+          "skill": "prayer",
+          "level": 43
+        },
+        {
+          "skill": "magic",
+          "level": 39
+        },
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "mining",
+          "level": 37
+        },
+        {
+          "skill": "firemaking",
+          "level": 45
+        },
+        {
+          "skill": "woodcutting",
+          "level": 35
+        },
+        {
+          "skill": "agility",
+          "level": 30
+        },
+        {
+          "skill": "herblore",
+          "level": 36
+        },
+        {
+          "skill": "thieving",
+          "level": 37
+        },
+        {
+          "skill": "slayer",
+          "level": 22
+        },
+        {
+          "skill": "construction",
+          "level": 20
+        },
+        {
+          "skill": "hunter",
+          "level": 47
+        }
+      ],
+      "questReqs": [
+        "Eagles' Peak",
+        "Enakhra's Lament",
+        "Spirits of the Elid",
+        "The Golem"
+      ]
+    },
+    {
+      "area": "Desert",
+      "tier": "Hard",
+      "wikiPage": "Desert Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 50
+        },
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 43
+        },
+        {
+          "skill": "magic",
+          "level": 68
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 68
+        },
+        {
+          "skill": "firemaking",
+          "level": 60
+        },
+        {
+          "skill": "woodcutting",
+          "level": 55
+        },
+        {
+          "skill": "agility",
+          "level": 70
+        },
+        {
+          "skill": "herblore",
+          "level": 36
+        },
+        {
+          "skill": "thieving",
+          "level": 65
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "slayer",
+          "level": 65
+        },
+        {
+          "skill": "construction",
+          "level": 20
+        },
+        {
+          "skill": "hunter",
+          "level": 47
+        }
+      ],
+      "questReqs": [
+        "Contact!",
+        "Desert Treasure I",
+        "Dream Mentor",
+        "Eagles' Peak",
+        "Enakhra's Lament",
+        "Spirits of the Elid",
+        "The Feud",
+        "The Golem"
+      ]
+    },
+    {
+      "area": "Desert",
+      "tier": "Elite",
+      "wikiPage": "Desert Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 50
+        },
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 85
+        },
+        {
+          "skill": "magic",
+          "level": 94
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 68
+        },
+        {
+          "skill": "cooking",
+          "level": 85
+        },
+        {
+          "skill": "firemaking",
+          "level": 60
+        },
+        {
+          "skill": "woodcutting",
+          "level": 55
+        },
+        {
+          "skill": "agility",
+          "level": 70
+        },
+        {
+          "skill": "herblore",
+          "level": 36
+        },
+        {
+          "skill": "thieving",
+          "level": 91
+        },
+        {
+          "skill": "fletching",
+          "level": 95
+        },
+        {
+          "skill": "slayer",
+          "level": 65
+        },
+        {
+          "skill": "construction",
+          "level": 78
+        },
+        {
+          "skill": "hunter",
+          "level": 47
+        }
+      ],
+      "questReqs": [
+        "Contact!",
+        "Desert Treasure I",
+        "Dream Mentor",
+        "Eagles' Peak",
+        "Enakhra's Lament",
+        "Spirits of the Elid",
+        "The Feud",
+        "The Golem"
+      ]
+    },
+    {
+      "area": "Falador",
+      "tier": "Easy",
+      "wikiPage": "Falador Diary",
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 10
+        },
+        {
+          "skill": "smithing",
+          "level": 13
+        },
+        {
+          "skill": "agility",
+          "level": 5
+        },
+        {
+          "skill": "construction",
+          "level": 16
+        }
+      ],
+      "questReqs": [
+        "Doric's Quest",
+        "The Knight's Sword"
+      ]
+    },
+    {
+      "area": "Falador",
+      "tier": "Medium",
+      "wikiPage": "Falador Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 37
+        },
+        {
+          "skill": "defence",
+          "level": 20
+        },
+        {
+          "skill": "ranged",
+          "level": 19
+        },
+        {
+          "skill": "prayer",
+          "level": 10
+        },
+        {
+          "skill": "magic",
+          "level": 37
+        },
+        {
+          "skill": "crafting",
+          "level": 40
+        },
+        {
+          "skill": "mining",
+          "level": 40
+        },
+        {
+          "skill": "smithing",
+          "level": 13
+        },
+        {
+          "skill": "cooking",
+          "level": 20
+        },
+        {
+          "skill": "firemaking",
+          "level": 49
+        },
+        {
+          "skill": "woodcutting",
+          "level": 30
+        },
+        {
+          "skill": "agility",
+          "level": 42
+        },
+        {
+          "skill": "thieving",
+          "level": 40
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 32
+        },
+        {
+          "skill": "farming",
+          "level": 23
+        },
+        {
+          "skill": "construction",
+          "level": 16
+        }
+      ],
+      "questReqs": [
+        "Doric's Quest",
+        "Recruitment Drive",
+        "Skippy and the Mogres",
+        "The Knight's Sword"
+      ]
+    },
+    {
+      "area": "Falador",
+      "tier": "Hard",
+      "wikiPage": "Falador Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 1
+        },
+        {
+          "skill": "strength",
+          "level": 37
+        },
+        {
+          "skill": "defence",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 19
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 37
+        },
+        {
+          "skill": "runecraft",
+          "level": 56
+        },
+        {
+          "skill": "crafting",
+          "level": 40
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 13
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "firemaking",
+          "level": 49
+        },
+        {
+          "skill": "woodcutting",
+          "level": 71
+        },
+        {
+          "skill": "agility",
+          "level": 59
+        },
+        {
+          "skill": "herblore",
+          "level": 52
+        },
+        {
+          "skill": "thieving",
+          "level": 58
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 72
+        },
+        {
+          "skill": "farming",
+          "level": 45
+        },
+        {
+          "skill": "construction",
+          "level": 16
+        }
+      ],
+      "questReqs": [
+        "Doric's Quest",
+        "Grim Tales",
+        "Heroes' Quest",
+        "Skippy and the Mogres",
+        "The Knight's Sword",
+        "The Slug Menace"
+      ]
+    },
+    {
+      "area": "Falador",
+      "tier": "Elite",
+      "wikiPage": "Falador Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 1
+        },
+        {
+          "skill": "strength",
+          "level": 37
+        },
+        {
+          "skill": "defence",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 19
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 37
+        },
+        {
+          "skill": "runecraft",
+          "level": 88
+        },
+        {
+          "skill": "crafting",
+          "level": 40
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 13
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "firemaking",
+          "level": 49
+        },
+        {
+          "skill": "woodcutting",
+          "level": 75
+        },
+        {
+          "skill": "agility",
+          "level": 80
+        },
+        {
+          "skill": "herblore",
+          "level": 81
+        },
+        {
+          "skill": "thieving",
+          "level": 58
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 72
+        },
+        {
+          "skill": "farming",
+          "level": 91
+        },
+        {
+          "skill": "construction",
+          "level": 16
+        }
+      ],
+      "questReqs": [
+        "Doric's Quest",
+        "Grim Tales",
+        "Heroes' Quest",
+        "Skippy and the Mogres",
+        "The Knight's Sword",
+        "The Slug Menace"
+      ]
+    },
+    {
+      "area": "Fremennik",
+      "tier": "Easy",
+      "wikiPage": "Fremennik Diary",
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 23
+        },
+        {
+          "skill": "mining",
+          "level": 20
+        },
+        {
+          "skill": "smithing",
+          "level": 20
+        },
+        {
+          "skill": "firemaking",
+          "level": 15
+        },
+        {
+          "skill": "woodcutting",
+          "level": 15
+        },
+        {
+          "skill": "thieving",
+          "level": 5
+        },
+        {
+          "skill": "hunter",
+          "level": 11
+        }
+      ],
+      "questReqs": [
+        "The Fremennik Trials"
+      ]
+    },
+    {
+      "area": "Fremennik",
+      "tier": "Medium",
+      "wikiPage": "Fremennik Diary",
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 30
+        },
+        {
+          "skill": "crafting",
+          "level": 31
+        },
+        {
+          "skill": "mining",
+          "level": 40
+        },
+        {
+          "skill": "smithing",
+          "level": 50
+        },
+        {
+          "skill": "firemaking",
+          "level": 40
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 35
+        },
+        {
+          "skill": "thieving",
+          "level": 42
+        },
+        {
+          "skill": "slayer",
+          "level": 47
+        },
+        {
+          "skill": "construction",
+          "level": 37
+        },
+        {
+          "skill": "hunter",
+          "level": 35
+        }
+      ],
+      "questReqs": [
+        "Between a Rock...",
+        "Eagles' Peak",
+        "Horror from the Deep"
+      ]
+    },
+    {
+      "area": "Fremennik",
+      "tier": "Hard",
+      "wikiPage": "Fremennik Diary",
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "magic",
+          "level": 72
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 70
+        },
+        {
+          "skill": "smithing",
+          "level": 60
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "firemaking",
+          "level": 49
+        },
+        {
+          "skill": "woodcutting",
+          "level": 56
+        },
+        {
+          "skill": "agility",
+          "level": 35
+        },
+        {
+          "skill": "herblore",
+          "level": 66
+        },
+        {
+          "skill": "thieving",
+          "level": 75
+        },
+        {
+          "skill": "slayer",
+          "level": 47
+        },
+        {
+          "skill": "construction",
+          "level": 37
+        },
+        {
+          "skill": "hunter",
+          "level": 55
+        }
+      ],
+      "questReqs": [
+        "Between a Rock...",
+        "Eadgar's Ruse",
+        "Eagles' Peak",
+        "Horror from the Deep",
+        "Lunar Diplomacy",
+        "Throne of Miscellania"
+      ]
+    },
+    {
+      "area": "Fremennik",
+      "tier": "Elite",
+      "wikiPage": "Fremennik Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 70
+        },
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "ranged",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 72
+        },
+        {
+          "skill": "runecraft",
+          "level": 82
+        },
+        {
+          "skill": "hitpoints",
+          "level": 70
+        },
+        {
+          "skill": "crafting",
+          "level": 80
+        },
+        {
+          "skill": "mining",
+          "level": 70
+        },
+        {
+          "skill": "smithing",
+          "level": 60
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "firemaking",
+          "level": 49
+        },
+        {
+          "skill": "woodcutting",
+          "level": 56
+        },
+        {
+          "skill": "agility",
+          "level": 80
+        },
+        {
+          "skill": "herblore",
+          "level": 66
+        },
+        {
+          "skill": "thieving",
+          "level": 75
+        },
+        {
+          "skill": "slayer",
+          "level": 83
+        },
+        {
+          "skill": "construction",
+          "level": 37
+        },
+        {
+          "skill": "hunter",
+          "level": 55
+        }
+      ],
+      "questReqs": [
+        "Between a Rock...",
+        "Eadgar's Ruse",
+        "Eagles' Peak",
+        "Horror from the Deep",
+        "Lunar Diplomacy",
+        "Throne of Miscellania"
+      ]
+    },
+    {
+      "area": "Kandarin",
+      "tier": "Easy",
+      "wikiPage": "Kandarin Diary",
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 1
+        },
+        {
+          "skill": "fishing",
+          "level": 16
+        },
+        {
+          "skill": "agility",
+          "level": 20
+        },
+        {
+          "skill": "slayer",
+          "level": 1
+        },
+        {
+          "skill": "farming",
+          "level": 13
+        }
+      ],
+      "questReqs": []
+    },
+    {
+      "area": "Kandarin",
+      "tier": "Medium",
+      "wikiPage": "Kandarin Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 22
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "magic",
+          "level": 45
+        },
+        {
+          "skill": "crafting",
+          "level": 31
+        },
+        {
+          "skill": "mining",
+          "level": 30
+        },
+        {
+          "skill": "smithing",
+          "level": 30
+        },
+        {
+          "skill": "fishing",
+          "level": 46
+        },
+        {
+          "skill": "cooking",
+          "level": 43
+        },
+        {
+          "skill": "woodcutting",
+          "level": 36
+        },
+        {
+          "skill": "agility",
+          "level": 36
+        },
+        {
+          "skill": "herblore",
+          "level": 48
+        },
+        {
+          "skill": "thieving",
+          "level": 47
+        },
+        {
+          "skill": "fletching",
+          "level": 50
+        },
+        {
+          "skill": "slayer",
+          "level": 1
+        },
+        {
+          "skill": "farming",
+          "level": 26
+        }
+      ],
+      "questReqs": [
+        "Alfred Grimhand's Barcrawl",
+        "Waterfall Quest"
+      ]
+    },
+    {
+      "area": "Kandarin",
+      "tier": "Hard",
+      "wikiPage": "Kandarin Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 20
+        },
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "defence",
+          "level": 70
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 56
+        },
+        {
+          "skill": "crafting",
+          "level": 31
+        },
+        {
+          "skill": "mining",
+          "level": 30
+        },
+        {
+          "skill": "smithing",
+          "level": 75
+        },
+        {
+          "skill": "fishing",
+          "level": 70
+        },
+        {
+          "skill": "cooking",
+          "level": 43
+        },
+        {
+          "skill": "firemaking",
+          "level": 65
+        },
+        {
+          "skill": "woodcutting",
+          "level": 60
+        },
+        {
+          "skill": "agility",
+          "level": 60
+        },
+        {
+          "skill": "herblore",
+          "level": 48
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 70
+        },
+        {
+          "skill": "slayer",
+          "level": 1
+        },
+        {
+          "skill": "farming",
+          "level": 26
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        }
+      ],
+      "questReqs": [
+        "Alfred Grimhand's Barcrawl"
+      ]
+    },
+    {
+      "area": "Kandarin",
+      "tier": "Elite",
+      "wikiPage": "Kandarin Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 20
+        },
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "defence",
+          "level": 70
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 87
+        },
+        {
+          "skill": "crafting",
+          "level": 85
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 90
+        },
+        {
+          "skill": "fishing",
+          "level": 76
+        },
+        {
+          "skill": "cooking",
+          "level": 80
+        },
+        {
+          "skill": "firemaking",
+          "level": 85
+        },
+        {
+          "skill": "woodcutting",
+          "level": 60
+        },
+        {
+          "skill": "agility",
+          "level": 60
+        },
+        {
+          "skill": "herblore",
+          "level": 86
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 70
+        },
+        {
+          "skill": "farming",
+          "level": 79
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        }
+      ],
+      "questReqs": [
+        "Alfred Grimhand's Barcrawl",
+        "Family Crest",
+        "Lunar Diplomacy"
+      ]
+    },
+    {
+      "area": "Karamja",
+      "tier": "Easy",
+      "wikiPage": "Karamja Diary",
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 40
+        },
+        {
+          "skill": "agility",
+          "level": 15
+        }
+      ],
+      "questReqs": []
+    },
+    {
+      "area": "Karamja",
+      "tier": "Medium",
+      "wikiPage": "Karamja Diary",
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20
+        },
+        {
+          "skill": "mining",
+          "level": 40
+        },
+        {
+          "skill": "fishing",
+          "level": 65
+        },
+        {
+          "skill": "cooking",
+          "level": 16
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 32
+        },
+        {
+          "skill": "herblore",
+          "level": 3
+        },
+        {
+          "skill": "farming",
+          "level": 27
+        },
+        {
+          "skill": "hunter",
+          "level": 41
+        }
+      ],
+      "questReqs": [
+        "Shilo Village",
+        "The Grand Tree"
+      ]
+    },
+    {
+      "area": "Karamja",
+      "tier": "Hard",
+      "wikiPage": "Karamja Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 42
+        },
+        {
+          "skill": "magic",
+          "level": 59
+        },
+        {
+          "skill": "runecraft",
+          "level": 44
+        },
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "mining",
+          "level": 52
+        },
+        {
+          "skill": "smithing",
+          "level": 40
+        },
+        {
+          "skill": "fishing",
+          "level": 65
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 53
+        },
+        {
+          "skill": "herblore",
+          "level": 25
+        },
+        {
+          "skill": "thieving",
+          "level": 50
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 50
+        },
+        {
+          "skill": "farming",
+          "level": 27
+        },
+        {
+          "skill": "hunter",
+          "level": 41
+        }
+      ],
+      "questReqs": [
+        "Tai Bwo Wannai Trio",
+        "The Grand Tree"
+      ]
+    },
+    {
+      "area": "Karamja",
+      "tier": "Elite",
+      "wikiPage": "Karamja Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 50
+        },
+        {
+          "skill": "ranged",
+          "level": 42
+        },
+        {
+          "skill": "magic",
+          "level": 59
+        },
+        {
+          "skill": "runecraft",
+          "level": 91
+        },
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "mining",
+          "level": 52
+        },
+        {
+          "skill": "smithing",
+          "level": 40
+        },
+        {
+          "skill": "fishing",
+          "level": 65
+        },
+        {
+          "skill": "cooking",
+          "level": 53
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 53
+        },
+        {
+          "skill": "herblore",
+          "level": 87
+        },
+        {
+          "skill": "thieving",
+          "level": 50
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 50
+        },
+        {
+          "skill": "farming",
+          "level": 72
+        },
+        {
+          "skill": "hunter",
+          "level": 41
+        }
+      ],
+      "questReqs": [
+        "Tai Bwo Wannai Trio",
+        "The Grand Tree"
+      ]
+    },
+    {
+      "area": "Kourend & Kebos",
+      "tier": "Easy",
+      "wikiPage": "Kourend & Kebos Diary",
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        },
+        {
+          "skill": "herblore",
+          "level": 12
+        },
+        {
+          "skill": "thieving",
+          "level": 25
+        },
+        {
+          "skill": "construction",
+          "level": 25
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual"
+      ]
+    },
+    {
+      "area": "Kourend & Kebos",
+      "tier": "Medium",
+      "wikiPage": "Kourend & Kebos Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 16
+        },
+        {
+          "skill": "crafting",
+          "level": 31
+        },
+        {
+          "skill": "mining",
+          "level": 42
+        },
+        {
+          "skill": "fishing",
+          "level": 43
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 49
+        },
+        {
+          "skill": "herblore",
+          "level": 12
+        },
+        {
+          "skill": "thieving",
+          "level": 25
+        },
+        {
+          "skill": "farming",
+          "level": 45
+        },
+        {
+          "skill": "construction",
+          "level": 30
+        },
+        {
+          "skill": "hunter",
+          "level": 53
+        }
+      ],
+      "questReqs": [
+        "Tale of the Righteous",
+        "The Ascent of Arceuus",
+        "The Depths of Despair",
+        "The Forsaken Tower",
+        "The Queen of Thieves"
+      ]
+    },
+    {
+      "area": "Kourend & Kebos",
+      "tier": "Hard",
+      "wikiPage": "Kourend & Kebos Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 16
+        },
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 65
+        },
+        {
+          "skill": "smithing",
+          "level": 70
+        },
+        {
+          "skill": "fishing",
+          "level": 43
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 60
+        },
+        {
+          "skill": "agility",
+          "level": 49
+        },
+        {
+          "skill": "herblore",
+          "level": 31
+        },
+        {
+          "skill": "thieving",
+          "level": 49
+        },
+        {
+          "skill": "fletching",
+          "level": 25
+        },
+        {
+          "skill": "slayer",
+          "level": 62
+        },
+        {
+          "skill": "farming",
+          "level": 74
+        },
+        {
+          "skill": "construction",
+          "level": 30
+        },
+        {
+          "skill": "hunter",
+          "level": 53
+        }
+      ],
+      "questReqs": [
+        "Dream Mentor",
+        "Tale of the Righteous",
+        "The Ascent of Arceuus",
+        "The Depths of Despair",
+        "The Forsaken Tower",
+        "The Queen of Thieves"
+      ]
+    },
+    {
+      "area": "Kourend & Kebos",
+      "tier": "Elite",
+      "wikiPage": "Kourend & Kebos Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 16
+        },
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "magic",
+          "level": 90
+        },
+        {
+          "skill": "runecraft",
+          "level": 77
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 65
+        },
+        {
+          "skill": "smithing",
+          "level": 70
+        },
+        {
+          "skill": "fishing",
+          "level": 82
+        },
+        {
+          "skill": "cooking",
+          "level": 84
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 90
+        },
+        {
+          "skill": "agility",
+          "level": 49
+        },
+        {
+          "skill": "herblore",
+          "level": 31
+        },
+        {
+          "skill": "thieving",
+          "level": 49
+        },
+        {
+          "skill": "fletching",
+          "level": 40
+        },
+        {
+          "skill": "slayer",
+          "level": 95
+        },
+        {
+          "skill": "farming",
+          "level": 85
+        },
+        {
+          "skill": "construction",
+          "level": 30
+        },
+        {
+          "skill": "hunter",
+          "level": 53
+        }
+      ],
+      "questReqs": [
+        "Dream Mentor",
+        "Tale of the Righteous",
+        "The Ascent of Arceuus",
+        "The Depths of Despair",
+        "The Forsaken Tower",
+        "The Queen of Thieves"
+      ]
+    },
+    {
+      "area": "Lumbridge & Draynor",
+      "tier": "Easy",
+      "wikiPage": "Lumbridge & Draynor Diary",
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 5
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "fishing",
+          "level": 15
+        },
+        {
+          "skill": "firemaking",
+          "level": 15
+        },
+        {
+          "skill": "woodcutting",
+          "level": 15
+        },
+        {
+          "skill": "slayer",
+          "level": 7
+        }
+      ],
+      "questReqs": [
+        "Cook's Assistant",
+        "Rune Mysteries"
+      ]
+    },
+    {
+      "area": "Lumbridge & Draynor",
+      "tier": "Medium",
+      "wikiPage": "Lumbridge & Draynor Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 19
+        },
+        {
+          "skill": "ranged",
+          "level": 50
+        },
+        {
+          "skill": "prayer",
+          "level": 1
+        },
+        {
+          "skill": "magic",
+          "level": 31
+        },
+        {
+          "skill": "runecraft",
+          "level": 23
+        },
+        {
+          "skill": "crafting",
+          "level": 38
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "smithing",
+          "level": 1
+        },
+        {
+          "skill": "fishing",
+          "level": 30
+        },
+        {
+          "skill": "firemaking",
+          "level": 15
+        },
+        {
+          "skill": "woodcutting",
+          "level": 36
+        },
+        {
+          "skill": "agility",
+          "level": 20
+        },
+        {
+          "skill": "thieving",
+          "level": 38
+        },
+        {
+          "skill": "fletching",
+          "level": 1
+        },
+        {
+          "skill": "slayer",
+          "level": 18
+        },
+        {
+          "skill": "hunter",
+          "level": 42
+        }
+      ],
+      "questReqs": [
+        "Animal Magnetism",
+        "Cook's Assistant",
+        "Rune Mysteries"
+      ]
+    },
+    {
+      "area": "Lumbridge & Draynor",
+      "tier": "Hard",
+      "wikiPage": "Lumbridge & Draynor Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 19
+        },
+        {
+          "skill": "ranged",
+          "level": 50
+        },
+        {
+          "skill": "prayer",
+          "level": 52
+        },
+        {
+          "skill": "magic",
+          "level": 60
+        },
+        {
+          "skill": "runecraft",
+          "level": 59
+        },
+        {
+          "skill": "crafting",
+          "level": 70
+        },
+        {
+          "skill": "mining",
+          "level": 50
+        },
+        {
+          "skill": "smithing",
+          "level": 40
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "cooking",
+          "level": 70
+        },
+        {
+          "skill": "firemaking",
+          "level": 65
+        },
+        {
+          "skill": "woodcutting",
+          "level": 57
+        },
+        {
+          "skill": "agility",
+          "level": 46
+        },
+        {
+          "skill": "herblore",
+          "level": 25
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "slayer",
+          "level": 18
+        },
+        {
+          "skill": "farming",
+          "level": 63
+        },
+        {
+          "skill": "hunter",
+          "level": 42
+        }
+      ],
+      "questReqs": [
+        "Animal Magnetism",
+        "Another Slice of H.A.M.",
+        "Recipe for Disaster",
+        "Rune Mysteries",
+        "Tears of Guthix"
+      ]
+    },
+    {
+      "area": "Lumbridge & Draynor",
+      "tier": "Elite",
+      "wikiPage": "Lumbridge & Draynor Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 50
+        },
+        {
+          "skill": "strength",
+          "level": 70
+        },
+        {
+          "skill": "defence",
+          "level": 65
+        },
+        {
+          "skill": "ranged",
+          "level": 70
+        },
+        {
+          "skill": "prayer",
+          "level": 52
+        },
+        {
+          "skill": "magic",
+          "level": 75
+        },
+        {
+          "skill": "runecraft",
+          "level": 76
+        },
+        {
+          "skill": "hitpoints",
+          "level": 50
+        },
+        {
+          "skill": "crafting",
+          "level": 70
+        },
+        {
+          "skill": "mining",
+          "level": 72
+        },
+        {
+          "skill": "smithing",
+          "level": 88
+        },
+        {
+          "skill": "fishing",
+          "level": 62
+        },
+        {
+          "skill": "cooking",
+          "level": 72
+        },
+        {
+          "skill": "firemaking",
+          "level": 75
+        },
+        {
+          "skill": "woodcutting",
+          "level": 75
+        },
+        {
+          "skill": "agility",
+          "level": 70
+        },
+        {
+          "skill": "herblore",
+          "level": 70
+        },
+        {
+          "skill": "thieving",
+          "level": 78
+        },
+        {
+          "skill": "fletching",
+          "level": 70
+        },
+        {
+          "skill": "slayer",
+          "level": 74
+        },
+        {
+          "skill": "farming",
+          "level": 70
+        },
+        {
+          "skill": "construction",
+          "level": 70
+        },
+        {
+          "skill": "hunter",
+          "level": 70
+        },
+        {
+          "skill": "sailing",
+          "level": 65
+        }
+      ],
+      "questReqs": []
+    },
+    {
+      "area": "Morytania",
+      "tier": "Easy",
+      "wikiPage": "Morytania Diary",
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 15
+        },
+        {
+          "skill": "cooking",
+          "level": 12
+        },
+        {
+          "skill": "slayer",
+          "level": 15
+        },
+        {
+          "skill": "farming",
+          "level": 23
+        }
+      ],
+      "questReqs": [
+        "Nature Spirit"
+      ]
+    },
+    {
+      "area": "Morytania",
+      "tier": "Medium",
+      "wikiPage": "Morytania Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 47
+        },
+        {
+          "skill": "magic",
+          "level": 7
+        },
+        {
+          "skill": "crafting",
+          "level": 45
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "smithing",
+          "level": 50
+        },
+        {
+          "skill": "fishing",
+          "level": 50
+        },
+        {
+          "skill": "cooking",
+          "level": 40
+        },
+        {
+          "skill": "woodcutting",
+          "level": 45
+        },
+        {
+          "skill": "agility",
+          "level": 42
+        },
+        {
+          "skill": "herblore",
+          "level": 22
+        },
+        {
+          "skill": "fletching",
+          "level": 5
+        },
+        {
+          "skill": "slayer",
+          "level": 42
+        },
+        {
+          "skill": "farming",
+          "level": 40
+        },
+        {
+          "skill": "hunter",
+          "level": 29
+        }
+      ],
+      "questReqs": [
+        "Cabin Fever",
+        "Dwarf Cannon",
+        "Ghosts Ahoy",
+        "Lair of Tarn Razorlor"
+      ]
+    },
+    {
+      "area": "Morytania",
+      "tier": "Hard",
+      "wikiPage": "Morytania Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 20
+        },
+        {
+          "skill": "defence",
+          "level": 70
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "crafting",
+          "level": 45
+        },
+        {
+          "skill": "mining",
+          "level": 55
+        },
+        {
+          "skill": "smithing",
+          "level": 50
+        },
+        {
+          "skill": "fishing",
+          "level": 50
+        },
+        {
+          "skill": "cooking",
+          "level": 40
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 71
+        },
+        {
+          "skill": "herblore",
+          "level": 22
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "slayer",
+          "level": 58
+        },
+        {
+          "skill": "farming",
+          "level": 53
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 29
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I",
+        "Dwarf Cannon",
+        "Ghosts Ahoy",
+        "In Aid of the Myreque",
+        "Lair of Tarn Razorlor"
+      ]
+    },
+    {
+      "area": "Morytania",
+      "tier": "Elite",
+      "wikiPage": "Morytania Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 20
+        },
+        {
+          "skill": "strength",
+          "level": 76
+        },
+        {
+          "skill": "defence",
+          "level": 70
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 83
+        },
+        {
+          "skill": "crafting",
+          "level": 84
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 50
+        },
+        {
+          "skill": "fishing",
+          "level": 96
+        },
+        {
+          "skill": "cooking",
+          "level": 40
+        },
+        {
+          "skill": "firemaking",
+          "level": 80
+        },
+        {
+          "skill": "woodcutting",
+          "level": 55
+        },
+        {
+          "skill": "agility",
+          "level": 71
+        },
+        {
+          "skill": "herblore",
+          "level": 22
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "slayer",
+          "level": 85
+        },
+        {
+          "skill": "farming",
+          "level": 53
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 29
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I",
+        "Dwarf Cannon",
+        "Ghosts Ahoy",
+        "In Aid of the Myreque",
+        "Lair of Tarn Razorlor",
+        "Lunar Diplomacy",
+        "Shades of Mort'ton"
+      ]
+    },
+    {
+      "area": "Varrock",
+      "tier": "Easy",
+      "wikiPage": "Varrock Diary",
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 9
+        },
+        {
+          "skill": "crafting",
+          "level": 8
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        },
+        {
+          "skill": "agility",
+          "level": 13
+        },
+        {
+          "skill": "thieving",
+          "level": 5
+        }
+      ],
+      "questReqs": [
+        "Rune Mysteries"
+      ]
+    },
+    {
+      "area": "Varrock",
+      "tier": "Medium",
+      "wikiPage": "Varrock Diary",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 25
+        },
+        {
+          "skill": "runecraft",
+          "level": 9
+        },
+        {
+          "skill": "crafting",
+          "level": 36
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        },
+        {
+          "skill": "firemaking",
+          "level": 40
+        },
+        {
+          "skill": "agility",
+          "level": 30
+        },
+        {
+          "skill": "herblore",
+          "level": 10
+        },
+        {
+          "skill": "thieving",
+          "level": 25
+        },
+        {
+          "skill": "farming",
+          "level": 30
+        }
+      ],
+      "questReqs": [
+        "A Soul's Bane",
+        "Enlightened Journey",
+        "Garden of Tranquillity",
+        "Gertrude's Cat",
+        "Rune Mysteries",
+        "The Dig Site",
+        "Tree Gnome Village"
+      ]
+    },
+    {
+      "area": "Varrock",
+      "tier": "Hard",
+      "wikiPage": "Varrock Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 52
+        },
+        {
+          "skill": "magic",
+          "level": 54
+        },
+        {
+          "skill": "runecraft",
+          "level": 9
+        },
+        {
+          "skill": "crafting",
+          "level": 36
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "smithing",
+          "level": 20
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        },
+        {
+          "skill": "firemaking",
+          "level": 60
+        },
+        {
+          "skill": "woodcutting",
+          "level": 60
+        },
+        {
+          "skill": "agility",
+          "level": 51
+        },
+        {
+          "skill": "herblore",
+          "level": 10
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "farming",
+          "level": 68
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 66
+        }
+      ],
+      "questReqs": [
+        "A Soul's Bane",
+        "Desert Treasure I",
+        "Enlightened Journey",
+        "Garden of Tranquillity",
+        "Gertrude's Cat",
+        "Rune Mysteries",
+        "Tree Gnome Village"
+      ]
+    },
+    {
+      "area": "Varrock",
+      "tier": "Elite",
+      "wikiPage": "Varrock Diary",
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 40
+        },
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "prayer",
+          "level": 52
+        },
+        {
+          "skill": "magic",
+          "level": 86
+        },
+        {
+          "skill": "runecraft",
+          "level": 78
+        },
+        {
+          "skill": "crafting",
+          "level": 61
+        },
+        {
+          "skill": "mining",
+          "level": 60
+        },
+        {
+          "skill": "smithing",
+          "level": 89
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        },
+        {
+          "skill": "cooking",
+          "level": 95
+        },
+        {
+          "skill": "firemaking",
+          "level": 60
+        },
+        {
+          "skill": "woodcutting",
+          "level": 60
+        },
+        {
+          "skill": "agility",
+          "level": 51
+        },
+        {
+          "skill": "herblore",
+          "level": 90
+        },
+        {
+          "skill": "thieving",
+          "level": 53
+        },
+        {
+          "skill": "fletching",
+          "level": 81
+        },
+        {
+          "skill": "farming",
+          "level": 68
+        },
+        {
+          "skill": "construction",
+          "level": 50
+        },
+        {
+          "skill": "hunter",
+          "level": 66
+        }
+      ],
+      "questReqs": [
+        "A Soul's Bane",
+        "Desert Treasure I",
+        "Dream Mentor",
+        "Enlightened Journey",
+        "Garden of Tranquillity",
+        "Gertrude's Cat",
+        "Tree Gnome Village"
+      ]
+    },
+    {
+      "area": "Western Provinces",
+      "tier": "Easy",
+      "wikiPage": "Western Provinces Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 30
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "cooking",
+          "level": 30
+        },
+        {
+          "skill": "fletching",
+          "level": 20
+        },
+        {
+          "skill": "hunter",
+          "level": 9
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Rune Mysteries"
+      ]
+    },
+    {
+      "area": "Western Provinces",
+      "tier": "Medium",
+      "wikiPage": "Western Provinces Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 30
+        },
+        {
+          "skill": "magic",
+          "level": 46
+        },
+        {
+          "skill": "crafting",
+          "level": 25
+        },
+        {
+          "skill": "mining",
+          "level": 40
+        },
+        {
+          "skill": "smithing",
+          "level": 30
+        },
+        {
+          "skill": "fishing",
+          "level": 46
+        },
+        {
+          "skill": "cooking",
+          "level": 42
+        },
+        {
+          "skill": "firemaking",
+          "level": 35
+        },
+        {
+          "skill": "woodcutting",
+          "level": 35
+        },
+        {
+          "skill": "agility",
+          "level": 37
+        },
+        {
+          "skill": "herblore",
+          "level": 18
+        },
+        {
+          "skill": "fletching",
+          "level": 20
+        },
+        {
+          "skill": "construction",
+          "level": 5
+        },
+        {
+          "skill": "hunter",
+          "level": 31
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Eagles' Peak",
+        "The Eyes of Glouphrie"
+      ]
+    },
+    {
+      "area": "Western Provinces",
+      "tier": "Hard",
+      "wikiPage": "Western Provinces Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 70
+        },
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "crafting",
+          "level": 40
+        },
+        {
+          "skill": "mining",
+          "level": 70
+        },
+        {
+          "skill": "smithing",
+          "level": 45
+        },
+        {
+          "skill": "fishing",
+          "level": 62
+        },
+        {
+          "skill": "cooking",
+          "level": 70
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 56
+        },
+        {
+          "skill": "herblore",
+          "level": 18
+        },
+        {
+          "skill": "thieving",
+          "level": 75
+        },
+        {
+          "skill": "fletching",
+          "level": 20
+        },
+        {
+          "skill": "farming",
+          "level": 68
+        },
+        {
+          "skill": "construction",
+          "level": 65
+        },
+        {
+          "skill": "hunter",
+          "level": 69
+        }
+      ],
+      "questReqs": [
+        "Eagles' Peak",
+        "Recipe for Disaster/King Awowogei",
+        "Swan Song",
+        "The Eyes of Glouphrie"
+      ]
+    },
+    {
+      "area": "Western Provinces",
+      "tier": "Elite",
+      "wikiPage": "Western Provinces Diary",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 42
+        },
+        {
+          "skill": "strength",
+          "level": 42
+        },
+        {
+          "skill": "defence",
+          "level": 42
+        },
+        {
+          "skill": "ranged",
+          "level": 70
+        },
+        {
+          "skill": "prayer",
+          "level": 22
+        },
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "hitpoints",
+          "level": 42
+        },
+        {
+          "skill": "crafting",
+          "level": 40
+        },
+        {
+          "skill": "mining",
+          "level": 70
+        },
+        {
+          "skill": "smithing",
+          "level": 45
+        },
+        {
+          "skill": "fishing",
+          "level": 62
+        },
+        {
+          "skill": "cooking",
+          "level": 70
+        },
+        {
+          "skill": "firemaking",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        },
+        {
+          "skill": "agility",
+          "level": 85
+        },
+        {
+          "skill": "herblore",
+          "level": 18
+        },
+        {
+          "skill": "thieving",
+          "level": 85
+        },
+        {
+          "skill": "fletching",
+          "level": 85
+        },
+        {
+          "skill": "slayer",
+          "level": 93
+        },
+        {
+          "skill": "farming",
+          "level": 75
+        },
+        {
+          "skill": "construction",
+          "level": 65
+        },
+        {
+          "skill": "hunter",
+          "level": 69
+        }
+      ],
+      "questReqs": [
+        "Eagles' Peak",
+        "Recipe for Disaster/King Awowogei",
+        "Swan Song",
+        "The Eyes of Glouphrie"
+      ]
+    },
+    {
+      "area": "Wilderness",
+      "tier": "Easy",
+      "wikiPage": "Wilderness Diary",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 21
+        },
+        {
+          "skill": "mining",
+          "level": 15
+        },
+        {
+          "skill": "agility",
+          "level": 15
+        }
+      ],
+      "questReqs": [
+        "Enter the Abyss"
+      ]
+    },
+    {
+      "area": "Wilderness",
+      "tier": "Medium",
+      "wikiPage": "Wilderness Diary",
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 1
+        },
+        {
+          "skill": "magic",
+          "level": 60
+        },
+        {
+          "skill": "mining",
+          "level": 55
+        },
+        {
+          "skill": "smithing",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 61
+        },
+        {
+          "skill": "agility",
+          "level": 52
+        },
+        {
+          "skill": "slayer",
+          "level": 50
+        }
+      ],
+      "questReqs": [
+        "Enter the Abyss"
+      ]
+    },
+    {
+      "area": "Wilderness",
+      "tier": "Hard",
+      "wikiPage": "Wilderness Diary",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 66
+        },
+        {
+          "skill": "mining",
+          "level": 55
+        },
+        {
+          "skill": "smithing",
+          "level": 75
+        },
+        {
+          "skill": "fishing",
+          "level": 53
+        },
+        {
+          "skill": "woodcutting",
+          "level": 61
+        },
+        {
+          "skill": "agility",
+          "level": 64
+        },
+        {
+          "skill": "slayer",
+          "level": 68
+        },
+        {
+          "skill": "hunter",
+          "level": 67
+        }
+      ],
+      "questReqs": [
+        "Death Plateau",
+        "Enter the Abyss",
+        "Mage Arena I"
+      ]
+    },
+    {
+      "area": "Wilderness",
+      "tier": "Elite",
+      "wikiPage": "Wilderness Diary",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 40
+        },
+        {
+          "skill": "magic",
+          "level": 96
+        },
+        {
+          "skill": "mining",
+          "level": 85
+        },
+        {
+          "skill": "smithing",
+          "level": 90
+        },
+        {
+          "skill": "fishing",
+          "level": 85
+        },
+        {
+          "skill": "cooking",
+          "level": 90
+        },
+        {
+          "skill": "firemaking",
+          "level": 75
+        },
+        {
+          "skill": "woodcutting",
+          "level": 75
+        },
+        {
+          "skill": "agility",
+          "level": 64
+        },
+        {
+          "skill": "herblore",
+          "level": 10
+        },
+        {
+          "skill": "thieving",
+          "level": 84
+        },
+        {
+          "skill": "fletching",
+          "level": 10
+        },
+        {
+          "skill": "slayer",
+          "level": 83
+        },
+        {
+          "skill": "hunter",
+          "level": 67
+        }
+      ],
+      "questReqs": [
+        "Death Plateau",
+        "Desert Treasure I",
+        "Enter the Abyss",
+        "Mage Arena I"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7327 @@
+{
+  "syncedAt": "2026-12-15T06:01:34.339Z",
+  "sources": [
+    {
+      "label": "quest bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('quest').select('page_name'%2C'official_difficulty'%2C'official_length'%2C'requirements').limit(5000).run()"
+    },
+    {
+      "label": "Module:Questreq/data",
+      "url": "https://oldschool.runescape.wiki/w/Module:Questreq/data?action=raw"
+    },
+    {
+      "label": "Quest pages ({{Infobox Quest}}, {{Quest rewards}})",
+      "url": "https://oldschool.runescape.wiki/w/Quests%2FList"
+    },
+    {
+      "label": "Quest experience rewards",
+      "url": "https://oldschool.runescape.wiki/w/Quest_experience_rewards"
+    }
+  ],
+  "quests": [
+    {
+      "name": "A Kingdom Divided",
+      "wikiPage": "A Kingdom Divided",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 35,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 38,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 42,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 54,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Architectural Alliance",
+        "Druidic Ritual",
+        "Tale of the Righteous",
+        "The Ascent of Arceuus",
+        "The Depths of Despair",
+        "The Forsaken Tower",
+        "The Queen of Thieves"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "A New Leaf",
+      "wikiPage": "A New Leaf",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 35,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 32,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 2000
+        },
+        {
+          "skill": "herblore",
+          "xp": 2000
+        },
+        {
+          "skill": "farming",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "A Night at the Theatre",
+      "wikiPage": "A Night at the Theatre",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "A Taste of Hope"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "A Porcine of Interest",
+      "wikiPage": "A Porcine of Interest",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "slayer",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "A Ruff Situation",
+      "wikiPage": "A Ruff Situation",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "A Shell of a Friend",
+      "wikiPage": "A Shell of a Friend",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 16,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 2500
+        },
+        {
+          "skill": "construction",
+          "xp": 2500
+        }
+      ]
+    },
+    {
+      "name": "A Soul's Bane",
+      "wikiPage": "A Soul's Bane",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 500
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 500
+        }
+      ]
+    },
+    {
+      "name": "A Tail of Two Cats",
+      "wikiPage": "A Tail of Two Cats",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Icthlarin's Little Helper"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "A Taste of Hope",
+      "wikiPage": "A Taste of Hope",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 38,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Darkness of Hallowvale",
+        "Druidic Ritual"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Alfred Grimhand's Barcrawl",
+      "wikiPage": "Alfred Grimhand's Barcrawl",
+      "difficulty": "Novice",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Animal Magnetism",
+      "wikiPage": "Animal Magnetism",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "prayer",
+          "level": 31,
+          "boostable": false,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "crafting",
+          "level": 19,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 35,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 18,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Ernest the Chicken",
+        "Priest in Peril",
+        "The Restless Ghost"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 2500
+        },
+        {
+          "skill": "fletching",
+          "xp": 1000
+        },
+        {
+          "skill": "slayer",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Another Slice of H.A.M.",
+      "wikiPage": "Another Slice of H.A.M.",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 15,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "prayer",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Death to the Dorgeshuun",
+        "The Dig Site",
+        "The Giant Dwarf"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 3000
+        },
+        {
+          "skill": "mining",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Architectural Alliance",
+      "wikiPage": "Architectural Alliance",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "At First Light",
+      "wikiPage": "At First Light",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 27,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 46,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun",
+        "Eagles' Peak"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 500
+        },
+        {
+          "skill": "construction",
+          "xp": 800
+        },
+        {
+          "skill": "hunter",
+          "xp": 4500
+        }
+      ]
+    },
+    {
+      "name": "Barbarian Training",
+      "wikiPage": "Barbarian Training",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Barbarian Farming",
+        "Barbarian Firemaking",
+        "Barbarian Fishing",
+        "Barbarian Herblore",
+        "Barbarian Smithing"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Bear Your Soul",
+      "wikiPage": "Bear Your Soul",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Below Ice Mountain",
+      "wikiPage": "Below Ice Mountain",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 1200
+        }
+      ]
+    },
+    {
+      "name": "Beneath Cursed Sands",
+      "wikiPage": "Beneath Cursed Sands",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Contact!"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "Between a Rock...",
+      "wikiPage": "Between a Rock...",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Dwarf Cannon",
+        "Fishing Contest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 5000
+        },
+        {
+          "skill": "mining",
+          "xp": 5000
+        },
+        {
+          "skill": "smithing",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Big Chompy Bird Hunting",
+      "wikiPage": "Big Chompy Bird Hunting",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 5,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 735
+        },
+        {
+          "skill": "cooking",
+          "xp": 1470
+        },
+        {
+          "skill": "fletching",
+          "xp": 262
+        }
+      ]
+    },
+    {
+      "name": "Biohazard",
+      "wikiPage": "Biohazard",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [
+        "Plague City"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 1250
+        }
+      ]
+    },
+    {
+      "name": "Black Knights' Fortress",
+      "wikiPage": "Black Knights' Fortress",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Bone Voyage",
+      "wikiPage": "Bone Voyage",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "The Dig Site"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Burial at Sea",
+      "wikiPage": "Burial at Sea",
+      "difficulty": "Experienced",
+      "length": null,
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 38,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 32,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pandemonium",
+        "Recipe for Disaster/Freeing Pirate Pete"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Cabin Fever",
+      "wikiPage": "Cabin Fever",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 42,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pirate's Treasure",
+        "Rum Deal"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 7000
+        },
+        {
+          "skill": "smithing",
+          "xp": 7000
+        },
+        {
+          "skill": "agility",
+          "xp": 7000
+        }
+      ]
+    },
+    {
+      "name": "Children of the Sun",
+      "wikiPage": "Children of the Sun",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Client of Kourend",
+      "wikiPage": "Client of Kourend",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "X Marks the Spot"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Clock Tower",
+      "wikiPage": "Clock Tower",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "firemaking",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Cold War",
+      "wikiPage": "Cold War",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "agility",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 15,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 34,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 2000
+        },
+        {
+          "skill": "agility",
+          "xp": 5000
+        },
+        {
+          "skill": "construction",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "Contact!",
+      "wikiPage": "Contact!",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Icthlarin's Little Helper",
+        "Prince Ali Rescue"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 7000
+        }
+      ]
+    },
+    {
+      "name": "Cook's Assistant",
+      "wikiPage": "Cook's Assistant",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 300
+        }
+      ]
+    },
+    {
+      "name": "Crab Quest",
+      "wikiPage": "Crab Quest",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 3000
+        },
+        {
+          "skill": "sailing",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Creature of Fenkenstrain",
+      "wikiPage": "Creature of Fenkenstrain",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 4,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "thieving",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril",
+        "The Restless Ghost"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Current Affairs",
+      "wikiPage": "Current Affairs",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 22,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pandemonium"
+      ],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 1000
+        },
+        {
+          "skill": "sailing",
+          "xp": 1400
+        }
+      ]
+    },
+    {
+      "name": "Curse of the Empty Lord",
+      "wikiPage": "Curse of the Empty Lord",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 31,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 53,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I",
+        "The Restless Ghost"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Daddy's Home",
+      "wikiPage": "Daddy's Home",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "construction",
+          "xp": 400
+        }
+      ]
+    },
+    {
+      "name": "Darkness of Hallowvale",
+      "wikiPage": "Darkness of Hallowvale",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 33,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 32,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 26,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 22,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 5,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "In Aid of the Myreque"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 7000
+        },
+        {
+          "skill": "thieving",
+          "xp": 6000
+        },
+        {
+          "skill": "construction",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Death Plateau",
+      "wikiPage": "Death Plateau",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Death on the Isle",
+      "wikiPage": "Death on the Isle",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 32,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 34,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 5000
+        },
+        {
+          "skill": "agility",
+          "xp": 7500
+        },
+        {
+          "skill": "thieving",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Death to the Dorgeshuun",
+      "wikiPage": "Death to the Dorgeshuun",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 23,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 23,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "The Lost Tribe"
+      ],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 2000
+        },
+        {
+          "skill": "thieving",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Defender of Varrock",
+      "wikiPage": "Defender of Varrock",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Below Ice Mountain",
+        "Demon Slayer",
+        "Family Crest",
+        "Garden of Tranquillity",
+        "Romeo & Juliet",
+        "Shield of Arrav",
+        "Temple of Ikov",
+        "What Lies Below"
+      ],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 15000
+        },
+        {
+          "skill": "hunter",
+          "xp": 15000
+        }
+      ]
+    },
+    {
+      "name": "Demon Slayer",
+      "wikiPage": "Demon Slayer",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Desert Treasure I",
+      "wikiPage": "Desert Treasure I",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 53,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril",
+        "Temple of Ikov",
+        "The Dig Site",
+        "The Tourist Trap",
+        "Troll Stronghold",
+        "Waterfall Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 20006.9
+        }
+      ]
+    },
+    {
+      "name": "Desert Treasure II - The Fallen Empire",
+      "wikiPage": "Desert Treasure II - The Fallen Empire",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 5,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 75,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "runecraft",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 75,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Below Ice Mountain",
+        "Desert Treasure I",
+        "Enakhra's Lament",
+        "His Faithful Servants",
+        "Secrets of the North",
+        "Temple of the Eye",
+        "The Garden of Death"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Devious Minds",
+      "wikiPage": "Devious Minds",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 65,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Doric's Quest",
+        "Enter the Abyss",
+        "Troll Stronghold",
+        "Wanted!"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 5000
+        },
+        {
+          "skill": "smithing",
+          "xp": 6500
+        },
+        {
+          "skill": "fletching",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Doric's Quest",
+      "wikiPage": "Doric's Quest",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 1300
+        }
+      ]
+    },
+    {
+      "name": "Dragon Slayer I",
+      "wikiPage": "Dragon Slayer I",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": false,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 8,
+          "boostable": false,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 18650
+        },
+        {
+          "skill": "defence",
+          "xp": 18650
+        }
+      ]
+    },
+    {
+      "name": "Dragon Slayer II",
+      "wikiPage": "Dragon Slayer II",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 5,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 75,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hitpoints",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 68,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "A Tail of Two Cats",
+        "Animal Magnetism",
+        "Barbarian Firemaking",
+        "Bone Voyage",
+        "Client of Kourend",
+        "Dream Mentor",
+        "Ghosts Ahoy",
+        "Legends' Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 60000
+        },
+        {
+          "skill": "smithing",
+          "xp": 80000
+        },
+        {
+          "skill": "agility",
+          "xp": 50000
+        },
+        {
+          "skill": "thieving",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "Dream Mentor",
+      "wikiPage": "Dream Mentor",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Eadgar's Ruse",
+        "Lunar Diplomacy"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 10000
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 15000
+        }
+      ]
+    },
+    {
+      "name": "Druidic Ritual",
+      "wikiPage": "Druidic Ritual",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 250
+        }
+      ]
+    },
+    {
+      "name": "Dwarf Cannon",
+      "wikiPage": "Dwarf Cannon",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 750
+        }
+      ]
+    },
+    {
+      "name": "Eadgar's Ruse",
+      "wikiPage": "Eadgar's Ruse",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 31,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual",
+        "Troll Stronghold"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 11000
+        }
+      ]
+    },
+    {
+      "name": "Eagles' Peak",
+      "wikiPage": "Eagles' Peak",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "hunter",
+          "level": 27,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "hunter",
+          "xp": 2500
+        }
+      ]
+    },
+    {
+      "name": "Elemental Workshop I",
+      "wikiPage": "Elemental Workshop I",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 5000
+        },
+        {
+          "skill": "smithing",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Elemental Workshop II",
+      "wikiPage": "Elemental Workshop II",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Elemental Workshop I"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 7500
+        },
+        {
+          "skill": "smithing",
+          "xp": 7500
+        }
+      ]
+    },
+    {
+      "name": "Enakhra's Lament",
+      "wikiPage": "Enakhra's Lament",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 43,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 39,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "firemaking",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 7000
+        },
+        {
+          "skill": "crafting",
+          "xp": 7000
+        },
+        {
+          "skill": "mining",
+          "xp": 7000
+        },
+        {
+          "skill": "firemaking",
+          "xp": 7000
+        }
+      ]
+    },
+    {
+      "name": "Enlightened Journey",
+      "wikiPage": "Enlightened Journey",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 36,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 2000
+        },
+        {
+          "skill": "firemaking",
+          "xp": 4000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 1500
+        },
+        {
+          "skill": "farming",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Enter the Abyss",
+      "wikiPage": "Enter the Abyss",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Rune Mysteries"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Ernest the Chicken",
+      "wikiPage": "Ernest the Chicken",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 4,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Ethically Acquired Antiquities",
+      "wikiPage": "Ethically Acquired Antiquities",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun",
+        "Shield of Arrav"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 6000
+        }
+      ]
+    },
+    {
+      "name": "Fairytale I - Growing Pains",
+      "wikiPage": "Fairytale I - Growing Pains",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Lost City",
+        "Nature Spirit"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 2000
+        },
+        {
+          "skill": "magic",
+          "xp": 1000
+        },
+        {
+          "skill": "farming",
+          "xp": 3500
+        }
+      ]
+    },
+    {
+      "name": "Fairytale II - Cure a Queen",
+      "wikiPage": "Fairytale II - Cure a Queen",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 57,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 49,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual",
+        "Fairytale I - Growing Pains"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 3500
+        },
+        {
+          "skill": "thieving",
+          "xp": 2500
+        }
+      ]
+    },
+    {
+      "name": "Fairytale III - Nexus of Power",
+      "wikiPage": "Fairytale III - Nexus of Power",
+      "difficulty": "Master",
+      "length": null,
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Fallen From Grace",
+      "wikiPage": "Fallen From Grace",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 47,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 53,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pandemonium"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 5000
+        },
+        {
+          "skill": "crafting",
+          "xp": 10000
+        },
+        {
+          "skill": "mining",
+          "xp": 5000
+        },
+        {
+          "skill": "sailing",
+          "xp": 12500
+        }
+      ]
+    },
+    {
+      "name": "Family Crest",
+      "wikiPage": "Family Crest",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 59,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 2000
+        },
+        {
+          "skill": "mining",
+          "xp": 2000
+        },
+        {
+          "skill": "smithing",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Family Pest",
+      "wikiPage": "Family Pest",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Family Crest"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Fight Arena",
+      "wikiPage": "Fight Arena",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 12175
+        },
+        {
+          "skill": "thieving",
+          "xp": 2175
+        }
+      ]
+    },
+    {
+      "name": "Fishing Contest",
+      "wikiPage": "Fishing Contest",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 2437
+        }
+      ]
+    },
+    {
+      "name": "Fool's Gold",
+      "wikiPage": "Fool's Gold",
+      "difficulty": "Master",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Beneath Cursed Sands"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Forgettable Tale...",
+      "wikiPage": "Forgettable Tale...",
+      "difficulty": "Intermediate",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 22,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 17,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Fishing Contest",
+        "The Giant Dwarf"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 5000
+        },
+        {
+          "skill": "farming",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Garden of Tranquillity",
+      "wikiPage": "Garden of Tranquillity",
+      "difficulty": "Intermediate",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "farming",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Creature of Fenkenstrain"
+      ],
+      "xpRewards": [
+        {
+          "skill": "farming",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Gertrude's Cat",
+      "wikiPage": "Gertrude's Cat",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 1525
+        }
+      ]
+    },
+    {
+      "name": "Getting Ahead",
+      "wikiPage": "Getting Ahead",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 26,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 4000
+        },
+        {
+          "skill": "construction",
+          "xp": 3200
+        }
+      ]
+    },
+    {
+      "name": "Ghosts Ahoy",
+      "wikiPage": "Ghosts Ahoy",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril",
+        "The Restless Ghost"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 2400
+        }
+      ]
+    },
+    {
+      "name": "Goblin Diplomacy",
+      "wikiPage": "Goblin Diplomacy",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 5,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 200
+        }
+      ]
+    },
+    {
+      "name": "Grim Tales",
+      "wikiPage": "Grim Tales",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 71,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 59,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 52,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 58,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual",
+        "Witch's House"
+      ],
+      "xpRewards": [
+        {
+          "skill": "hitpoints",
+          "xp": 5000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 60000
+        },
+        {
+          "skill": "agility",
+          "xp": 25000
+        },
+        {
+          "skill": "herblore",
+          "xp": 15000
+        },
+        {
+          "skill": "thieving",
+          "xp": 25000
+        },
+        {
+          "skill": "farming",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Haunted Mine",
+      "wikiPage": "Haunted Mine",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 35,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 22000
+        }
+      ]
+    },
+    {
+      "name": "Hazeel Cult",
+      "wikiPage": "Hazeel Cult",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "Heroes' Quest",
+      "wikiPage": "Heroes' Quest",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fishing",
+          "level": 53,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 53,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Dragon Slayer I",
+        "Druidic Ritual",
+        "Lost City",
+        "Merlin's Crystal",
+        "Shield of Arrav"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 3075
+        },
+        {
+          "skill": "strength",
+          "xp": 3075
+        },
+        {
+          "skill": "defence",
+          "xp": 3075
+        },
+        {
+          "skill": "ranged",
+          "xp": 2075
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 3075
+        },
+        {
+          "skill": "mining",
+          "xp": 2575
+        },
+        {
+          "skill": "smithing",
+          "xp": 2275
+        },
+        {
+          "skill": "fishing",
+          "xp": 2725
+        },
+        {
+          "skill": "cooking",
+          "xp": 2825
+        },
+        {
+          "skill": "firemaking",
+          "xp": 1575
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 1575
+        },
+        {
+          "skill": "herblore",
+          "xp": 1325
+        }
+      ]
+    },
+    {
+      "name": "His Faithful Servants",
+      "wikiPage": "His Faithful Servants",
+      "difficulty": "Experienced",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Priest in Peril"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Holy Grail",
+      "wikiPage": "Holy Grail",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Merlin's Crystal"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 15300
+        },
+        {
+          "skill": "prayer",
+          "xp": 11000
+        }
+      ]
+    },
+    {
+      "name": "Hopespear's Will",
+      "wikiPage": "Hopespear's Will",
+      "difficulty": "Master",
+      "length": "Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I",
+        "Fairytale II - Cure a Queen",
+        "Land of the Goblins",
+        "Started:The Restless Ghost"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Horror from the Deep",
+      "wikiPage": "Horror from the Deep",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 35,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Alfred Grimhand's Barcrawl"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 4662.5
+        },
+        {
+          "skill": "ranged",
+          "xp": 4662.5
+        },
+        {
+          "skill": "magic",
+          "xp": 4662.5
+        }
+      ]
+    },
+    {
+      "name": "Icthlarin's Little Helper",
+      "wikiPage": "Icthlarin's Little Helper",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Gertrude's Cat"
+      ],
+      "xpRewards": [
+        {
+          "skill": "woodcutting",
+          "xp": 4000
+        },
+        {
+          "skill": "agility",
+          "xp": 4000
+        },
+        {
+          "skill": "thieving",
+          "xp": 4500
+        }
+      ]
+    },
+    {
+      "name": "Imp Catcher",
+      "wikiPage": "Imp Catcher",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 875
+        }
+      ]
+    },
+    {
+      "name": "In Aid of the Myreque",
+      "wikiPage": "In Aid of the Myreque",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 7,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 15,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "fishing",
+          "level": 16,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "agility",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "In Search of the Myreque"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 2000
+        },
+        {
+          "skill": "strength",
+          "xp": 2000
+        },
+        {
+          "skill": "defence",
+          "xp": 2000
+        },
+        {
+          "skill": "crafting",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "In Search of Knowledge",
+      "wikiPage": "In Search of Knowledge",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "In Search of the Myreque",
+      "wikiPage": "In Search of the Myreque",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Nature Spirit"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 600
+        },
+        {
+          "skill": "strength",
+          "xp": 600
+        },
+        {
+          "skill": "defence",
+          "xp": 600
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 600
+        },
+        {
+          "skill": "crafting",
+          "xp": 600
+        }
+      ]
+    },
+    {
+      "name": "Into the Tombs",
+      "wikiPage": "Into the Tombs",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Beneath Cursed Sands"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Jungle Potion",
+      "wikiPage": "Jungle Potion",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 3,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 775
+        }
+      ]
+    },
+    {
+      "name": "King's Ransom",
+      "wikiPage": "King's Ransom",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Black Knights' Fortress",
+        "Holy Grail",
+        "Murder Mystery",
+        "One Small Favour"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 33000
+        },
+        {
+          "skill": "magic",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Lair of Tarn Razorlor",
+      "wikiPage": "Lair of Tarn Razorlor",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Haunted Mine"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Land of the Goblins",
+      "wikiPage": "Land of the Goblins",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 38,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Another Slice of H.A.M.",
+        "Fishing Contest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 8000
+        },
+        {
+          "skill": "agility",
+          "xp": 8000
+        },
+        {
+          "skill": "herblore",
+          "xp": 8000
+        },
+        {
+          "skill": "thieving",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "Learning the Ropes",
+      "wikiPage": "Learning the Ropes",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Legends' Quest",
+      "wikiPage": "Legends' Quest",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "prayer",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 56,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 52,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Family Crest",
+        "Heroes' Quest",
+        "Shilo Village",
+        "Underground Pass",
+        "Waterfall Quest"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Lost City",
+      "wikiPage": "Lost City",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 31,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 36,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1500
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "Lost Lover",
+      "wikiPage": "Lost Lover",
+      "difficulty": null,
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Lunar Diplomacy",
+      "wikiPage": "Lunar Diplomacy",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 61,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 49,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 5,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Lost City",
+        "Rune Mysteries",
+        "Shilo Village",
+        "The Fremennik Trials"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 5000
+        },
+        {
+          "skill": "runecraft",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Mage Arena I",
+      "wikiPage": "Mage Arena I",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Mage Arena II",
+      "wikiPage": "Mage Arena II",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 75,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Mage Arena I"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Making Friends with My Arm",
+      "wikiPage": "Making Friends with My Arm",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 72,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 66,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 68,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 35,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Cold War",
+        "My Arm's Big Adventure",
+        "Romeo & Juliet",
+        "Swan Song"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 50000
+        },
+        {
+          "skill": "firemaking",
+          "xp": 40000
+        },
+        {
+          "skill": "agility",
+          "xp": 50000
+        },
+        {
+          "skill": "construction",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Making History",
+      "wikiPage": "Making History",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [
+        "Priest in Peril",
+        "The Restless Ghost"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 1000
+        },
+        {
+          "skill": "crafting",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Meat and Greet",
+      "wikiPage": "Meat and Greet",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "Merlin's Crystal",
+      "wikiPage": "Merlin's Crystal",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 6,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "firemaking",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Misthalin Mystery",
+      "wikiPage": "Misthalin Mystery",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 600
+        }
+      ]
+    },
+    {
+      "name": "Monk's Friend",
+      "wikiPage": "Monk's Friend",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "woodcutting",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Monkey Madness I",
+      "wikiPage": "Monkey Madness I",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [
+        "The Grand Tree",
+        "Tree Gnome Village"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Monkey Madness II",
+      "wikiPage": "Monkey Madness II",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 69,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Enlightened Journey",
+        "Recipe for Disaster/Freeing King Awowogei",
+        "The Eyes of Glouphrie",
+        "Troll Stronghold",
+        "Watchtower"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 60000
+        },
+        {
+          "skill": "thieving",
+          "xp": 50000
+        },
+        {
+          "skill": "slayer",
+          "xp": 80000
+        },
+        {
+          "skill": "hunter",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "Mountain Daughter",
+      "wikiPage": "Mountain Daughter",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 1000
+        },
+        {
+          "skill": "prayer",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Mourning's End Part I",
+      "wikiPage": "Mourning's End Part I",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Roving Elves",
+        "Sheep Herder"
+      ],
+      "xpRewards": [
+        {
+          "skill": "hitpoints",
+          "xp": 25000
+        },
+        {
+          "skill": "thieving",
+          "xp": 40000
+        }
+      ]
+    },
+    {
+      "name": "Mourning's End Part II",
+      "wikiPage": "Mourning's End Part II",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Mourning's End Part I"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 60000
+        }
+      ]
+    },
+    {
+      "name": "Mudfoot's Big Adventure",
+      "wikiPage": "Mudfoot's Big Adventure",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Murder Mystery",
+      "wikiPage": "Murder Mystery",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1406
+        }
+      ]
+    },
+    {
+      "name": "My Arm's Big Adventure",
+      "wikiPage": "My Arm's Big Adventure",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 29,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Eadgar's Ruse",
+        "Jungle Potion",
+        "The Feud"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 10000
+        },
+        {
+          "skill": "farming",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Nature Spirit",
+      "wikiPage": "Nature Spirit",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 18,
+          "boostable": true,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril",
+        "The Restless Ghost"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 2000
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 2000
+        },
+        {
+          "skill": "crafting",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Observatory Quest",
+      "wikiPage": "Observatory Quest",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 2250
+        }
+      ]
+    },
+    {
+      "name": "Olaf's Quest",
+      "wikiPage": "Olaf's Quest",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "firemaking",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "The Fremennik Trials"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 12000
+        }
+      ]
+    },
+    {
+      "name": "One Small Favour",
+      "wikiPage": "One Small Favour",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 36,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 18,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Rune Mysteries",
+        "Shilo Village"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Pandemonium",
+      "wikiPage": "Pandemonium",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "sailing",
+          "xp": 300
+        }
+      ]
+    },
+    {
+      "name": "Perilous Moons",
+      "wikiPage": "Perilous Moons",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fishing",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Twilight's Promise"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 5000
+        },
+        {
+          "skill": "fishing",
+          "xp": 5000
+        },
+        {
+          "skill": "slayer",
+          "xp": 40000
+        },
+        {
+          "skill": "hunter",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Pirate's Treasure",
+      "wikiPage": "Pirate's Treasure",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 800
+        }
+      ]
+    },
+    {
+      "name": "Plague City",
+      "wikiPage": "Plague City",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 2425
+        }
+      ]
+    },
+    {
+      "name": "Priest in Peril",
+      "wikiPage": "Priest in Peril",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 1406
+        }
+      ]
+    },
+    {
+      "name": "Prince Ali Rescue",
+      "wikiPage": "Prince Ali Rescue",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 500
+        },
+        {
+          "skill": "smithing",
+          "xp": 500
+        }
+      ]
+    },
+    {
+      "name": "Prying Times",
+      "wikiPage": "Prying Times",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 12,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pandemonium",
+        "The Knight's Sword"
+      ],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 1000
+        },
+        {
+          "skill": "sailing",
+          "xp": 800
+        }
+      ]
+    },
+    {
+      "name": "Rag and Bone Man I",
+      "wikiPage": "Rag and Bone Man I",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 500
+        },
+        {
+          "skill": "cooking",
+          "xp": 500
+        }
+      ]
+    },
+    {
+      "name": "Rag and Bone Man II",
+      "wikiPage": "Rag and Bone Man II",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Horror from the Deep",
+        "Rag and Bone Man I",
+        "Skippy and the Mogres",
+        "Started:Creature of Fenkenstrain",
+        "Started:Waterfall Quest",
+        "Started:Zogre Flesh Eaters",
+        "The Fremennik Trials"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Rag and Bone Man III",
+      "wikiPage": "Rag and Bone Man III",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 58,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "A Soul's Bane",
+        "Defender of Varrock",
+        "Dragon Slayer I",
+        "Rag and Bone Man II",
+        "The Great Brain Robbery",
+        "Tower of Life"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 10000
+        },
+        {
+          "skill": "slayer",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Ratcatchers",
+      "wikiPage": "Ratcatchers",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [
+        "Icthlarin's Little Helper",
+        "Started:The Giant Dwarf"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 4500
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster",
+      "wikiPage": "Recipe for Disaster",
+      "difficulty": "Special",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 10,
+      "skillReqs": [],
+      "questReqs": [
+        "Recipe for Disaster/Defeating the Culinaromancer"
+      ],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 1500
+        },
+        {
+          "skill": "magic",
+          "xp": 2500
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 4000
+        },
+        {
+          "skill": "crafting",
+          "xp": 3500
+        },
+        {
+          "skill": "smithing",
+          "xp": 1000
+        },
+        {
+          "skill": "fishing",
+          "xp": 1000
+        },
+        {
+          "skill": "cooking",
+          "xp": 28000
+        },
+        {
+          "skill": "agility",
+          "xp": 10000
+        },
+        {
+          "skill": "slayer",
+          "xp": 1000
+        },
+        {
+          "skill": "farming",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Another Cook's Quest",
+      "wikiPage": "Recipe for Disaster/Another Cook's Quest",
+      "difficulty": "Special",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Cook's Assistant"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Recipe for Disaster/Defeating the Culinaromancer",
+      "wikiPage": "Recipe for Disaster/Defeating the Culinaromancer",
+      "difficulty": "Special",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Desert Treasure I",
+        "Horror from the Deep",
+        "Recipe for Disaster/Freeing Evil Dave",
+        "Recipe for Disaster/Freeing King Awowogei",
+        "Recipe for Disaster/Freeing Pirate Pete",
+        "Recipe for Disaster/Freeing Sir Amik Varze",
+        "Recipe for Disaster/Freeing Skrach Uglogwee",
+        "Recipe for Disaster/Freeing the Goblin generals",
+        "Recipe for Disaster/Freeing the Lumbridge Guide",
+        "Recipe for Disaster/Freeing the Mountain Dwarf"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Recipe for Disaster/Freeing Evil Dave",
+      "wikiPage": "Recipe for Disaster/Freeing Evil Dave",
+      "difficulty": "Special",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Gertrude's Cat",
+        "Recipe for Disaster/Another Cook's Quest",
+        "Shadow of the Storm"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 7000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing King Awowogei",
+      "wikiPage": "Recipe for Disaster/Freeing King Awowogei",
+      "difficulty": "Special",
+      "length": "Long",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 70,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Monkey Madness I",
+        "Recipe for Disaster/Another Cook's Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 10000
+        },
+        {
+          "skill": "agility",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing Pirate Pete",
+      "wikiPage": "Recipe for Disaster/Freeing Pirate Pete",
+      "difficulty": "Special",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "smithing",
+          "level": 31,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "cooking",
+          "level": 31,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Recipe for Disaster/Another Cook's Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        },
+        {
+          "skill": "smithing",
+          "xp": 1000
+        },
+        {
+          "skill": "fishing",
+          "xp": 1000
+        },
+        {
+          "skill": "cooking",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing Sir Amik Varze",
+      "wikiPage": "Recipe for Disaster/Freeing Sir Amik Varze",
+      "difficulty": "Special",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "farming",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [
+        "Recipe for Disaster/Another Cook's Quest",
+        "Started:Legends' Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "hitpoints",
+          "xp": 4000
+        },
+        {
+          "skill": "cooking",
+          "xp": 4000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing Skrach Uglogwee",
+      "wikiPage": "Recipe for Disaster/Freeing Skrach Uglogwee",
+      "difficulty": "Special",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 41,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Recipe for Disaster/Another Cook's Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 1500
+        },
+        {
+          "skill": "crafting",
+          "xp": 1500
+        },
+        {
+          "skill": "cooking",
+          "xp": 1500
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing the Goblin generals",
+      "wikiPage": "Recipe for Disaster/Freeing the Goblin generals",
+      "difficulty": "Special",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Goblin Diplomacy",
+        "Recipe for Disaster/Another Cook's Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        },
+        {
+          "skill": "cooking",
+          "xp": 1000
+        },
+        {
+          "skill": "farming",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing the Lumbridge Guide",
+      "wikiPage": "Recipe for Disaster/Freeing the Lumbridge Guide",
+      "difficulty": "Special",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Biohazard",
+        "Demon Slayer",
+        "Murder Mystery",
+        "Nature Spirit",
+        "Recipe for Disaster/Another Cook's Quest",
+        "Witch's House"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 2500
+        },
+        {
+          "skill": "cooking",
+          "xp": 2500
+        }
+      ]
+    },
+    {
+      "name": "Recipe for Disaster/Freeing the Mountain Dwarf",
+      "wikiPage": "Recipe for Disaster/Freeing the Mountain Dwarf",
+      "difficulty": "Special",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Fishing Contest",
+        "Recipe for Disaster/Another Cook's Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "cooking",
+          "xp": 1000
+        },
+        {
+          "skill": "slayer",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Recruitment Drive",
+      "wikiPage": "Recruitment Drive",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Black Knights' Fortress",
+        "Druidic Ritual"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 1000.5
+        },
+        {
+          "skill": "agility",
+          "xp": 1000.5
+        },
+        {
+          "skill": "herblore",
+          "xp": 1000.5
+        }
+      ]
+    },
+    {
+      "name": "Regicide",
+      "wikiPage": "Regicide",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 56,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Underground Pass"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 13750
+        }
+      ]
+    },
+    {
+      "name": "Rogue Trader",
+      "wikiPage": "Rogue Trader",
+      "difficulty": null,
+      "length": "Short - Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Icthlarin's Little Helper",
+        "Rune Mysteries",
+        "The Feud"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Romeo & Juliet",
+      "wikiPage": "Romeo & Juliet",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 5,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Roving Elves",
+      "wikiPage": "Roving Elves",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 56,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Regicide",
+        "Waterfall Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Royal Trouble",
+      "wikiPage": "Royal Trouble",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Throne of Miscellania"
+      ],
+      "xpRewards": [
+        {
+          "skill": "hitpoints",
+          "xp": 5000
+        },
+        {
+          "skill": "agility",
+          "xp": 5000
+        },
+        {
+          "skill": "slayer",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Rum Deal",
+      "wikiPage": "Rum Deal",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 47,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fishing",
+          "level": 50,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 42,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Priest in Peril",
+        "Zogre Flesh Eaters"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 7000
+        },
+        {
+          "skill": "fishing",
+          "xp": 7000
+        },
+        {
+          "skill": "farming",
+          "xp": 7000
+        }
+      ]
+    },
+    {
+      "name": "Rune Mysteries",
+      "wikiPage": "Rune Mysteries",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 500
+        }
+      ]
+    },
+    {
+      "name": "Scorpion Catcher",
+      "wikiPage": "Scorpion Catcher",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 31,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Alfred Grimhand's Barcrawl"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 6625
+        }
+      ]
+    },
+    {
+      "name": "Scrambled!",
+      "wikiPage": "Scrambled!",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 35,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 36,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 38,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 5000
+        },
+        {
+          "skill": "cooking",
+          "xp": 5000
+        },
+        {
+          "skill": "construction",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Sea Slug",
+      "wikiPage": "Sea Slug",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "firemaking",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 7175
+        }
+      ]
+    },
+    {
+      "name": "Secrets of the North",
+      "wikiPage": "Secrets of the North",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 69,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 64,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 56,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Devious Minds",
+        "Hazeel Cult",
+        "Making Friends with My Arm",
+        "The General's Shadow"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 60000
+        },
+        {
+          "skill": "thieving",
+          "xp": 50000
+        },
+        {
+          "skill": "hunter",
+          "xp": 40000
+        }
+      ]
+    },
+    {
+      "name": "Shades of Mort'ton",
+      "wikiPage": "Shades of Mort'ton",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 5,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual",
+        "Priest in Peril"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 2000
+        },
+        {
+          "skill": "herblore",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Storm",
+      "wikiPage": "Shadow of the Storm",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 30,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Demon Slayer",
+        "The Golem"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Shadows of Custodia",
+      "wikiPage": "Shadows of Custodia",
+      "difficulty": "Experienced",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 54,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 41,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 36,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "fishing",
+          "xp": 3000
+        },
+        {
+          "skill": "slayer",
+          "xp": 10000
+        },
+        {
+          "skill": "construction",
+          "xp": 3000
+        },
+        {
+          "skill": "hunter",
+          "xp": 4000
+        }
+      ]
+    },
+    {
+      "name": "Sheep Herder",
+      "wikiPage": "Sheep Herder",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "hunter",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Sheep Shearer",
+      "wikiPage": "Sheep Shearer",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 150
+        }
+      ]
+    },
+    {
+      "name": "Shield of Arrav",
+      "wikiPage": "Shield of Arrav",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Shilo Village",
+      "wikiPage": "Shilo Village",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 4,
+          "boostable": false,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "agility",
+          "level": 32,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Jungle Potion"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 3875
+        }
+      ]
+    },
+    {
+      "name": "Sins of the Father",
+      "wikiPage": "Sins of the Father",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 49,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 56,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "A Taste of Hope",
+        "Vampyre Slayer"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "Skippy and the Mogres",
+      "wikiPage": "Skippy and the Mogres",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Sleeping Giants",
+      "wikiPage": "Sleeping Giants",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 15,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 6000
+        }
+      ]
+    },
+    {
+      "name": "Song of the Elves",
+      "wikiPage": "Song of the Elves",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual",
+        "Making History",
+        "Mourning's End Part II"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 40000
+        },
+        {
+          "skill": "smithing",
+          "xp": 40000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 40000
+        },
+        {
+          "skill": "agility",
+          "xp": 40000
+        },
+        {
+          "skill": "herblore",
+          "xp": 40000
+        },
+        {
+          "skill": "farming",
+          "xp": 40000
+        },
+        {
+          "skill": "construction",
+          "xp": 40000
+        },
+        {
+          "skill": "hunter",
+          "xp": 40000
+        }
+      ]
+    },
+    {
+      "name": "Spirit of Adventure",
+      "wikiPage": "Spirit of Adventure",
+      "difficulty": null,
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Spirits of the Elid",
+      "wikiPage": "Spirits of the Elid",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 37,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "magic",
+          "level": 33,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 37,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 37,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 8000
+        },
+        {
+          "skill": "magic",
+          "xp": 1000
+        },
+        {
+          "skill": "thieving",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Swan Song",
+      "wikiPage": "Swan Song",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 66,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fishing",
+          "level": 62,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 62,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Garden of Tranquillity",
+        "One Small Favour"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 10000
+        },
+        {
+          "skill": "magic",
+          "xp": 15000
+        },
+        {
+          "skill": "fishing",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "Tai Bwo Wannai Trio",
+      "wikiPage": "Tai Bwo Wannai Trio",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "fishing",
+          "level": 5,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 34,
+          "boostable": true,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [
+        "Jungle Potion"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 2500
+        },
+        {
+          "skill": "strength",
+          "xp": 2500
+        },
+        {
+          "skill": "fishing",
+          "xp": 5000
+        },
+        {
+          "skill": "cooking",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Tale of the Righteous",
+      "wikiPage": "Tale of the Righteous",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 16,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Client of Kourend"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "Tears of Guthix",
+      "wikiPage": "Tears of Guthix",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 49,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Temple of Ikov",
+      "wikiPage": "Temple of Ikov",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 42,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 10500
+        },
+        {
+          "skill": "fletching",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "Temple of the Eye",
+      "wikiPage": "Temple of the Eye",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Enter the Abyss"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "The Ascent of Arceuus",
+      "wikiPage": "The Ascent of Arceuus",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "hunter",
+          "level": 12,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Client of Kourend"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 500
+        },
+        {
+          "skill": "hunter",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "The Birds and the Wasps",
+      "wikiPage": "The Birds and the Wasps",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "fletching",
+          "xp": 250
+        },
+        {
+          "skill": "hunter",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "The Blood Moon Rises",
+      "wikiPage": "The Blood Moon Rises",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 57,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 64,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 66,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 72,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "cooking",
+          "level": 72,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 74,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 64,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 74,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "A Night at the Theatre",
+        "Sins of the Father"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Chosen Commander",
+      "wikiPage": "The Chosen Commander",
+      "difficulty": "Master",
+      "length": null,
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 46,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 58,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 54,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Land of the Goblins"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Corsair Curse",
+      "wikiPage": "The Corsair Curse",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": false,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "firemaking",
+          "xp": 1200
+        }
+      ]
+    },
+    {
+      "name": "The Curse of Arrav",
+      "wikiPage": "The Curse of Arrav",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 58,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "ranged",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 64,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 61,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 37,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Defender of Varrock",
+        "Troll Romance"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 40000
+        },
+        {
+          "skill": "agility",
+          "xp": 40000
+        },
+        {
+          "skill": "thieving",
+          "xp": 40000
+        }
+      ]
+    },
+    {
+      "name": "The Depths of Despair",
+      "wikiPage": "The Depths of Despair",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 18,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Client of Kourend"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "The Dig Site",
+      "wikiPage": "The Dig Site",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 15300
+        },
+        {
+          "skill": "herblore",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "The Enchanted Key",
+      "wikiPage": "The Enchanted Key",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Making History"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Eyes of Glouphrie",
+      "wikiPage": "The Eyes of Glouphrie",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 46,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "runecraft",
+          "level": 13,
+          "boostable": false,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "construction",
+          "level": 5,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "The Grand Tree"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 12000
+        },
+        {
+          "skill": "runecraft",
+          "xp": 6000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 2500
+        },
+        {
+          "skill": "construction",
+          "xp": 250
+        }
+      ]
+    },
+    {
+      "name": "The Feud",
+      "wikiPage": "The Feud",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 15000
+        }
+      ]
+    },
+    {
+      "name": "The Final Dawn",
+      "wikiPage": "The Final Dawn",
+      "difficulty": "Master",
+      "length": "Long",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 66,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Perilous Moons",
+        "The Heart of Darkness"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 25000
+        },
+        {
+          "skill": "thieving",
+          "xp": 55000
+        },
+        {
+          "skill": "fletching",
+          "xp": 25000
+        }
+      ]
+    },
+    {
+      "name": "The Forsaken Tower",
+      "wikiPage": "The Forsaken Tower",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Client of Kourend"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 500
+        },
+        {
+          "skill": "smithing",
+          "xp": 500
+        }
+      ]
+    },
+    {
+      "name": "The Fractured Archive (miniquest)",
+      "wikiPage": "The Fractured Archive (miniquest)",
+      "difficulty": "Grandmaster",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "While Guthix Sleeps"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Fremennik Exiles",
+      "wikiPage": "The Fremennik Exiles",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fishing",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Heroes' Quest",
+        "Lunar Diplomacy",
+        "Mountain Daughter",
+        "The Fremennik Isles"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 30000
+        },
+        {
+          "skill": "crafting",
+          "xp": 50000
+        },
+        {
+          "skill": "slayer",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "The Fremennik Isles",
+      "wikiPage": "The Fremennik Isles",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 46,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "woodcutting",
+          "level": 56,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "construction",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "The Fremennik Trials"
+      ],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 5000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 10000
+        },
+        {
+          "skill": "construction",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "The Fremennik Trials",
+      "wikiPage": "The Fremennik Trials",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 2812.4
+        },
+        {
+          "skill": "strength",
+          "xp": 2812.4
+        },
+        {
+          "skill": "defence",
+          "xp": 2812.4
+        },
+        {
+          "skill": "hitpoints",
+          "xp": 2812.4
+        },
+        {
+          "skill": "crafting",
+          "xp": 2812.4
+        },
+        {
+          "skill": "fishing",
+          "xp": 2812.4
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 2812.4
+        },
+        {
+          "skill": "agility",
+          "xp": 2812.4
+        },
+        {
+          "skill": "thieving",
+          "xp": 2812.4
+        },
+        {
+          "skill": "fletching",
+          "xp": 2812.4
+        }
+      ]
+    },
+    {
+      "name": "The Frozen Door",
+      "wikiPage": "The Frozen Door",
+      "difficulty": "Master",
+      "length": "Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "ranged",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hitpoints",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 70,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Desert Treasure I"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Garden of Death",
+      "wikiPage": "The Garden of Death",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "farming",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "farming",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "The General's Shadow",
+      "wikiPage": "The General's Shadow",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [],
+      "questReqs": [
+        "Curse of the Empty Lord",
+        "Fight Arena"
+      ],
+      "xpRewards": []
+    },
+    {
+      "name": "The Giant Dwarf",
+      "wikiPage": "The Giant Dwarf",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 33,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 12,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "firemaking",
+          "level": 16,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 14,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 1500
+        },
+        {
+          "skill": "crafting",
+          "xp": 2500
+        },
+        {
+          "skill": "mining",
+          "xp": 2500
+        },
+        {
+          "skill": "smithing",
+          "xp": 2500
+        },
+        {
+          "skill": "firemaking",
+          "xp": 1500
+        },
+        {
+          "skill": "thieving",
+          "xp": 1500
+        }
+      ]
+    },
+    {
+      "name": "The Golem",
+      "wikiPage": "The Golem",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 1000
+        },
+        {
+          "skill": "thieving",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "The Grand Tree",
+      "wikiPage": "The Grand Tree",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 5,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 18400
+        },
+        {
+          "skill": "magic",
+          "xp": 2150
+        },
+        {
+          "skill": "agility",
+          "xp": 7900
+        }
+      ]
+    },
+    {
+      "name": "The Graveyard",
+      "wikiPage": "The Graveyard",
+      "difficulty": "Master",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 3,
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 56,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 65,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 54,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 65,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Olaf's Quest",
+        "Pandemonium",
+        "The Fremennik Exiles"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 15000
+        },
+        {
+          "skill": "agility",
+          "xp": 35000
+        },
+        {
+          "skill": "fletching",
+          "xp": 10000
+        },
+        {
+          "skill": "sailing",
+          "xp": 35000
+        }
+      ]
+    },
+    {
+      "name": "The Great Brain Robbery",
+      "wikiPage": "The Great Brain Robbery",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 50,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 16,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Cabin Fever",
+        "Creature of Fenkenstrain",
+        "Recipe for Disaster/Freeing Pirate Pete"
+      ],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 6000
+        },
+        {
+          "skill": "crafting",
+          "xp": 3000
+        },
+        {
+          "skill": "construction",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "The Hand in the Sand",
+      "wikiPage": "The Hand in the Sand",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 49,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 17,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 9000
+        },
+        {
+          "skill": "thieving",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "The Heart of Darkness",
+      "wikiPage": "The Heart of Darkness",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 55,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 46,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Twilight's Promise"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 8000
+        },
+        {
+          "skill": "agility",
+          "xp": 8000
+        },
+        {
+          "skill": "thieving",
+          "xp": 8000
+        },
+        {
+          "skill": "slayer",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "The Ides of Milk",
+      "wikiPage": "The Ides of Milk",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "The Knight's Sword",
+      "wikiPage": "The Knight's Sword",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "cooking",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": true
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 12725
+        }
+      ]
+    },
+    {
+      "name": "The Lost Tribe",
+      "wikiPage": "The Lost Tribe",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "mining",
+          "level": 17,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 13,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 13,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Goblin Diplomacy",
+        "Rune Mysteries"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "The Path of Glouphrie",
+      "wikiPage": "The Path of Glouphrie",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "strength",
+          "level": 60,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "ranged",
+          "level": 47,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 56,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 56,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "The Eyes of Glouphrie",
+        "Tree Gnome Village",
+        "Waterfall Quest"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 30000
+        },
+        {
+          "skill": "magic",
+          "xp": 5000
+        },
+        {
+          "skill": "thieving",
+          "xp": 5000
+        },
+        {
+          "skill": "slayer",
+          "xp": 20000
+        }
+      ]
+    },
+    {
+      "name": "The Queen of Thieves",
+      "wikiPage": "The Queen of Thieves",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Client of Kourend"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "The Red Reef",
+      "wikiPage": "The Red Reef",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 52,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Troubled Tortugans"
+      ],
+      "xpRewards": [
+        {
+          "skill": "smithing",
+          "xp": 5000
+        },
+        {
+          "skill": "sailing",
+          "xp": 15000
+        }
+      ]
+    },
+    {
+      "name": "The Restless Ghost",
+      "wikiPage": "The Restless Ghost",
+      "difficulty": "Novice",
+      "length": "Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "prayer",
+          "xp": 1125
+        }
+      ]
+    },
+    {
+      "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+      "wikiPage": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 15,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "woodcutting",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "The Slug Menace",
+      "wikiPage": "The Slug Menace",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "crafting",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Sea Slug",
+        "Wanted!"
+      ],
+      "xpRewards": [
+        {
+          "skill": "runecraft",
+          "xp": 3500
+        },
+        {
+          "skill": "crafting",
+          "xp": 3500
+        },
+        {
+          "skill": "thieving",
+          "xp": 3500
+        }
+      ]
+    },
+    {
+      "name": "The Tourist Trap",
+      "wikiPage": "The Tourist Trap",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "fletching",
+          "level": 10,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "The Writing's on the Wall",
+      "wikiPage": "The Writing's on the Wall",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 22,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 20,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 2500
+        },
+        {
+          "skill": "thieving",
+          "xp": 2500
+        }
+      ]
+    },
+    {
+      "name": "Throne of Miscellania",
+      "wikiPage": "Throne of Miscellania",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Heroes' Quest",
+        "The Fremennik Trials"
+      ],
+      "xpRewards": [
+        {
+          "skill": "mining",
+          "xp": 1000
+        },
+        {
+          "skill": "fishing",
+          "xp": 1000
+        },
+        {
+          "skill": "woodcutting",
+          "xp": 1000
+        },
+        {
+          "skill": "farming",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Tower of Life",
+      "wikiPage": "Tower of Life",
+      "difficulty": "Novice",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "construction",
+          "level": 10,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "crafting",
+          "xp": 500
+        },
+        {
+          "skill": "thieving",
+          "xp": 500
+        },
+        {
+          "skill": "construction",
+          "xp": 1000
+        }
+      ]
+    },
+    {
+      "name": "Tree Gnome Village",
+      "wikiPage": "Tree Gnome Village",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 11450
+        }
+      ]
+    },
+    {
+      "name": "Tribal Totem",
+      "wikiPage": "Tribal Totem",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "thieving",
+          "level": 21,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 1775
+        }
+      ]
+    },
+    {
+      "name": "Troll Romance",
+      "wikiPage": "Troll Romance",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 2,
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 45,
+          "boostable": true,
+          "ironmanOnly": true
+        },
+        {
+          "skill": "agility",
+          "level": 28,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Troll Stronghold"
+      ],
+      "xpRewards": [
+        {
+          "skill": "strength",
+          "xp": 4000
+        },
+        {
+          "skill": "agility",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "Troll Stronghold",
+      "wikiPage": "Troll Stronghold",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "agility",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Death Plateau"
+      ],
+      "xpRewards": [
+        {
+          "skill": "agility",
+          "xp": 2000
+        }
+      ]
+    },
+    {
+      "name": "Troubled Tortugans",
+      "wikiPage": "Troubled Tortugans",
+      "difficulty": "Experienced",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 34,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "woodcutting",
+          "level": 40,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "slayer",
+          "level": 51,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "construction",
+          "level": 48,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "sailing",
+          "level": 45,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Pandemonium"
+      ],
+      "xpRewards": [
+        {
+          "skill": "slayer",
+          "xp": 8000
+        },
+        {
+          "skill": "sailing",
+          "xp": 10000
+        }
+      ]
+    },
+    {
+      "name": "Twilight's Promise",
+      "wikiPage": "Twilight's Promise",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Children of the Sun"
+      ],
+      "xpRewards": [
+        {
+          "skill": "thieving",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Underground Pass",
+      "wikiPage": "Underground Pass",
+      "difficulty": "Experienced",
+      "length": "Long",
+      "members": true,
+      "questPoints": 5,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 25,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Biohazard"
+      ],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 3000
+        },
+        {
+          "skill": "agility",
+          "xp": 3000
+        }
+      ]
+    },
+    {
+      "name": "Vale Totems (miniquest)",
+      "wikiPage": "Vale Totems (miniquest)",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": null,
+      "skillReqs": [
+        {
+          "skill": "fletching",
+          "level": 20,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Vampyre Slayer",
+      "wikiPage": "Vampyre Slayer",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 3,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 4825
+        }
+      ]
+    },
+    {
+      "name": "Wanted!",
+      "wikiPage": "Wanted!",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [
+        "Priest in Peril",
+        "Recruitment Drive",
+        "Started:Enter the Abyss",
+        "The Lost Tribe"
+      ],
+      "xpRewards": [
+        {
+          "skill": "slayer",
+          "xp": 5000
+        }
+      ]
+    },
+    {
+      "name": "Watchtower",
+      "wikiPage": "Watchtower",
+      "difficulty": "Intermediate",
+      "length": "Medium",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "mining",
+          "level": 40,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 25,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 14,
+          "boostable": true,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 15,
+          "boostable": true,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Druidic Ritual"
+      ],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 15250
+        }
+      ]
+    },
+    {
+      "name": "Waterfall Quest",
+      "wikiPage": "Waterfall Quest",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "attack",
+          "xp": 13750
+        },
+        {
+          "skill": "strength",
+          "xp": 13750
+        }
+      ]
+    },
+    {
+      "name": "What Lies Below",
+      "wikiPage": "What Lies Below",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "runecraft",
+          "level": 35,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Rune Mysteries"
+      ],
+      "xpRewards": [
+        {
+          "skill": "defence",
+          "xp": 2000
+        },
+        {
+          "skill": "runecraft",
+          "xp": 8000
+        }
+      ]
+    },
+    {
+      "name": "While Guthix Sleeps",
+      "wikiPage": "While Guthix Sleeps",
+      "difficulty": "Grandmaster",
+      "length": "Very Long",
+      "members": true,
+      "questPoints": 5,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 67,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "agility",
+          "level": 66,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "thieving",
+          "level": 72,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "farming",
+          "level": 65,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "hunter",
+          "level": 62,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "A Tail of Two Cats",
+        "Defender of Varrock",
+        "Dream Mentor",
+        "Fight Arena",
+        "Nature Spirit",
+        "Tears of Guthix",
+        "Temple of the Eye",
+        "The Hand in the Sand",
+        "The Path of Glouphrie",
+        "Wanted!"
+      ],
+      "xpRewards": [
+        {
+          "skill": "herblore",
+          "xp": 75000
+        },
+        {
+          "skill": "thieving",
+          "xp": 80000
+        },
+        {
+          "skill": "farming",
+          "xp": 75000
+        },
+        {
+          "skill": "hunter",
+          "xp": 50000
+        }
+      ]
+    },
+    {
+      "name": "Witch's House",
+      "wikiPage": "Witch's House",
+      "difficulty": "Intermediate",
+      "length": "Very Short",
+      "members": true,
+      "questPoints": 4,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "hitpoints",
+          "xp": 6325
+        }
+      ]
+    },
+    {
+      "name": "Witch's Potion",
+      "wikiPage": "Witch's Potion",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": [
+        {
+          "skill": "magic",
+          "xp": 325
+        }
+      ]
+    },
+    {
+      "name": "X Marks the Spot",
+      "wikiPage": "X Marks the Spot",
+      "difficulty": "Novice",
+      "length": "Very Short",
+      "members": false,
+      "questPoints": 1,
+      "skillReqs": [],
+      "questReqs": [],
+      "xpRewards": []
+    },
+    {
+      "name": "Zogre Flesh Eaters",
+      "wikiPage": "Zogre Flesh Eaters",
+      "difficulty": "Intermediate",
+      "length": "Short",
+      "members": true,
+      "questPoints": 1,
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 30,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "smithing",
+          "level": 4,
+          "boostable": false,
+          "ironmanOnly": false
+        },
+        {
+          "skill": "herblore",
+          "level": 8,
+          "boostable": false,
+          "ironmanOnly": false
+        }
+      ],
+      "questReqs": [
+        "Big Chompy Bird Hunting",
+        "Jungle Potion"
+      ],
+      "xpRewards": [
+        {
+          "skill": "ranged",
+          "xp": 2000
+        },
+        {
+          "skill": "herblore",
+          "xp": 2000
+        },
+        {
+          "skill": "fletching",
+          "xp": 2000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+.gp {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.gp[data-tone='gain'] {
+  color: var(--color-success-emphasis);
+}
+.gp[data-tone='loss'] {
+  color: var(--color-danger-emphasis);
+}

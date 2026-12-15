@@ -1,0 +1,2264 @@
+{
+  "skill": "mining",
+  "syncedAt": "2026-12-15T06:10:49.061Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Mining').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Mining",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Mining?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "clay-rock",
+      "name": "Clay Rock",
+      "category": "Regular",
+      "level": 1,
+      "xp": 5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Clay",
+          "itemId": 434,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Clay rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Clay"
+    },
+    {
+      "id": "clay-ore-vein",
+      "name": "Clay ore vein",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Clay ore vein"
+    },
+    {
+      "id": "copper-rock",
+      "name": "Copper Rock",
+      "category": "Regular",
+      "level": 1,
+      "xp": 17.5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Copper ore",
+          "itemId": 436,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Copper rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Copper ore"
+    },
+    {
+      "id": "copper-ore-vein",
+      "name": "Copper ore vein",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 17.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Copper ore vein"
+    },
+    {
+      "id": "corrupted-ore",
+      "name": "Corrupted ore",
+      "category": "Corrupt Deposit",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Corrupted pickaxe"
+      ],
+      "facilities": [
+        "Corrupt Deposit"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Corrupted ore"
+    },
+    {
+      "id": "crystal-ore",
+      "name": "Crystal ore",
+      "category": "Crystal Deposit",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crystal pickaxe (The Gauntlet)"
+      ],
+      "facilities": [
+        "Crystal Deposit"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal ore"
+    },
+    {
+      "id": "easter-egg-rock",
+      "name": "Easter egg rock",
+      "category": "Easter egg rock",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Easter egg rock"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Easter egg (mined)"
+    },
+    {
+      "id": "gemstone-crab-shell",
+      "name": "Gemstone Crab Shell",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gemstone Crab"
+    },
+    {
+      "id": "guardian-essence",
+      "name": "Guardian essence",
+      "category": "Huge guardian remains",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Huge guardian remains",
+        "Fallen guardian"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Guardian essence"
+    },
+    {
+      "id": "guardian-essence--2",
+      "name": "Guardian essence",
+      "category": "Huge guardian remains",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Huge guardian remains"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Huge guardian remains"
+    },
+    {
+      "id": "guardian-fragments",
+      "name": "Guardian fragments",
+      "category": "Guardian parts",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Guardian parts",
+        "Guardian remains",
+        "Large guardian remains"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Guardian fragments"
+    },
+    {
+      "id": "panning-tray",
+      "name": "Panning tray",
+      "category": "Panning point",
+      "level": 1,
+      "xp": 2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Panning tray"
+      ],
+      "facilities": [
+        "Panning point"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 1,
+          "xp": 2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Panning tray"
+    },
+    {
+      "id": "pile-of-rock",
+      "name": "Pile of Rock",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pile of Rock"
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rock (Abyss)"
+    },
+    {
+      "id": "rockfall",
+      "name": "Rockfall",
+      "category": "pickaxe",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rockfall"
+    },
+    {
+      "id": "rocks",
+      "name": "Rocks",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rocks (The Tourist Trap)"
+    },
+    {
+      "id": "rune-essence-rock",
+      "name": "Rune essence (rock)",
+      "category": "Regular",
+      "level": 1,
+      "xp": 5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Rune Essence (rock)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rune essence"
+    },
+    {
+      "id": "salt-deposit",
+      "name": "Salt Deposit",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Salt Deposit"
+    },
+    {
+      "id": "saltpetre-deposit",
+      "name": "Saltpetre deposit",
+      "category": "Spade",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spade"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Saltpetre (deposit)"
+    },
+    {
+      "id": "soil",
+      "name": "Soil",
+      "category": "Rock pick",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Rock pick",
+        "Trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soil"
+    },
+    {
+      "id": "soil--2",
+      "name": "Soil",
+      "category": "Trowel",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soil"
+    },
+    {
+      "id": "soil--3",
+      "name": "Soil",
+      "category": "Trowel",
+      "level": 1,
+      "xp": 6,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Trowel",
+        "Leather gloves",
+        "Leather boots"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soil"
+    },
+    {
+      "id": "soil--4",
+      "name": "Soil",
+      "category": "Rock pick",
+      "level": 1,
+      "xp": 7,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Rock pick"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soil"
+    },
+    {
+      "id": "soil--5",
+      "name": "Soil",
+      "category": "Trowel",
+      "level": 1,
+      "xp": 8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Trowel",
+        "Specimen brush",
+        "Specimen jar"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soil"
+    },
+    {
+      "id": "specimen-tray",
+      "name": "Specimen tray",
+      "category": "Specimen jar",
+      "level": 1,
+      "xp": 0.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Specimen jar"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Specimen tray"
+    },
+    {
+      "id": "tephra",
+      "name": "Tephra",
+      "category": "Rock Formation (glowing)",
+      "level": 1,
+      "xp": 35.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Rock Formation (glowing)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Tephra"
+    },
+    {
+      "id": "tin-ore-vein",
+      "name": "Tin ore vein",
+      "category": "Pickaxe",
+      "level": 1,
+      "xp": 17.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Tin ore vein"
+    },
+    {
+      "id": "tin-rocks",
+      "name": "Tin rocks",
+      "category": "Regular",
+      "level": 1,
+      "xp": 17.5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Tin ore",
+          "itemId": 438,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Tin rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Tin ore"
+    },
+    {
+      "id": "zalcano",
+      "name": "Zalcano",
+      "category": "pickaxe",
+      "level": 1,
+      "xp": 35.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Zalcano"
+    },
+    {
+      "id": "blurite-rocks",
+      "name": "Blurite rocks",
+      "category": "Other",
+      "level": 10,
+      "xp": 17.5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Blurite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blurite ore"
+    },
+    {
+      "id": "limestone-rock",
+      "name": "Limestone Rock",
+      "category": "Other",
+      "level": 10,
+      "xp": 26.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Limestone",
+          "itemId": 3211,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Limestone rock"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Limestone"
+    },
+    {
+      "id": "pile-of-rock--2",
+      "name": "Pile of Rock",
+      "category": "Pickaxe",
+      "level": 10,
+      "xp": 26.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pile of Rock (Big Cats & WWF)"
+    },
+    {
+      "id": "stardust",
+      "name": "Stardust",
+      "category": "Other",
+      "level": 10,
+      "xp": 32,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Stardust"
+    },
+    {
+      "id": "stardust-free-to-play",
+      "name": "Stardust (free-to-play)",
+      "category": "Other",
+      "level": 10,
+      "xp": 16,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Stardust"
+    },
+    {
+      "id": "structural-pillar",
+      "name": "Structural pillar",
+      "category": "Pickaxe",
+      "level": 10,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Structural pillar"
+    },
+    {
+      "id": "barronite-deposit",
+      "name": "Barronite deposit",
+      "category": "Rocks (Barronite)",
+      "level": 14,
+      "xp": 32,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Rocks (Barronite)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barronite deposit"
+    },
+    {
+      "id": "barronite-rocks",
+      "name": "Barronite rocks",
+      "category": "Pickaxe",
+      "level": 14,
+      "xp": 16,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barronite rocks"
+    },
+    {
+      "id": "barronite-shards",
+      "name": "Barronite shards",
+      "category": "Rocks (Barronite)",
+      "level": 14,
+      "xp": 16,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe",
+        "Varrock armour"
+      ],
+      "facilities": [
+        "Rocks (Barronite)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barronite shards"
+    },
+    {
+      "id": "iron-ore-vein",
+      "name": "Iron ore vein",
+      "category": "Pickaxe",
+      "level": 15,
+      "xp": 35,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Iron ore vein"
+    },
+    {
+      "id": "iron-rocks",
+      "name": "Iron rocks",
+      "category": "Pickaxe",
+      "level": 15,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Iron rocks"
+    },
+    {
+      "id": "iron-rocks--2",
+      "name": "Iron rocks",
+      "category": "Regular",
+      "level": 15,
+      "xp": 35,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Iron ore",
+          "itemId": 440,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Iron rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Iron ore"
+    },
+    {
+      "id": "rubble",
+      "name": "Rubble",
+      "category": "Pickaxe",
+      "level": 15,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rubble (In Aid of the Myreque)"
+    },
+    {
+      "id": "daeyalt-ore",
+      "name": "Daeyalt ore",
+      "category": "Other",
+      "level": 20,
+      "xp": 17,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Daeyalt ore"
+    },
+    {
+      "id": "daeyalt-rocks",
+      "name": "Daeyalt rocks",
+      "category": "Other",
+      "level": 20,
+      "xp": 17.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Daeyalt rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Daeyalt ore"
+    },
+    {
+      "id": "magical-rocks",
+      "name": "Magical rocks",
+      "category": "Magical rocks",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Magical rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic stone (Tears of Guthix)"
+    },
+    {
+      "id": "silver-rocks",
+      "name": "Silver rocks",
+      "category": "Regular",
+      "level": 20,
+      "xp": 40,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Silver ore",
+          "itemId": 442,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Silver rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Silver ore"
+    },
+    {
+      "id": "ash-pile",
+      "name": "Ash pile",
+      "category": "Other",
+      "level": 22,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Ash pile"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Volcanic ash"
+    },
+    {
+      "id": "lead-rock",
+      "name": "Lead Rock",
+      "category": "Regular",
+      "level": 25,
+      "xp": 40.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Lead ore",
+          "itemId": 31716,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Lead rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lead ore"
+    },
+    {
+      "id": "coal-ore-vein",
+      "name": "Coal ore vein",
+      "category": "Pickaxe",
+      "level": 30,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Coal ore vein"
+    },
+    {
+      "id": "coal-rocks",
+      "name": "Coal rocks",
+      "category": "Regular",
+      "level": 30,
+      "xp": 50,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Coal",
+          "itemId": 453,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Coal rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Coal"
+    },
+    {
+      "id": "ore-vein",
+      "name": "Ore vein",
+      "category": "Other",
+      "level": 30,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Ore vein"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pay-dirt"
+    },
+    {
+      "id": "pure-essence",
+      "name": "Pure essence",
+      "category": "Regular",
+      "level": 30,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Pure essence"
+    },
+    {
+      "id": "sandstone-10kg",
+      "name": "Sandstone (10kg)",
+      "category": "Other",
+      "level": 35,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Sandstone (10kg)",
+          "itemId": 6977,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Sandstone (10kg)"
+    },
+    {
+      "id": "sandstone-1kg",
+      "name": "Sandstone (1kg)",
+      "category": "Other",
+      "level": 35,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Sandstone (1kg)",
+          "itemId": 6971,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Sandstone (1kg)"
+    },
+    {
+      "id": "sandstone-2kg",
+      "name": "Sandstone (2kg)",
+      "category": "Other",
+      "level": 35,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Sandstone (2kg)",
+          "itemId": 6973,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Sandstone (2kg)"
+    },
+    {
+      "id": "sandstone-5kg",
+      "name": "Sandstone (5kg)",
+      "category": "Other",
+      "level": 35,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Sandstone (5kg)",
+          "itemId": 6975,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Sandstone (5kg)"
+    },
+    {
+      "id": "sandstone-rocks",
+      "name": "Sandstone rocks",
+      "category": "Pickaxe",
+      "level": 35,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sandstone rocks"
+    },
+    {
+      "id": "dense-essence-block",
+      "name": "Dense essence block",
+      "category": "Other",
+      "level": 38,
+      "xp": 12,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Dense essence block"
+    },
+    {
+      "id": "dense-runestone",
+      "name": "Dense runestone",
+      "category": "Pickaxe",
+      "level": 38,
+      "xp": 12,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe",
+        "chisel"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 38,
+          "xp": 8
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Dense runestone"
+    },
+    {
+      "id": "gem-rock",
+      "name": "Gem rock",
+      "category": "Other",
+      "level": 40,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Gem rock"
+    },
+    {
+      "id": "gem-rocks",
+      "name": "Gem rocks",
+      "category": "Pickaxe",
+      "level": 40,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gem rocks"
+    },
+    {
+      "id": "gold-rocks",
+      "name": "Gold rocks",
+      "category": "Regular",
+      "level": 40,
+      "xp": 65,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Gold ore",
+          "itemId": 444,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Gold rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gold ore"
+    },
+    {
+      "id": "gold-vein",
+      "name": "Gold vein",
+      "category": "Pickaxe",
+      "level": 40,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gold vein"
+    },
+    {
+      "id": "blessed-bone-shards",
+      "name": "Blessed bone shards",
+      "category": "Other",
+      "level": 41,
+      "xp": 33,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Blessed bone shards"
+    },
+    {
+      "id": "calcified-rocks",
+      "name": "Calcified rocks",
+      "category": "Pickaxe",
+      "level": 41,
+      "xp": 33,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Calcified rocks"
+    },
+    {
+      "id": "calcified-rocks--2",
+      "name": "Calcified rocks",
+      "category": "Pickaxe",
+      "level": 41,
+      "xp": 36,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Calcified rocks"
+    },
+    {
+      "id": "volcanic-sulphur-rock",
+      "name": "Volcanic sulphur (rock)",
+      "category": "Other",
+      "level": 42,
+      "xp": 35,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Volcanic sulphur (rock)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Volcanic sulphur"
+    },
+    {
+      "id": "granite-2kg",
+      "name": "Granite (2kg)",
+      "category": "Other",
+      "level": 45,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Granite (2kg)",
+          "itemId": 6981,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Granite (2kg)"
+    },
+    {
+      "id": "granite-500g",
+      "name": "Granite (500g)",
+      "category": "Other",
+      "level": 45,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Granite (500g)",
+          "itemId": 6979,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Granite (500g)"
+    },
+    {
+      "id": "granite-5kg",
+      "name": "Granite (5kg)",
+      "category": "Other",
+      "level": 45,
+      "xp": 75,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Granite (5kg)",
+          "itemId": 6983,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Granite (5kg)"
+    },
+    {
+      "id": "granite-rocks",
+      "name": "Granite rocks",
+      "category": "Pickaxe",
+      "level": 45,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Granite rocks"
+    },
+    {
+      "id": "granite-rocks--2",
+      "name": "Granite rocks",
+      "category": "Granite rocks",
+      "level": 45,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Granite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Granite"
+    },
+    {
+      "id": "granite-rocks--3",
+      "name": "Granite rocks",
+      "category": "Granite rocks",
+      "level": 45,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Granite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Granite"
+    },
+    {
+      "id": "granite-rocks--4",
+      "name": "Granite rocks",
+      "category": "Granite rocks",
+      "level": 45,
+      "xp": 75,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Granite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Granite"
+    },
+    {
+      "id": "rubium-rocks",
+      "name": "Rubium rocks",
+      "category": "Pickaxe",
+      "level": 48,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rubium rocks"
+    },
+    {
+      "id": "blocked-volcanic-chamber",
+      "name": "Blocked volcanic chamber",
+      "category": "Pickaxe",
+      "level": 50,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blocked volcanic chamber"
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "category": "Pickaxe",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boulder (Volcanic Mine)"
+    },
+    {
+      "id": "rock-slide",
+      "name": "Rock slide",
+      "category": "Pickaxe",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rock slide"
+    },
+    {
+      "id": "sunstone-rock",
+      "name": "Sunstone Rock",
+      "category": "Sunstone monolith",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Sunstone monolith",
+        "Sunstone rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunstone"
+    },
+    {
+      "id": "boulder--2",
+      "name": "Boulder",
+      "category": "Pickaxe",
+      "level": 52,
+      "xp": 35,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boulder (Shaman Caves)"
+    },
+    {
+      "id": "sunstone-monolith",
+      "name": "Sunstone monolith",
+      "category": "Pickaxe",
+      "level": 53,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunstone monolith"
+    },
+    {
+      "id": "sunstone-rocks",
+      "name": "Sunstone rocks",
+      "category": "Pickaxe",
+      "level": 53,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunstone rocks"
+    },
+    {
+      "id": "mithril-ore-vein",
+      "name": "Mithril ore vein",
+      "category": "Pickaxe",
+      "level": 55,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mithril ore vein"
+    },
+    {
+      "id": "mithril-rocks",
+      "name": "Mithril rocks",
+      "category": "Regular",
+      "level": 55,
+      "xp": 80,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mithril ore",
+          "itemId": 447,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Mithril rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mithril ore"
+    },
+    {
+      "id": "daeyalt-essence-mine",
+      "name": "Daeyalt essence mine",
+      "category": "Daeyalt Essence (rock)",
+      "level": 60,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Daeyalt Essence (rock)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Daeyalt shard"
+    },
+    {
+      "id": "stalagmites",
+      "name": "Stalagmites",
+      "category": "Stalagmites (Lunar Isle)",
+      "level": 60,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Stalagmites (Lunar Isle)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lunar ore"
+    },
+    {
+      "id": "infernal-pickaxe",
+      "name": "Infernal pickaxe",
+      "category": "Other",
+      "level": 61,
+      "xp": 200,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Dragon pickaxe",
+          "itemId": 11920,
+          "quantity": 1
+        },
+        {
+          "item": "Smouldering stone",
+          "itemId": 13233,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Infernal pickaxe",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "smithing",
+          "level": 85,
+          "xp": 350
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Infernal pickaxe"
+    },
+    {
+      "id": "amalgamation",
+      "name": "Amalgamation",
+      "category": "Pickaxe",
+      "level": 64,
+      "xp": 6,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amalgamation"
+    },
+    {
+      "id": "pure-essence--2",
+      "name": "Pure essence",
+      "category": "Regular",
+      "level": 64,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Tainted essence chunk",
+          "itemId": null,
+          "quantity": 2
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 5
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Essence orifice"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pure essence"
+    },
+    {
+      "id": "lovakite-ore",
+      "name": "Lovakite ore",
+      "category": "Regular",
+      "level": 65,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Lovakite ore"
+    },
+    {
+      "id": "lovakite-rocks",
+      "name": "Lovakite rocks",
+      "category": "Regular",
+      "level": 65,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Lovakite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lovakite ore"
+    },
+    {
+      "id": "rubium-deposit",
+      "name": "Rubium deposit",
+      "category": "Pickaxe",
+      "level": 68,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rubium deposit"
+    },
+    {
+      "id": "adamant-ore-vein",
+      "name": "Adamant ore vein",
+      "category": "Pickaxe",
+      "level": 70,
+      "xp": 95,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Adamant ore vein"
+    },
+    {
+      "id": "adamantite-rocks",
+      "name": "Adamantite rocks",
+      "category": "Regular",
+      "level": 70,
+      "xp": 95,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Adamantite ore",
+          "itemId": 449,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Adamantite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Adamantite ore"
+    },
+    {
+      "id": "soft-clay",
+      "name": "Soft clay",
+      "category": "Other",
+      "level": 70,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Soft clay",
+          "itemId": 1761,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Soft clay"
+    },
+    {
+      "id": "soft-clay-rocks",
+      "name": "Soft clay rocks",
+      "category": "Pickaxe",
+      "level": 70,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soft clay rocks"
+    },
+    {
+      "id": "basalt-rocks",
+      "name": "Basalt rocks",
+      "category": "Pickaxe",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Basalt rocks (mining)"
+    },
+    {
+      "id": "efh-salt-rocks",
+      "name": "Efh salt rocks",
+      "category": "Pickaxe",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Efh salt rocks"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "category": "Other",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Salt"
+    },
+    {
+      "id": "salt-deposit--2",
+      "name": "Salt Deposit",
+      "category": "Pickaxe",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Salax salt"
+    },
+    {
+      "id": "te-salt-rocks",
+      "name": "Te salt rocks",
+      "category": "Pickaxe",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Te salt rocks"
+    },
+    {
+      "id": "urt-salt-rocks",
+      "name": "Urt salt rocks",
+      "category": "Pickaxe",
+      "level": 72,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Urt salt rocks"
+    },
+    {
+      "id": "nickel-rocks",
+      "name": "Nickel rocks",
+      "category": "Regular",
+      "level": 74,
+      "xp": 80.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Nickel ore",
+          "itemId": 31719,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Nickel rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nickel ore"
+    },
+    {
+      "id": "ancient-essence-crystals",
+      "name": "Ancient essence crystals",
+      "category": "Pickaxe",
+      "level": 75,
+      "xp": 13.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ancient essence crystals"
+    },
+    {
+      "id": "infernal-shale-deposit",
+      "name": "Infernal shale deposit",
+      "category": "Pickaxe",
+      "level": 78,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Infernal shale deposit"
+    },
+    {
+      "id": "infernal-shale-rock",
+      "name": "Infernal shale rock",
+      "category": "Pickaxe",
+      "level": 78,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Infernal shale rocks"
+    },
+    {
+      "id": "ascension-rocks",
+      "name": "Ascension rocks",
+      "category": "Pickaxe",
+      "level": 80,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ascension rocks"
+    },
+    {
+      "id": "runite-golem",
+      "name": "Runite Golem",
+      "category": "Pickaxe",
+      "level": 85,
+      "xp": 125,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Runite Golem"
+    },
+    {
+      "id": "runite-rocks",
+      "name": "Runite rocks",
+      "category": "Regular",
+      "level": 85,
+      "xp": 125,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Runite ore",
+          "itemId": 451,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [
+        "Runite rocks"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Runite ore"
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "category": "Regular",
+      "level": 92,
+      "xp": 240,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Amethyst",
+          "itemId": 21347,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Amethyst"
+    },
+    {
+      "id": "amethyst-crystals",
+      "name": "Amethyst Crystals",
+      "category": "Pickaxe",
+      "level": 92,
+      "xp": 240,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Pickaxe"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amethyst crystals"
+    }
+  ]
+}

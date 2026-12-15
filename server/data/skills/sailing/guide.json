@@ -1,0 +1,343 @@
+{
+  "skill": "sailing",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Quests, sea charting and courier tasks",
+        "requirements": [
+          "Smithing 30 for Prying Times",
+          "Fishing 10 for Current Affairs"
+        ],
+        "xpPerHourLow": 10000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "Start with Pandemonium, then do Prying Times at 12 and Current Affairs at 22.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 55,
+        "method": "The Tempor Tantrum",
+        "requirements": [
+          "Skiff",
+          "Iron helm",
+          "Oak mast"
+        ],
+        "xpPerHourLow": 20000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": null,
+        "notes": "No crew allowed; work up from Swordfish to Marlin rank.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/The_Tempor_Tantrum"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 72,
+        "method": "The Jubbly Jive",
+        "requirements": [
+          "Skiff",
+          "Mithril helm",
+          "Inoculation station"
+        ],
+        "xpPerHourLow": 85000,
+        "xpPerHourHigh": 90000,
+        "gpPerHour": null,
+        "notes": "Reach Shark rank for the captured wind mote that the wind catcher needs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/The_Jubbly_Jive"
+      },
+      {
+        "fromLevel": 72,
+        "toLevel": 93,
+        "method": "The Gwenith Glide",
+        "requirements": [
+          "Regicide",
+          "Skiff",
+          "Wind catcher or gale catcher"
+        ],
+        "xpPerHourLow": 177170,
+        "xpPerHourHigh": 205000,
+        "gpPerHour": null,
+        "notes": "Build the crystal extractor next to the helm at 73 for extra XP.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/The_Gwenith_Glide"
+      },
+      {
+        "fromLevel": 93,
+        "toLevel": 99,
+        "method": "The Gwenith Glide with rosewood hull",
+        "requirements": [
+          "Regicide",
+          "Construction 84",
+          "Rosewood hull"
+        ],
+        "xpPerHourLow": 223000,
+        "xpPerHourHigh": 240000,
+        "gpPerHour": null,
+        "notes": "Run Marlin rank with the crystal extractor.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/The_Gwenith_Glide"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Sea charting and courier tasks",
+        "requirements": [],
+        "xpPerHourLow": 10000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "No AFK method exists before salvaging at 15, so this repeats the low-effort option.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 26,
+        "method": "Salvage small shipwrecks",
+        "requirements": [
+          "Salvaging hook"
+        ],
+        "xpPerHourLow": 2000,
+        "xpPerHourHigh": 3200,
+        "gpPerHour": null,
+        "notes": "Wrecks are in Shipwreck Cove and the Kharidian Sea; fit the iron hook at 21.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 26,
+        "toLevel": 35,
+        "method": "Salvage fisherman's shipwrecks",
+        "requirements": [
+          "Salvaging hook"
+        ],
+        "xpPerHourLow": 4160,
+        "xpPerHourHigh": 5800,
+        "gpPerHour": null,
+        "notes": "Fit the steel hook at 27.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 53,
+        "method": "Salvage Barracuda shipwrecks",
+        "requirements": [
+          "Oak mast"
+        ],
+        "xpPerHourLow": 9500,
+        "xpPerHourHigh": 18000,
+        "gpPerHour": null,
+        "notes": "Build the salvaging station at 42 and fit the mithril hook at 44.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 53,
+        "toLevel": 64,
+        "method": "Salvage large shipwrecks",
+        "requirements": [
+          "Sloop with two salvaging hooks",
+          "Crewmate on the second hook"
+        ],
+        "xpPerHourLow": 17856,
+        "xpPerHourHigh": 30000,
+        "gpPerHour": null,
+        "notes": "Fit adamant hooks at 59.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 64,
+        "toLevel": 73,
+        "method": "Salvage pirate shipwrecks",
+        "requirements": [
+          "Sloop with two salvaging hooks",
+          "Crewmate on the second hook"
+        ],
+        "xpPerHourLow": 26844,
+        "xpPerHourHigh": 47000,
+        "gpPerHour": null,
+        "notes": "Wrecks are south of Pest Control and north of Pirate's Cove.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 73,
+        "toLevel": 80,
+        "method": "Salvage mercenary shipwrecks",
+        "requirements": [
+          "Sloop with two salvaging hooks",
+          "Adamant helm"
+        ],
+        "xpPerHourLow": 49345,
+        "xpPerHourHigh": 70000,
+        "gpPerHour": null,
+        "notes": "Fit rune hooks at 74.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 87,
+        "method": "Salvage Fremennik shipwrecks",
+        "requirements": [
+          "Sloop with two rune salvaging hooks",
+          "Eternal brazier"
+        ],
+        "xpPerHourLow": 51708,
+        "xpPerHourHigh": 85000,
+        "gpPerHour": null,
+        "notes": "Wrecks are in the northern outskirts of the Northern Ocean.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      },
+      {
+        "fromLevel": 87,
+        "toLevel": 99,
+        "method": "Salvage merchant shipwrecks",
+        "requirements": [
+          "Sloop with two salvaging hooks",
+          "Eternal brazier or adamant helm"
+        ],
+        "xpPerHourLow": 60200,
+        "xpPerHourHigh": 95000,
+        "gpPerHour": null,
+        "notes": "Dragon hooks need 78 Construction.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sailing_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Sea charting and courier tasks",
+        "requirements": [],
+        "xpPerHourLow": 10000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "No money-maker exists before salvaging at 15, so this repeats the training route.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 26,
+        "method": "Salvage small shipwrecks",
+        "requirements": [
+          "Skiff with a bronze salvaging hook"
+        ],
+        "xpPerHourLow": 2170,
+        "xpPerHourHigh": 2170,
+        "gpPerHour": 21872,
+        "notes": "Sort and bank all salvage at a port.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_small_shipwrecks"
+      },
+      {
+        "fromLevel": 26,
+        "toLevel": 35,
+        "method": "Salvage fisherman's shipwrecks",
+        "requirements": [
+          "Skiff with an iron salvaging hook"
+        ],
+        "xpPerHourLow": 4160,
+        "xpPerHourHigh": 4160,
+        "gpPerHour": 23211,
+        "notes": "Sort and bank all salvage at a port.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_fisherman%27s_shipwrecks"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 53,
+        "method": "Salvage Barracuda shipwrecks",
+        "requirements": [
+          "Skiff with a steel salvaging hook"
+        ],
+        "xpPerHourLow": 10230,
+        "xpPerHourHigh": 10230,
+        "gpPerHour": 43592,
+        "notes": "Sort and bank all salvage at a port.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_Barracuda_shipwrecks"
+      },
+      {
+        "fromLevel": 53,
+        "toLevel": 64,
+        "method": "Salvage large shipwrecks",
+        "requirements": [
+          "Sloop with 2 mithril salvaging hooks",
+          "Salvaging station",
+          "Magic 55",
+          "Construction 30"
+        ],
+        "xpPerHourLow": 17856,
+        "xpPerHourHigh": 17856,
+        "gpPerHour": 168298,
+        "notes": "Alch the rings and sort salvage on the boat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_large_shipwrecks"
+      },
+      {
+        "fromLevel": 64,
+        "toLevel": 73,
+        "method": "Salvage pirate shipwrecks",
+        "requirements": [
+          "Sloop with 2 adamant salvaging hooks",
+          "Salvaging station",
+          "Magic 55",
+          "Construction 52"
+        ],
+        "xpPerHourLow": 26844,
+        "xpPerHourHigh": 26844,
+        "gpPerHour": 215170,
+        "notes": "Alch the jewellery and scimitars and sort salvage on the boat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_pirate_shipwrecks"
+      },
+      {
+        "fromLevel": 73,
+        "toLevel": 84,
+        "method": "Salvage mercenary shipwrecks",
+        "requirements": [
+          "Sloop with 2 adamant salvaging hooks",
+          "Salvaging station",
+          "Adamant helm",
+          "Magic 55",
+          "Construction 59"
+        ],
+        "xpPerHourLow": 49345,
+        "xpPerHourHigh": 49345,
+        "gpPerHour": 340491,
+        "notes": "Alch the weapons and armour and sort salvage on the boat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Salvaging_mercenary_shipwrecks"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 99,
+        "method": "Deep sea trawling for halibut",
+        "requirements": [
+          "Fishing 83",
+          "Construction 73",
+          "Sloop with camphor hull and 2 cotton trawling nets",
+          "Crewmate with Helmsmanship 3"
+        ],
+        "xpPerHourLow": 53438,
+        "xpPerHourHigh": 53438,
+        "gpPerHour": 1439719,
+        "notes": "Put one crewmate on the helm and one on the second net.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Deep_sea_trawling_for_halibut"
+      }
+    ]
+  }
+}

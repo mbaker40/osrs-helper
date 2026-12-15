@@ -1,0 +1,32 @@
+import type { HubTabDefinition } from './types';
+
+/**
+ * Unique tabs per skill, shown after the standard tabs in the order listed.
+ *
+ * The new-skill-hub generator appends entries above the `hub-registry:insert` marker; do not
+ * remove or reword that comment. An entry looks like:
+ *
+ *   sailing: [
+ *     { id: 'boats', label: 'Boats', load: () => import('./sailing/BoatsTab') },
+ *   ],
+ *
+ * A tab's `id` should match the id the server lists in `SkillHub.uniqueTabs`. A server tab with
+ * no entry here still gets a tab, showing a "not built yet" placeholder.
+ */
+export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
+  sailing: [
+    { id: 'boats', label: 'Boats', load: () => import('./sailing/BoatsTab') },
+    { id: 'crew', label: 'Crew', load: () => import('./sailing/CrewTab') },
+    { id: 'shopping', label: 'Shopping', load: () => import('./sailing/ShoppingTab') },
+  ],
+  defence: [
+    { id: 'armour', label: 'Armour', load: () => import('./defence/ArmourTab') },
+    { id: 'milestones', label: 'Milestones', load: () => import('./defence/MilestonesTab') },
+  ],
+  runecraft: [
+    { id: 'runes', label: 'Runes', load: () => import('./runecraft/RunesTab') },
+    { id: 'pouches', label: 'Pouches', load: () => import('./runecraft/PouchesTab') },
+    { id: 'rift', label: 'Rift rewards', load: () => import('./runecraft/RiftTab') },
+  ],
+  // hub-registry:insert
+};

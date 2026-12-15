@@ -1,0 +1,13 @@
+.link {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.link:hover {
+  color: var(--gold-2);
+}
+.icon {
+  display: inline-block;
+  margin-left: var(--space-4);
+  vertical-align: -1px;
+}

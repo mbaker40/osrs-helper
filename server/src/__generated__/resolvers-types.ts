@@ -1,7 +1,9 @@
 import type { GraphQLResolveInfo } from 'graphql';
+import type { MoneyMakerModel, SkillActionModel } from '../hub/hub.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
+export type Omit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>;
 export type RequireFields<T, K extends keyof T> = Omit<T, K> & { [P in K]-?: NonNullable<T[P]> };
 /** All built-in and custom scalars, mapped to their actual values */
 export type Scalars = {
@@ -12,41 +14,83 @@ export type Scalars = {
   Float: { input: number; output: number; }
 };
 
-/** Quests, diaries and other non-Sailing unlocks that gate Sailing content. */
+/** Quests, a diary and a minigame count that decide which crewmates can be recruited. */
 export type AccountInput = {
-  animalMagnetism?: InputMaybe<Scalars['Boolean']['input']>;
-  childrenOfTheSun?: InputMaybe<Scalars['Boolean']['input']>;
-  corsairCurse?: InputMaybe<Scalars['Boolean']['input']>;
   dragonSlayerI?: InputMaybe<Scalars['Boolean']['input']>;
-  fremennikExiles?: InputMaybe<Scalars['Boolean']['input']>;
-  fremennikTrials?: InputMaybe<Scalars['Boolean']['input']>;
   hardFremennikDiary?: InputMaybe<Scalars['Boolean']['input']>;
   inAidOfTheMyreque?: InputMaybe<Scalars['Boolean']['input']>;
-  lunarDiplomacy?: InputMaybe<Scalars['Boolean']['input']>;
-  makingFriendsWithMyArm?: InputMaybe<Scalars['Boolean']['input']>;
-  regicide?: InputMaybe<Scalars['Boolean']['input']>;
   restlessGhost?: InputMaybe<Scalars['Boolean']['input']>;
-  rfdPiratePete?: InputMaybe<Scalars['Boolean']['input']>;
   royalTrouble?: InputMaybe<Scalars['Boolean']['input']>;
-  songOfTheElves?: InputMaybe<Scalars['Boolean']['input']>;
-  swanSong?: InputMaybe<Scalars['Boolean']['input']>;
   temporossSubdues?: InputMaybe<Scalars['Int']['input']>;
   touristTrap?: InputMaybe<Scalars['Boolean']['input']>;
 };
 
-export type Action = {
-  __typename?: 'Action';
-  /** Id to tick off when done (may differ from id). */
-  checkId?: Maybe<Scalars['String']['output']>;
-  detail: Scalars['String']['output'];
-  id: Scalars['String']['output'];
-  kind: Scalars['String']['output'];
-  /** Short bullets on how to do it and where to go. */
-  steps: Array<Scalars['String']['output']>;
-  title: Scalars['String']['output'];
-  /** OSRS Wiki search for this task. */
-  wikiUrl?: Maybe<Scalars['String']['output']>;
+export type AccountType =
+  | 'HARDCORE_IRONMAN'
+  | 'IRONMAN'
+  | 'MAIN'
+  | 'ULTIMATE_IRONMAN';
+
+export type Activity = {
+  __typename?: 'Activity';
+  name: Scalars['String']['output'];
+  rank?: Maybe<Scalars['Int']['output']>;
+  /** Null when unranked. */
+  score?: Maybe<Scalars['Int']['output']>;
 };
+
+export type ArmourClass =
+  | 'MAGIC'
+  | 'MELEE'
+  | 'RANGED';
+
+/** One wearable piece that the wiki's Defence level-up table gates behind a Defence level. */
+export type ArmourPiece = {
+  __typename?: 'ArmourPiece';
+  /** True when the wiki files the piece under no armour category and the class is read from its bonuses. */
+  classFromBonuses: Scalars['Boolean']['output'];
+  /** More than one when the piece suits several styles or leans to none. */
+  classes: Array<ArmourClass>;
+  crush: Scalars['Int']['output'];
+  defenceLevel: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** True when the piece's own page states a different level from its set, and that level is used. */
+  levelFromItemPage: Scalars['Boolean']['output'];
+  magic: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  prayer: Scalars['Int']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  ranged: Scalars['Int']['output'];
+  /** The level-up table's other requirements for the entry, as plain text. Empty when none. */
+  requirements: Scalars['String']['output'];
+  /** The level-up table entry the piece belongs to, e.g. Rune armour. Null for single items. */
+  set?: Maybe<Scalars['String']['output']>;
+  setWikiUrl?: Maybe<Scalars['String']['output']>;
+  slash: Scalars['Int']['output'];
+  slot: ArmourSlot;
+  /** Defence bonuses. */
+  stab: Scalars['Int']['output'];
+  /** Infobox version the bonuses are for (Undamaged, Active), when versions differ. */
+  version?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ArmourSlot =
+  | 'BODY'
+  | 'FEET'
+  | 'HANDS'
+  | 'HEAD'
+  | 'LEGS'
+  | 'SHIELD';
+
+export type Attention =
+  | 'AFK'
+  | 'HIGH'
+  | 'LOW'
+  | 'MEDIUM';
 
 export type Boat = {
   __typename?: 'Boat';
@@ -82,24 +126,21 @@ export type BoatPart = {
   upgradeAvailable: Scalars['Boolean']['output'];
 };
 
-export type Breakpoint = {
-  __typename?: 'Breakpoint';
-  changes: Array<Scalars['String']['output']>;
-  level: Scalars['Int']['output'];
-};
-
-export type CheckItem = {
-  __typename?: 'CheckItem';
-  detail: Scalars['String']['output'];
-  done: Scalars['Boolean']['output'];
-  id: Scalars['String']['output'];
-  label: Scalars['String']['output'];
-};
-
-export type ChecklistGroup = {
-  __typename?: 'ChecklistGroup';
-  items: Array<CheckItem>;
-  title: Scalars['String']['output'];
+export type CombatMethod = {
+  __typename?: 'CombatMethod';
+  attention: Attention;
+  estimated: Scalars['Boolean']['output'];
+  fromLevel: Scalars['Int']['output'];
+  gpPerHour?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  notes: Scalars['String']['output'];
+  requirements: Array<Scalars['String']['output']>;
+  sourceUrl: Scalars['String']['output'];
+  style: Scalars['String']['output'];
+  trains: Array<Scalars['ID']['output']>;
+  xpPerHourHigh?: Maybe<Scalars['Int']['output']>;
+  xpPerHourLow?: Maybe<Scalars['Int']['output']>;
 };
 
 export type CrewAssignment = {
@@ -133,37 +174,194 @@ export type Crewmate = {
 
 export type DataInfo = {
   __typename?: 'DataInfo';
-  lastChecked: Scalars['String']['output'];
   notes: Array<Scalars['String']['output']>;
-  sources: Array<Scalars['String']['output']>;
+  snapshots: Array<SnapshotInfo>;
+  sources: Array<DataSource>;
+};
+
+export type DataSource = {
+  __typename?: 'DataSource';
+  label: Scalars['String']['output'];
+  url: Scalars['String']['output'];
+};
+
+export type DefenceArmour = {
+  __typename?: 'DefenceArmour';
+  pieces: Array<ArmourPiece>;
+  sources: Array<DataSource>;
+  /** When the armour snapshot was synced. Null until `pnpm sync:defence` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type DefenceHub = {
+  __typename?: 'DefenceHub';
+  armour: DefenceArmour;
+  /** Level gates in ascending level order. Does not depend on the player. */
+  milestones: Array<DefenceMilestone>;
+};
+
+export type DefenceMilestone = {
+  __typename?: 'DefenceMilestone';
+  /** Other requirements or a count, when there is one. */
+  detail?: Maybe<Scalars['String']['output']>;
+  /** Stable id, e.g. armour-40, quests-65, prayer-piety. */
+  id: Scalars['ID']['output'];
+  kind: DefenceMilestoneKind;
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  /** Id of the hub tab that lists what the row summarises (armour, quests). */
+  tab?: Maybe<Scalars['String']['output']>;
+  title: Scalars['String']['output'];
+  /** Wiki page for the milestone, when it has a single one. */
+  url?: Maybe<Scalars['String']['output']>;
+};
+
+export type DefenceMilestoneKind =
+  | 'ARMOUR'
+  | 'DIARY'
+  | 'OTHER'
+  | 'PRAYER'
+  | 'QUEST';
+
+export type DiaryTier = {
+  __typename?: 'DiaryTier';
+  area: Scalars['String']['output'];
+  /** Stable id, e.g. ardougne-hard. Used for saved ticks. */
+  id: Scalars['ID']['output'];
+  questReqs: Array<Scalars['String']['output']>;
+  skillReqs: Array<LevelReq>;
+  tier: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** A drop rate as the Wiki writes it: num in den searches. */
+export type DropRate = {
+  __typename?: 'DropRate';
+  den: Scalars['Int']['output'];
+  num: Scalars['Int']['output'];
+};
+
+export type EssencePouch = {
+  __typename?: 'EssencePouch';
+  /** The most the pouch holds. */
+  capacity: Scalars['Int']['output'];
+  /** Ascending by level; the pouch holds the last step at or below the player's level. */
+  capacityByLevel: Array<PouchCapacityStep>;
+  /** Stable tick id, e.g. pouch-small. */
+  id: Scalars['ID']['output'];
+  /** Level to use the pouch at all. */
+  level: Scalars['Int']['output'];
+  /** Upper end of the level range the Wiki gives (colossal: 85). */
+  levelMax?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The Wiki's footnote for the row. Empty when none. */
+  note: Scalars['String']['output'];
+  obtainedBy: Scalars['String']['output'];
+  /** True when the pouch is carried instead of the smaller pouches, not with them (colossal). */
+  replacesPrevious: Scalars['Boolean']['output'];
+  /** The Wiki's uses before decay, as written (No decay, 45). */
+  usesBeforeDecay: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type Guide = {
+  __typename?: 'Guide';
+  afk: Array<GuideStep>;
+  fast: Array<GuideStep>;
+  profit: Array<GuideStep>;
+  writtenAt: Scalars['String']['output'];
+};
+
+export type GuideStep = {
+  __typename?: 'GuideStep';
+  estimated: Scalars['Boolean']['output'];
+  fromLevel: Scalars['Int']['output'];
+  gpPerHour?: Maybe<Scalars['Float']['output']>;
+  method: Scalars['String']['output'];
+  notes: Scalars['String']['output'];
+  requirements: Array<Scalars['String']['output']>;
+  sourceUrl: Scalars['String']['output'];
+  toLevel: Scalars['Int']['output'];
+  xpPerHourHigh?: Maybe<Scalars['Int']['output']>;
+  xpPerHourLow?: Maybe<Scalars['Int']['output']>;
 };
 
 export type Hiscores = {
   __typename?: 'Hiscores';
+  accountType: AccountType;
+  /** Boss kill counts, clue scrolls, minigames and collections logged. */
+  activities: Array<Activity>;
   fetchedAt: Scalars['String']['output'];
-  /** Null if the Hiscores don't list Sailing for this player. */
-  sailing?: Maybe<Skill>;
+  /** The 24 skills plus Overall, in Hiscores order. */
   skills: Array<Skill>;
   username: Scalars['String']['output'];
 };
 
+export type HistoryPeriod =
+  | 'MONTH'
+  | 'WEEK'
+  | 'YEAR';
+
+export type HubTab = {
+  __typename?: 'HubTab';
+  id: Scalars['ID']['output'];
+  label: Scalars['String']['output'];
+};
+
+export type HubVariant =
+  | 'COMBAT'
+  | 'STANDARD';
+
+export type Item = {
+  __typename?: 'Item';
+  examine?: Maybe<Scalars['String']['output']>;
+  fiveMinute?: Maybe<PriceAverage>;
+  highAlch?: Maybe<Scalars['Int']['output']>;
+  /** Wiki image file name for the inventory icon. */
+  icon?: Maybe<Scalars['String']['output']>;
+  id: Scalars['Int']['output'];
+  latest?: Maybe<ItemPrice>;
+  /** Grand Exchange buy limit per 4 hours. */
+  limit?: Maybe<Scalars['Int']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  oneHour?: Maybe<PriceAverage>;
+};
+
 export type ItemPrice = {
   __typename?: 'ItemPrice';
-  /** Latest instant-buy price. */
-  high?: Maybe<Scalars['Int']['output']>;
+  /** Latest instant-buy price. Float: prices can pass the 32-bit Int limit. */
+  high?: Maybe<Scalars['Float']['output']>;
   /** Unix seconds of the latest instant-buy trade. */
   highTime?: Maybe<Scalars['Int']['output']>;
   itemId: Scalars['Int']['output'];
   /** Latest instant-sell price. */
-  low?: Maybe<Scalars['Int']['output']>;
+  low?: Maybe<Scalars['Float']['output']>;
+  /** Unix seconds of the latest instant-sell trade. */
+  lowTime?: Maybe<Scalars['Int']['output']>;
   name: Scalars['String']['output'];
 };
 
-export type Loadout = {
-  __typename?: 'Loadout';
-  activity: Scalars['String']['output'];
-  items: Array<Scalars['String']['output']>;
+export type ItemQty = {
+  __typename?: 'ItemQty';
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  quantity: Scalars['Float']['output'];
 };
+
+export type LevelReq = {
+  __typename?: 'LevelReq';
+  level: Scalars['Int']['output'];
+  skill: Scalars['ID']['output'];
+};
+
+export type Lookback =
+  | 'DAY'
+  | 'MONTH'
+  | 'SIX_HOURS'
+  | 'WEEK'
+  | 'YEAR';
 
 export type Material = {
   __typename?: 'Material';
@@ -172,98 +370,109 @@ export type Material = {
   quantity: Scalars['Int']['output'];
 };
 
-export type Method = {
-  __typename?: 'Method';
-  /** Why this method can't be done yet, if something is missing. */
-  blockedBy: Array<Scalars['String']['output']>;
-  detail: Scalars['String']['output'];
-  /** True when the rate is a rough estimate rather than a wiki figure. */
-  estimated: Scalars['Boolean']['output'];
-  /** The method to do instead while blocked. */
-  fallback?: Maybe<Scalars['String']['output']>;
-  kind: Scalars['String']['output'];
-  /** Human-readable XP rate, for example "~20–24k/hr". */
-  rate: Scalars['String']['output'];
-  title: Scalars['String']['output'];
-  /** High end of the XP/hr estimate, if numeric. */
-  xpPerHourHigh?: Maybe<Scalars['Int']['output']>;
-  /** Low end of the XP/hr estimate, if numeric. */
-  xpPerHourLow?: Maybe<Scalars['Int']['output']>;
+export type MoneyMaker = {
+  __typename?: 'MoneyMaker';
+  category?: Maybe<Scalars['String']['output']>;
+  /** Recomputed from latest prices; falls back to the wiki's figure when prices are missing. */
+  gpPerHour?: Maybe<Scalars['Float']['output']>;
+  inputs: Array<ItemQty>;
+  intensity?: Maybe<Scalars['String']['output']>;
+  /** True when gpPerHour came from live prices rather than the snapshot. */
+  live: Scalars['Boolean']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  outputs: Array<ItemQty>;
+  skillReqs: Array<LevelReq>;
+  wikiUrl: Scalars['String']['output'];
 };
 
-export type Plan = {
-  __typename?: 'Plan';
-  active: Method;
-  boatSlots: Scalars['Int']['output'];
-  boats: Array<Boat>;
-  checklist: Array<ChecklistGroup>;
-  crew: CrewPlan;
-  /** Charting, courier, bounty and trawling options at this level. */
-  extras: Array<Method>;
-  fullAfk: Method;
+export type PouchCapacityStep = {
+  __typename?: 'PouchCapacityStep';
+  capacity: Scalars['Int']['output'];
   level: Scalars['Int']['output'];
-  loadouts: Array<Loadout>;
-  nextActions: Array<Action>;
-  portTaskSlots: Scalars['Int']['output'];
-  quests: Array<Quest>;
-  semiAfk: Method;
-  shopping: ShoppingList;
-  unlocksNow: Array<Scalars['String']['output']>;
-  waters: Array<Water>;
-  xpGoal: XpGoal;
 };
 
-export type PlanInput = {
-  account: AccountInput;
-  construction: Scalars['Int']['input'];
-  /** Ids of everything ticked off in the browser (upgrades, quests, pickups, crew). */
-  done: Array<Scalars['String']['input']>;
-  fishing: Scalars['Int']['input'];
-  /** Target level for the XP-to-goal estimate. Defaults to the next breakpoint. */
-  goalLevel?: InputMaybe<Scalars['Int']['input']>;
-  /** How many levels ahead the shopping list looks. Defaults to 10. */
-  lookahead?: InputMaybe<Scalars['Int']['input']>;
-  magic?: InputMaybe<Scalars['Int']['input']>;
-  sailing: Scalars['Int']['input'];
-  /** Exact Sailing XP, if known (from the Hiscores or typed in). */
-  sailingXp?: InputMaybe<Scalars['Int']['input']>;
+export type PriceAverage = {
+  __typename?: 'PriceAverage';
+  avgHigh?: Maybe<Scalars['Float']['output']>;
+  avgLow?: Maybe<Scalars['Float']['output']>;
+  highVolume?: Maybe<Scalars['Float']['output']>;
+  lowVolume?: Maybe<Scalars['Float']['output']>;
+};
+
+export type PricePoint = {
+  __typename?: 'PricePoint';
+  avgHigh?: Maybe<Scalars['Float']['output']>;
+  avgLow?: Maybe<Scalars['Float']['output']>;
+  highVolume?: Maybe<Scalars['Float']['output']>;
+  lowVolume?: Maybe<Scalars['Float']['output']>;
+  /** Unix seconds. */
+  timestamp: Scalars['Int']['output'];
 };
 
 /**
  * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
  * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
 export type Query = {
   __typename?: 'Query';
-  /** Levels where the recommended method, boats, crew slots or quests change. */
-  breakpoints: Array<Breakpoint>;
-  /** When the hand-maintained data was last checked, and where it came from. */
+  /** When each snapshot was synced, and where the data comes from. */
   dataInfo: DataInfo;
-  /** Levels and XP for every skill from the official OSRS Hiscores. */
+  /** Defence unique tabs: armour gated by Defence level, and level milestones. */
+  defenceHub: DefenceHub;
+  /** Every achievement diary tier with its skill and quest requirements. */
+  diaries: Array<DiaryTier>;
+  /** Wise Old Man efficiency rates: one meta method per XP bracket, for every skill. */
+  efficiencyRates: Array<SkillRates>;
+  /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
   hiscores: Hiscores;
-  /** Everything the planner shows for one account at one Sailing level. */
-  plan: Plan;
-  /** Latest Grand Exchange prices (OSRS Wiki prices API) for the given item names. */
+  /** One Grand Exchange item with latest and averaged prices. */
+  item?: Maybe<Item>;
+  /** Grand Exchange items whose name contains the query. */
+  itemSearch: Array<Item>;
+  /** Price time series for one item. */
+  itemSeries: Array<PricePoint>;
+  /** Latest prices for the given item names. */
   prices: Array<ItemPrice>;
-  /** Sailing recipes found in the OSRS Wiki's structured data (for debugging the wiki source). */
-  wikiRecipes: Array<WikiRecipe>;
+  /** Every quest with skill and quest requirements and XP rewards. */
+  quests: Array<QuestInfo>;
+  /** Runecraft unique tabs: runes per essence, essence pouches and Guardians of the Rift rewards. */
+  runecraftHub: RunecraftHub;
+  /** Sailing unique tabs: boats, crew and shopping for one account at one Sailing level. */
+  sailingPlan: SailingPlan;
+  /** Everything a skill hub shows that does not depend on the player. */
+  skillHub: SkillHub;
+  /** The 24 skills, in in-game skill-tab order, with whether a hub has been generated. */
+  skills: Array<SkillInfo>;
+  /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
+  xpHistory: XpHistory;
 };
 
 
 /**
  * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
  * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
-export type QueryBreakpointsArgs = {
-  input: PlanInput;
+export type QueryEfficiencyRatesArgs = {
+  accountType?: InputMaybe<AccountType>;
 };
 
 
 /**
  * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
  * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
 export type QueryHiscoresArgs = {
+  accountType?: InputMaybe<AccountType>;
   username: Scalars['String']['input'];
 };
 
@@ -271,27 +480,240 @@ export type QueryHiscoresArgs = {
 /**
  * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
  * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
-export type QueryPlanArgs = {
-  input: PlanInput;
+export type QueryItemArgs = {
+  id: Scalars['Int']['input'];
 };
 
 
 /**
  * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
  * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryItemSearchArgs = {
+  limit?: InputMaybe<Scalars['Int']['input']>;
+  query: Scalars['String']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryItemSeriesArgs = {
+  id: Scalars['Int']['input'];
+  lookback?: InputMaybe<Lookback>;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
 export type QueryPricesArgs = {
   itemNames: Array<Scalars['String']['input']>;
 };
 
-export type Quest = {
-  __typename?: 'Quest';
-  level: Scalars['Int']['output'];
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QuerySailingPlanArgs = {
+  input: SailingPlanInput;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QuerySkillHubArgs = {
+  skill: Scalars['ID']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryXpHistoryArgs = {
+  period?: InputMaybe<HistoryPeriod>;
+  skill: Scalars['ID']['input'];
+  username: Scalars['String']['input'];
+};
+
+export type QuestInfo = {
+  __typename?: 'QuestInfo';
+  difficulty?: Maybe<Scalars['String']['output']>;
+  length?: Maybe<Scalars['String']['output']>;
+  members: Scalars['Boolean']['output'];
   name: Scalars['String']['output'];
-  notes: Scalars['String']['output'];
-  status: Scalars['String']['output'];
-  xp: Scalars['Int']['output'];
+  questPoints?: Maybe<Scalars['Int']['output']>;
+  questReqs: Array<Scalars['String']['output']>;
+  skillReqs: Array<QuestSkillReq>;
+  wikiUrl: Scalars['String']['output'];
+  xpRewards: Array<XpReward>;
+};
+
+export type QuestSkillReq = {
+  __typename?: 'QuestSkillReq';
+  boostable: Scalars['Boolean']['output'];
+  ironmanOnly: Scalars['Boolean']['output'];
+  level: Scalars['Int']['output'];
+  skill: Scalars['ID']['output'];
+};
+
+export type RateMethod = {
+  __typename?: 'RateMethod';
+  description: Scalars['String']['output'];
+  /** XP per hour. */
+  rate: Scalars['Float']['output'];
+  startLevel: Scalars['Int']['output'];
+  startXp: Scalars['Float']['output'];
+};
+
+export type RiftReward = {
+  __typename?: 'RiftReward';
+  /** The rate once the player owns every essence pouch or a colossal pouch, when the Wiki gives one. */
+  altRarity?: Maybe<DropRate>;
+  /** Rewards with the same value share one roll: at most one of them drops per search. */
+  exclusiveGroup?: Maybe<Scalars['String']['output']>;
+  /** Stable tick id, e.g. rift-abyssal-needle. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  noted: Scalars['Boolean']['output'];
+  /** The Wiki's footnotes for the line. */
+  notes: Array<Scalars['String']['output']>;
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  quantityMax: Scalars['Int']['output'];
+  quantityMin: Scalars['Int']['output'];
+  rarity: DropRate;
+  section: Scalars['String']['output'];
+  unique: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RiftSection = {
+  __typename?: 'RiftSection';
+  name: Scalars['String']['output'];
+  /** The Wiki's line under the heading. Empty when none. */
+  note: Scalars['String']['output'];
+  /** True for the headings whose rewards are uniques (rare reward table, tertiary). */
+  unique: Scalars['Boolean']['output'];
+};
+
+/** One row of the Wiki's rune table. */
+export type Rune = {
+  __typename?: 'Rune';
+  /** Other items one craft consumes besides essence. Not netted from any GP figure. */
+  alsoUses: Array<Scalars['String']['output']>;
+  altars: Array<Scalars['String']['output']>;
+  /** Names of the essences the rune can be crafted from; each is in RunecraftRunes.essences. */
+  essence: Array<Scalars['String']['output']>;
+  /** Stable id, e.g. air-rune, blood-rune-kourend. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Level to craft one rune per essence. */
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  /** Entry i is the level for i + 1 runes per essence; entry 0 equals `level`. A level above 99 needs a boost. */
+  multipleLevels: Array<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The Wiki's footnotes for the row. Empty when none. */
+  note: Scalars['String']['output'];
+  /** Latest Grand Exchange price of one rune. */
+  price?: Maybe<ItemPrice>;
+  /** The Wiki's qualifier for a second row of the same rune (Kourend). */
+  variant?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  xpHigh: Scalars['Float']['output'];
+  /** XP per essence. Combination runes give the lower figure at one altar and the higher at the other. */
+  xpLow: Scalars['Float']['output'];
+};
+
+export type RuneEssence = {
+  __typename?: 'RuneEssence';
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable (dark essence). */
+  price?: Maybe<ItemPrice>;
+};
+
+export type RunecraftHub = {
+  __typename?: 'RunecraftHub';
+  pouches: RunecraftPouches;
+  rift: RunecraftRift;
+  runes: RunecraftRunes;
+};
+
+export type RunecraftPouches = {
+  __typename?: 'RunecraftPouches';
+  /** In the Wiki table's order: smallest first. */
+  pouches: Array<EssencePouch>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type RunecraftRift = {
+  __typename?: 'RunecraftRift';
+  rewards: Array<RiftReward>;
+  /** The Rewards Guardian page's reward headings, in page order. */
+  sections: Array<RiftSection>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type RunecraftRunes = {
+  __typename?: 'RunecraftRunes';
+  /** Every essence a rune row names, with its live price. */
+  essences: Array<RuneEssence>;
+  runes: Array<Rune>;
+  sources: Array<DataSource>;
+  /** When the rune snapshot was synced. Null until `pnpm sync:runecraft` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type SailingPlan = {
+  __typename?: 'SailingPlan';
+  boatSlots: Scalars['Int']['output'];
+  boats: Array<Boat>;
+  crew: CrewPlan;
+  level: Scalars['Int']['output'];
+  shopping: ShoppingList;
+};
+
+export type SailingPlanInput = {
+  account: AccountInput;
+  construction: Scalars['Int']['input'];
+  /** Ids of everything ticked off in the browser (built parts and facilities, recruited crew). */
+  done: Array<Scalars['String']['input']>;
+  /** How many levels ahead the shopping list looks. Defaults to 10. */
+  lookahead?: InputMaybe<Scalars['Int']['input']>;
+  sailing: Scalars['Int']['input'];
 };
 
 export type ShoppingLine = {
@@ -322,12 +744,100 @@ export type ShoppingUpgrade = {
 
 export type Skill = {
   __typename?: 'Skill';
+  /** Lowercase skill id, or overall. */
+  id: Scalars['ID']['output'];
   level: Scalars['Int']['output'];
   name: Scalars['String']['output'];
-  /** Null when the player is unranked in this skill. */
+  /** Null when the player is unranked, in which case level and xp are unknown, not 1 and 0. */
   rank?: Maybe<Scalars['Int']['output']>;
   /** Float, not Int: Overall XP can pass GraphQL's 32-bit Int limit. */
   xp: Scalars['Float']['output'];
+};
+
+export type SkillAction = {
+  __typename?: 'SkillAction';
+  category: Scalars['String']['output'];
+  facilities: Array<Scalars['String']['output']>;
+  /** netCost / xp. Positive costs GP, negative makes GP. */
+  gpPerXp?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  inputs: Array<ItemQty>;
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Cost of inputs minus value of outputs at latest prices. Null if any tradeable price is missing. */
+  netCost?: Maybe<Scalars['Float']['output']>;
+  otherSkills: Array<SkillReq>;
+  outputs: Array<ItemQty>;
+  ticks?: Maybe<Scalars['Int']['output']>;
+  tools: Array<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** XP per action. Null when the wiki says it varies. */
+  xp?: Maybe<Scalars['Float']['output']>;
+};
+
+export type SkillCategory =
+  | 'ARTISAN'
+  | 'COMBAT'
+  | 'GATHERING'
+  | 'SUPPORT';
+
+export type SkillHub = {
+  __typename?: 'SkillHub';
+  /** Trainable actions from the wiki snapshot. Empty for combat hubs. */
+  actions: Array<SkillAction>;
+  /** Researched combat training methods. Empty for standard hubs. */
+  combatMethods: Array<CombatMethod>;
+  /** Diary tiers that require this skill. */
+  diaries: Array<DiaryTier>;
+  /** Researched training tracks. Editorial, never overwritten by a data sync. */
+  guide?: Maybe<Guide>;
+  /** Wiki money-making guides that require this skill. */
+  moneyMakers: Array<MoneyMaker>;
+  /** Quests that require this skill or reward XP in it. */
+  quests: Array<QuestInfo>;
+  skill: SkillInfo;
+  sources: Array<DataSource>;
+  /** When the actions snapshot was synced. Null for combat hubs. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  uniqueTabs: Array<HubTab>;
+  variant: HubVariant;
+  wikiTrainingUrl: Scalars['String']['output'];
+};
+
+export type SkillInfo = {
+  __typename?: 'SkillInfo';
+  category: SkillCategory;
+  /** False until the new-skill-hub generator has been run for this skill. */
+  hasHub: Scalars['Boolean']['output'];
+  /** Self-hosted icon path under the client's public directory. */
+  icon: Scalars['String']['output'];
+  /** Lowercase id, e.g. mining. Matches the hub route and the Hiscores name lowercased. */
+  id: Scalars['ID']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+};
+
+export type SkillRates = {
+  __typename?: 'SkillRates';
+  methods: Array<RateMethod>;
+  skill: Scalars['ID']['output'];
+};
+
+export type SkillReq = {
+  __typename?: 'SkillReq';
+  level: Scalars['Int']['output'];
+  skill: Scalars['ID']['output'];
+  /** XP granted in that skill (0 when it is only a requirement). */
+  xp: Scalars['Float']['output'];
+};
+
+export type SnapshotInfo = {
+  __typename?: 'SnapshotInfo';
+  /** e.g. skills/mining/actions or shared/quests. */
+  name: Scalars['String']['output'];
+  rows: Scalars['Int']['output'];
+  syncedAt: Scalars['String']['output'];
 };
 
 export type Tier = {
@@ -341,41 +851,24 @@ export type Tier = {
   sailing: Scalars['Int']['output'];
 };
 
-export type Water = {
-  __typename?: 'Water';
-  /** Which of your boats can enter, from your ticks. */
-  boatsProtected: Array<Scalars['String']['output']>;
-  level: Scalars['Int']['output'];
-  name: Scalars['String']['output'];
-  protection: Scalars['String']['output'];
-  unlockable: Scalars['Boolean']['output'];
-  where: Scalars['String']['output'];
+export type XpHistory = {
+  __typename?: 'XpHistory';
+  points: Array<XpPoint>;
+  /** False when Wise Old Man has no record of this player. */
+  tracked: Scalars['Boolean']['output'];
 };
 
-export type WikiRecipe = {
-  __typename?: 'WikiRecipe';
-  /** raft, skiff or sloop when the wiki has a separate recipe per boat. */
-  boat?: Maybe<Scalars['String']['output']>;
-  constructionLevel?: Maybe<Scalars['Int']['output']>;
-  materials: Array<Material>;
-  output?: Maybe<Scalars['String']['output']>;
-  pageName: Scalars['String']['output'];
-  sailingLevel?: Maybe<Scalars['Int']['output']>;
+export type XpPoint = {
+  __typename?: 'XpPoint';
+  /** ISO date-time. */
+  date: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
 };
 
-export type XpGoal = {
-  __typename?: 'XpGoal';
-  activeHours?: Maybe<Scalars['Float']['output']>;
-  activeTitle: Scalars['String']['output'];
-  currentLevel: Scalars['Int']['output'];
-  currentXp: Scalars['Int']['output'];
-  goalLevel: Scalars['Int']['output'];
-  goalXp: Scalars['Int']['output'];
-  remaining: Scalars['Int']['output'];
-  semiAfkHours?: Maybe<Scalars['Float']['output']>;
-  semiAfkTitle: Scalars['String']['output'];
-  /** True when currentXp is the minimum for the level rather than an exact figure. */
-  xpIsEstimate: Scalars['Boolean']['output'];
+export type XpReward = {
+  __typename?: 'XpReward';
+  skill: Scalars['ID']['output'];
+  xp: Scalars['Float']['output'];
 };
 
 export type WithIndex<TObject> = TObject & Record<string, any>;
@@ -453,83 +946,174 @@ export type DirectiveResolverFn<TResult = Record<PropertyKey, never>, TParent = 
 /** Mapping between all available schema types and the resolvers types */
 export type ResolversTypes = ResolversObject<{
   AccountInput: AccountInput;
-  Action: ResolverTypeWrapper<Action>;
+  AccountType: AccountType;
+  Activity: ResolverTypeWrapper<Activity>;
+  ArmourClass: ArmourClass;
+  ArmourPiece: ResolverTypeWrapper<ArmourPiece>;
+  ArmourSlot: ArmourSlot;
+  Attention: Attention;
   Boat: ResolverTypeWrapper<Boat>;
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
-  Breakpoint: ResolverTypeWrapper<Breakpoint>;
-  CheckItem: ResolverTypeWrapper<CheckItem>;
-  ChecklistGroup: ResolverTypeWrapper<ChecklistGroup>;
+  CombatMethod: ResolverTypeWrapper<CombatMethod>;
   CrewAssignment: ResolverTypeWrapper<CrewAssignment>;
   CrewPlan: ResolverTypeWrapper<CrewPlan>;
   Crewmate: ResolverTypeWrapper<Crewmate>;
   DataInfo: ResolverTypeWrapper<DataInfo>;
+  DataSource: ResolverTypeWrapper<DataSource>;
+  DefenceArmour: ResolverTypeWrapper<DefenceArmour>;
+  DefenceHub: ResolverTypeWrapper<DefenceHub>;
+  DefenceMilestone: ResolverTypeWrapper<DefenceMilestone>;
+  DefenceMilestoneKind: DefenceMilestoneKind;
+  DiaryTier: ResolverTypeWrapper<DiaryTier>;
+  DropRate: ResolverTypeWrapper<DropRate>;
+  EssencePouch: ResolverTypeWrapper<EssencePouch>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
+  Guide: ResolverTypeWrapper<Guide>;
+  GuideStep: ResolverTypeWrapper<GuideStep>;
   Hiscores: ResolverTypeWrapper<Hiscores>;
+  HistoryPeriod: HistoryPeriod;
+  HubTab: ResolverTypeWrapper<HubTab>;
+  HubVariant: HubVariant;
+  ID: ResolverTypeWrapper<Scalars['ID']['output']>;
   Int: ResolverTypeWrapper<Scalars['Int']['output']>;
+  Item: ResolverTypeWrapper<Item>;
   ItemPrice: ResolverTypeWrapper<ItemPrice>;
-  Loadout: ResolverTypeWrapper<Loadout>;
+  ItemQty: ResolverTypeWrapper<ItemQty>;
+  LevelReq: ResolverTypeWrapper<LevelReq>;
+  Lookback: Lookback;
   Material: ResolverTypeWrapper<Material>;
-  Method: ResolverTypeWrapper<Method>;
-  Plan: ResolverTypeWrapper<Plan>;
-  PlanInput: PlanInput;
+  MoneyMaker: ResolverTypeWrapper<MoneyMakerModel>;
+  PouchCapacityStep: ResolverTypeWrapper<PouchCapacityStep>;
+  PriceAverage: ResolverTypeWrapper<PriceAverage>;
+  PricePoint: ResolverTypeWrapper<PricePoint>;
   Query: ResolverTypeWrapper<Record<PropertyKey, never>>;
-  Quest: ResolverTypeWrapper<Quest>;
+  QuestInfo: ResolverTypeWrapper<QuestInfo>;
+  QuestSkillReq: ResolverTypeWrapper<QuestSkillReq>;
+  RateMethod: ResolverTypeWrapper<RateMethod>;
+  RiftReward: ResolverTypeWrapper<RiftReward>;
+  RiftSection: ResolverTypeWrapper<RiftSection>;
+  Rune: ResolverTypeWrapper<Rune>;
+  RuneEssence: ResolverTypeWrapper<RuneEssence>;
+  RunecraftHub: ResolverTypeWrapper<RunecraftHub>;
+  RunecraftPouches: ResolverTypeWrapper<RunecraftPouches>;
+  RunecraftRift: ResolverTypeWrapper<RunecraftRift>;
+  RunecraftRunes: ResolverTypeWrapper<RunecraftRunes>;
+  SailingPlan: ResolverTypeWrapper<SailingPlan>;
+  SailingPlanInput: SailingPlanInput;
   ShoppingLine: ResolverTypeWrapper<ShoppingLine>;
   ShoppingList: ResolverTypeWrapper<ShoppingList>;
   ShoppingUpgrade: ResolverTypeWrapper<ShoppingUpgrade>;
   Skill: ResolverTypeWrapper<Skill>;
+  SkillAction: ResolverTypeWrapper<SkillActionModel>;
+  SkillCategory: SkillCategory;
+  SkillHub: ResolverTypeWrapper<Omit<SkillHub, 'actions' | 'moneyMakers'> & { actions: Array<ResolversTypes['SkillAction']>, moneyMakers: Array<ResolversTypes['MoneyMaker']> }>;
+  SkillInfo: ResolverTypeWrapper<SkillInfo>;
+  SkillRates: ResolverTypeWrapper<SkillRates>;
+  SkillReq: ResolverTypeWrapper<SkillReq>;
+  SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
   String: ResolverTypeWrapper<Scalars['String']['output']>;
   Tier: ResolverTypeWrapper<Tier>;
-  Water: ResolverTypeWrapper<Water>;
-  WikiRecipe: ResolverTypeWrapper<WikiRecipe>;
-  XpGoal: ResolverTypeWrapper<XpGoal>;
+  XpHistory: ResolverTypeWrapper<XpHistory>;
+  XpPoint: ResolverTypeWrapper<XpPoint>;
+  XpReward: ResolverTypeWrapper<XpReward>;
 }>;
 
 /** Mapping between all available schema types and the resolvers parents */
 export type ResolversParentTypes = ResolversObject<{
   AccountInput: AccountInput;
-  Action: Action;
+  Activity: Activity;
+  ArmourPiece: ArmourPiece;
   Boat: Boat;
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
-  Breakpoint: Breakpoint;
-  CheckItem: CheckItem;
-  ChecklistGroup: ChecklistGroup;
+  CombatMethod: CombatMethod;
   CrewAssignment: CrewAssignment;
   CrewPlan: CrewPlan;
   Crewmate: Crewmate;
   DataInfo: DataInfo;
+  DataSource: DataSource;
+  DefenceArmour: DefenceArmour;
+  DefenceHub: DefenceHub;
+  DefenceMilestone: DefenceMilestone;
+  DiaryTier: DiaryTier;
+  DropRate: DropRate;
+  EssencePouch: EssencePouch;
   Float: Scalars['Float']['output'];
+  Guide: Guide;
+  GuideStep: GuideStep;
   Hiscores: Hiscores;
+  HubTab: HubTab;
+  ID: Scalars['ID']['output'];
   Int: Scalars['Int']['output'];
+  Item: Item;
   ItemPrice: ItemPrice;
-  Loadout: Loadout;
+  ItemQty: ItemQty;
+  LevelReq: LevelReq;
   Material: Material;
-  Method: Method;
-  Plan: Plan;
-  PlanInput: PlanInput;
+  MoneyMaker: MoneyMakerModel;
+  PouchCapacityStep: PouchCapacityStep;
+  PriceAverage: PriceAverage;
+  PricePoint: PricePoint;
   Query: Record<PropertyKey, never>;
-  Quest: Quest;
+  QuestInfo: QuestInfo;
+  QuestSkillReq: QuestSkillReq;
+  RateMethod: RateMethod;
+  RiftReward: RiftReward;
+  RiftSection: RiftSection;
+  Rune: Rune;
+  RuneEssence: RuneEssence;
+  RunecraftHub: RunecraftHub;
+  RunecraftPouches: RunecraftPouches;
+  RunecraftRift: RunecraftRift;
+  RunecraftRunes: RunecraftRunes;
+  SailingPlan: SailingPlan;
+  SailingPlanInput: SailingPlanInput;
   ShoppingLine: ShoppingLine;
   ShoppingList: ShoppingList;
   ShoppingUpgrade: ShoppingUpgrade;
   Skill: Skill;
+  SkillAction: SkillActionModel;
+  SkillHub: Omit<SkillHub, 'actions' | 'moneyMakers'> & { actions: Array<ResolversParentTypes['SkillAction']>, moneyMakers: Array<ResolversParentTypes['MoneyMaker']> };
+  SkillInfo: SkillInfo;
+  SkillRates: SkillRates;
+  SkillReq: SkillReq;
+  SnapshotInfo: SnapshotInfo;
   String: Scalars['String']['output'];
   Tier: Tier;
-  Water: Water;
-  WikiRecipe: WikiRecipe;
-  XpGoal: XpGoal;
+  XpHistory: XpHistory;
+  XpPoint: XpPoint;
+  XpReward: XpReward;
 }>;
 
-export type ActionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Action'] = ResolversParentTypes['Action']> = ResolversObject<{
-  checkId?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
-  detail?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  steps?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  wikiUrl?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+export type ActivityResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Activity'] = ResolversParentTypes['Activity']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rank?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  score?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type ArmourPieceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ArmourPiece'] = ResolversParentTypes['ArmourPiece']> = ResolversObject<{
+  classFromBonuses?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  classes?: Resolver<Array<ResolversTypes['ArmourClass']>, ParentType, ContextType>;
+  crush?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  defenceLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  levelFromItemPage?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  magic?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  prayer?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  ranged?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  set?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  setWikiUrl?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  slash?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  slot?: Resolver<ResolversTypes['ArmourSlot'], ParentType, ContextType>;
+  stab?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  version?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type BoatResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Boat'] = ResolversParentTypes['Boat']> = ResolversObject<{
@@ -556,21 +1140,20 @@ export type BoatPartResolvers<ContextType = Context, ParentType extends Resolver
   upgradeAvailable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
 }>;
 
-export type BreakpointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Breakpoint'] = ResolversParentTypes['Breakpoint']> = ResolversObject<{
-  changes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-}>;
-
-export type CheckItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CheckItem'] = ResolversParentTypes['CheckItem']> = ResolversObject<{
-  detail?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  done?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
-  id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-}>;
-
-export type ChecklistGroupResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ChecklistGroup'] = ResolversParentTypes['ChecklistGroup']> = ResolversObject<{
-  items?: Resolver<Array<ResolversTypes['CheckItem']>, ParentType, ContextType>;
-  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+export type CombatMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CombatMethod'] = ResolversParentTypes['CombatMethod']> = ResolversObject<{
+  attention?: Resolver<ResolversTypes['Attention'], ParentType, ContextType>;
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  fromLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  gpPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  notes?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  sourceUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  style?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  trains?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
+  xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
 }>;
 
 export type CrewAssignmentResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CrewAssignment'] = ResolversParentTypes['CrewAssignment']> = ResolversObject<{
@@ -598,29 +1181,131 @@ export type CrewmateResolvers<ContextType = Context, ParentType extends Resolver
 }>;
 
 export type DataInfoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DataInfo'] = ResolversParentTypes['DataInfo']> = ResolversObject<{
-  lastChecked?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   notes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  sources?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  snapshots?: Resolver<Array<ResolversTypes['SnapshotInfo']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+}>;
+
+export type DataSourceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DataSource'] = ResolversParentTypes['DataSource']> = ResolversObject<{
+  label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  url?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type DefenceArmourResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceArmour'] = ResolversParentTypes['DefenceArmour']> = ResolversObject<{
+  pieces?: Resolver<Array<ResolversTypes['ArmourPiece']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type DefenceHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceHub'] = ResolversParentTypes['DefenceHub']> = ResolversObject<{
+  armour?: Resolver<ResolversTypes['DefenceArmour'], ParentType, ContextType>;
+  milestones?: Resolver<Array<ResolversTypes['DefenceMilestone']>, ParentType, ContextType>;
+}>;
+
+export type DefenceMilestoneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceMilestone'] = ResolversParentTypes['DefenceMilestone']> = ResolversObject<{
+  detail?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['DefenceMilestoneKind'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  tab?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  url?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type DiaryTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DiaryTier'] = ResolversParentTypes['DiaryTier']> = ResolversObject<{
+  area?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  questReqs?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  tier?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type DropRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DropRate'] = ResolversParentTypes['DropRate']> = ResolversObject<{
+  den?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  num?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type EssencePouchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['EssencePouch'] = ResolversParentTypes['EssencePouch']> = ResolversObject<{
+  capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  capacityByLevel?: Resolver<Array<ResolversTypes['PouchCapacityStep']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  levelMax?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  obtainedBy?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  replacesPrevious?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  usesBeforeDecay?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type GuideResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Guide'] = ResolversParentTypes['Guide']> = ResolversObject<{
+  afk?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
+  fast?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
+  profit?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
+  writtenAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type GuideStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GuideStep'] = ResolversParentTypes['GuideStep']> = ResolversObject<{
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  fromLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  gpPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  method?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  notes?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  sourceUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  toLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
 }>;
 
 export type HiscoresResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Hiscores'] = ResolversParentTypes['Hiscores']> = ResolversObject<{
+  accountType?: Resolver<ResolversTypes['AccountType'], ParentType, ContextType>;
+  activities?: Resolver<Array<ResolversTypes['Activity']>, ParentType, ContextType>;
   fetchedAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  sailing?: Resolver<Maybe<ResolversTypes['Skill']>, ParentType, ContextType>;
   skills?: Resolver<Array<ResolversTypes['Skill']>, ParentType, ContextType>;
   username?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type HubTabResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HubTab'] = ResolversParentTypes['HubTab']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Item'] = ResolversParentTypes['Item']> = ResolversObject<{
+  examine?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  fiveMinute?: Resolver<Maybe<ResolversTypes['PriceAverage']>, ParentType, ContextType>;
+  highAlch?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  icon?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  latest?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  limit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  oneHour?: Resolver<Maybe<ResolversTypes['PriceAverage']>, ParentType, ContextType>;
+}>;
+
 export type ItemPriceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ItemPrice'] = ResolversParentTypes['ItemPrice']> = ResolversObject<{
-  high?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  high?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   highTime?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  low?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  low?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  lowTime?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
-export type LoadoutResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Loadout'] = ResolversParentTypes['Loadout']> = ResolversObject<{
-  activity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  items?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+export type ItemQtyResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ItemQty'] = ResolversParentTypes['ItemQty']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type LevelReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['LevelReq'] = ResolversParentTypes['LevelReq']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
 }>;
 
 export type MaterialResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Material'] = ResolversParentTypes['Material']> = ResolversObject<{
@@ -629,53 +1314,162 @@ export type MaterialResolvers<ContextType = Context, ParentType extends Resolver
   quantity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
-export type MethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Method'] = ResolversParentTypes['Method']> = ResolversObject<{
-  blockedBy?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  detail?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
-  fallback?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
-  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  rate?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
-  xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+export type MoneyMakerResolvers<ContextType = Context, ParentType extends ResolversParentTypes['MoneyMaker'] = ResolversParentTypes['MoneyMaker']> = ResolversObject<{
+  category?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  gpPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  intensity?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  live?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  outputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
-export type PlanResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Plan'] = ResolversParentTypes['Plan']> = ResolversObject<{
-  active?: Resolver<ResolversTypes['Method'], ParentType, ContextType>;
-  boatSlots?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  boats?: Resolver<Array<ResolversTypes['Boat']>, ParentType, ContextType>;
-  checklist?: Resolver<Array<ResolversTypes['ChecklistGroup']>, ParentType, ContextType>;
-  crew?: Resolver<ResolversTypes['CrewPlan'], ParentType, ContextType>;
-  extras?: Resolver<Array<ResolversTypes['Method']>, ParentType, ContextType>;
-  fullAfk?: Resolver<ResolversTypes['Method'], ParentType, ContextType>;
+export type PouchCapacityStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PouchCapacityStep'] = ResolversParentTypes['PouchCapacityStep']> = ResolversObject<{
+  capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  loadouts?: Resolver<Array<ResolversTypes['Loadout']>, ParentType, ContextType>;
-  nextActions?: Resolver<Array<ResolversTypes['Action']>, ParentType, ContextType>;
-  portTaskSlots?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  quests?: Resolver<Array<ResolversTypes['Quest']>, ParentType, ContextType>;
-  semiAfk?: Resolver<ResolversTypes['Method'], ParentType, ContextType>;
-  shopping?: Resolver<ResolversTypes['ShoppingList'], ParentType, ContextType>;
-  unlocksNow?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  waters?: Resolver<Array<ResolversTypes['Water']>, ParentType, ContextType>;
-  xpGoal?: Resolver<ResolversTypes['XpGoal'], ParentType, ContextType>;
+}>;
+
+export type PriceAverageResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PriceAverage'] = ResolversParentTypes['PriceAverage']> = ResolversObject<{
+  avgHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  avgLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  highVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  lowVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type PricePointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PricePoint'] = ResolversParentTypes['PricePoint']> = ResolversObject<{
+  avgHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  avgLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  highVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  lowVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  timestamp?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
-  breakpoints?: Resolver<Array<ResolversTypes['Breakpoint']>, ParentType, ContextType, RequireFields<QueryBreakpointsArgs, 'input'>>;
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
-  hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'username'>>;
-  plan?: Resolver<ResolversTypes['Plan'], ParentType, ContextType, RequireFields<QueryPlanArgs, 'input'>>;
+  defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
+  diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
+  efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
+  hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
+  item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
+  itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
+  itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
-  wikiRecipes?: Resolver<Array<ResolversTypes['WikiRecipe']>, ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
+  runecraftHub?: Resolver<ResolversTypes['RunecraftHub'], ParentType, ContextType>;
+  sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
+  skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
+  skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
+  xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
 
-export type QuestResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Quest'] = ResolversParentTypes['Quest']> = ResolversObject<{
-  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+export type QuestInfoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['QuestInfo'] = ResolversParentTypes['QuestInfo']> = ResolversObject<{
+  difficulty?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  length?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  notes?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  status?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  xp?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  questPoints?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  questReqs?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['QuestSkillReq']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpRewards?: Resolver<Array<ResolversTypes['XpReward']>, ParentType, ContextType>;
+}>;
+
+export type QuestSkillReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['QuestSkillReq'] = ResolversParentTypes['QuestSkillReq']> = ResolversObject<{
+  boostable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  ironmanOnly?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type RateMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RateMethod'] = ResolversParentTypes['RateMethod']> = ResolversObject<{
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rate?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  startLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  startXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type RiftRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RiftReward'] = ResolversParentTypes['RiftReward']> = ResolversObject<{
+  altRarity?: Resolver<Maybe<ResolversTypes['DropRate']>, ParentType, ContextType>;
+  exclusiveGroup?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  noted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  notes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantityMax?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quantityMin?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['DropRate'], ParentType, ContextType>;
+  section?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RiftSectionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RiftSection'] = ResolversParentTypes['RiftSection']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type RuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Rune'] = ResolversParentTypes['Rune']> = ResolversObject<{
+  alsoUses?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  altars?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  essence?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  multipleLevels?: Resolver<Array<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  variant?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpHigh?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpLow?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type RuneEssenceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RuneEssence'] = ResolversParentTypes['RuneEssence']> = ResolversObject<{
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftHub'] = ResolversParentTypes['RunecraftHub']> = ResolversObject<{
+  pouches?: Resolver<ResolversTypes['RunecraftPouches'], ParentType, ContextType>;
+  rift?: Resolver<ResolversTypes['RunecraftRift'], ParentType, ContextType>;
+  runes?: Resolver<ResolversTypes['RunecraftRunes'], ParentType, ContextType>;
+}>;
+
+export type RunecraftPouchesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftPouches'] = ResolversParentTypes['RunecraftPouches']> = ResolversObject<{
+  pouches?: Resolver<Array<ResolversTypes['EssencePouch']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftRiftResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftRift'] = ResolversParentTypes['RunecraftRift']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['RiftReward']>, ParentType, ContextType>;
+  sections?: Resolver<Array<ResolversTypes['RiftSection']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftRunesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftRunes'] = ResolversParentTypes['RunecraftRunes']> = ResolversObject<{
+  essences?: Resolver<Array<ResolversTypes['RuneEssence']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['Rune']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type SailingPlanResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SailingPlan'] = ResolversParentTypes['SailingPlan']> = ResolversObject<{
+  boatSlots?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  boats?: Resolver<Array<ResolversTypes['Boat']>, ParentType, ContextType>;
+  crew?: Resolver<ResolversTypes['CrewPlan'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  shopping?: Resolver<ResolversTypes['ShoppingList'], ParentType, ContextType>;
 }>;
 
 export type ShoppingLineResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ShoppingLine'] = ResolversParentTypes['ShoppingLine']> = ResolversObject<{
@@ -700,10 +1494,70 @@ export type ShoppingUpgradeResolvers<ContextType = Context, ParentType extends R
 }>;
 
 export type SkillResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Skill'] = ResolversParentTypes['Skill']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   rank?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SkillActionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillAction'] = ResolversParentTypes['SkillAction']> = ResolversObject<{
+  category?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  facilities?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  gpPerXp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  netCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  otherSkills?: Resolver<Array<ResolversTypes['SkillReq']>, ParentType, ContextType>;
+  outputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  ticks?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  tools?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type SkillHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillHub'] = ResolversParentTypes['SkillHub']> = ResolversObject<{
+  actions?: Resolver<Array<ResolversTypes['SkillAction']>, ParentType, ContextType>;
+  combatMethods?: Resolver<Array<ResolversTypes['CombatMethod']>, ParentType, ContextType>;
+  diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
+  guide?: Resolver<Maybe<ResolversTypes['Guide']>, ParentType, ContextType>;
+  moneyMakers?: Resolver<Array<ResolversTypes['MoneyMaker']>, ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['SkillInfo'], ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  uniqueTabs?: Resolver<Array<ResolversTypes['HubTab']>, ParentType, ContextType>;
+  variant?: Resolver<ResolversTypes['HubVariant'], ParentType, ContextType>;
+  wikiTrainingUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SkillInfoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillInfo'] = ResolversParentTypes['SkillInfo']> = ResolversObject<{
+  category?: Resolver<ResolversTypes['SkillCategory'], ParentType, ContextType>;
+  hasHub?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  icon?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SkillRatesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillRates'] = ResolversParentTypes['SkillRates']> = ResolversObject<{
+  methods?: Resolver<Array<ResolversTypes['RateMethod']>, ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type SkillReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillReq'] = ResolversParentTypes['SkillReq']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SnapshotInfoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SnapshotInfo'] = ResolversParentTypes['SnapshotInfo']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rows?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  syncedAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type TierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Tier'] = ResolversParentTypes['Tier']> = ResolversObject<{
@@ -715,63 +1569,77 @@ export type TierResolvers<ContextType = Context, ParentType extends ResolversPar
   sailing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
-export type WaterResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Water'] = ResolversParentTypes['Water']> = ResolversObject<{
-  boatsProtected?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
-  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  protection?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  unlockable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
-  where?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+export type XpHistoryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['XpHistory'] = ResolversParentTypes['XpHistory']> = ResolversObject<{
+  points?: Resolver<Array<ResolversTypes['XpPoint']>, ParentType, ContextType>;
+  tracked?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
 }>;
 
-export type WikiRecipeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WikiRecipe'] = ResolversParentTypes['WikiRecipe']> = ResolversObject<{
-  boat?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
-  constructionLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
-  materials?: Resolver<Array<ResolversTypes['Material']>, ParentType, ContextType>;
-  output?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
-  pageName?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  sailingLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+export type XpPointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['XpPoint'] = ResolversParentTypes['XpPoint']> = ResolversObject<{
+  date?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
-export type XpGoalResolvers<ContextType = Context, ParentType extends ResolversParentTypes['XpGoal'] = ResolversParentTypes['XpGoal']> = ResolversObject<{
-  activeHours?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
-  activeTitle?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  currentLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  currentXp?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  goalLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  goalXp?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  remaining?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
-  semiAfkHours?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
-  semiAfkTitle?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
-  xpIsEstimate?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+export type XpRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['XpReward'] = ResolversParentTypes['XpReward']> = ResolversObject<{
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
 export type Resolvers<ContextType = Context> = ResolversObject<{
-  Action?: ActionResolvers<ContextType>;
+  Activity?: ActivityResolvers<ContextType>;
+  ArmourPiece?: ArmourPieceResolvers<ContextType>;
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
-  Breakpoint?: BreakpointResolvers<ContextType>;
-  CheckItem?: CheckItemResolvers<ContextType>;
-  ChecklistGroup?: ChecklistGroupResolvers<ContextType>;
+  CombatMethod?: CombatMethodResolvers<ContextType>;
   CrewAssignment?: CrewAssignmentResolvers<ContextType>;
   CrewPlan?: CrewPlanResolvers<ContextType>;
   Crewmate?: CrewmateResolvers<ContextType>;
   DataInfo?: DataInfoResolvers<ContextType>;
+  DataSource?: DataSourceResolvers<ContextType>;
+  DefenceArmour?: DefenceArmourResolvers<ContextType>;
+  DefenceHub?: DefenceHubResolvers<ContextType>;
+  DefenceMilestone?: DefenceMilestoneResolvers<ContextType>;
+  DiaryTier?: DiaryTierResolvers<ContextType>;
+  DropRate?: DropRateResolvers<ContextType>;
+  EssencePouch?: EssencePouchResolvers<ContextType>;
+  Guide?: GuideResolvers<ContextType>;
+  GuideStep?: GuideStepResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;
+  HubTab?: HubTabResolvers<ContextType>;
+  Item?: ItemResolvers<ContextType>;
   ItemPrice?: ItemPriceResolvers<ContextType>;
-  Loadout?: LoadoutResolvers<ContextType>;
+  ItemQty?: ItemQtyResolvers<ContextType>;
+  LevelReq?: LevelReqResolvers<ContextType>;
   Material?: MaterialResolvers<ContextType>;
-  Method?: MethodResolvers<ContextType>;
-  Plan?: PlanResolvers<ContextType>;
+  MoneyMaker?: MoneyMakerResolvers<ContextType>;
+  PouchCapacityStep?: PouchCapacityStepResolvers<ContextType>;
+  PriceAverage?: PriceAverageResolvers<ContextType>;
+  PricePoint?: PricePointResolvers<ContextType>;
   Query?: QueryResolvers<ContextType>;
-  Quest?: QuestResolvers<ContextType>;
+  QuestInfo?: QuestInfoResolvers<ContextType>;
+  QuestSkillReq?: QuestSkillReqResolvers<ContextType>;
+  RateMethod?: RateMethodResolvers<ContextType>;
+  RiftReward?: RiftRewardResolvers<ContextType>;
+  RiftSection?: RiftSectionResolvers<ContextType>;
+  Rune?: RuneResolvers<ContextType>;
+  RuneEssence?: RuneEssenceResolvers<ContextType>;
+  RunecraftHub?: RunecraftHubResolvers<ContextType>;
+  RunecraftPouches?: RunecraftPouchesResolvers<ContextType>;
+  RunecraftRift?: RunecraftRiftResolvers<ContextType>;
+  RunecraftRunes?: RunecraftRunesResolvers<ContextType>;
+  SailingPlan?: SailingPlanResolvers<ContextType>;
   ShoppingLine?: ShoppingLineResolvers<ContextType>;
   ShoppingList?: ShoppingListResolvers<ContextType>;
   ShoppingUpgrade?: ShoppingUpgradeResolvers<ContextType>;
   Skill?: SkillResolvers<ContextType>;
+  SkillAction?: SkillActionResolvers<ContextType>;
+  SkillHub?: SkillHubResolvers<ContextType>;
+  SkillInfo?: SkillInfoResolvers<ContextType>;
+  SkillRates?: SkillRatesResolvers<ContextType>;
+  SkillReq?: SkillReqResolvers<ContextType>;
+  SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
-  Water?: WaterResolvers<ContextType>;
-  WikiRecipe?: WikiRecipeResolvers<ContextType>;
-  XpGoal?: XpGoalResolvers<ContextType>;
+  XpHistory?: XpHistoryResolvers<ContextType>;
+  XpPoint?: XpPointResolvers<ContextType>;
+  XpReward?: XpRewardResolvers<ContextType>;
 }>;
 

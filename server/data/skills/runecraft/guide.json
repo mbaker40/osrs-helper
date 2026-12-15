@@ -1,0 +1,259 @@
+{
+  "skill": "runecraft",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 32,
+        "method": "Do the seven Runecraft XP quests",
+        "requirements": [
+          "Rune Mysteries",
+          "Enter the Abyss",
+          "Temple of the Eye",
+          "Client of Kourend",
+          "The Ascent of Arceuus (12 Hunter)",
+          "The Eyes of Glouphrie (46 Magic, 5 Construction)",
+          "The Slug Menace (30 Crafting, 30 Slayer, 30 Thieving)"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Put both Client of Kourend lamps on Runecraft; Temple of the Eye unlocks Guardians of the Rift.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 32,
+        "toLevel": 50,
+        "method": "Guardians of the Rift",
+        "requirements": [
+          "Temple of the Eye"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": null,
+        "notes": "Minigame at the Temple of the Eye; the Wiki's 25,000 is for 40 to 50 and Wise Old Man's 45,000 starts at 38.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 75,
+        "method": "Guardians of the Rift",
+        "requirements": [
+          "Temple of the Eye"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": null,
+        "notes": "Use every essence pouch you have; the Wiki says 40,000 and Wise Old Man 45,000.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 85,
+        "method": "Craft mud runes at the Water Altar",
+        "requirements": [
+          "Lunar Diplomacy",
+          "82 Magic",
+          "Binding necklace",
+          "Giant pouch"
+        ],
+        "xpPerHourLow": 74500,
+        "xpPerHourHigh": 76900,
+        "gpPerHour": 677555,
+        "notes": "Cast Magic Imbue at the altar with water runes; profit is without Raiments of the Eye and the top rate needs the colossal pouch.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Craft mud runes at the Water Altar",
+        "requirements": [
+          "Lunar Diplomacy",
+          "82 Magic",
+          "Binding necklace",
+          "Colossal pouch"
+        ],
+        "xpPerHourLow": 96900,
+        "xpPerHourHigh": 106100,
+        "gpPerHour": 907700,
+        "notes": "Same method with the colossal pouch; Wise Old Man's 106,100 is above the Wiki's 96,900 to 98,200, and profit is without Raiments of the Eye.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 32,
+        "method": "Do the seven Runecraft XP quests",
+        "requirements": [
+          "Rune Mysteries",
+          "Enter the Abyss",
+          "Temple of the Eye",
+          "Client of Kourend",
+          "The Ascent of Arceuus (12 Hunter)",
+          "The Eyes of Glouphrie (46 Magic, 5 Construction)",
+          "The Slug Menace (30 Crafting, 30 Slayer, 30 Thieving)"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No AFK option this low; the quests skip the early levels.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 32,
+        "toLevel": 50,
+        "method": "Craft runes at the Ourania Altar",
+        "requirements": [
+          "Lunar Diplomacy",
+          "71 Magic"
+        ],
+        "xpPerHourLow": 31158,
+        "xpPerHourHigh": 32758,
+        "gpPerHour": null,
+        "notes": "No true AFK method exists before 77; bank with Eniola, run to the altar and cast Ourania Teleport back.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 77,
+        "method": "Craft runes at the Ourania Altar",
+        "requirements": [
+          "Lunar Diplomacy",
+          "71 Magic"
+        ],
+        "xpPerHourLow": 42077,
+        "xpPerHourHigh": 45576,
+        "gpPerHour": null,
+        "notes": "Still no true AFK option, so repeat the same loop with every essence pouch you can use.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 90,
+        "method": "Craft blood runes in Arceuus",
+        "requirements": [
+          "38 Mining",
+          "38 Crafting",
+          "Kourend & Kebos Diary (medium)"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 36000,
+        "gpPerHour": 442170,
+        "notes": "Mine dense essence, use it on the Dark Altar and chisel it; profit is at the top rate without Raiments of the Eye.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Craft soul runes in Arceuus",
+        "requirements": [
+          "38 Mining",
+          "38 Crafting",
+          "Kourend & Kebos Diary (medium)"
+        ],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 44000,
+        "gpPerHour": 465755,
+        "notes": "Same loop ending at the Soul Altar; profit is at the top rate without Raiments of the Eye.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 32,
+        "method": "Do the seven Runecraft XP quests",
+        "requirements": [
+          "Rune Mysteries",
+          "Enter the Abyss",
+          "Temple of the Eye",
+          "Client of Kourend",
+          "The Ascent of Arceuus (12 Hunter)",
+          "The Eyes of Glouphrie (46 Magic, 5 Construction)",
+          "The Slug Menace (30 Crafting, 30 Slayer, 30 Thieving)"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No profit this low; the quests skip the early levels and unlock Guardians of the Rift.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 32,
+        "toLevel": 50,
+        "method": "Guardians of the Rift",
+        "requirements": [
+          "Temple of the Eye"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": 1105687,
+        "notes": "Minigame at the Temple of the Eye; profit assumes level 85 and the XP rate is the Wiki's for 40 to 50.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Guardians_of_the_Rift"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 77,
+        "method": "Guardians of the Rift",
+        "requirements": [
+          "Temple of the Eye"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": 1105687,
+        "notes": "Same minigame with the large pouch; profit assumes level 85 and the XP rate is the Wiki's for 50 to 75.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Guardians_of_the_Rift"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 85,
+        "method": "Craft blood runes in Arceuus",
+        "requirements": [
+          "38 Mining",
+          "38 Crafting",
+          "Kourend & Kebos Diary (medium)"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 36000,
+        "gpPerHour": 442170,
+        "notes": "Mine dense essence, use it on the Dark Altar and chisel it; profit is at the top rate without Raiments of the Eye.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Runecraft_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Craft blood runes at the true Blood Altar",
+        "requirements": [
+          "Sins of the Father",
+          "93 Agility",
+          "Colossal pouch",
+          "Raiments of the Eye",
+          "Abyssal lantern (blisterwood logs)",
+          "Blood essence"
+        ],
+        "xpPerHourLow": 48510,
+        "xpPerHourHigh": 48510,
+        "gpPerHour": 2937816,
+        "notes": "Fairy ring DLS, then the 93 Agility shortcut to the altar under Meiyerditch, banking with a sailors' amulet.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Crafting_blood_runes"
+      }
+    ]
+  }
+}

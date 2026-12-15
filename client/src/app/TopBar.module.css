@@ -1,0 +1,119 @@
+.bar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  height: var(--topbar-height);
+  padding: 0 var(--page-gutter);
+  background: var(--color-surface-1);
+  border-bottom: 1px solid var(--color-border-subtle);
+  box-shadow: 0 1px 0 var(--bevel-dark);
+}
+.spacer {
+  flex: 1;
+}
+.brand {
+  flex: none;
+  padding: var(--space-4);
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-accent);
+  text-decoration: none;
+  text-shadow: 1px 1px 0 #000;
+}
+.iconButton {
+  flex: none;
+  padding: 0;
+  width: var(--control-height);
+}
+
+.fetch {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+.fetched {
+  display: none;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.kbd {
+  display: none;
+  margin-left: var(--space-8);
+  text-shadow: none;
+}
+.wide {
+  display: none;
+}
+
+.profile {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 220px;
+}
+.profileName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.profileType {
+  display: none;
+  margin-left: var(--space-8);
+  font-family: var(--font-sans);
+  font-size: var(--type-small-size);
+  color: var(--color-text-muted);
+  text-shadow: none;
+}
+
+.checkGap {
+  display: inline-block;
+  width: 16px;
+}
+.menuName {
+  font-weight: 600;
+}
+.menuType {
+  margin-left: var(--space-8);
+  font-size: var(--type-small-size);
+  color: var(--color-text-muted);
+}
+
+/* Phones: the brand gives way to the controls; search is icon-only. */
+@media (max-width: 639.98px) {
+  .brand {
+    display: none;
+  }
+  .search {
+    padding: 0;
+    width: var(--control-height);
+  }
+  .search :global(.mantine-Button-section) {
+    margin: 0;
+  }
+}
+@media (min-width: 640px) {
+  .wide {
+    display: inline;
+  }
+  .narrow {
+    display: none;
+  }
+  .profileType {
+    display: inline;
+  }
+}
+@media (min-width: 1024px) {
+  .kbd {
+    display: inline-block;
+  }
+}
+@media (min-width: 1280px) {
+  .fetched {
+    display: inline;
+  }
+}

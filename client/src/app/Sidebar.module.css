@@ -1,0 +1,107 @@
+.nav {
+  --item-height: var(--nav-item-height);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding: var(--space-16) 0 var(--space-32);
+}
+.nav[data-touch] {
+  --item-height: var(--nav-item-height-touch);
+  padding-top: 0;
+}
+
+.sectionTitle {
+  padding: 0 var(--space-16);
+  margin-bottom: var(--space-4);
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  text-shadow: 1px 1px 0 #000;
+}
+.groupTitle {
+  padding: var(--space-8) var(--space-16) var(--space-2);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  height: var(--item-height);
+  padding: 0 var(--space-16);
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-text);
+  text-decoration: none;
+}
+.item:hover {
+  background: var(--color-surface-2);
+}
+.item:focus-visible {
+  outline-offset: -2px;
+}
+/* Current page: a 4px gold bar and a lifted surface as well as the colour change. */
+.item[aria-current='page'] {
+  color: var(--color-accent);
+  background: var(--color-surface-3);
+}
+.item[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--nav-active-bar);
+  background: var(--color-accent);
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.level {
+  flex: none;
+  min-width: 2ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+}
+
+.item[data-no-hub]:not([aria-current='page']) {
+  color: var(--color-text-muted);
+}
+.item[data-no-hub] .level {
+  color: inherit;
+}
+.noHub {
+  flex: none;
+  font-family: var(--font-sans);
+  color: var(--color-text-muted);
+}
+.legend {
+  padding: var(--space-8) var(--space-16) 0;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+
+.inset {
+  padding: 0 var(--space-16);
+}

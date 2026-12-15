@@ -1,0 +1,10 @@
+{
+  "skill": "sailing",
+  "variant": "standard",
+  "uniqueTabs": [
+    { "id": "boats", "label": "Boats" },
+    { "id": "crew", "label": "Crew" },
+    { "id": "shopping", "label": "Shopping" }
+  ],
+  "wikiTrainingPage": "Sailing training"
+}
