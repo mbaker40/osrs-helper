@@ -1,0 +1,3828 @@
+{
+  "skill": "smithing",
+  "syncedAt": "2026-12-15T22:51:07.402Z",
+  "sources": [
+    {
+      "label": "Smithing",
+      "url": "https://oldschool.runescape.wiki/w/Smithing?action=raw"
+    },
+    {
+      "label": "Template:SmithingTableHead",
+      "url": "https://oldschool.runescape.wiki/w/Template:SmithingTableHead?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Bronze bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Bronze_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Iron bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Iron_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Steel bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Steel_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Gold bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Gold_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Mithril bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Mithril_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Adamantite bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Adamantite_bar?action=raw"
+    },
+    {
+      "label": "Template:Smithing/Runite bar",
+      "url": "https://oldschool.runescape.wiki/w/Template:Smithing/Runite_bar?action=raw"
+    },
+    {
+      "label": "Smithing recipes (skills/smithing/actions.json)",
+      "url": "https://oldschool.runescape.wiki/w/Bucket:Recipe"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "metals": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "bar": "Bronze bar",
+      "barItemId": 2349,
+      "items": [
+        {
+          "id": "bronze-dagger",
+          "name": "Bronze dagger",
+          "level": 1,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1205,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze dagger"
+        },
+        {
+          "id": "bronze-axe",
+          "name": "Bronze axe",
+          "level": 1,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1351,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze axe"
+        },
+        {
+          "id": "bronze-mace",
+          "name": "Bronze mace",
+          "level": 2,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1422,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze mace"
+        },
+        {
+          "id": "bronze-med-helm",
+          "name": "Bronze med helm",
+          "level": 3,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1139,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze med helm"
+        },
+        {
+          "id": "bronze-bolts-unf",
+          "name": "Bronze bolts (unf)",
+          "level": 3,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 10,
+          "itemId": 9375,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze bolts (unf)"
+        },
+        {
+          "id": "bronze-shortsword",
+          "name": "Bronze shortsword",
+          "level": 4,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1277,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze shortsword"
+        },
+        {
+          "id": "bronze-dart-tip",
+          "name": "Bronze dart tip",
+          "level": 4,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 10,
+          "itemId": 819,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Bronze dart tip"
+        },
+        {
+          "id": "bronze-wire",
+          "name": "Bronze wire",
+          "level": 4,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 1794,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze wire"
+        },
+        {
+          "id": "bronze-nails",
+          "name": "Bronze nails",
+          "level": 4,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 15,
+          "itemId": 4819,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze nails"
+        },
+        {
+          "id": "bronze-scimitar",
+          "name": "Bronze scimitar",
+          "level": 5,
+          "bars": 2,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1321,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze scimitar"
+        },
+        {
+          "id": "bronze-spear",
+          "name": "Bronze spear",
+          "level": 5,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1237,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            },
+            {
+              "item": "Logs",
+              "itemId": 1511,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 regular log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Bronze spear"
+        },
+        {
+          "id": "bronze-hasta",
+          "name": "Bronze hasta",
+          "level": 5,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 11367,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            },
+            {
+              "item": "Logs",
+              "itemId": 1511,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 regular log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Bronze hasta"
+        },
+        {
+          "id": "bronze-arrowtips",
+          "name": "Bronze arrowtips",
+          "level": 5,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 15,
+          "itemId": 39,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze arrowtips"
+        },
+        {
+          "id": "bronze-cannonball-ammo-mould",
+          "name": "Bronze cannonball",
+          "level": 5,
+          "bars": 1,
+          "xp": 8.8,
+          "quantity": 4,
+          "itemId": 31906,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze cannonball"
+        },
+        {
+          "id": "bronze-limbs",
+          "name": "Bronze limbs",
+          "level": 6,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 1,
+          "itemId": 9420,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze limbs"
+        },
+        {
+          "id": "bronze-longsword",
+          "name": "Bronze longsword",
+          "level": 6,
+          "bars": 2,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1291,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze longsword"
+        },
+        {
+          "id": "bronze-javelin-tips",
+          "name": "Bronze javelin tips",
+          "level": 6,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 5,
+          "itemId": 19570,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze javelin tips"
+        },
+        {
+          "id": "bronze-full-helm",
+          "name": "Bronze full helm",
+          "level": 7,
+          "bars": 2,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1155,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze full helm"
+        },
+        {
+          "id": "bronze-knife",
+          "name": "Bronze knife",
+          "level": 7,
+          "bars": 1,
+          "xp": 12.5,
+          "quantity": 5,
+          "itemId": 864,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bronze knife"
+        },
+        {
+          "id": "bronze-sq-shield",
+          "name": "Bronze sq shield",
+          "level": 8,
+          "bars": 2,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1173,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze sq shield"
+        },
+        {
+          "id": "bronze-warhammer",
+          "name": "Bronze warhammer",
+          "level": 9,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1337,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze warhammer"
+        },
+        {
+          "id": "bronze-battleaxe",
+          "name": "Bronze battleaxe",
+          "level": 10,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1375,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze battleaxe"
+        },
+        {
+          "id": "bronze-keel-parts",
+          "name": "Bronze keel parts",
+          "level": 10,
+          "bars": 5,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 31999,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Bronze keel parts"
+        },
+        {
+          "id": "bronze-chainbody",
+          "name": "Bronze chainbody",
+          "level": 11,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1103,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze chainbody"
+        },
+        {
+          "id": "bronze-kiteshield",
+          "name": "Bronze kiteshield",
+          "level": 12,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1189,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze kiteshield"
+        },
+        {
+          "id": "bronze-claws",
+          "name": "Bronze claws",
+          "level": 13,
+          "bars": 2,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 3095,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Bronze claws"
+        },
+        {
+          "id": "bronze-2h-sword",
+          "name": "Bronze 2h sword",
+          "level": 14,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1307,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze 2h sword"
+        },
+        {
+          "id": "bronze-platelegs",
+          "name": "Bronze platelegs",
+          "level": 16,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1075,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze platelegs"
+        },
+        {
+          "id": "bronze-plateskirt",
+          "name": "Bronze plateskirt",
+          "level": 16,
+          "bars": 3,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1087,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze plateskirt"
+        },
+        {
+          "id": "bronze-platebody",
+          "name": "Bronze platebody",
+          "level": 18,
+          "bars": 5,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1117,
+          "inputs": [
+            {
+              "item": "Bronze bar",
+              "itemId": 2349,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Bronze platebody"
+        }
+      ]
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "bar": "Iron bar",
+      "barItemId": 2351,
+      "items": [
+        {
+          "id": "iron-dagger",
+          "name": "Iron dagger",
+          "level": 15,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1203,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron dagger"
+        },
+        {
+          "id": "iron-axe",
+          "name": "Iron axe",
+          "level": 16,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1349,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron axe"
+        },
+        {
+          "id": "iron-mace",
+          "name": "Iron mace",
+          "level": 17,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1420,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron mace"
+        },
+        {
+          "id": "iron-spit",
+          "name": "Iron spit",
+          "level": 17,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 7225,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron spit"
+        },
+        {
+          "id": "iron-med-helm--2",
+          "name": "Iron med helm",
+          "level": 18,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1137,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron med helm"
+        },
+        {
+          "id": "iron-bolts-unf",
+          "name": "Iron bolts (unf)",
+          "level": 18,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 10,
+          "itemId": 9377,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron bolts (unf)"
+        },
+        {
+          "id": "iron-shortsword",
+          "name": "Iron shortsword",
+          "level": 19,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 1279,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron shortsword"
+        },
+        {
+          "id": "iron-dart-tip",
+          "name": "Iron dart tip",
+          "level": 19,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 10,
+          "itemId": 820,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Iron dart tip"
+        },
+        {
+          "id": "iron-nails",
+          "name": "Iron nails",
+          "level": 19,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 15,
+          "itemId": 4820,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron nails"
+        },
+        {
+          "id": "iron-scimitar",
+          "name": "Iron scimitar",
+          "level": 20,
+          "bars": 2,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1323,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron scimitar"
+        },
+        {
+          "id": "iron-spear",
+          "name": "Iron spear",
+          "level": 20,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1239,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            },
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 oak log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Iron spear"
+        },
+        {
+          "id": "iron-hasta",
+          "name": "Iron hasta",
+          "level": 20,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 11369,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            },
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 oak log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Iron hasta"
+        },
+        {
+          "id": "iron-arrowtips",
+          "name": "Iron arrowtips",
+          "level": 20,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 15,
+          "itemId": 40,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron arrowtips"
+        },
+        {
+          "id": "iron-cannonball-ammo-mould",
+          "name": "Iron cannonball",
+          "level": 20,
+          "bars": 1,
+          "xp": 17.2,
+          "quantity": 4,
+          "itemId": 31908,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "Requires completion of Dwarf Cannon.",
+          "members": true,
+          "wikiPage": "Iron cannonball"
+        },
+        {
+          "id": "iron-longsword",
+          "name": "Iron longsword",
+          "level": 21,
+          "bars": 2,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1293,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron longsword"
+        },
+        {
+          "id": "iron-javelin-tips",
+          "name": "Iron javelin tips",
+          "level": 21,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 5,
+          "itemId": 19572,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron javelin tips"
+        },
+        {
+          "id": "iron-full-helm",
+          "name": "Iron full helm",
+          "level": 22,
+          "bars": 2,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1153,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron full helm"
+        },
+        {
+          "id": "iron-knife",
+          "name": "Iron knife",
+          "level": 22,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 5,
+          "itemId": 863,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron knife"
+        },
+        {
+          "id": "iron-keel-parts",
+          "name": "Iron keel parts",
+          "level": 22,
+          "bars": 5,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 32002,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Iron keel parts"
+        },
+        {
+          "id": "iron-sq-shield",
+          "name": "Iron sq shield",
+          "level": 23,
+          "bars": 2,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1175,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron sq shield"
+        },
+        {
+          "id": "iron-limbs",
+          "name": "Iron limbs",
+          "level": 23,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 9423,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Iron limbs"
+        },
+        {
+          "id": "iron-warhammer",
+          "name": "Iron warhammer",
+          "level": 24,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1335,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron warhammer"
+        },
+        {
+          "id": "iron-battleaxe",
+          "name": "Iron battleaxe",
+          "level": 25,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1363,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron battleaxe"
+        },
+        {
+          "id": "iron-chainbody",
+          "name": "Iron chainbody",
+          "level": 26,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1101,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron chainbody"
+        },
+        {
+          "id": "oil-lantern-frame",
+          "name": "Oil lantern frame",
+          "level": 26,
+          "bars": 1,
+          "xp": 25,
+          "quantity": 1,
+          "itemId": 4540,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Oil lantern frame"
+        },
+        {
+          "id": "iron-kiteshield",
+          "name": "Iron kiteshield",
+          "level": 27,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1191,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron kiteshield"
+        },
+        {
+          "id": "iron-claws",
+          "name": "Iron claws",
+          "level": 28,
+          "bars": 2,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 3096,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Iron claws"
+        },
+        {
+          "id": "iron-2h-sword",
+          "name": "Iron 2h sword",
+          "level": 29,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1309,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron 2h sword"
+        },
+        {
+          "id": "iron-platelegs",
+          "name": "Iron platelegs",
+          "level": 31,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1067,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron platelegs"
+        },
+        {
+          "id": "iron-plateskirt",
+          "name": "Iron plateskirt",
+          "level": 31,
+          "bars": 3,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1081,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron plateskirt"
+        },
+        {
+          "id": "iron-platebody",
+          "name": "Iron platebody",
+          "level": 33,
+          "bars": 5,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1115,
+          "inputs": [
+            {
+              "item": "Iron bar",
+              "itemId": 2351,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Iron platebody"
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "bar": "Steel bar",
+      "barItemId": 2353,
+      "items": [
+        {
+          "id": "steel-dagger",
+          "name": "Steel dagger",
+          "level": 30,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1207,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel dagger"
+        },
+        {
+          "id": "steel-axe",
+          "name": "Steel axe",
+          "level": 31,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1353,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel axe"
+        },
+        {
+          "id": "steel-mace",
+          "name": "Steel mace",
+          "level": 32,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1424,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel mace"
+        },
+        {
+          "id": "steel-med-helm",
+          "name": "Steel med helm",
+          "level": 33,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1141,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel med helm"
+        },
+        {
+          "id": "steel-bolts-unf",
+          "name": "Steel bolts (unf)",
+          "level": 33,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 10,
+          "itemId": 9378,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel bolts (unf)"
+        },
+        {
+          "id": "steel-shortsword",
+          "name": "Steel shortsword",
+          "level": 34,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 1281,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel shortsword"
+        },
+        {
+          "id": "steel-nails",
+          "name": "Steel nails",
+          "level": 34,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 15,
+          "itemId": 1539,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel nails"
+        },
+        {
+          "id": "chain",
+          "name": "Chain",
+          "level": 34,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 32886,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Chain"
+        },
+        {
+          "id": "steel-dart-tip",
+          "name": "Steel dart tip",
+          "level": 34,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 10,
+          "itemId": 821,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Steel dart tip"
+        },
+        {
+          "id": "steel-scimitar",
+          "name": "Steel scimitar",
+          "level": 35,
+          "bars": 2,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1325,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel scimitar"
+        },
+        {
+          "id": "steel-spear",
+          "name": "Steel spear",
+          "level": 35,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1241,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            },
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 willow log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Steel spear"
+        },
+        {
+          "id": "steel-hasta",
+          "name": "Steel hasta",
+          "level": 35,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 11371,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            },
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 willow log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Steel hasta"
+        },
+        {
+          "id": "steel-arrowtips",
+          "name": "Steel arrowtips",
+          "level": 35,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 15,
+          "itemId": 41,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel arrowtips"
+        },
+        {
+          "id": "steel-cannonball-ammo-mould",
+          "name": "Steel cannonball",
+          "level": 35,
+          "bars": 1,
+          "xp": 25.6,
+          "quantity": 4,
+          "itemId": 2,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "Requires completion of Dwarf Cannon.",
+          "members": true,
+          "wikiPage": "Steel cannonball"
+        },
+        {
+          "id": "steel-limbs",
+          "name": "Steel limbs",
+          "level": 36,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 9425,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel limbs"
+        },
+        {
+          "id": "steel-longsword",
+          "name": "Steel longsword",
+          "level": 36,
+          "bars": 2,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1295,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel longsword"
+        },
+        {
+          "id": "steel-javelin-tips",
+          "name": "Steel javelin tips",
+          "level": 36,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 5,
+          "itemId": 19574,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel javelin tips"
+        },
+        {
+          "id": "steel-studs",
+          "name": "Steel studs",
+          "level": 36,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 2370,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel studs"
+        },
+        {
+          "id": "steel-full-helm",
+          "name": "Steel full helm",
+          "level": 37,
+          "bars": 2,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1157,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel full helm"
+        },
+        {
+          "id": "steel-knife",
+          "name": "Steel knife",
+          "level": 37,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 5,
+          "itemId": 865,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Steel knife"
+        },
+        {
+          "id": "steel-sq-shield",
+          "name": "Steel sq shield",
+          "level": 38,
+          "bars": 2,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1177,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel sq shield"
+        },
+        {
+          "id": "steel-keel-parts",
+          "name": "Steel keel parts",
+          "level": 38,
+          "bars": 5,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 32005,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Steel keel parts"
+        },
+        {
+          "id": "steel-warhammer",
+          "name": "Steel warhammer",
+          "level": 39,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1339,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel warhammer"
+        },
+        {
+          "id": "steel-battleaxe",
+          "name": "Steel battleaxe",
+          "level": 40,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1365,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel battleaxe"
+        },
+        {
+          "id": "steel-chainbody",
+          "name": "Steel chainbody",
+          "level": 41,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1105,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel chainbody"
+        },
+        {
+          "id": "steel-kiteshield",
+          "name": "Steel kiteshield",
+          "level": 42,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1193,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel kiteshield"
+        },
+        {
+          "id": "steel-claws",
+          "name": "Steel claws",
+          "level": 43,
+          "bars": 2,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 3097,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Steel claws"
+        },
+        {
+          "id": "steel-2h-sword",
+          "name": "Steel 2h sword",
+          "level": 44,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1311,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel 2h sword"
+        },
+        {
+          "id": "steel-platelegs",
+          "name": "Steel platelegs",
+          "level": 46,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1069,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel platelegs"
+        },
+        {
+          "id": "steel-plateskirt",
+          "name": "Steel plateskirt",
+          "level": 46,
+          "bars": 3,
+          "xp": 112.5,
+          "quantity": 1,
+          "itemId": 1083,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel plateskirt"
+        },
+        {
+          "id": "steel-platebody",
+          "name": "Steel platebody",
+          "level": 48,
+          "bars": 5,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1119,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Steel platebody"
+        },
+        {
+          "id": "bullseye-lantern-unf",
+          "name": "Bullseye lantern (unf)",
+          "level": 49,
+          "bars": 1,
+          "xp": 37.5,
+          "quantity": 1,
+          "itemId": 4544,
+          "inputs": [
+            {
+              "item": "Steel bar",
+              "itemId": 2353,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Bullseye lantern (unf)"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "bar": "Gold bar",
+      "barItemId": 2357,
+      "items": [
+        {
+          "id": "gold-helmet",
+          "name": "Gold helmet",
+          "level": 50,
+          "bars": 3,
+          "xp": 30,
+          "quantity": 1,
+          "itemId": null,
+          "inputs": [
+            {
+              "item": "Gold bar",
+              "itemId": 2357,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Between a Rock....",
+          "members": true,
+          "wikiPage": "Gold helmet"
+        },
+        {
+          "id": "gold-bowl",
+          "name": "Gold bowl",
+          "level": 50,
+          "bars": 2,
+          "xp": 30,
+          "quantity": 1,
+          "itemId": null,
+          "inputs": [
+            {
+              "item": "Gold bar",
+              "itemId": 2357,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Legends' Quest.",
+          "members": true,
+          "wikiPage": "Gold bowl"
+        }
+      ]
+    },
+    {
+      "id": "mithril",
+      "name": "Mithril",
+      "bar": "Mithril bar",
+      "barItemId": 2359,
+      "items": [
+        {
+          "id": "mithril-dagger",
+          "name": "Mithril dagger",
+          "level": 50,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1209,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril dagger"
+        },
+        {
+          "id": "mithril-axe",
+          "name": "Mithril axe",
+          "level": 51,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1355,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril axe"
+        },
+        {
+          "id": "mithril-mace",
+          "name": "Mithril mace",
+          "level": 52,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1428,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril mace"
+        },
+        {
+          "id": "mithril-med-helm",
+          "name": "Mithril med helm",
+          "level": 53,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1143,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril med helm"
+        },
+        {
+          "id": "mithril-bolts-unf",
+          "name": "Mithril bolts (unf)",
+          "level": 53,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 10,
+          "itemId": 9379,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril bolts (unf)"
+        },
+        {
+          "id": "mithril-shortsword",
+          "name": "Mithril shortsword",
+          "level": 54,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 1285,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril shortsword"
+        },
+        {
+          "id": "mithril-nails",
+          "name": "Mithril nails",
+          "level": 54,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 15,
+          "itemId": 4822,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril nails"
+        },
+        {
+          "id": "mithril-dart-tip",
+          "name": "Mithril dart tip",
+          "level": 54,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 10,
+          "itemId": 822,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Mithril dart tip"
+        },
+        {
+          "id": "mithril-cannonball-ammo-mould",
+          "name": "Mithril cannonball",
+          "level": 55,
+          "bars": 1,
+          "xp": 34,
+          "quantity": 4,
+          "itemId": 31910,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "Requires completion of Dwarf Cannon.",
+          "members": true,
+          "wikiPage": "Mithril cannonball"
+        },
+        {
+          "id": "mithril-scimitar",
+          "name": "Mithril scimitar",
+          "level": 55,
+          "bars": 2,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 1329,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril scimitar"
+        },
+        {
+          "id": "mithril-spear",
+          "name": "Mithril spear",
+          "level": 55,
+          "bars": 1,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 1243,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            },
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 maple log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Mithril spear"
+        },
+        {
+          "id": "mithril-hasta",
+          "name": "Mithril hasta",
+          "level": 55,
+          "bars": 1,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 11373,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            },
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 maple log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Mithril hasta"
+        },
+        {
+          "id": "mithril-arrowtips",
+          "name": "Mithril arrowtips",
+          "level": 55,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 15,
+          "itemId": 42,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril arrowtips"
+        },
+        {
+          "id": "mithril-limbs",
+          "name": "Mithril limbs",
+          "level": 56,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 9427,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril limbs"
+        },
+        {
+          "id": "mithril-longsword",
+          "name": "Mithril longsword",
+          "level": 56,
+          "bars": 2,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 1299,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril longsword"
+        },
+        {
+          "id": "mithril-javelin-tips",
+          "name": "Mithril javelin tips",
+          "level": 56,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 5,
+          "itemId": 19576,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril javelin tips"
+        },
+        {
+          "id": "mithril-keel-parts",
+          "name": "Mithril keel parts",
+          "level": 56,
+          "bars": 5,
+          "xp": 250,
+          "quantity": 1,
+          "itemId": 32008,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Mithril keel parts"
+        },
+        {
+          "id": "mithril-full-helm",
+          "name": "Mithril full helm",
+          "level": 57,
+          "bars": 2,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 1159,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril full helm"
+        },
+        {
+          "id": "mithril-knife",
+          "name": "Mithril knife",
+          "level": 57,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 5,
+          "itemId": 866,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mithril knife"
+        },
+        {
+          "id": "mithril-sq-shield",
+          "name": "Mithril sq shield",
+          "level": 58,
+          "bars": 2,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 1181,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril sq shield"
+        },
+        {
+          "id": "mithril-warhammer",
+          "name": "Mithril warhammer",
+          "level": 59,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1343,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril warhammer"
+        },
+        {
+          "id": "mith-grapple-tip",
+          "name": "Mith grapple tip",
+          "level": 59,
+          "bars": 1,
+          "xp": 50,
+          "quantity": 1,
+          "itemId": 9416,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Mith grapple tip"
+        },
+        {
+          "id": "mithril-battleaxe",
+          "name": "Mithril battleaxe",
+          "level": 60,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1369,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril battleaxe"
+        },
+        {
+          "id": "mithril-chainbody",
+          "name": "Mithril chainbody",
+          "level": 61,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1109,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril chainbody"
+        },
+        {
+          "id": "mithril-kiteshield",
+          "name": "Mithril kiteshield",
+          "level": 62,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1197,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril kiteshield"
+        },
+        {
+          "id": "mithril-claws",
+          "name": "Mithril claws",
+          "level": 63,
+          "bars": 2,
+          "xp": 100,
+          "quantity": 1,
+          "itemId": 3099,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Mithril claws"
+        },
+        {
+          "id": "mithril-2h-sword",
+          "name": "Mithril 2h sword",
+          "level": 64,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1315,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril 2h sword"
+        },
+        {
+          "id": "mithril-platelegs",
+          "name": "Mithril platelegs",
+          "level": 66,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1071,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril platelegs"
+        },
+        {
+          "id": "mithril-plateskirt",
+          "name": "Mithril plateskirt",
+          "level": 66,
+          "bars": 3,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1085,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril plateskirt"
+        },
+        {
+          "id": "mithril-platebody",
+          "name": "Mithril platebody",
+          "level": 68,
+          "bars": 5,
+          "xp": 250,
+          "quantity": 1,
+          "itemId": 1121,
+          "inputs": [
+            {
+              "item": "Mithril bar",
+              "itemId": 2359,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Mithril platebody"
+        }
+      ]
+    },
+    {
+      "id": "adamant",
+      "name": "Adamant",
+      "bar": "Adamantite bar",
+      "barItemId": 2361,
+      "items": [
+        {
+          "id": "adamant-dagger",
+          "name": "Adamant dagger",
+          "level": 70,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1211,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant dagger"
+        },
+        {
+          "id": "adamant-axe",
+          "name": "Adamant axe",
+          "level": 71,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1357,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant axe"
+        },
+        {
+          "id": "adamant-mace",
+          "name": "Adamant mace",
+          "level": 72,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1430,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant mace"
+        },
+        {
+          "id": "adamant-med-helm",
+          "name": "Adamant med helm",
+          "level": 73,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1145,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant med helm"
+        },
+        {
+          "id": "adamant-bolts-unf",
+          "name": "Adamant bolts(unf)",
+          "level": 73,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 10,
+          "itemId": 9380,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamant bolts(unf)"
+        },
+        {
+          "id": "adamant-shortsword",
+          "name": "Adamant shortsword",
+          "level": 74,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 1287,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant shortsword"
+        },
+        {
+          "id": "adamantite-nails",
+          "name": "Adamantite nails",
+          "level": 74,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 15,
+          "itemId": 4823,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamantite nails"
+        },
+        {
+          "id": "adamant-keel-parts",
+          "name": "Adamant keel parts",
+          "level": 74,
+          "bars": 5,
+          "xp": 312.5,
+          "quantity": 1,
+          "itemId": 32011,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Adamant keel parts"
+        },
+        {
+          "id": "adamant-dart-tip",
+          "name": "Adamant dart tip",
+          "level": 74,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 10,
+          "itemId": 823,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Adamant dart tip"
+        },
+        {
+          "id": "adamant-scimitar",
+          "name": "Adamant scimitar",
+          "level": 75,
+          "bars": 2,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1331,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant scimitar"
+        },
+        {
+          "id": "adamant-spear",
+          "name": "Adamant spear",
+          "level": 75,
+          "bars": 1,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1245,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            },
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 yew log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Adamant spear"
+        },
+        {
+          "id": "adamant-hasta",
+          "name": "Adamant hasta",
+          "level": 75,
+          "bars": 1,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 11375,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            },
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 yew log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Adamant hasta"
+        },
+        {
+          "id": "adamant-arrowtips",
+          "name": "Adamant arrowtips",
+          "level": 75,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 15,
+          "itemId": 43,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamant arrowtips"
+        },
+        {
+          "id": "adamant-cannonball-ammo-mould",
+          "name": "Adamant cannonball",
+          "level": 75,
+          "bars": 1,
+          "xp": 42.4,
+          "quantity": 4,
+          "itemId": 31912,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "Requires completion of Dwarf Cannon.",
+          "members": true,
+          "wikiPage": "Adamant cannonball"
+        },
+        {
+          "id": "adamantite-limbs",
+          "name": "Adamantite limbs",
+          "level": 76,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 1,
+          "itemId": 9429,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamantite limbs"
+        },
+        {
+          "id": "adamant-longsword",
+          "name": "Adamant longsword",
+          "level": 76,
+          "bars": 2,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1301,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant longsword"
+        },
+        {
+          "id": "adamant-javelin-tips",
+          "name": "Adamant javelin tips",
+          "level": 76,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 5,
+          "itemId": 19578,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamant javelin tips"
+        },
+        {
+          "id": "adamant-full-helm",
+          "name": "Adamant full helm",
+          "level": 77,
+          "bars": 2,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1161,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant full helm"
+        },
+        {
+          "id": "adamant-knife",
+          "name": "Adamant knife",
+          "level": 77,
+          "bars": 1,
+          "xp": 62.5,
+          "quantity": 5,
+          "itemId": 867,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Adamant knife"
+        },
+        {
+          "id": "adamant-sq-shield",
+          "name": "Adamant sq shield",
+          "level": 78,
+          "bars": 2,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 1183,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant sq shield"
+        },
+        {
+          "id": "adamant-warhammer",
+          "name": "Adamant warhammer",
+          "level": 79,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1345,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant warhammer"
+        },
+        {
+          "id": "adamant-battleaxe",
+          "name": "Adamant battleaxe",
+          "level": 80,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1371,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant battleaxe"
+        },
+        {
+          "id": "adamant-chainbody",
+          "name": "Adamant chainbody",
+          "level": 81,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1111,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant chainbody"
+        },
+        {
+          "id": "adamant-kiteshield",
+          "name": "Adamant kiteshield",
+          "level": 82,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1199,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant kiteshield"
+        },
+        {
+          "id": "adamant-claws",
+          "name": "Adamant claws",
+          "level": 83,
+          "bars": 2,
+          "xp": 125,
+          "quantity": 1,
+          "itemId": 3100,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Adamant claws"
+        },
+        {
+          "id": "adamant-2h-sword",
+          "name": "Adamant 2h sword",
+          "level": 84,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1317,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant 2h sword"
+        },
+        {
+          "id": "adamant-platelegs",
+          "name": "Adamant platelegs",
+          "level": 86,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1073,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant platelegs"
+        },
+        {
+          "id": "adamant-plateskirt",
+          "name": "Adamant plateskirt",
+          "level": 86,
+          "bars": 3,
+          "xp": 187.5,
+          "quantity": 1,
+          "itemId": 1091,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant plateskirt"
+        },
+        {
+          "id": "adamant-platebody",
+          "name": "Adamant platebody",
+          "level": 88,
+          "bars": 5,
+          "xp": 312.5,
+          "quantity": 1,
+          "itemId": 1123,
+          "inputs": [
+            {
+              "item": "Adamantite bar",
+              "itemId": 2361,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Adamant platebody"
+        }
+      ]
+    },
+    {
+      "id": "rune",
+      "name": "Rune",
+      "bar": "Runite bar",
+      "barItemId": 2363,
+      "items": [
+        {
+          "id": "rune-dagger",
+          "name": "Rune dagger",
+          "level": 85,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1213,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune dagger"
+        },
+        {
+          "id": "rune-axe",
+          "name": "Rune axe",
+          "level": 86,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1359,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune axe"
+        },
+        {
+          "id": "rune-keel-parts",
+          "name": "Rune keel parts",
+          "level": 86,
+          "bars": 5,
+          "xp": 375,
+          "quantity": 1,
+          "itemId": 32014,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Pandemonium.",
+          "members": true,
+          "wikiPage": "Rune keel parts"
+        },
+        {
+          "id": "rune-mace",
+          "name": "Rune mace",
+          "level": 87,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1432,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune mace"
+        },
+        {
+          "id": "rune-med-helm",
+          "name": "Rune med helm",
+          "level": 88,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1147,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune med helm"
+        },
+        {
+          "id": "runite-bolts-unf",
+          "name": "Runite bolts (unf)",
+          "level": 88,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 10,
+          "itemId": 9381,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Runite bolts (unf)"
+        },
+        {
+          "id": "rune-shortsword",
+          "name": "Rune shortsword",
+          "level": 89,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 1289,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune shortsword"
+        },
+        {
+          "id": "rune-nails",
+          "name": "Rune nails",
+          "level": 89,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 15,
+          "itemId": 4824,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Rune nails"
+        },
+        {
+          "id": "rune-dart-tip",
+          "name": "Rune dart tip",
+          "level": 89,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 10,
+          "itemId": 824,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of The Tourist Trap.",
+          "members": true,
+          "wikiPage": "Rune dart tip"
+        },
+        {
+          "id": "rune-scimitar",
+          "name": "Rune scimitar",
+          "level": 90,
+          "bars": 2,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1333,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune scimitar"
+        },
+        {
+          "id": "rune-spear",
+          "name": "Rune spear",
+          "level": 90,
+          "bars": 1,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1247,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            },
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 magic log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Rune spear"
+        },
+        {
+          "id": "rune-hasta",
+          "name": "Rune hasta",
+          "level": 90,
+          "bars": 1,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 11377,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            },
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 1
+            }
+          ],
+          "facility": "Barbarian anvil",
+          "note": "Requires 1 magic log and the Barbarian Training miniquest.",
+          "members": true,
+          "wikiPage": "Rune hasta"
+        },
+        {
+          "id": "rune-arrowtips",
+          "name": "Rune arrowtips",
+          "level": 90,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 15,
+          "itemId": 44,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Rune arrowtips"
+        },
+        {
+          "id": "rune-cannonball-ammo-mould",
+          "name": "Rune cannonball",
+          "level": 90,
+          "bars": 1,
+          "xp": 50.8,
+          "quantity": 4,
+          "itemId": 31914,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Furnace",
+          "note": "",
+          "members": true,
+          "wikiPage": "Rune cannonball"
+        },
+        {
+          "id": "runite-limbs",
+          "name": "Runite limbs",
+          "level": 91,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 1,
+          "itemId": 9431,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Runite limbs"
+        },
+        {
+          "id": "rune-longsword",
+          "name": "Rune longsword",
+          "level": 91,
+          "bars": 2,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1303,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune longsword"
+        },
+        {
+          "id": "rune-javelin-tips",
+          "name": "Rune javelin tips",
+          "level": 91,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 5,
+          "itemId": 19580,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Rune javelin tips"
+        },
+        {
+          "id": "rune-full-helm",
+          "name": "Rune full helm",
+          "level": 92,
+          "bars": 2,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1163,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune full helm"
+        },
+        {
+          "id": "rune-knife",
+          "name": "Rune knife",
+          "level": 92,
+          "bars": 1,
+          "xp": 75,
+          "quantity": 5,
+          "itemId": 868,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 1
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": true,
+          "wikiPage": "Rune knife"
+        },
+        {
+          "id": "rune-sq-shield",
+          "name": "Rune sq shield",
+          "level": 93,
+          "bars": 2,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 1185,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune sq shield"
+        },
+        {
+          "id": "rune-warhammer",
+          "name": "Rune warhammer",
+          "level": 94,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1347,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune warhammer"
+        },
+        {
+          "id": "rune-battleaxe",
+          "name": "Rune battleaxe",
+          "level": 95,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1373,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune battleaxe"
+        },
+        {
+          "id": "rune-chainbody",
+          "name": "Rune chainbody",
+          "level": 96,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1113,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune chainbody"
+        },
+        {
+          "id": "rune-kiteshield",
+          "name": "Rune kiteshield",
+          "level": 97,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1201,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune kiteshield"
+        },
+        {
+          "id": "rune-claws",
+          "name": "Rune claws",
+          "level": 98,
+          "bars": 2,
+          "xp": 150,
+          "quantity": 1,
+          "itemId": 3101,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 2
+            }
+          ],
+          "facility": "Anvil",
+          "note": "Requires completion of Death Plateau.",
+          "members": true,
+          "wikiPage": "Rune claws"
+        },
+        {
+          "id": "rune-2h-sword",
+          "name": "Rune 2h sword",
+          "level": 99,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1319,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune 2h sword"
+        },
+        {
+          "id": "rune-platelegs",
+          "name": "Rune platelegs",
+          "level": 99,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1079,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune platelegs"
+        },
+        {
+          "id": "rune-plateskirt",
+          "name": "Rune plateskirt",
+          "level": 99,
+          "bars": 3,
+          "xp": 225,
+          "quantity": 1,
+          "itemId": 1093,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 3
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune plateskirt"
+        },
+        {
+          "id": "rune-platebody",
+          "name": "Rune platebody",
+          "level": 99,
+          "bars": 5,
+          "xp": 375,
+          "quantity": 1,
+          "itemId": 1127,
+          "inputs": [
+            {
+              "item": "Runite bar",
+              "itemId": 2363,
+              "quantity": 5
+            }
+          ],
+          "facility": "Anvil",
+          "note": "",
+          "members": false,
+          "wikiPage": "Rune platebody"
+        }
+      ]
+    }
+  ]
+}

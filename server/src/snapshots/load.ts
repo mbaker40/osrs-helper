@@ -9,6 +9,9 @@ import {
   type AgilityCoursesSnapshot,
   type AgilitySepulchreSnapshot,
   type AgilityShortcutsSnapshot,
+  type SmithingBlastFurnaceSnapshot,
+  type SmithingFoundrySnapshot,
+  type SmithingSmithablesSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type DefenceArmourSnapshot,
@@ -137,6 +140,18 @@ export function loadAgilitySepulchre(): AgilitySepulchreSnapshot | null {
   return read<AgilitySepulchreSnapshot>('skills/agility/sepulchre.json');
 }
 
+export function loadSmithingBlastFurnace(): SmithingBlastFurnaceSnapshot | null {
+  return read<SmithingBlastFurnaceSnapshot>('skills/smithing/blast-furnace.json');
+}
+
+export function loadSmithingFoundry(): SmithingFoundrySnapshot | null {
+  return read<SmithingFoundrySnapshot>('skills/smithing/foundry.json');
+}
+
+export function loadSmithingSmithables(): SmithingSmithablesSnapshot | null {
+  return read<SmithingSmithablesSnapshot>('skills/smithing/smithables.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -244,6 +259,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/agility/sepulchre',
       syncedAt: sepulchre.syncedAt,
       rows: sepulchre.rewards.length,
+    });
+  const blastFurnace = loadSmithingBlastFurnace();
+  if (blastFurnace)
+    out.push({
+      name: 'skills/smithing/blast-furnace',
+      syncedAt: blastFurnace.syncedAt,
+      rows: blastFurnace.rates.length,
+    });
+  const foundry = loadSmithingFoundry();
+  if (foundry)
+    out.push({
+      name: 'skills/smithing/foundry',
+      syncedAt: foundry.syncedAt,
+      rows: foundry.moulds.length + foundry.rewards.length,
+    });
+  const smithables = loadSmithingSmithables();
+  if (smithables)
+    out.push({
+      name: 'skills/smithing/smithables',
+      syncedAt: smithables.syncedAt,
+      rows: smithables.metals.reduce((n, m) => n + m.items.length, 0),
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

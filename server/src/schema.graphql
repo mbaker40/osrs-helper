@@ -42,6 +42,8 @@ type Query {
   hunterHub: HunterHub!
   "Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop."
   agilityHub: AgilityHub!
+  "Smithing unique tabs: Blast Furnace, Giants' Foundry and what each metal makes."
+  smithingHub: SmithingHub!
 }
 
 enum AccountType {
@@ -1023,4 +1025,152 @@ type SepulchreReward {
   wikiUrl: String!
   "Latest Grand Exchange price. Null when untradeable."
   price: ItemPrice
+}
+
+type SmithingHub {
+  blastFurnace: SmithingBlastFurnace!
+  foundry: SmithingFoundry!
+  smithables: SmithingSmithables!
+}
+
+type SmithingBlastFurnace {
+  "When the snapshot was synced. Null until `pnpm sync:smithing` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  fees: SmithingFurnaceFees
+  "Every bar the Blast Furnace makes, lowest level first."
+  bars: [SmithingFurnaceBar!]!
+  "The Wiki's rates table, in its order. Includes mixed (hybrid) runs."
+  rates: [SmithingFurnaceRate!]!
+}
+
+type SmithingFurnaceFees {
+  "Coins an hour into the coffer on a Blast Furnace world."
+  cofferPerHour: Int!
+  "Coins to the foreman every foremanMinutes, below Smithing level foremanFreeLevel."
+  foremanFee: Int!
+  foremanFeeCharos: Int!
+  foremanMinutes: Int!
+  foremanFreeLevel: Int!
+}
+
+type SmithingFurnaceBar {
+  id: ID!
+  name: String!
+  itemId: Int
+  level: Int!
+  xp: Float!
+  "Ore and coal for one bar at the Blast Furnace."
+  inputs: [ItemQty!]!
+  wikiUrl: String!
+  "Live cost of the inputs. Null when any price is missing."
+  materialCost: Float
+  "Live sale price of one bar, before Grand Exchange tax."
+  value: Float
+}
+
+type SmithingRange {
+  low: Float!
+  high: Float!
+}
+
+type SmithingFurnaceRate {
+  id: ID!
+  name: String!
+  level: Int!
+  "The average over both bars for a hybrid."
+  xpPerBar: Float!
+  "Item behind the XP, e.g. Goldsmith gauntlets. Null when none."
+  needs: String
+  note: String!
+  coalBagHelps: Boolean!
+  "True when there is no rate without a coal bag."
+  coalBagRequired: Boolean!
+  products: [SmithingFurnaceProduct!]!
+  xpPerHour: SmithingRange
+  xpPerHourCoalBag: SmithingRange!
+}
+
+type SmithingFurnaceProduct {
+  "A SmithingFurnaceBar id."
+  barId: ID!
+  "Bars an hour without a coal bag."
+  perHour: SmithingRange
+  perHourCoalBag: SmithingRange!
+}
+
+type SmithingFoundry {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Default moulds, then purchasable ones, in the Wiki's order."
+  moulds: [SmithingMould!]!
+  rewards: [SmithingFoundryReward!]!
+}
+
+type SmithingMould {
+  "Stable id from the mould's name. A purchasable mould's tick is foundry-<id>."
+  id: ID!
+  name: String!
+  "Forte, Blade or Tip."
+  type: String!
+  level: Int!
+  "Foundry Reputation. Null for a default mould."
+  cost: Int
+  broad: Int!
+  narrow: Int!
+  heavy: Int!
+  light: Int!
+  spiked: Int!
+  flat: Int!
+}
+
+type SmithingFoundryReward {
+  "Stable id from the Wiki item name. The tick is foundry-<id>."
+  id: ID!
+  name: String!
+  "Foundry Reputation for one."
+  cost: Int!
+  note: String!
+  itemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
+}
+
+type SmithingSmithables {
+  syncedAt: String
+  sources: [DataSource!]!
+  metals: [SmithingMetal!]!
+}
+
+type SmithingMetal {
+  id: ID!
+  name: String!
+  bar: String!
+  barItemId: Int
+  "Lowest level first."
+  items: [SmithingItem!]!
+}
+
+type SmithingItem {
+  id: ID!
+  name: String!
+  level: Int!
+  bars: Int!
+  "XP for one go."
+  xp: Float!
+  "Items made in one go."
+  quantity: Int!
+  itemId: Int
+  "The bars and anything else used up."
+  inputs: [ItemQty!]!
+  facility: String!
+  "A quest or miniquest it needs. Empty when none."
+  note: String!
+  members: Boolean!
+  wikiUrl: String!
+  "Live cost of the inputs. Null when any price is missing."
+  materialCost: Float
+  "Live sale price of everything one go makes, before Grand Exchange tax."
+  value: Float
 }

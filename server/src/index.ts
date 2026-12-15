@@ -29,6 +29,9 @@ import {
   loadAgilityCourses,
   loadAgilityShortcuts,
   loadAgilitySepulchre,
+  loadSmithingBlastFurnace,
+  loadSmithingFoundry,
+  loadSmithingSmithables,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -57,6 +60,9 @@ const snapshots: SnapshotLoaders = {
   loadAgilityCourses,
   loadAgilityShortcuts,
   loadAgilitySepulchre,
+  loadSmithingBlastFurnace,
+  loadSmithingFoundry,
+  loadSmithingSmithables,
   listSnapshots,
 };
 

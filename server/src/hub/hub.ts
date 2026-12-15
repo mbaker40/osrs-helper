@@ -29,6 +29,9 @@ import type {
   AgilityCoursesSnapshot,
   AgilitySepulchreSnapshot,
   AgilityShortcutsSnapshot,
+  SmithingBlastFurnaceSnapshot,
+  SmithingFoundrySnapshot,
+  SmithingSmithablesSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -69,6 +72,9 @@ export interface SnapshotLoaders {
   loadAgilityCourses(): MaybePromise<AgilityCoursesSnapshot | null>;
   loadAgilityShortcuts(): MaybePromise<AgilityShortcutsSnapshot | null>;
   loadAgilitySepulchre(): MaybePromise<AgilitySepulchreSnapshot | null>;
+  loadSmithingBlastFurnace(): MaybePromise<SmithingBlastFurnaceSnapshot | null>;
+  loadSmithingFoundry(): MaybePromise<SmithingFoundrySnapshot | null>;
+  loadSmithingSmithables(): MaybePromise<SmithingSmithablesSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

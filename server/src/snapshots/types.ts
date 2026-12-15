@@ -724,3 +724,146 @@ export interface AgilitySepulchreSnapshot {
   sources: SnapshotSource[];
   rewards: SepulchreRewardRow[];
 }
+
+/* ---------- Smithing unique tabs (written by `pnpm sync:smithing`, never by hand) ---------- */
+
+/** "2,900–3,400" on the Wiki: a steady pace and a fast one. */
+export interface SmithingRange {
+  low: number;
+  high: number;
+}
+
+/** One bar the Blast Furnace makes, from its Blast Furnace recipe in actions.json. */
+export interface SmithingFurnaceBarRow {
+  /** Slug of the bar: "steel-bar". */
+  id: string;
+  name: string;
+  itemId: number | null;
+  level: number;
+  xp: number;
+  /** Ore and coal for one bar, at the furnace's halved coal. */
+  inputs: ItemQty[];
+  wikiPage: string;
+}
+
+/** One row of the Blast Furnace page's "Experience rates" table. */
+export interface SmithingFurnaceRateRow {
+  /** Slug of the row's name: "steel", "gold-gauntlets", "mithril-hybrid". */
+  id: string;
+  name: string;
+  level: number;
+  /** For a hybrid, the average over its bars, worked out from them. */
+  xpPerBar: number;
+  /** Item behind the row's XP: "Goldsmith gauntlets", "Smithing cape". Null when none. */
+  needs: string | null;
+  /** The row's footnotes. Empty when none. */
+  note: string;
+  coalBagHelps: boolean;
+  /** Hybrids: there is no rate without a coal bag. */
+  coalBagRequired: boolean;
+  /** Bars made per hour. A hybrid has two entries. */
+  products: {
+    barId: string;
+    perHour: SmithingRange | null;
+    /** Equal to `perHour` when the coal bag makes no difference. */
+    perHourCoalBag: SmithingRange;
+  }[];
+  xpPerHour: SmithingRange | null;
+  xpPerHourCoalBag: SmithingRange;
+}
+
+export interface SmithingBlastFurnaceSnapshot {
+  skill: 'smithing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  fees: {
+    /** Coins an hour into the coffer on a Blast Furnace world. */
+    cofferPerHour: number;
+    /** Paid to the foreman every `foremanMinutes`, until `foremanFreeLevel`. */
+    foremanFee: number;
+    /** The same with a Ring of Charos(a). */
+    foremanFeeCharos: number;
+    foremanMinutes: number;
+    foremanFreeLevel: number;
+  };
+  bars: SmithingFurnaceBarRow[];
+  rates: SmithingFurnaceRateRow[];
+}
+
+export type SmithingMouldType = 'Forte' | 'Blade' | 'Tip';
+
+/** One mould from the Giants' Foundry page's default or purchasable table. */
+export interface SmithingMouldRow {
+  /** Slug of the name. A purchasable mould's tick is `foundry-<id>`. */
+  id: string;
+  name: string;
+  type: SmithingMouldType;
+  level: number;
+  /** Foundry Reputation. Null for a default mould, which is free. */
+  cost: number | null;
+  /** Score for each commission word; 0 when the mould does not suit it. */
+  broad: number;
+  narrow: number;
+  heavy: number;
+  light: number;
+  spiked: number;
+  flat: number;
+}
+
+export interface SmithingFoundryRewardRow {
+  /** Slug of the Wiki item name. The tick is `foundry-<id>`. */
+  id: string;
+  name: string;
+  /** Foundry Reputation for one. */
+  cost: number;
+  /** The row's footnote. Empty when none. */
+  note: string;
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface SmithingFoundrySnapshot {
+  skill: 'smithing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  moulds: SmithingMouldRow[];
+  rewards: SmithingFoundryRewardRow[];
+}
+
+/** One row of a metal's table on the Smithing page, joined to its recipe in actions.json. */
+export interface SmithingItemRow {
+  /** The action's id. */
+  id: string;
+  name: string;
+  level: number;
+  /** Bars for one go. */
+  bars: number;
+  xp: number;
+  /** Items made in one go: 15 nails, 10 dart tips. */
+  quantity: number;
+  itemId: number | null;
+  /** Bars and anything else used up, such as the log in a spear. */
+  inputs: ItemQty[];
+  /** "Anvil", "Barbarian anvil" or "Furnace". */
+  facility: string;
+  /** The row's footnote: a quest or miniquest it needs. Empty when none. */
+  note: string;
+  members: boolean;
+  wikiPage: string;
+}
+
+export interface SmithingMetalRow {
+  /** Slug of the page's heading: "adamant". */
+  id: string;
+  name: string;
+  bar: string;
+  barItemId: number | null;
+  items: SmithingItemRow[];
+}
+
+export interface SmithingSmithablesSnapshot {
+  skill: 'smithing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  metals: SmithingMetalRow[];
+}

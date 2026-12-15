@@ -23,6 +23,7 @@
     "sync:woodcutting": "pnpm --filter server sync:woodcutting",
     "sync:hunter": "pnpm --filter server sync:hunter",
     "sync:agility": "pnpm --filter server sync:agility",
+    "sync:smithing": "pnpm --filter server sync:smithing",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

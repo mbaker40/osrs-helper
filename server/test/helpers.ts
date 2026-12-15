@@ -49,6 +49,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadAgilityCourses: () => null,
   loadAgilityShortcuts: () => null,
   loadAgilitySepulchre: () => null,
+  loadSmithingBlastFurnace: () => null,
+  loadSmithingFoundry: () => null,
+  loadSmithingSmithables: () => null,
   listSnapshots: () => [],
   ...over,
 });

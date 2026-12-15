@@ -16,6 +16,7 @@
     "sync:woodcutting": "tsx scripts/sync-woodcutting.ts",
     "sync:hunter": "tsx scripts/sync-hunter.ts",
     "sync:agility": "tsx scripts/sync-agility.ts",
+    "sync:smithing": "tsx scripts/sync-smithing.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

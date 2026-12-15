@@ -1,0 +1,19 @@
+{
+  "skill": "smithing",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "blast-furnace",
+      "label": "Blast Furnace"
+    },
+    {
+      "id": "foundry",
+      "label": "Giants' Foundry"
+    },
+    {
+      "id": "smithables",
+      "label": "Smithing table"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Smithing training"
+}

@@ -1,0 +1,180 @@
+{
+  "skill": "smithing",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 40,
+        "method": "Do the seven early Smithing XP quests",
+        "requirements": [
+          "The Knight's Sword",
+          "Sleeping Giants",
+          "Elemental Workshop I",
+          "Elemental Workshop II",
+          "The Giant Dwarf",
+          "Heroes' Quest",
+          "Recipe for Disaster/Freeing Pirate Pete"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they reach level 39, and two iron platebodies finish level 40.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Smithing_training"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 99,
+        "method": "Smelt gold bars at the Blast Furnace",
+        "requirements": [
+          "Family Crest",
+          "The Giant Dwarf (partial)",
+          "Goldsmith gauntlets",
+          "Ice gloves (Mining 50)",
+          "Stamina potions"
+        ],
+        "xpPerHourLow": 314700,
+        "xpPerHourHigh": 475000,
+        "gpPerHour": -287432,
+        "notes": "Use a Blast Furnace world and swap to the ice gloves only after the XP drop; the top rate is Wise Old Man's, and the Wiki's guide gives 380,000.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Smithing_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 34,
+        "method": "Do The Knight's Sword and The Tourist Trap",
+        "requirements": [
+          "The Knight's Sword",
+          "The Tourist Trap",
+          "Mining 10",
+          "Fletching 10"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Put both Tourist Trap XP rewards into Smithing for 22,025 XP in total.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/The_Tourist_Trap"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 54,
+        "method": "Smith steel dart tips",
+        "requirements": [
+          "The Tourist Trap"
+        ],
+        "xpPerHourLow": 35625,
+        "xpPerHourHigh": 48750,
+        "gpPerHour": 225150,
+        "notes": "The anvil just south of Varrock west bank is close by, and the top rate needs the full Smiths' Uniform.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smithing_steel_dart_tips"
+      },
+      {
+        "fromLevel": 54,
+        "toLevel": 74,
+        "method": "Smith mithril dart tips",
+        "requirements": [
+          "The Tourist Trap"
+        ],
+        "xpPerHourLow": 47500,
+        "xpPerHourHigh": 65000,
+        "gpPerHour": 116850,
+        "notes": "Each inventory runs for 81 seconds, and the top rate needs the full Smiths' Uniform.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smithing_mithril_dart_tips"
+      },
+      {
+        "fromLevel": 74,
+        "toLevel": 99,
+        "method": "Smith adamant dart tips",
+        "requirements": [
+          "The Tourist Trap"
+        ],
+        "xpPerHourLow": 59375,
+        "xpPerHourHigh": 81250,
+        "gpPerHour": 27550,
+        "notes": "Each inventory runs for 81 seconds, and the top rate needs the full Smiths' Uniform.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smithing_adamant_dart_tips"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Do The Knight's Sword and The Giant Dwarf",
+        "requirements": [
+          "The Knight's Sword",
+          "The Giant Dwarf",
+          "Mining 10",
+          "Magic 33",
+          "Firemaking 16",
+          "Thieving 14",
+          "Crafting 12"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No method pays well this early, and these give 15,225 XP and open Keldagrim.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Smithing_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 70,
+        "method": "Smelt steel bars at the Blast Furnace",
+        "requirements": [
+          "The Giant Dwarf (partial)",
+          "Coal bag",
+          "Ice gloves (Mining 50)",
+          "Stamina potions"
+        ],
+        "xpPerHourLow": 94500,
+        "xpPerHourHigh": 94500,
+        "gpPerHour": 1642608,
+        "notes": "Use a Blast Furnace world and load coal before iron; below level 60 also pay the foreman 2,500 coins every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smelting_steel_bars_at_Blast_Furnace"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 85,
+        "method": "Smelt adamantite bars at the Blast Furnace",
+        "requirements": [
+          "The Giant Dwarf (partial)",
+          "Coal bag",
+          "Ice gloves (Mining 50)",
+          "Stamina potions"
+        ],
+        "xpPerHourLow": 101250,
+        "xpPerHourHigh": 101250,
+        "gpPerHour": 1904508,
+        "notes": "Use a Blast Furnace world and alternate a coal-only trip with a trip of ore and coal.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smelting_adamantite_bars_at_Blast_Furnace"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Smelt runite bars at the Blast Furnace",
+        "requirements": [
+          "The Giant Dwarf (partial)",
+          "Coal bag",
+          "Ice gloves (Mining 50)",
+          "Stamina potions"
+        ],
+        "xpPerHourLow": 108000,
+        "xpPerHourHigh": 108000,
+        "gpPerHour": 2282108,
+        "notes": "Use a Blast Furnace world; the ore is heavy, so the Wiki advises extended stamina potions and weight-reducing clothing.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Smelting_runite_bars_at_Blast_Furnace"
+      }
+    ]
+  }
+}

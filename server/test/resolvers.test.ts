@@ -585,4 +585,116 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('serves the Smithing hub and leaves a total empty when a price is missing', async () => {
+    const stamp = { skill: 'smithing' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    // Item id 451 is priced in the fixture price book; 99999 is not.
+    const ore = (itemId: number) => [{ item: 'Runite ore', itemId, quantity: 2 }];
+    const bar = (id: string, itemId: number) => ({
+      id,
+      name: 'Runite bar',
+      itemId: 231,
+      level: 85,
+      xp: 50,
+      inputs: ore(itemId),
+      wikiPage: 'Runite bar',
+    });
+    const reward = (name: string, itemId: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      cost: 300,
+      note: '',
+      itemId,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ smithingHub {
+        blastFurnace { fees { cofferPerHour } bars { id materialCost value wikiUrl } rates { id } }
+        foundry { moulds { id cost } rewards { id price { high } } }
+        smithables { metals { id items { id materialCost value } } }
+      } }`,
+      fixtureLoaders({
+        loadSmithingBlastFurnace: () => ({
+          ...stamp,
+          fees: {
+            cofferPerHour: 72000,
+            foremanFee: 2500,
+            foremanFeeCharos: 1250,
+            foremanMinutes: 10,
+            foremanFreeLevel: 60,
+          },
+          bars: [bar('priced', 451), bar('unpriced', 99999)],
+          rates: [],
+        }),
+        loadSmithingFoundry: () => ({
+          ...stamp,
+          moulds: [
+            {
+              id: 'the-point',
+              name: 'The Point!',
+              type: 'Tip',
+              level: 81,
+              cost: 450,
+              broad: 2,
+              narrow: 0,
+              heavy: 0,
+              light: 1,
+              spiked: 0,
+              flat: 22,
+            },
+          ],
+          rewards: [reward('Grog', 451), reward('Snape grass', null)],
+        }),
+        loadSmithingSmithables: () => ({
+          ...stamp,
+          metals: [
+            {
+              id: 'rune',
+              name: 'Rune',
+              bar: 'Runite bar',
+              barItemId: 2363,
+              items: [
+                {
+                  id: 'rune-nails',
+                  name: 'Rune nails',
+                  level: 89,
+                  bars: 1,
+                  xp: 75,
+                  quantity: 15,
+                  itemId: 231,
+                  inputs: ore(451),
+                  facility: 'Anvil',
+                  note: '',
+                  members: true,
+                  wikiPage: 'Rune nails',
+                },
+              ],
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    const wikiUrl = 'https://oldschool.runescape.wiki/w/Runite_bar';
+    expect(r.data?.smithingHub).toEqual({
+      blastFurnace: {
+        fees: { cofferPerHour: 72000 },
+        bars: [
+          { id: 'priced', materialCost: 22000, value: 280, wikiUrl },
+          { id: 'unpriced', materialCost: null, value: 280, wikiUrl },
+        ],
+        rates: [],
+      },
+      foundry: {
+        moulds: [{ id: 'the-point', cost: 450 }],
+        rewards: [
+          { id: 'grog', price: { high: 11000 } },
+          { id: 'snape-grass', price: null },
+        ],
+      },
+      smithables: {
+        metals: [{ id: 'rune', items: [{ id: 'rune-nails', materialCost: 22000, value: 4200 }] }],
+      },
+    });
+  });
 });

@@ -43,5 +43,14 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'shortcuts', label: 'Shortcuts', load: () => import('./agility/ShortcutsTab') },
     { id: 'sepulchre', label: 'Sepulchre shop', load: () => import('./agility/SepulchreTab') },
   ],
+  smithing: [
+    {
+      id: 'blast-furnace',
+      label: 'Blast Furnace',
+      load: () => import('./smithing/BlastFurnaceTab'),
+    },
+    { id: 'foundry', label: "Giants' Foundry", load: () => import('./smithing/FoundryTab') },
+    { id: 'smithables', label: 'Smithing table', load: () => import('./smithing/SmithablesTab') },
+  ],
   // hub-registry:insert
 };

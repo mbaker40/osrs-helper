@@ -682,6 +682,8 @@ export type Query = {
   skillHub: SkillHub;
   /** The 24 skills, in in-game skill-tab order, with whether a hub has been generated. */
   skills: Array<SkillInfo>;
+  /** Smithing unique tabs: Blast Furnace, Giants' Foundry and what each metal makes. */
+  smithingHub: SmithingHub;
   /** Woodcutting unique tabs: axes, the Forestry shop and trees. */
   woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
@@ -1139,6 +1141,167 @@ export type SkillReq = {
   xp: Scalars['Float']['output'];
 };
 
+export type SmithingBlastFurnace = {
+  __typename?: 'SmithingBlastFurnace';
+  /** Every bar the Blast Furnace makes, lowest level first. */
+  bars: Array<SmithingFurnaceBar>;
+  fees?: Maybe<SmithingFurnaceFees>;
+  /** The Wiki's rates table, in its order. Includes mixed (hybrid) runs. */
+  rates: Array<SmithingFurnaceRate>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:smithing` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type SmithingFoundry = {
+  __typename?: 'SmithingFoundry';
+  /** Default moulds, then purchasable ones, in the Wiki's order. */
+  moulds: Array<SmithingMould>;
+  rewards: Array<SmithingFoundryReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type SmithingFoundryReward = {
+  __typename?: 'SmithingFoundryReward';
+  /** Foundry Reputation for one. */
+  cost: Scalars['Int']['output'];
+  /** Stable id from the Wiki item name. The tick is foundry-<id>. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  note: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type SmithingFurnaceBar = {
+  __typename?: 'SmithingFurnaceBar';
+  id: Scalars['ID']['output'];
+  /** Ore and coal for one bar at the Blast Furnace. */
+  inputs: Array<ItemQty>;
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  /** Live cost of the inputs. Null when any price is missing. */
+  materialCost?: Maybe<Scalars['Float']['output']>;
+  name: Scalars['String']['output'];
+  /** Live sale price of one bar, before Grand Exchange tax. */
+  value?: Maybe<Scalars['Float']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
+};
+
+export type SmithingFurnaceFees = {
+  __typename?: 'SmithingFurnaceFees';
+  /** Coins an hour into the coffer on a Blast Furnace world. */
+  cofferPerHour: Scalars['Int']['output'];
+  /** Coins to the foreman every foremanMinutes, below Smithing level foremanFreeLevel. */
+  foremanFee: Scalars['Int']['output'];
+  foremanFeeCharos: Scalars['Int']['output'];
+  foremanFreeLevel: Scalars['Int']['output'];
+  foremanMinutes: Scalars['Int']['output'];
+};
+
+export type SmithingFurnaceProduct = {
+  __typename?: 'SmithingFurnaceProduct';
+  /** A SmithingFurnaceBar id. */
+  barId: Scalars['ID']['output'];
+  /** Bars an hour without a coal bag. */
+  perHour?: Maybe<SmithingRange>;
+  perHourCoalBag: SmithingRange;
+};
+
+export type SmithingFurnaceRate = {
+  __typename?: 'SmithingFurnaceRate';
+  coalBagHelps: Scalars['Boolean']['output'];
+  /** True when there is no rate without a coal bag. */
+  coalBagRequired: Scalars['Boolean']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Item behind the XP, e.g. Goldsmith gauntlets. Null when none. */
+  needs?: Maybe<Scalars['String']['output']>;
+  note: Scalars['String']['output'];
+  products: Array<SmithingFurnaceProduct>;
+  /** The average over both bars for a hybrid. */
+  xpPerBar: Scalars['Float']['output'];
+  xpPerHour?: Maybe<SmithingRange>;
+  xpPerHourCoalBag: SmithingRange;
+};
+
+export type SmithingHub = {
+  __typename?: 'SmithingHub';
+  blastFurnace: SmithingBlastFurnace;
+  foundry: SmithingFoundry;
+  smithables: SmithingSmithables;
+};
+
+export type SmithingItem = {
+  __typename?: 'SmithingItem';
+  bars: Scalars['Int']['output'];
+  facility: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  /** The bars and anything else used up. */
+  inputs: Array<ItemQty>;
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  /** Live cost of the inputs. Null when any price is missing. */
+  materialCost?: Maybe<Scalars['Float']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** A quest or miniquest it needs. Empty when none. */
+  note: Scalars['String']['output'];
+  /** Items made in one go. */
+  quantity: Scalars['Int']['output'];
+  /** Live sale price of everything one go makes, before Grand Exchange tax. */
+  value?: Maybe<Scalars['Float']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** XP for one go. */
+  xp: Scalars['Float']['output'];
+};
+
+export type SmithingMetal = {
+  __typename?: 'SmithingMetal';
+  bar: Scalars['String']['output'];
+  barItemId?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  /** Lowest level first. */
+  items: Array<SmithingItem>;
+  name: Scalars['String']['output'];
+};
+
+export type SmithingMould = {
+  __typename?: 'SmithingMould';
+  broad: Scalars['Int']['output'];
+  /** Foundry Reputation. Null for a default mould. */
+  cost?: Maybe<Scalars['Int']['output']>;
+  flat: Scalars['Int']['output'];
+  heavy: Scalars['Int']['output'];
+  /** Stable id from the mould's name. A purchasable mould's tick is foundry-<id>. */
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  light: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  narrow: Scalars['Int']['output'];
+  spiked: Scalars['Int']['output'];
+  /** Forte, Blade or Tip. */
+  type: Scalars['String']['output'];
+};
+
+export type SmithingRange = {
+  __typename?: 'SmithingRange';
+  high: Scalars['Float']['output'];
+  low: Scalars['Float']['output'];
+};
+
+export type SmithingSmithables = {
+  __typename?: 'SmithingSmithables';
+  metals: Array<SmithingMetal>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
 export type SnapshotInfo = {
   __typename?: 'SnapshotInfo';
   /** e.g. skills/mining/actions or shared/quests. */
@@ -1391,6 +1554,19 @@ export type ResolversTypes = ResolversObject<{
   SkillInfo: ResolverTypeWrapper<SkillInfo>;
   SkillRates: ResolverTypeWrapper<SkillRates>;
   SkillReq: ResolverTypeWrapper<SkillReq>;
+  SmithingBlastFurnace: ResolverTypeWrapper<SmithingBlastFurnace>;
+  SmithingFoundry: ResolverTypeWrapper<SmithingFoundry>;
+  SmithingFoundryReward: ResolverTypeWrapper<SmithingFoundryReward>;
+  SmithingFurnaceBar: ResolverTypeWrapper<SmithingFurnaceBar>;
+  SmithingFurnaceFees: ResolverTypeWrapper<SmithingFurnaceFees>;
+  SmithingFurnaceProduct: ResolverTypeWrapper<SmithingFurnaceProduct>;
+  SmithingFurnaceRate: ResolverTypeWrapper<SmithingFurnaceRate>;
+  SmithingHub: ResolverTypeWrapper<SmithingHub>;
+  SmithingItem: ResolverTypeWrapper<SmithingItem>;
+  SmithingMetal: ResolverTypeWrapper<SmithingMetal>;
+  SmithingMould: ResolverTypeWrapper<SmithingMould>;
+  SmithingRange: ResolverTypeWrapper<SmithingRange>;
+  SmithingSmithables: ResolverTypeWrapper<SmithingSmithables>;
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
   String: ResolverTypeWrapper<Scalars['String']['output']>;
   Tier: ResolverTypeWrapper<Tier>;
@@ -1485,6 +1661,19 @@ export type ResolversParentTypes = ResolversObject<{
   SkillInfo: SkillInfo;
   SkillRates: SkillRates;
   SkillReq: SkillReq;
+  SmithingBlastFurnace: SmithingBlastFurnace;
+  SmithingFoundry: SmithingFoundry;
+  SmithingFoundryReward: SmithingFoundryReward;
+  SmithingFurnaceBar: SmithingFurnaceBar;
+  SmithingFurnaceFees: SmithingFurnaceFees;
+  SmithingFurnaceProduct: SmithingFurnaceProduct;
+  SmithingFurnaceRate: SmithingFurnaceRate;
+  SmithingHub: SmithingHub;
+  SmithingItem: SmithingItem;
+  SmithingMetal: SmithingMetal;
+  SmithingMould: SmithingMould;
+  SmithingRange: SmithingRange;
+  SmithingSmithables: SmithingSmithables;
   SnapshotInfo: SnapshotInfo;
   String: Scalars['String']['output'];
   Tier: Tier;
@@ -1931,6 +2120,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
   skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
+  smithingHub?: Resolver<ResolversTypes['SmithingHub'], ParentType, ContextType>;
   woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
   xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
@@ -2173,6 +2363,127 @@ export type SkillReqResolvers<ContextType = Context, ParentType extends Resolver
   xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
+export type SmithingBlastFurnaceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingBlastFurnace'] = ResolversParentTypes['SmithingBlastFurnace']> = ResolversObject<{
+  bars?: Resolver<Array<ResolversTypes['SmithingFurnaceBar']>, ParentType, ContextType>;
+  fees?: Resolver<Maybe<ResolversTypes['SmithingFurnaceFees']>, ParentType, ContextType>;
+  rates?: Resolver<Array<ResolversTypes['SmithingFurnaceRate']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type SmithingFoundryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFoundry'] = ResolversParentTypes['SmithingFoundry']> = ResolversObject<{
+  moulds?: Resolver<Array<ResolversTypes['SmithingMould']>, ParentType, ContextType>;
+  rewards?: Resolver<Array<ResolversTypes['SmithingFoundryReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type SmithingFoundryRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFoundryReward'] = ResolversParentTypes['SmithingFoundryReward']> = ResolversObject<{
+  cost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SmithingFurnaceBarResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFurnaceBar'] = ResolversParentTypes['SmithingFurnaceBar']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  materialCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  value?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SmithingFurnaceFeesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFurnaceFees'] = ResolversParentTypes['SmithingFurnaceFees']> = ResolversObject<{
+  cofferPerHour?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  foremanFee?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  foremanFeeCharos?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  foremanFreeLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  foremanMinutes?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type SmithingFurnaceProductResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFurnaceProduct'] = ResolversParentTypes['SmithingFurnaceProduct']> = ResolversObject<{
+  barId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  perHour?: Resolver<Maybe<ResolversTypes['SmithingRange']>, ParentType, ContextType>;
+  perHourCoalBag?: Resolver<ResolversTypes['SmithingRange'], ParentType, ContextType>;
+}>;
+
+export type SmithingFurnaceRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingFurnaceRate'] = ResolversParentTypes['SmithingFurnaceRate']> = ResolversObject<{
+  coalBagHelps?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  coalBagRequired?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  needs?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  products?: Resolver<Array<ResolversTypes['SmithingFurnaceProduct']>, ParentType, ContextType>;
+  xpPerBar?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpPerHour?: Resolver<Maybe<ResolversTypes['SmithingRange']>, ParentType, ContextType>;
+  xpPerHourCoalBag?: Resolver<ResolversTypes['SmithingRange'], ParentType, ContextType>;
+}>;
+
+export type SmithingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingHub'] = ResolversParentTypes['SmithingHub']> = ResolversObject<{
+  blastFurnace?: Resolver<ResolversTypes['SmithingBlastFurnace'], ParentType, ContextType>;
+  foundry?: Resolver<ResolversTypes['SmithingFoundry'], ParentType, ContextType>;
+  smithables?: Resolver<ResolversTypes['SmithingSmithables'], ParentType, ContextType>;
+}>;
+
+export type SmithingItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingItem'] = ResolversParentTypes['SmithingItem']> = ResolversObject<{
+  bars?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  facility?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  materialCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  value?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SmithingMetalResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingMetal'] = ResolversParentTypes['SmithingMetal']> = ResolversObject<{
+  bar?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  barItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  items?: Resolver<Array<ResolversTypes['SmithingItem']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SmithingMouldResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingMould'] = ResolversParentTypes['SmithingMould']> = ResolversObject<{
+  broad?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  cost?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  flat?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  heavy?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  light?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  narrow?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  spiked?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  type?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SmithingRangeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingRange'] = ResolversParentTypes['SmithingRange']> = ResolversObject<{
+  high?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  low?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SmithingSmithablesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingSmithables'] = ResolversParentTypes['SmithingSmithables']> = ResolversObject<{
+  metals?: Resolver<Array<ResolversTypes['SmithingMetal']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
 export type SnapshotInfoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SnapshotInfo'] = ResolversParentTypes['SnapshotInfo']> = ResolversObject<{
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   rows?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -2314,6 +2625,19 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SkillInfo?: SkillInfoResolvers<ContextType>;
   SkillRates?: SkillRatesResolvers<ContextType>;
   SkillReq?: SkillReqResolvers<ContextType>;
+  SmithingBlastFurnace?: SmithingBlastFurnaceResolvers<ContextType>;
+  SmithingFoundry?: SmithingFoundryResolvers<ContextType>;
+  SmithingFoundryReward?: SmithingFoundryRewardResolvers<ContextType>;
+  SmithingFurnaceBar?: SmithingFurnaceBarResolvers<ContextType>;
+  SmithingFurnaceFees?: SmithingFurnaceFeesResolvers<ContextType>;
+  SmithingFurnaceProduct?: SmithingFurnaceProductResolvers<ContextType>;
+  SmithingFurnaceRate?: SmithingFurnaceRateResolvers<ContextType>;
+  SmithingHub?: SmithingHubResolvers<ContextType>;
+  SmithingItem?: SmithingItemResolvers<ContextType>;
+  SmithingMetal?: SmithingMetalResolvers<ContextType>;
+  SmithingMould?: SmithingMouldResolvers<ContextType>;
+  SmithingRange?: SmithingRangeResolvers<ContextType>;
+  SmithingSmithables?: SmithingSmithablesResolvers<ContextType>;
   SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
   WoodcuttingAxes?: WoodcuttingAxesResolvers<ContextType>;

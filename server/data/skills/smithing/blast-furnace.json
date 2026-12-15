@@ -1,0 +1,676 @@
+{
+  "skill": "smithing",
+  "syncedAt": "2026-12-15T22:51:07.402Z",
+  "sources": [
+    {
+      "label": "Blast Furnace",
+      "url": "https://oldschool.runescape.wiki/w/Blast_Furnace?action=raw"
+    },
+    {
+      "label": "Smithing recipes (skills/smithing/actions.json)",
+      "url": "https://oldschool.runescape.wiki/w/Bucket:Recipe"
+    }
+  ],
+  "fees": {
+    "cofferPerHour": 72000,
+    "foremanFee": 2500,
+    "foremanFeeCharos": 1250,
+    "foremanMinutes": 10,
+    "foremanFreeLevel": 60
+  },
+  "bars": [
+    {
+      "id": "bronze-bar",
+      "name": "Bronze bar",
+      "itemId": 2349,
+      "level": 1,
+      "xp": 6.2,
+      "inputs": [
+        {
+          "item": "Copper ore",
+          "itemId": 436,
+          "quantity": 1
+        },
+        {
+          "item": "Tin ore",
+          "itemId": 438,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Bronze bar"
+    },
+    {
+      "id": "iron-bar",
+      "name": "Iron bar",
+      "itemId": 2351,
+      "level": 15,
+      "xp": 12.5,
+      "inputs": [
+        {
+          "item": "Iron ore",
+          "itemId": 440,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Iron bar"
+    },
+    {
+      "id": "silver-bar",
+      "name": "Silver bar",
+      "itemId": 2355,
+      "level": 20,
+      "xp": 13.7,
+      "inputs": [
+        {
+          "item": "Silver ore",
+          "itemId": 442,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Silver bar"
+    },
+    {
+      "id": "lead-bar",
+      "name": "Lead bar",
+      "itemId": 32889,
+      "level": 25,
+      "xp": 15.5,
+      "inputs": [
+        {
+          "item": "Lead ore",
+          "itemId": 31716,
+          "quantity": 2
+        }
+      ],
+      "wikiPage": "Lead bar"
+    },
+    {
+      "id": "steel-bar",
+      "name": "Steel bar",
+      "itemId": 2353,
+      "level": 30,
+      "xp": 17.5,
+      "inputs": [
+        {
+          "item": "Iron ore",
+          "itemId": 440,
+          "quantity": 1
+        },
+        {
+          "item": "Coal",
+          "itemId": 453,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Steel bar"
+    },
+    {
+      "id": "gold-bar",
+      "name": "Gold bar",
+      "itemId": 2357,
+      "level": 40,
+      "xp": 22.5,
+      "inputs": [
+        {
+          "item": "Gold ore",
+          "itemId": 444,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Gold bar"
+    },
+    {
+      "id": "mithril-bar",
+      "name": "Mithril bar",
+      "itemId": 2359,
+      "level": 50,
+      "xp": 30,
+      "inputs": [
+        {
+          "item": "Mithril ore",
+          "itemId": 447,
+          "quantity": 1
+        },
+        {
+          "item": "Coal",
+          "itemId": 453,
+          "quantity": 2
+        }
+      ],
+      "wikiPage": "Mithril bar"
+    },
+    {
+      "id": "adamantite-bar",
+      "name": "Adamantite bar",
+      "itemId": 2361,
+      "level": 70,
+      "xp": 37.5,
+      "inputs": [
+        {
+          "item": "Adamantite ore",
+          "itemId": 449,
+          "quantity": 1
+        },
+        {
+          "item": "Coal",
+          "itemId": 453,
+          "quantity": 3
+        }
+      ],
+      "wikiPage": "Adamantite bar"
+    },
+    {
+      "id": "cupronickel-bar",
+      "name": "Cupronickel bar",
+      "itemId": 32892,
+      "level": 74,
+      "xp": 42,
+      "inputs": [
+        {
+          "item": "Copper ore",
+          "itemId": 436,
+          "quantity": 2
+        },
+        {
+          "item": "Nickel ore",
+          "itemId": 31719,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Cupronickel bar"
+    },
+    {
+      "id": "runite-bar",
+      "name": "Runite bar",
+      "itemId": 2363,
+      "level": 85,
+      "xp": 50,
+      "inputs": [
+        {
+          "item": "Runite ore",
+          "itemId": 451,
+          "quantity": 1
+        },
+        {
+          "item": "Coal",
+          "itemId": 453,
+          "quantity": 4
+        }
+      ],
+      "wikiPage": "Runite bar"
+    }
+  ],
+  "rates": [
+    {
+      "id": "bronze",
+      "name": "Bronze",
+      "level": 1,
+      "note": "",
+      "xpPerBar": 6.2,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "bronze-bar",
+          "perHour": {
+            "low": 2900,
+            "high": 3400
+          },
+          "perHourCoalBag": {
+            "low": 2900,
+            "high": 3400
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 18000,
+        "high": 20100
+      },
+      "xpPerHourCoalBag": {
+        "low": 18000,
+        "high": 20100
+      }
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "level": 15,
+      "note": "",
+      "xpPerBar": 12.5,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "iron-bar",
+          "perHour": {
+            "low": 5800,
+            "high": 6850
+          },
+          "perHourCoalBag": {
+            "low": 5800,
+            "high": 6850
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 72500,
+        "high": 85600
+      },
+      "xpPerHourCoalBag": {
+        "low": 72500,
+        "high": 85600
+      }
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "level": 20,
+      "note": "",
+      "xpPerBar": 13.7,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "silver-bar",
+          "perHour": {
+            "low": 5800,
+            "high": 6850
+          },
+          "perHourCoalBag": {
+            "low": 5800,
+            "high": 6850
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 78900,
+        "high": 93200
+      },
+      "xpPerHourCoalBag": {
+        "low": 78900,
+        "high": 93200
+      }
+    },
+    {
+      "id": "lead",
+      "name": "Lead",
+      "level": 25,
+      "note": "",
+      "xpPerBar": 15.5,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "lead-bar",
+          "perHour": {
+            "low": 2900,
+            "high": 3400
+          },
+          "perHourCoalBag": {
+            "low": 2900,
+            "high": 3400
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 45000,
+        "high": 52700
+      },
+      "xpPerHourCoalBag": {
+        "low": 45000,
+        "high": 52700
+      }
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "level": 30,
+      "note": "",
+      "xpPerBar": 17.5,
+      "needs": null,
+      "coalBagHelps": true,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "steel-bar",
+          "perHour": {
+            "low": 2900,
+            "high": 3400
+          },
+          "perHourCoalBag": {
+            "low": 4650,
+            "high": 5450
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 50800,
+        "high": 59500
+      },
+      "xpPerHourCoalBag": {
+        "low": 81400,
+        "high": 95400
+      }
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "level": 40,
+      "note": "",
+      "xpPerBar": 22.5,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "gold-bar",
+          "perHour": {
+            "low": 5800,
+            "high": 6850
+          },
+          "perHourCoalBag": {
+            "low": 5800,
+            "high": 6850
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 130500,
+        "high": 154100
+      },
+      "xpPerHourCoalBag": {
+        "low": 130500,
+        "high": 154100
+      }
+    },
+    {
+      "id": "gold-gauntlets",
+      "name": "Gold (gauntlets)",
+      "level": 40,
+      "note": "",
+      "xpPerBar": 56.2,
+      "needs": "Goldsmith gauntlets",
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "gold-bar",
+          "perHour": {
+            "low": 5600,
+            "high": 6600
+          },
+          "perHourCoalBag": {
+            "low": 5600,
+            "high": 6600
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 314700,
+        "high": 370900
+      },
+      "xpPerHourCoalBag": {
+        "low": 314700,
+        "high": 370900
+      }
+    },
+    {
+      "id": "gold-smithing-cape",
+      "name": "Gold (Smithing cape)",
+      "level": 99,
+      "note": "At \"tick-perfect\" rates, players can achieve upwards of 420,000 experience per hour.",
+      "xpPerBar": 56.2,
+      "needs": "Smithing cape",
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "gold-bar",
+          "perHour": {
+            "low": 5800,
+            "high": 6850
+          },
+          "perHourCoalBag": {
+            "low": 5800,
+            "high": 6850
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 326000,
+        "high": 385000
+      },
+      "xpPerHourCoalBag": {
+        "low": 326000,
+        "high": 385000
+      }
+    },
+    {
+      "id": "mithril",
+      "name": "Mithril",
+      "level": 50,
+      "note": "",
+      "xpPerBar": 30,
+      "needs": null,
+      "coalBagHelps": true,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "mithril-bar",
+          "perHour": {
+            "low": 1900,
+            "high": 2250
+          },
+          "perHourCoalBag": {
+            "low": 3150,
+            "high": 3700
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 57000,
+        "high": 67500
+      },
+      "xpPerHourCoalBag": {
+        "low": 94500,
+        "high": 111000
+      }
+    },
+    {
+      "id": "mithril-hybrid",
+      "name": "Mithril hybrid",
+      "level": 50,
+      "note": "Hybrid method combining smelting of gold and another primary ore. See /Strategies. Average experience per bar of primary metal and gold with gauntlets. Hybrid bar patterns require the use of the coal bag.",
+      "xpPerBar": 43.1,
+      "needs": "Goldsmith gauntlets",
+      "coalBagHelps": true,
+      "coalBagRequired": true,
+      "products": [
+        {
+          "barId": "mithril-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 2225,
+            "high": 2625
+          }
+        },
+        {
+          "barId": "gold-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 2225,
+            "high": 2625
+          }
+        }
+      ],
+      "xpPerHour": null,
+      "xpPerHourCoalBag": {
+        "low": 191800,
+        "high": 226300
+      }
+    },
+    {
+      "id": "adamantite",
+      "name": "Adamantite",
+      "level": 70,
+      "note": "",
+      "xpPerBar": 37.5,
+      "needs": null,
+      "coalBagHelps": true,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "adamantite-bar",
+          "perHour": {
+            "low": 1450,
+            "high": 1700
+          },
+          "perHourCoalBag": {
+            "low": 2400,
+            "high": 2800
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 54400,
+        "high": 63800
+      },
+      "xpPerHourCoalBag": {
+        "low": 90000,
+        "high": 105000
+      }
+    },
+    {
+      "id": "adamantite-hybrid",
+      "name": "Adamantite hybrid",
+      "level": 70,
+      "note": "Hybrid method combining smelting of gold and another primary ore. See /Strategies. Average experience per bar of primary metal and gold with gauntlets.",
+      "xpPerBar": 50,
+      "needs": "Goldsmith gauntlets",
+      "coalBagHelps": true,
+      "coalBagRequired": true,
+      "products": [
+        {
+          "barId": "adamantite-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 1475,
+            "high": 1750
+          }
+        },
+        {
+          "barId": "gold-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 2950,
+            "high": 3500
+          }
+        }
+      ],
+      "xpPerHour": null,
+      "xpPerHourCoalBag": {
+        "low": 221100,
+        "high": 262300
+      }
+    },
+    {
+      "id": "cupronickel",
+      "name": "Cupronickel",
+      "level": 74,
+      "note": "More bars can be made per hour if buying copper ore from the ore seller but this will be unreliable due to the shared nature of the shop. You will also need to leave an extra inventory space for coins. Extra noted copper can be sold to him for a more reliable source.",
+      "xpPerBar": 42,
+      "needs": null,
+      "coalBagHelps": false,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "cupronickel-bar",
+          "perHour": {
+            "low": 1450,
+            "high": 1700
+          },
+          "perHourCoalBag": {
+            "low": 1450,
+            "high": 1700
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 60900,
+        "high": 71400
+      },
+      "xpPerHourCoalBag": {
+        "low": 60900,
+        "high": 71400
+      }
+    },
+    {
+      "id": "runite",
+      "name": "Runite",
+      "level": 85,
+      "note": "",
+      "xpPerBar": 50,
+      "needs": null,
+      "coalBagHelps": true,
+      "coalBagRequired": false,
+      "products": [
+        {
+          "barId": "runite-bar",
+          "perHour": {
+            "low": 1150,
+            "high": 1350
+          },
+          "perHourCoalBag": {
+            "low": 1900,
+            "high": 2250
+          }
+        }
+      ],
+      "xpPerHour": {
+        "low": 57500,
+        "high": 67500
+      },
+      "xpPerHourCoalBag": {
+        "low": 95000,
+        "high": 112500
+      }
+    },
+    {
+      "id": "runite-hybrid",
+      "name": "Runite hybrid",
+      "level": 85,
+      "note": "Hybrid method combining smelting of gold and another primary ore. See /Strategies. Average experience per bar of primary metal and gold with gauntlets.",
+      "xpPerBar": 54.7,
+      "needs": "Goldsmith gauntlets",
+      "coalBagHelps": true,
+      "coalBagRequired": true,
+      "products": [
+        {
+          "barId": "runite-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 1100,
+            "high": 1300
+          }
+        },
+        {
+          "barId": "gold-bar",
+          "perHour": null,
+          "perHourCoalBag": {
+            "low": 3300,
+            "high": 3900
+          }
+        }
+      ],
+      "xpPerHour": null,
+      "xpPerHourCoalBag": {
+        "low": 240500,
+        "high": 284200
+      }
+    }
+  ]
+}

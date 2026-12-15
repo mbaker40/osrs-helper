@@ -140,7 +140,11 @@ export function parseGridTables(wikitext: string, where: string): GridTable[] {
 }
 
 /** Throws unless the header row reads exactly as expected; a changed table must not be guessed at. */
-function expectHeaders(actual: readonly string[], expected: readonly string[], where: string) {
+export function expectHeaders(
+  actual: readonly string[],
+  expected: readonly string[],
+  where: string,
+) {
   const found = actual.map(text);
   if (found.length !== expected.length || found.some((h, i) => h !== expected[i]))
     throw new Error(
@@ -158,7 +162,7 @@ interface LinkedThing {
 }
 
 /** `{{plinkt|Swamp lizard (Hunter)|txt=Swamp lizard|pic=...}}` or `{{ilinkt|Wild kebbit}}`. */
-function parseLinkCell(cell: string, where: string): LinkedThing {
+export function parseLinkCell(cell: string, where: string): LinkedThing {
   const m = /^\{\{\s*[pi]linkt\s*\|([^{}]+)\}\}([\s\S]*)$/i.exec(unmarked(cell).trim());
   const parts = m ? splitParams(m[1]!).map((p) => p.trim()) : [];
   const named = (key: string) =>
@@ -327,7 +331,7 @@ export function parseRumours(wikitext: string): ParsedRumours {
 }
 
 /** Ids that repeat, as errors. */
-function duplicates(kind: string, rows: readonly { id: string }[]): string[] {
+export function duplicates(kind: string, rows: readonly { id: string }[]): string[] {
   const seen = new Set<string>();
   return rows.flatMap((r) => {
     if (seen.has(r.id)) return [`${kind} ${r.id}: duplicate id`];

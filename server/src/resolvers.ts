@@ -14,6 +14,12 @@ import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
+import {
+  SMITHING_DATA_INFO,
+  materialCost,
+  saleValue,
+  smithingHub,
+} from './skills/smithing/index.js';
 import { WOODCUTTING_DATA_INFO, treeGpPerXp, woodcuttingHub } from './skills/woodcutting/index.js';
 
 export const resolvers: Resolvers = {
@@ -51,6 +57,7 @@ export const resolvers: Resolvers = {
         ...WOODCUTTING_DATA_INFO.notes,
         ...HUNTER_DATA_INFO.notes,
         ...AGILITY_DATA_INFO.notes,
+        ...SMITHING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -59,6 +66,7 @@ export const resolvers: Resolvers = {
     woodcuttingHub: (_p, _a, ctx) => woodcuttingHub(ctx.snapshots),
     hunterHub: (_p, _a, ctx) => hunterHub(ctx.snapshots),
     agilityHub: (_p, _a, ctx) => agilityHub(ctx.snapshots),
+    smithingHub: (_p, _a, ctx) => smithingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -112,6 +120,19 @@ export const resolvers: Resolvers = {
     // By id only: a reward without a GE id is untradeable, so a name match would be wrong.
     price: async (r, _a, ctx) =>
       r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+  },
+  SmithingFurnaceBar: {
+    materialCost: async (b, _a, ctx) => materialCost(b.inputs, await ctx.sources.prices.book()),
+    value: async (b, _a, ctx) => saleValue(b.itemId, 1, await ctx.sources.prices.book()),
+  },
+  SmithingFoundryReward: {
+    // By id only: "Ore pack" without an id is untradeable, so a name match would be wrong.
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+  },
+  SmithingItem: {
+    materialCost: async (i, _a, ctx) => materialCost(i.inputs, await ctx.sources.prices.book()),
+    value: async (i, _a, ctx) => saleValue(i.itemId, i.quantity, await ctx.sources.prices.book()),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),
