@@ -1566,3 +1566,138 @@ export interface RangedAmmunitionSnapshot {
   enchantedBolts: RangedBoltEffectRow[];
   recovery: RangedRecoveryRow[];
 }
+
+/* ---------- Prayer unique tabs (written by `pnpm sync:prayer`, never by hand) ---------- */
+
+export type PrayerMethodId =
+  | 'bury'
+  | 'gilded-altar'
+  | 'chaos-altar'
+  | 'libation-bowl'
+  | 'libation-bowl-sunfire'
+  | 'ectofuntus'
+  | 'sacred-bone-burner'
+  | 'sinister-offering'
+  | 'demonic-offering';
+
+/** One way of turning bones or ashes into Prayer XP. */
+export interface PrayerMethodRow {
+  id: PrayerMethodId;
+  name: string;
+  /** Prayer level the place itself needs. A bone can need more (superior dragon bones). */
+  prayerLevel: number;
+  /** For the two spells. */
+  magicLevel: number | null;
+  quest: string | null;
+  /** Bones used up in an hour by the Wiki's rate. Null when no page gives one. */
+  bonesPerHour: number | null;
+  /** Coins to unnote one bone beside the altar. Null where the Wiki names nobody who does. */
+  unnoteFee: number | null;
+  unnoteNpc: string | null;
+  /** Things used up with the bones: `quantity` of each for every `batchSize` bones or shards. */
+  inputs: ItemQty[];
+  batchSize: number;
+  batchUnit: 'bone' | 'shard';
+  /** Wilderness level of the place, when it is in the Wilderness. */
+  wildernessLevel: number | null;
+  wikiPage: string;
+}
+
+/** One kind of bones or demonic ashes. */
+export interface PrayerRemainsRow {
+  /** Stable slug of the Wiki page name. */
+  id: string;
+  name: string;
+  /** Null when it cannot be bought on the Grand Exchange. */
+  itemId: number | null;
+  kind: 'bones' | 'ashes';
+  /** Prayer level needed to use it at all. */
+  level: number;
+  /** XP for burying or scattering one. */
+  baseXp: number;
+  /** Blessed bone shards from one. Null when it cannot be blessed. */
+  shards: number | null;
+  /** XP for one by each method that takes it. The Chaos altar's is the Wiki's average per bone. */
+  xp: { method: PrayerMethodId; xp: number }[];
+  wikiPage: string;
+}
+
+export interface PrayerBonesSnapshot {
+  skill: 'prayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  methods: PrayerMethodRow[];
+  remains: PrayerRemainsRow[];
+}
+
+/** What has to be done or used before a prayer works, besides the level. */
+export interface PrayerUnlockRow {
+  /** The scroll or horn, or the activity to complete. */
+  name: string;
+  /** Null for an activity and for an untradeable item. */
+  itemId: number | null;
+  /** Where the item comes from. Null for an activity. */
+  from: string | null;
+  /** Id of the prayer it replaces for good. */
+  replaces: string | null;
+  wikiPage: string;
+}
+
+/** One row of the "Prayers list" table. */
+export interface PrayerBookRow {
+  /** Stable slug of the prayer. The unlocked tick saved in players' browsers is `prayers-<id>`. */
+  id: string;
+  name: string;
+  level: number;
+  effect: string;
+  /** Drain effect: what it adds to the drain counter each tick. */
+  drainEffect: number;
+  /** The Wiki's "1 point per n seconds", at no prayer bonus. */
+  secondsPerPoint: number;
+  members: boolean;
+  overhead: boolean;
+  /** From the "Conflicting prayers" table's row headings. */
+  group: 'defence' | 'offence' | 'combined' | 'overhead' | 'none';
+  /** Ids of every prayer that turns off when this one is turned on. */
+  conflictsWith: string[];
+  unlock: PrayerUnlockRow | null;
+  wikiPage: string;
+}
+
+export interface PrayerPrayersSnapshot {
+  skill: 'prayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Drain resistance = baseResistance + resistancePerBonus × prayer bonus. */
+  baseResistance: number;
+  resistancePerBonus: number;
+  prayers: PrayerBookRow[];
+}
+
+/** One row of the "Ensouled heads" table. */
+export interface PrayerEnsouledHeadRow {
+  id: string;
+  name: string;
+  itemId: number | null;
+  /** The reanimated creature. */
+  creature: string;
+  /** Whether killing it counts towards a Slayer task. */
+  slayerTask: 'yes' | 'partial' | 'no';
+  slayerNote: string;
+  spell: string;
+  magicLevel: number;
+  magicXp: number;
+  prayerXp: number;
+  /** Runes for one cast, which reanimates one head. */
+  runes: ItemQty[];
+  wikiPage: string;
+}
+
+export interface PrayerEnsouledSnapshot {
+  skill: 'prayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** The training guide's most heads an hour, with high combat stats. */
+  headsPerHour: number;
+  heads: PrayerEnsouledHeadRow[];
+}

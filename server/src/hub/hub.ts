@@ -46,6 +46,9 @@ import type {
   GearSnapshot,
   StrengthMaxHitSnapshot,
   RangedAmmunitionSnapshot,
+  PrayerBonesSnapshot,
+  PrayerEnsouledSnapshot,
+  PrayerPrayersSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -103,6 +106,9 @@ export interface SnapshotLoaders {
   loadStrengthMaxHit(): MaybePromise<StrengthMaxHitSnapshot | null>;
   loadGear(): MaybePromise<GearSnapshot | null>;
   loadRangedAmmunition(): MaybePromise<RangedAmmunitionSnapshot | null>;
+  loadPrayerBones(): MaybePromise<PrayerBonesSnapshot | null>;
+  loadPrayerPrayers(): MaybePromise<PrayerPrayersSnapshot | null>;
+  loadPrayerEnsouled(): MaybePromise<PrayerEnsouledSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

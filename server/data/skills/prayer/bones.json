@@ -1,0 +1,1700 @@
+{
+  "skill": "prayer",
+  "syncedAt": "2026-12-15T23:40:59.598Z",
+  "sources": [
+    {
+      "label": "Pay-to-play Prayer training",
+      "url": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training?action=raw"
+    },
+    {
+      "label": "Gilded altar",
+      "url": "https://oldschool.runescape.wiki/w/Gilded_altar?action=raw"
+    },
+    {
+      "label": "Chaos Temple (church)",
+      "url": "https://oldschool.runescape.wiki/w/Chaos_Temple_(church)?action=raw"
+    },
+    {
+      "label": "Libation bowl",
+      "url": "https://oldschool.runescape.wiki/w/Libation_bowl?action=raw"
+    },
+    {
+      "label": "Jug of sunfire wine",
+      "url": "https://oldschool.runescape.wiki/w/Jug_of_sunfire_wine?action=raw"
+    },
+    {
+      "label": "Virilis",
+      "url": "https://oldschool.runescape.wiki/w/Virilis?action=raw"
+    },
+    {
+      "label": "Ectofuntus",
+      "url": "https://oldschool.runescape.wiki/w/Ectofuntus?action=raw"
+    },
+    {
+      "label": "Sacred Bone Burner",
+      "url": "https://oldschool.runescape.wiki/w/Sacred_Bone_Burner?action=raw"
+    },
+    {
+      "label": "Sinister Offering",
+      "url": "https://oldschool.runescape.wiki/w/Sinister_Offering?action=raw"
+    },
+    {
+      "label": "Demonic Offering",
+      "url": "https://oldschool.runescape.wiki/w/Demonic_Offering?action=raw"
+    },
+    {
+      "label": "Template:Remains",
+      "url": "https://oldschool.runescape.wiki/w/Template:Remains?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "methods": [
+    {
+      "prayerLevel": 1,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": null,
+      "unnoteFee": null,
+      "unnoteNpc": null,
+      "inputs": [],
+      "batchSize": 1,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "bury",
+      "name": "Bury or scatter",
+      "wikiPage": "Remains"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": 2550,
+      "unnoteFee": 5,
+      "unnoteNpc": "Phials",
+      "inputs": [],
+      "batchSize": 1,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "gilded-altar",
+      "name": "Gilded altar, both burners lit",
+      "wikiPage": "Gilded altar"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": 1000,
+      "unnoteFee": 50,
+      "unnoteNpc": "Elder Chaos druid",
+      "inputs": [],
+      "batchSize": 1,
+      "batchUnit": "bone",
+      "wildernessLevel": 38,
+      "id": "chaos-altar",
+      "name": "Chaos altar",
+      "wikiPage": "Chaos Temple (church)"
+    },
+    {
+      "prayerLevel": 30,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": 1700,
+      "unnoteFee": 10,
+      "unnoteNpc": "Virilis",
+      "inputs": [
+        {
+          "item": "Jug of wine",
+          "itemId": 1993,
+          "quantity": 1
+        }
+      ],
+      "batchSize": 400,
+      "batchUnit": "shard",
+      "wildernessLevel": null,
+      "wikiPage": "Libation bowl",
+      "id": "libation-bowl",
+      "name": "Libation bowl, blessed wine"
+    },
+    {
+      "prayerLevel": 30,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": 1700,
+      "unnoteFee": 10,
+      "unnoteNpc": "Virilis",
+      "inputs": [
+        {
+          "item": "Sunfire splinters",
+          "itemId": 28924,
+          "quantity": 2
+        },
+        {
+          "item": "Jug of wine",
+          "itemId": 1993,
+          "quantity": 1
+        }
+      ],
+      "batchSize": 400,
+      "batchUnit": "shard",
+      "wildernessLevel": null,
+      "wikiPage": "Libation bowl",
+      "id": "libation-bowl-sunfire",
+      "name": "Libation bowl, sunfire wine"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": 180,
+      "unnoteFee": null,
+      "unnoteNpc": null,
+      "inputs": [],
+      "batchSize": 1,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "ectofuntus",
+      "name": "Ectofuntus",
+      "wikiPage": "Ectofuntus"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": null,
+      "quest": null,
+      "bonesPerHour": null,
+      "unnoteFee": null,
+      "unnoteNpc": null,
+      "inputs": [],
+      "batchSize": 1,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "sacred-bone-burner",
+      "name": "Sacred Bone Burner",
+      "wikiPage": "Sacred Bone Burner"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": 92,
+      "quest": "A Kingdom Divided",
+      "bonesPerHour": 1800,
+      "unnoteFee": null,
+      "unnoteNpc": null,
+      "inputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "batchSize": 3,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "sinister-offering",
+      "name": "Sinister Offering",
+      "wikiPage": "Sinister Offering"
+    },
+    {
+      "prayerLevel": 1,
+      "magicLevel": 84,
+      "quest": "A Kingdom Divided",
+      "bonesPerHour": 1800,
+      "unnoteFee": null,
+      "unnoteNpc": null,
+      "inputs": [
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "batchSize": 3,
+      "batchUnit": "bone",
+      "wildernessLevel": null,
+      "id": "demonic-offering",
+      "name": "Demonic Offering",
+      "wikiPage": "Demonic Offering"
+    }
+  ],
+  "remains": [
+    {
+      "id": "alans-bones",
+      "name": "Alan's bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 3,
+      "shards": 5,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 3
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 10.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 21
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 25
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 30
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 12
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 9
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 9
+        }
+      ],
+      "wikiPage": "Alan's bones"
+    },
+    {
+      "id": "bones-ape-atoll",
+      "name": "Bones (Ape Atoll)",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 3,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 3
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 10.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 21
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 12
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 9
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 9
+        }
+      ],
+      "wikiPage": "Bones (Ape Atoll)"
+    },
+    {
+      "id": "bleached-bones",
+      "name": "Bleached bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 4.5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 4.5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 15.7
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 31.4
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 18
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 13.5
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 13.5
+        }
+      ],
+      "wikiPage": "Bleached bones"
+    },
+    {
+      "id": "bones",
+      "name": "Bones",
+      "itemId": 526,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 4.5,
+      "shards": 4,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 4.5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 15.7
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 31.4
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 20
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 24
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 18
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 13.5
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 13.5
+        }
+      ],
+      "wikiPage": "Bones"
+    },
+    {
+      "id": "burnt-bones",
+      "name": "Burnt bones",
+      "itemId": 528,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 4.5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 4.5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 15.7
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 31.4
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 18
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 13.5
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 13.5
+        }
+      ],
+      "wikiPage": "Burnt bones"
+    },
+    {
+      "id": "wolf-bones",
+      "name": "Wolf bones",
+      "itemId": 2859,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 4.5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 4.5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 15.7
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 31.4
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 18
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 13.5
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 13.5
+        }
+      ],
+      "wikiPage": "Wolf bones"
+    },
+    {
+      "id": "large-zombie-monkey-bones",
+      "name": "Large zombie monkey bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 17.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 35
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 20
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 15
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 15
+        }
+      ],
+      "wikiPage": "Large zombie monkey bones"
+    },
+    {
+      "id": "monkey-bones",
+      "name": "Monkey bones",
+      "itemId": 3183,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 17.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 35
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 20
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 15
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 15
+        }
+      ],
+      "wikiPage": "Monkey bones"
+    },
+    {
+      "id": "small-zombie-monkey-bones",
+      "name": "Small zombie monkey bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 5,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 17.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 35
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 20
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 15
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 15
+        }
+      ],
+      "wikiPage": "Small zombie monkey bones"
+    },
+    {
+      "id": "bat-bones",
+      "name": "Bat bones",
+      "itemId": 530,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 5.3,
+      "shards": 5,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 5.3
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 18.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 37
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 25
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 30
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 21.2
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 15.9
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 15.9
+        }
+      ],
+      "wikiPage": "Bat bones"
+    },
+    {
+      "id": "fiendish-ashes",
+      "name": "Fiendish ashes",
+      "itemId": 25766,
+      "kind": "ashes",
+      "level": 1,
+      "baseXp": 10,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 10
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 30
+        },
+        {
+          "method": "demonic-offering",
+          "xp": 30
+        }
+      ],
+      "wikiPage": "Fiendish ashes"
+    },
+    {
+      "id": "big-bones",
+      "name": "Big bones",
+      "itemId": 532,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 15,
+      "shards": 12,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 15
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 52.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 105
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 60
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 72
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 60
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 45
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 45
+        }
+      ],
+      "wikiPage": "Big bones"
+    },
+    {
+      "id": "jogre-bones",
+      "name": "Jogre bones",
+      "itemId": 3125,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 15,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 15
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 52.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 105
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 60
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 45
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 45
+        }
+      ],
+      "wikiPage": "Jogre bones"
+    },
+    {
+      "id": "small-ninja-monkey-bones",
+      "name": "Small ninja monkey bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 16,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 16
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 56
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 112
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 64
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 48
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 48
+        }
+      ],
+      "wikiPage": "Small ninja monkey bones"
+    },
+    {
+      "id": "gorilla-bones",
+      "name": "Gorilla bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 18,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 18
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 63
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 126
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 72
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 54
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 54
+        }
+      ],
+      "wikiPage": "Gorilla bones"
+    },
+    {
+      "id": "medium-ninja-monkey-bones",
+      "name": "Medium ninja monkey bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 18,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 18
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 63
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 126
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 72
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 54
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 54
+        }
+      ],
+      "wikiPage": "Medium ninja monkey bones"
+    },
+    {
+      "id": "bearded-gorilla-bones",
+      "name": "Bearded gorilla bones",
+      "itemId": null,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 20,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 20
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 70
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 140
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 80
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 60
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 60
+        }
+      ],
+      "wikiPage": "Bearded gorilla bones"
+    },
+    {
+      "id": "wyrmling-bones",
+      "name": "Wyrmling bones",
+      "itemId": 28899,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 21,
+      "shards": 21,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 21
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 73.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 147
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 105
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 126
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 120
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 63
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 63
+        }
+      ],
+      "wikiPage": "Wyrmling bones"
+    },
+    {
+      "id": "zogre-bones",
+      "name": "Zogre bones",
+      "itemId": 4812,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 22.5,
+      "shards": 18,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 22.5
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 78.7
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 157.4
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 90
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 108
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 90
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 67.5
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 67.5
+        }
+      ],
+      "wikiPage": "Zogre bones"
+    },
+    {
+      "id": "shaikahan-bones",
+      "name": "Shaikahan bones",
+      "itemId": 3123,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 25,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 25
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 87.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 175
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 100
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 75
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 75
+        }
+      ],
+      "wikiPage": "Shaikahan bones"
+    },
+    {
+      "id": "vile-ashes",
+      "name": "Vile ashes",
+      "itemId": 25769,
+      "kind": "ashes",
+      "level": 1,
+      "baseXp": 25,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 25
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 75
+        },
+        {
+          "method": "demonic-offering",
+          "xp": 75
+        }
+      ],
+      "wikiPage": "Vile ashes"
+    },
+    {
+      "id": "babydragon-bones",
+      "name": "Babydragon bones",
+      "itemId": 534,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 30,
+      "shards": 24,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 30
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 105
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 210
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 120
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 144
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 120
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 90
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 90
+        }
+      ],
+      "wikiPage": "Babydragon bones"
+    },
+    {
+      "id": "wyrm-bones",
+      "name": "Wyrm bones",
+      "itemId": 22780,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 50,
+      "shards": 42,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 50
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 175
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 350
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 210
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 252
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 200
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 150
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 150
+        }
+      ],
+      "wikiPage": "Wyrm bones"
+    },
+    {
+      "id": "strykewyrm-bones",
+      "name": "Strykewyrm bones",
+      "itemId": 31726,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 60,
+      "shards": 37,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 60
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 210
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 420
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 185
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 222
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 200
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 180
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 180
+        }
+      ],
+      "wikiPage": "Strykewyrm bones"
+    },
+    {
+      "id": "malicious-ashes",
+      "name": "Malicious ashes",
+      "itemId": 25772,
+      "kind": "ashes",
+      "level": 1,
+      "baseXp": 65,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 65
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 195
+        },
+        {
+          "method": "demonic-offering",
+          "xp": 195
+        }
+      ],
+      "wikiPage": "Malicious ashes"
+    },
+    {
+      "id": "dragon-bones",
+      "name": "Dragon bones",
+      "itemId": 536,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 72,
+      "shards": 58,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 72
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 252
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 504
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 290
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 348
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 288
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 216
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 216
+        }
+      ],
+      "wikiPage": "Dragon bones"
+    },
+    {
+      "id": "wyvern-bones",
+      "name": "Wyvern bones",
+      "itemId": 6812,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 72,
+      "shards": 58,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 72
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 252
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 504
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 290
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 348
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 288
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 216
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 216
+        }
+      ],
+      "wikiPage": "Wyvern bones"
+    },
+    {
+      "id": "drake-bones",
+      "name": "Drake bones",
+      "itemId": 22783,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 80,
+      "shards": 67,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 80
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 280
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 560
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 335
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 402
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 320
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 240
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 240
+        }
+      ],
+      "wikiPage": "Drake bones"
+    },
+    {
+      "id": "fayrg-bones",
+      "name": "Fayrg bones",
+      "itemId": 4830,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 84,
+      "shards": 67,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 84
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 294
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 588
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 335
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 402
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 336
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 252
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 252
+        }
+      ],
+      "wikiPage": "Fayrg bones"
+    },
+    {
+      "id": "abyssal-ashes",
+      "name": "Abyssal ashes",
+      "itemId": 25775,
+      "kind": "ashes",
+      "level": 1,
+      "baseXp": 85,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 85
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 255
+        },
+        {
+          "method": "demonic-offering",
+          "xp": 255
+        }
+      ],
+      "wikiPage": "Abyssal ashes"
+    },
+    {
+      "id": "lava-dragon-bones",
+      "name": "Lava dragon bones",
+      "itemId": 11943,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 85,
+      "shards": 68,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 85
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 297.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 595
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 340
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 408
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 340
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 255
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 255
+        }
+      ],
+      "wikiPage": "Lava dragon bones"
+    },
+    {
+      "id": "raurg-bones",
+      "name": "Raurg bones",
+      "itemId": 4832,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 96,
+      "shards": 77,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 96
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 336
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 672
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 385
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 462
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 384
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 288
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 288
+        }
+      ],
+      "wikiPage": "Raurg bones"
+    },
+    {
+      "id": "frost-dragon-bones",
+      "name": "Frost dragon bones",
+      "itemId": 31729,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 100,
+      "shards": 84,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 100
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 350
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 700
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 420
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 504
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 400
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 300
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 300
+        }
+      ],
+      "wikiPage": "Frost dragon bones"
+    },
+    {
+      "id": "hydra-bones",
+      "name": "Hydra bones",
+      "itemId": 22786,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 110,
+      "shards": 93,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 110
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 385
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 770
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 465
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 558
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 440
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 330
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 330
+        }
+      ],
+      "wikiPage": "Hydra bones"
+    },
+    {
+      "id": "infernal-ashes",
+      "name": "Infernal ashes",
+      "itemId": 25778,
+      "kind": "ashes",
+      "level": 1,
+      "baseXp": 110,
+      "shards": null,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 110
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 330
+        },
+        {
+          "method": "demonic-offering",
+          "xp": 330
+        }
+      ],
+      "wikiPage": "Infernal ashes"
+    },
+    {
+      "id": "dagannoth-bones",
+      "name": "Dagannoth bones",
+      "itemId": 6729,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 125,
+      "shards": 100,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 125
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 437.5
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 875
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 500
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 600
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 500
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 375
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 375
+        }
+      ],
+      "wikiPage": "Dagannoth bones"
+    },
+    {
+      "id": "ourg-bones",
+      "name": "Ourg bones",
+      "itemId": 4834,
+      "kind": "bones",
+      "level": 1,
+      "baseXp": 140,
+      "shards": 112,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 140
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 490
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 980
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 560
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 672
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 560
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 420
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 420
+        }
+      ],
+      "wikiPage": "Ourg bones"
+    },
+    {
+      "id": "superior-dragon-bones",
+      "name": "Superior dragon bones",
+      "itemId": 22124,
+      "kind": "bones",
+      "level": 70,
+      "baseXp": 150,
+      "shards": 121,
+      "xp": [
+        {
+          "method": "bury",
+          "xp": 150
+        },
+        {
+          "method": "gilded-altar",
+          "xp": 525
+        },
+        {
+          "method": "chaos-altar",
+          "xp": 1050
+        },
+        {
+          "method": "libation-bowl",
+          "xp": 605
+        },
+        {
+          "method": "libation-bowl-sunfire",
+          "xp": 726
+        },
+        {
+          "method": "ectofuntus",
+          "xp": 600
+        },
+        {
+          "method": "sacred-bone-burner",
+          "xp": 450
+        },
+        {
+          "method": "sinister-offering",
+          "xp": 450
+        }
+      ],
+      "wikiPage": "Superior dragon bones"
+    }
+  ]
+}

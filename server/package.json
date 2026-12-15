@@ -24,6 +24,7 @@
     "sync:strength": "tsx scripts/sync-strength.ts",
     "sync:gear": "tsx scripts/sync-gear.ts",
     "sync:ranged": "tsx scripts/sync-ranged.ts",
+    "sync:prayer": "tsx scripts/sync-prayer.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

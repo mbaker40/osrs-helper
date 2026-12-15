@@ -3,6 +3,7 @@ import type { MoneyMakerModel, SkillActionModel } from '../hub/hub.js';
 import type { BirdhouseTierModel } from '../skills/hunter/index.js';
 import type { ContractTierModel } from '../skills/construction/index.js';
 import type { RangedAmmoModel, RangedEnchantedBoltModel } from '../skills/ranged/index.js';
+import type { RemainsXpModel } from '../skills/prayer/index.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
@@ -1209,6 +1210,160 @@ export type PouchCapacityStep = {
   level: Scalars['Int']['output'];
 };
 
+export type PrayerBones = {
+  __typename?: 'PrayerBones';
+  methods: Array<PrayerMethod>;
+  /** Bones and demonic ashes, lowest base XP first. */
+  remains: Array<PrayerRemains>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:prayer` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type PrayerBook = {
+  __typename?: 'PrayerBook';
+  /** Drain resistance = baseResistance + resistancePerBonus x prayer bonus. */
+  baseResistance?: Maybe<Scalars['Int']['output']>;
+  /** Every prayer, lowest level first. */
+  prayers: Array<PrayerBookEntry>;
+  resistancePerBonus?: Maybe<Scalars['Int']['output']>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type PrayerBookEntry = {
+  __typename?: 'PrayerBookEntry';
+  /** Ids of the prayers that cannot be on at the same time. */
+  conflictsWith: Array<Scalars['ID']['output']>;
+  drainEffect: Scalars['Float']['output'];
+  effect: Scalars['String']['output'];
+  /** defence, offence, combined, overhead or none. */
+  group: Scalars['String']['output'];
+  /** Stable slug. The unlocked tick is prayers-<id>. */
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  overhead: Scalars['Boolean']['output'];
+  /** At no prayer bonus. */
+  secondsPerPoint: Scalars['Float']['output'];
+  /** Null when the level is enough. */
+  unlock?: Maybe<PrayerUnlock>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type PrayerEnsouled = {
+  __typename?: 'PrayerEnsouled';
+  /** Lowest XP first within each spell. */
+  heads: Array<PrayerEnsouledHead>;
+  /** The Wiki's most heads an hour, with high combat stats. */
+  headsPerHour?: Maybe<Scalars['Float']['output']>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type PrayerEnsouledHead = {
+  __typename?: 'PrayerEnsouledHead';
+  /** The head and its runes at the latest buy prices. Null when any has no price. */
+  costPerHead?: Maybe<Scalars['Float']['output']>;
+  creature: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  magicLevel: Scalars['Int']['output'];
+  magicXp: Scalars['Float']['output'];
+  name: Scalars['String']['output'];
+  prayerXp: Scalars['Float']['output'];
+  price?: Maybe<ItemPrice>;
+  /** Runes for one cast, which reanimates one head. */
+  runes: Array<PrayerItem>;
+  slayerNote: Scalars['String']['output'];
+  /** yes, partial or no. */
+  slayerTask: Scalars['String']['output'];
+  spell: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type PrayerHub = {
+  __typename?: 'PrayerHub';
+  bones: PrayerBones;
+  ensouled: PrayerEnsouled;
+  prayers: PrayerBook;
+};
+
+/** An item used up with bones, or a rune. */
+export type PrayerItem = {
+  __typename?: 'PrayerItem';
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  quantity: Scalars['Float']['output'];
+};
+
+/** One way of turning bones or ashes into Prayer XP. */
+export type PrayerMethod = {
+  __typename?: 'PrayerMethod';
+  batchSize: Scalars['Int']['output'];
+  /** bone or shard. */
+  batchUnit: Scalars['String']['output'];
+  /** Bones used up in an hour by the Wiki's rate. Null when no page gives one. */
+  bonesPerHour?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  /** Used up with every batchSize bones or shards. */
+  inputs: Array<PrayerItem>;
+  magicLevel?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** Prayer level the place needs. A bone can need more. */
+  prayerLevel: Scalars['Int']['output'];
+  quest?: Maybe<Scalars['String']['output']>;
+  /** Coins to unnote one bone beside the altar, paid to unnoteNpc. Not part of any cost. */
+  unnoteFee?: Maybe<Scalars['Int']['output']>;
+  unnoteNpc?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** Set when the place is in the Wilderness. */
+  wildernessLevel?: Maybe<Scalars['Int']['output']>;
+};
+
+export type PrayerRemains = {
+  __typename?: 'PrayerRemains';
+  /** XP for burying or scattering one. */
+  baseXp: Scalars['Float']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** bones or ashes. */
+  kind: Scalars['String']['output'];
+  level: Scalars['Int']['output'];
+  methods: Array<PrayerRemainsMethod>;
+  name: Scalars['String']['output'];
+  /** Null when it is not sold on the Grand Exchange. */
+  price?: Maybe<ItemPrice>;
+  /** Blessed bone shards from one. Null when it cannot be blessed. */
+  shards?: Maybe<Scalars['Int']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type PrayerRemainsMethod = {
+  __typename?: 'PrayerRemainsMethod';
+  /** One bone and its share of the method's inputs at the latest buy prices. Null when any has no price. */
+  costPerBone?: Maybe<Scalars['Float']['output']>;
+  /** Id of a PrayerMethod. */
+  method: Scalars['ID']['output'];
+  /** XP for one. The Chaos altar's is the average per bone used up. */
+  xp: Scalars['Float']['output'];
+};
+
+export type PrayerUnlock = {
+  __typename?: 'PrayerUnlock';
+  /** Where the item comes from. Null for an activity. */
+  from?: Maybe<Scalars['String']['output']>;
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** The item to use, or the activity to complete. */
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  /** Id of the prayer it replaces for good. */
+  replaces?: Maybe<Scalars['ID']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type PriceAverage = {
   __typename?: 'PriceAverage';
   avgHigh?: Maybe<Scalars['Float']['output']>;
@@ -1266,6 +1421,8 @@ export type Query = {
   itemSearch: Array<Item>;
   /** Price time series for one item. */
   itemSeries: Array<PricePoint>;
+  /** Prayer unique tabs: bones and altars, prayers, and ensouled heads. */
+  prayerHub: PrayerHub;
   /** Latest prices for the given item names. */
   prices: Array<ItemPrice>;
   /** Every quest with skill and quest requirements and XP rewards. */
@@ -2430,6 +2587,17 @@ export type ResolversTypes = ResolversObject<{
   Material: ResolverTypeWrapper<Material>;
   MoneyMaker: ResolverTypeWrapper<MoneyMakerModel>;
   PouchCapacityStep: ResolverTypeWrapper<PouchCapacityStep>;
+  PrayerBones: ResolverTypeWrapper<Omit<PrayerBones, 'remains'> & { remains: Array<ResolversTypes['PrayerRemains']> }>;
+  PrayerBook: ResolverTypeWrapper<PrayerBook>;
+  PrayerBookEntry: ResolverTypeWrapper<PrayerBookEntry>;
+  PrayerEnsouled: ResolverTypeWrapper<PrayerEnsouled>;
+  PrayerEnsouledHead: ResolverTypeWrapper<PrayerEnsouledHead>;
+  PrayerHub: ResolverTypeWrapper<Omit<PrayerHub, 'bones'> & { bones: ResolversTypes['PrayerBones'] }>;
+  PrayerItem: ResolverTypeWrapper<PrayerItem>;
+  PrayerMethod: ResolverTypeWrapper<PrayerMethod>;
+  PrayerRemains: ResolverTypeWrapper<Omit<PrayerRemains, 'methods'> & { methods: Array<ResolversTypes['PrayerRemainsMethod']> }>;
+  PrayerRemainsMethod: ResolverTypeWrapper<RemainsXpModel>;
+  PrayerUnlock: ResolverTypeWrapper<PrayerUnlock>;
   PriceAverage: ResolverTypeWrapper<PriceAverage>;
   PricePoint: ResolverTypeWrapper<PricePoint>;
   Query: ResolverTypeWrapper<Record<PropertyKey, never>>;
@@ -2603,6 +2771,17 @@ export type ResolversParentTypes = ResolversObject<{
   Material: Material;
   MoneyMaker: MoneyMakerModel;
   PouchCapacityStep: PouchCapacityStep;
+  PrayerBones: Omit<PrayerBones, 'remains'> & { remains: Array<ResolversParentTypes['PrayerRemains']> };
+  PrayerBook: PrayerBook;
+  PrayerBookEntry: PrayerBookEntry;
+  PrayerEnsouled: PrayerEnsouled;
+  PrayerEnsouledHead: PrayerEnsouledHead;
+  PrayerHub: Omit<PrayerHub, 'bones'> & { bones: ResolversParentTypes['PrayerBones'] };
+  PrayerItem: PrayerItem;
+  PrayerMethod: PrayerMethod;
+  PrayerRemains: Omit<PrayerRemains, 'methods'> & { methods: Array<ResolversParentTypes['PrayerRemainsMethod']> };
+  PrayerRemainsMethod: RemainsXpModel;
+  PrayerUnlock: PrayerUnlock;
   PriceAverage: PriceAverage;
   PricePoint: PricePoint;
   Query: Record<PropertyKey, never>;
@@ -3479,6 +3658,117 @@ export type PouchCapacityStepResolvers<ContextType = Context, ParentType extends
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
+export type PrayerBonesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerBones'] = ResolversParentTypes['PrayerBones']> = ResolversObject<{
+  methods?: Resolver<Array<ResolversTypes['PrayerMethod']>, ParentType, ContextType>;
+  remains?: Resolver<Array<ResolversTypes['PrayerRemains']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type PrayerBookResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerBook'] = ResolversParentTypes['PrayerBook']> = ResolversObject<{
+  baseResistance?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  prayers?: Resolver<Array<ResolversTypes['PrayerBookEntry']>, ParentType, ContextType>;
+  resistancePerBonus?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type PrayerBookEntryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerBookEntry'] = ResolversParentTypes['PrayerBookEntry']> = ResolversObject<{
+  conflictsWith?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
+  drainEffect?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  effect?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  group?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  overhead?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  secondsPerPoint?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  unlock?: Resolver<Maybe<ResolversTypes['PrayerUnlock']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type PrayerEnsouledResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerEnsouled'] = ResolversParentTypes['PrayerEnsouled']> = ResolversObject<{
+  heads?: Resolver<Array<ResolversTypes['PrayerEnsouledHead']>, ParentType, ContextType>;
+  headsPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type PrayerEnsouledHeadResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerEnsouledHead'] = ResolversParentTypes['PrayerEnsouledHead']> = ResolversObject<{
+  costPerHead?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  creature?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  magicXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  prayerXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['PrayerItem']>, ParentType, ContextType>;
+  slayerNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  slayerTask?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  spell?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type PrayerHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerHub'] = ResolversParentTypes['PrayerHub']> = ResolversObject<{
+  bones?: Resolver<ResolversTypes['PrayerBones'], ParentType, ContextType>;
+  ensouled?: Resolver<ResolversTypes['PrayerEnsouled'], ParentType, ContextType>;
+  prayers?: Resolver<ResolversTypes['PrayerBook'], ParentType, ContextType>;
+}>;
+
+export type PrayerItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerItem'] = ResolversParentTypes['PrayerItem']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type PrayerMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerMethod'] = ResolversParentTypes['PrayerMethod']> = ResolversObject<{
+  batchSize?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  batchUnit?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  bonesPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['PrayerItem']>, ParentType, ContextType>;
+  magicLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  prayerLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  unnoteFee?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  unnoteNpc?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wildernessLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type PrayerRemainsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerRemains'] = ResolversParentTypes['PrayerRemains']> = ResolversObject<{
+  baseXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  methods?: Resolver<Array<ResolversTypes['PrayerRemainsMethod']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  shards?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type PrayerRemainsMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerRemainsMethod'] = ResolversParentTypes['PrayerRemainsMethod']> = ResolversObject<{
+  costPerBone?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  method?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type PrayerUnlockResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PrayerUnlock'] = ResolversParentTypes['PrayerUnlock']> = ResolversObject<{
+  from?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  replaces?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type PriceAverageResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PriceAverage'] = ResolversParentTypes['PriceAverage']> = ResolversObject<{
   avgHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   avgLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
@@ -3510,6 +3800,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
+  prayerHub?: Resolver<ResolversTypes['PrayerHub'], ParentType, ContextType>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
   quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
   rangedHub?: Resolver<ResolversTypes['RangedHub'], ParentType, ContextType>;
@@ -4203,6 +4494,17 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Material?: MaterialResolvers<ContextType>;
   MoneyMaker?: MoneyMakerResolvers<ContextType>;
   PouchCapacityStep?: PouchCapacityStepResolvers<ContextType>;
+  PrayerBones?: PrayerBonesResolvers<ContextType>;
+  PrayerBook?: PrayerBookResolvers<ContextType>;
+  PrayerBookEntry?: PrayerBookEntryResolvers<ContextType>;
+  PrayerEnsouled?: PrayerEnsouledResolvers<ContextType>;
+  PrayerEnsouledHead?: PrayerEnsouledHeadResolvers<ContextType>;
+  PrayerHub?: PrayerHubResolvers<ContextType>;
+  PrayerItem?: PrayerItemResolvers<ContextType>;
+  PrayerMethod?: PrayerMethodResolvers<ContextType>;
+  PrayerRemains?: PrayerRemainsResolvers<ContextType>;
+  PrayerRemainsMethod?: PrayerRemainsMethodResolvers<ContextType>;
+  PrayerUnlock?: PrayerUnlockResolvers<ContextType>;
   PriceAverage?: PriceAverageResolvers<ContextType>;
   PricePoint?: PricePointResolvers<ContextType>;
   Query?: QueryResolvers<ContextType>;

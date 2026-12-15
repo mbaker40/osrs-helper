@@ -88,5 +88,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'ammunition', label: 'Ammunition', load: () => import('./ranged/AmmunitionTab') },
     { id: 'gear', label: 'Ranged gear', load: () => import('./gear/GearTab') },
   ],
+  prayer: [
+    { id: 'bones', label: 'Bones and altars', load: () => import('./prayer/BonesTab') },
+    { id: 'prayers', label: 'Prayers', load: () => import('./prayer/PrayersTab') },
+    { id: 'ensouled', label: 'Ensouled heads', load: () => import('./prayer/EnsouledTab') },
+  ],
   // hub-registry:insert
 };

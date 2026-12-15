@@ -26,6 +26,7 @@ import {
 } from './skills/firemaking/index.js';
 import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
 import { RANGED_DATA_INFO, gpPerStrength, rangedHub } from './skills/ranged/index.js';
+import { PRAYER_DATA_INFO, costWith, prayerHub } from './skills/prayer/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 import {
@@ -80,6 +81,7 @@ export const resolvers: Resolvers = {
         ...STRENGTH_DATA_INFO.notes,
         ...GEAR_DATA_INFO.notes,
         ...RANGED_DATA_INFO.notes,
+        ...PRAYER_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -96,6 +98,7 @@ export const resolvers: Resolvers = {
     strengthHub: (_p, _a, ctx) => strengthHub(ctx.snapshots),
     gear: (_p, { skill }, ctx) => gearFor(skill, ctx.snapshots),
     rangedHub: (_p, _a, ctx) => rangedHub(ctx.snapshots),
+    prayerHub: (_p, _a, ctx) => prayerHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -235,6 +238,32 @@ export const resolvers: Resolvers = {
   RangedEnchantedBolt: {
     price: async (b, _a, ctx) =>
       b.itemId == null ? null : (await ctx.sources.prices.book()).byId(b.itemId),
+  },
+  PrayerItem: {
+    price: async (i, _a, ctx) => (await ctx.sources.prices.book()).find(i.itemId, i.item),
+  },
+  PrayerRemains: {
+    // By id only: bones without a GE id are not sold there.
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+  },
+  PrayerRemainsMethod: {
+    costPerBone: async (m, _a, ctx) => {
+      if (m.itemId == null) return null;
+      const book = await ctx.sources.prices.book();
+      return costWith(book.byId(m.itemId), m.extras, (i) => book.find(i.itemId, i.item));
+    },
+  },
+  PrayerUnlock: {
+    price: async (u, _a, ctx) =>
+      u.itemId == null ? null : (await ctx.sources.prices.book()).byId(u.itemId),
+  },
+  PrayerEnsouledHead: {
+    price: async (h, _a, ctx) => (await ctx.sources.prices.book()).find(h.itemId, h.name),
+    costPerHead: async (h, _a, ctx) => {
+      const book = await ctx.sources.prices.book();
+      return costWith(book.find(h.itemId, h.name), h.runes, (r) => book.find(r.itemId, r.item));
+    },
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

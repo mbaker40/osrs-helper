@@ -1,0 +1,680 @@
+{
+  "skill": "prayer",
+  "syncedAt": "2026-12-15T23:40:59.598Z",
+  "sources": [
+    {
+      "label": "Ensouled head",
+      "url": "https://oldschool.runescape.wiki/w/Ensouled_head?action=raw"
+    },
+    {
+      "label": "Reanimation spells",
+      "url": "https://oldschool.runescape.wiki/w/Reanimation_spells?action=raw"
+    },
+    {
+      "label": "Pay-to-play Prayer training",
+      "url": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "headsPerHour": 220,
+  "heads": [
+    {
+      "id": "ensouled-goblin-head",
+      "name": "Ensouled goblin head",
+      "itemId": 13448,
+      "creature": "Reanimated goblin",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 130,
+      "wikiPage": "Ensouled goblin head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-monkey-head",
+      "name": "Ensouled monkey head",
+      "itemId": 13451,
+      "creature": "Reanimated monkey",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 182,
+      "wikiPage": "Ensouled monkey head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-imp-head",
+      "name": "Ensouled imp head",
+      "itemId": 13454,
+      "creature": "Reanimated imp",
+      "slayerTask": "no",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 286,
+      "wikiPage": "Ensouled imp head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-minotaur-head",
+      "name": "Ensouled minotaur head",
+      "itemId": 13457,
+      "creature": "Reanimated minotaur",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 364,
+      "wikiPage": "Ensouled minotaur head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-scorpion-head",
+      "name": "Ensouled scorpion head",
+      "itemId": 13460,
+      "creature": "Reanimated scorpion",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 454,
+      "wikiPage": "Ensouled scorpion head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-bear-head",
+      "name": "Ensouled bear head",
+      "itemId": 13463,
+      "creature": "Reanimated bear",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 480,
+      "wikiPage": "Ensouled bear head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-unicorn-head",
+      "name": "Ensouled unicorn head",
+      "itemId": 13466,
+      "creature": "Reanimated unicorn",
+      "slayerTask": "no",
+      "slayerNote": "",
+      "spell": "Basic Reanimation",
+      "magicLevel": 16,
+      "magicXp": 32,
+      "prayerXp": 494,
+      "wikiPage": "Ensouled unicorn head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-dog-head",
+      "name": "Ensouled dog head",
+      "itemId": 13469,
+      "creature": "Reanimated dog",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 520,
+      "wikiPage": "Ensouled dog head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-chaos-druid-head",
+      "name": "Ensouled chaos druid head",
+      "itemId": 13472,
+      "creature": "Reanimated chaos druid",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 584,
+      "wikiPage": "Ensouled chaos druid head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-giant-head",
+      "name": "Ensouled giant head",
+      "itemId": 13475,
+      "creature": "Reanimated giant",
+      "slayerTask": "partial",
+      "slayerNote": "Only works for Hill Giant tasks, regardless of the type of giant the head was obtained from.",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 650,
+      "wikiPage": "Ensouled giant head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-ogre-head",
+      "name": "Ensouled ogre head",
+      "itemId": 13478,
+      "creature": "Reanimated ogre",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 716,
+      "wikiPage": "Ensouled ogre head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-elf-head",
+      "name": "Ensouled elf head",
+      "itemId": 13481,
+      "creature": "Reanimated elf",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 754,
+      "wikiPage": "Ensouled elf head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-troll-head",
+      "name": "Ensouled troll head",
+      "itemId": 13484,
+      "creature": "Reanimated troll",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 780,
+      "wikiPage": "Ensouled troll head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-horror-head",
+      "name": "Ensouled horror head",
+      "itemId": 13487,
+      "creature": "Reanimated horror",
+      "slayerTask": "partial",
+      "slayerNote": "Only works for jungle horror tasks, regardless of the type of horror the head was obtained from.",
+      "spell": "Adept Reanimation",
+      "magicLevel": 41,
+      "magicXp": 80,
+      "prayerXp": 832,
+      "wikiPage": "Ensouled horror head",
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "ensouled-kalphite-head",
+      "name": "Ensouled kalphite head",
+      "itemId": 13490,
+      "creature": "Reanimated kalphite",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 884,
+      "wikiPage": "Ensouled kalphite head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-dagannoth-head",
+      "name": "Ensouled dagannoth head",
+      "itemId": 13493,
+      "creature": "Reanimated dagannoth",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 936,
+      "wikiPage": "Ensouled dagannoth head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-bloodveld-head",
+      "name": "Ensouled bloodveld head",
+      "itemId": 13496,
+      "creature": "Reanimated bloodveld",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 1040,
+      "wikiPage": "Ensouled bloodveld head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-tzhaar-head",
+      "name": "Ensouled tzhaar head",
+      "itemId": 13499,
+      "creature": "Reanimated TzHaar",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 1104,
+      "wikiPage": "Ensouled tzhaar head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-demon-head",
+      "name": "Ensouled demon head",
+      "itemId": 13502,
+      "creature": "Reanimated demon",
+      "slayerTask": "partial",
+      "slayerNote": "Only works for lesser demon tasks, regardless of the type of demon the head was obtained from.",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 1170,
+      "wikiPage": "Ensouled demon head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-hellhound-head",
+      "name": "Ensouled hellhound head",
+      "itemId": 26997,
+      "creature": "Reanimated hellhound",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Expert Reanimation",
+      "magicLevel": 72,
+      "magicXp": 138,
+      "prayerXp": 1200,
+      "wikiPage": "Ensouled hellhound head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "ensouled-aviansie-head",
+      "name": "Ensouled aviansie head",
+      "itemId": 13505,
+      "creature": "Reanimated aviansie",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Master Reanimation",
+      "magicLevel": 90,
+      "magicXp": 170,
+      "prayerXp": 1234,
+      "wikiPage": "Ensouled aviansie head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "ensouled-abyssal-head",
+      "name": "Ensouled abyssal head",
+      "itemId": 13508,
+      "creature": "Reanimated abyssal",
+      "slayerTask": "yes",
+      "slayerNote": "",
+      "spell": "Master Reanimation",
+      "magicLevel": 90,
+      "magicXp": 170,
+      "prayerXp": 1300,
+      "wikiPage": "Ensouled abyssal head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": "ensouled-dragon-head",
+      "name": "Ensouled dragon head",
+      "itemId": 13511,
+      "creature": "Reanimated dragon",
+      "slayerTask": "no",
+      "slayerNote": "",
+      "spell": "Master Reanimation",
+      "magicLevel": 90,
+      "magicXp": 170,
+      "prayerXp": 1560,
+      "wikiPage": "Ensouled dragon head",
+      "runes": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 4
+        }
+      ]
+    }
+  ]
+}

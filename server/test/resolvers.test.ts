@@ -1351,4 +1351,168 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('joins live prices onto the Prayer tabs', async () => {
+    const stamp = {
+      skill: 'prayer' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const bone = {
+      id: 'snape-grass',
+      name: 'Snape grass',
+      itemId: 231 as number | null,
+      kind: 'bones' as const,
+      level: 1,
+      baseXp: 10,
+      shards: 40,
+      xp: [
+        { method: 'bury' as const, xp: 10 },
+        { method: 'libation-bowl' as const, xp: 200 },
+      ],
+      wikiPage: 'Snape grass',
+    };
+    const method = {
+      id: 'bury' as 'bury' | 'libation-bowl',
+      name: 'Bury',
+      prayerLevel: 1,
+      magicLevel: null,
+      quest: null,
+      bonesPerHour: null,
+      unnoteFee: null,
+      unnoteNpc: null,
+      inputs: [] as { item: string; itemId: number | null; quantity: number }[],
+      batchSize: 1,
+      batchUnit: 'bone' as 'bone' | 'shard',
+      wildernessLevel: null,
+      wikiPage: 'Remains',
+    };
+    const prayer = {
+      id: 'zeal',
+      name: 'Zeal',
+      level: 84,
+      effect: '+25% Attack',
+      drainEffect: 24,
+      secondsPerPoint: 1.5,
+      members: true,
+      overhead: false,
+      group: 'combined' as const,
+      conflictsWith: [],
+      unlock: {
+        name: 'Horn',
+        itemId: 231 as number | null,
+        from: 'A raid',
+        replaces: 'piety',
+        wikiPage: 'Horn of Bran',
+      },
+      wikiPage: 'Zeal',
+    };
+    const head = {
+      id: 'ensouled-bear-head',
+      name: 'Snape grass',
+      itemId: 231 as number | null,
+      creature: 'Reanimated bear',
+      slayerTask: 'yes' as const,
+      slayerNote: '',
+      spell: 'Basic Reanimation',
+      magicLevel: 16,
+      magicXp: 32,
+      prayerXp: 480,
+      runes: [{ item: 'Swamp tar', itemId: 1939 as number | null, quantity: 4 }],
+      wikiPage: 'Ensouled bear head',
+    };
+    const r = await run(
+      `{ prayerHub {
+        bones {
+          methods { id inputs { item price { high } } wikiUrl }
+          remains { id price { high } methods { method xp costPerBone } }
+        }
+        prayers { baseResistance prayers { id unlock { name replaces price { low } } } }
+        ensouled { headsPerHour heads { id costPerHead } }
+      } }`,
+      fixtureLoaders({
+        loadPrayerBones: () => ({
+          ...stamp,
+          methods: [
+            method,
+            {
+              ...method,
+              id: 'libation-bowl',
+              inputs: [{ item: 'Swamp tar', itemId: 1939, quantity: 1 }],
+              batchSize: 400,
+              batchUnit: 'shard',
+            },
+          ],
+          remains: [bone, { ...bone, id: 'untradeable', itemId: null }],
+        }),
+        loadPrayerPrayers: () => ({
+          ...stamp,
+          baseResistance: 60,
+          resistancePerBonus: 2,
+          prayers: [
+            prayer,
+            { ...prayer, id: 'piety', unlock: { ...prayer.unlock, itemId: null, replaces: null } },
+          ],
+        }),
+        loadPrayerEnsouled: () => ({
+          ...stamp,
+          headsPerHour: 220,
+          heads: [
+            head,
+            {
+              ...head,
+              id: 'no-rune-price',
+              runes: [{ item: 'Nothing', itemId: null, quantity: 1 }],
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.prayerHub).toEqual({
+      bones: {
+        methods: [
+          { id: 'bury', inputs: [], wikiUrl: 'https://oldschool.runescape.wiki/w/Remains' },
+          {
+            id: 'libation-bowl',
+            inputs: [{ item: 'Swamp tar', price: { high: 4 } }],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Remains',
+          },
+        ],
+        remains: [
+          {
+            id: 'snape-grass',
+            price: { high: 300 },
+            methods: [
+              { method: 'bury', xp: 10, costPerBone: 300 },
+              // 40 shards are a tenth of a jug: 300 + 0.1 × 4.
+              { method: 'libation-bowl', xp: 200, costPerBone: 300.4 },
+            ],
+          },
+          {
+            id: 'untradeable',
+            price: null,
+            methods: [
+              { method: 'bury', xp: 10, costPerBone: null },
+              { method: 'libation-bowl', xp: 200, costPerBone: null },
+            ],
+          },
+        ],
+      },
+      prayers: {
+        baseResistance: 60,
+        prayers: [
+          { id: 'zeal', unlock: { name: 'Horn', replaces: 'piety', price: { low: 280 } } },
+          { id: 'piety', unlock: { name: 'Horn', replaces: null, price: null } },
+        ],
+      },
+      ensouled: {
+        headsPerHour: 220,
+        heads: [
+          { id: 'ensouled-bear-head', costPerHead: 316 },
+          { id: 'no-rune-price', costPerHead: null },
+        ],
+      },
+    });
+  });
 });

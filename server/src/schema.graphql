@@ -58,6 +58,8 @@ type Query {
   gear(skill: ID!): GearTab!
   "Ranged unique tab: ammunition, enchanted bolts and Ava's devices."
   rangedHub: RangedHub!
+  "Prayer unique tabs: bones and altars, prayers, and ensouled heads."
+  prayerHub: PrayerHub!
 }
 
 enum AccountType {
@@ -1965,5 +1967,148 @@ type RangedRecoveryDevice {
   recoveryRate: Float!
   "Average uses of one piece of ammunition."
   uses: Float!
+  wikiUrl: String!
+}
+
+type PrayerHub {
+  bones: PrayerBones!
+  prayers: PrayerBook!
+  ensouled: PrayerEnsouled!
+}
+
+"An item used up with bones, or a rune."
+type PrayerItem {
+  item: String!
+  itemId: Int
+  quantity: Float!
+  price: ItemPrice
+}
+
+type PrayerBones {
+  "When the snapshot was synced. Null until `pnpm sync:prayer` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  methods: [PrayerMethod!]!
+  "Bones and demonic ashes, lowest base XP first."
+  remains: [PrayerRemains!]!
+}
+
+"One way of turning bones or ashes into Prayer XP."
+type PrayerMethod {
+  id: ID!
+  name: String!
+  "Prayer level the place needs. A bone can need more."
+  prayerLevel: Int!
+  magicLevel: Int
+  quest: String
+  "Bones used up in an hour by the Wiki's rate. Null when no page gives one."
+  bonesPerHour: Float
+  "Coins to unnote one bone beside the altar, paid to unnoteNpc. Not part of any cost."
+  unnoteFee: Int
+  unnoteNpc: String
+  "Used up with every batchSize bones or shards."
+  inputs: [PrayerItem!]!
+  batchSize: Int!
+  "bone or shard."
+  batchUnit: String!
+  "Set when the place is in the Wilderness."
+  wildernessLevel: Int
+  wikiUrl: String!
+}
+
+type PrayerRemains {
+  id: ID!
+  name: String!
+  itemId: Int
+  "bones or ashes."
+  kind: String!
+  level: Int!
+  "XP for burying or scattering one."
+  baseXp: Float!
+  "Blessed bone shards from one. Null when it cannot be blessed."
+  shards: Int
+  "Null when it is not sold on the Grand Exchange."
+  price: ItemPrice
+  methods: [PrayerRemainsMethod!]!
+  wikiUrl: String!
+}
+
+type PrayerRemainsMethod {
+  "Id of a PrayerMethod."
+  method: ID!
+  "XP for one. The Chaos altar's is the average per bone used up."
+  xp: Float!
+  "One bone and its share of the method's inputs at the latest buy prices. Null when any has no price."
+  costPerBone: Float
+}
+
+type PrayerBook {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Drain resistance = baseResistance + resistancePerBonus x prayer bonus."
+  baseResistance: Int
+  resistancePerBonus: Int
+  "Every prayer, lowest level first."
+  prayers: [PrayerBookEntry!]!
+}
+
+type PrayerBookEntry {
+  "Stable slug. The unlocked tick is prayers-<id>."
+  id: ID!
+  name: String!
+  level: Int!
+  effect: String!
+  drainEffect: Float!
+  "At no prayer bonus."
+  secondsPerPoint: Float!
+  members: Boolean!
+  overhead: Boolean!
+  "defence, offence, combined, overhead or none."
+  group: String!
+  "Ids of the prayers that cannot be on at the same time."
+  conflictsWith: [ID!]!
+  "Null when the level is enough."
+  unlock: PrayerUnlock
+  wikiUrl: String!
+}
+
+type PrayerUnlock {
+  "The item to use, or the activity to complete."
+  name: String!
+  itemId: Int
+  "Where the item comes from. Null for an activity."
+  from: String
+  "Id of the prayer it replaces for good."
+  replaces: ID
+  price: ItemPrice
+  wikiUrl: String!
+}
+
+type PrayerEnsouled {
+  syncedAt: String
+  sources: [DataSource!]!
+  "The Wiki's most heads an hour, with high combat stats."
+  headsPerHour: Float
+  "Lowest XP first within each spell."
+  heads: [PrayerEnsouledHead!]!
+}
+
+type PrayerEnsouledHead {
+  id: ID!
+  name: String!
+  itemId: Int
+  creature: String!
+  "yes, partial or no."
+  slayerTask: String!
+  slayerNote: String!
+  spell: String!
+  magicLevel: Int!
+  magicXp: Float!
+  prayerXp: Float!
+  "Runes for one cast, which reanimates one head."
+  runes: [PrayerItem!]!
+  price: ItemPrice
+  "The head and its runes at the latest buy prices. Null when any has no price."
+  costPerHead: Float
   wikiUrl: String!
 }

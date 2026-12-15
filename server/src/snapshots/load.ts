@@ -24,6 +24,9 @@ import {
   type GearSnapshot,
   type StrengthMaxHitSnapshot,
   type RangedAmmunitionSnapshot,
+  type PrayerBonesSnapshot,
+  type PrayerEnsouledSnapshot,
+  type PrayerPrayersSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -221,6 +224,18 @@ export function loadGear(): GearSnapshot | null {
 
 export function loadRangedAmmunition(): RangedAmmunitionSnapshot | null {
   return read<RangedAmmunitionSnapshot>('skills/ranged/ammunition.json');
+}
+
+export function loadPrayerBones(): PrayerBonesSnapshot | null {
+  return read<PrayerBonesSnapshot>('skills/prayer/bones.json');
+}
+
+export function loadPrayerPrayers(): PrayerPrayersSnapshot | null {
+  return read<PrayerPrayersSnapshot>('skills/prayer/prayers.json');
+}
+
+export function loadPrayerEnsouled(): PrayerEnsouledSnapshot | null {
+  return read<PrayerEnsouledSnapshot>('skills/prayer/ensouled.json');
 }
 
 export interface SnapshotInfo {
@@ -442,6 +457,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/ranged/ammunition',
       syncedAt: ammunition.syncedAt,
       rows: ammunition.ammunition.length + ammunition.enchantedBolts.length,
+    });
+  const bones = loadPrayerBones();
+  if (bones)
+    out.push({
+      name: 'skills/prayer/bones',
+      syncedAt: bones.syncedAt,
+      rows: bones.remains.length + bones.methods.length,
+    });
+  const prayerBook = loadPrayerPrayers();
+  if (prayerBook)
+    out.push({
+      name: 'skills/prayer/prayers',
+      syncedAt: prayerBook.syncedAt,
+      rows: prayerBook.prayers.length,
+    });
+  const ensouled = loadPrayerEnsouled();
+  if (ensouled)
+    out.push({
+      name: 'skills/prayer/ensouled',
+      syncedAt: ensouled.syncedAt,
+      rows: ensouled.heads.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

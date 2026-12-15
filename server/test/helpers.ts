@@ -66,6 +66,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadStrengthMaxHit: () => null,
   loadGear: () => null,
   loadRangedAmmunition: () => null,
+  loadPrayerBones: () => null,
+  loadPrayerPrayers: () => null,
+  loadPrayerEnsouled: () => null,
   listSnapshots: () => [],
   ...over,
 });

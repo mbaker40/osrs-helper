@@ -1,6 +1,19 @@
 {
   "skill": "prayer",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "bones",
+      "label": "Bones and altars"
+    },
+    {
+      "id": "prayers",
+      "label": "Prayers"
+    },
+    {
+      "id": "ensouled",
+      "label": "Ensouled heads"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Prayer training"
 }

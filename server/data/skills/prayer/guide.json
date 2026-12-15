@@ -1,0 +1,110 @@
+{
+  "skill": "prayer",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 70,
+        "method": "Offer dagannoth bones at the Chaos altar",
+        "requirements": ["Dagannoth bones"],
+        "xpPerHourLow": 875000,
+        "xpPerHourHigh": 1670000,
+        "gpPerHour": -11751000,
+        "notes": "Level 38 Wilderness with player killers: the top rate takes noted bones, unnoted for 50 coins each, and the cost is at the low rate.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 99,
+        "method": "Offer superior dragon bones at the Chaos altar",
+        "requirements": ["Superior dragon bones"],
+        "xpPerHourLow": 1050000,
+        "xpPerHourHigh": 2000000,
+        "gpPerHour": -19755000,
+        "notes": "Level 38 Wilderness with player killers: the top rate takes noted bones, unnoted for 50 coins each, and the cost is at the low rate.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 70,
+        "method": "Offer dragon bones at a gilded altar",
+        "requirements": ["Construction 75 or a host's gilded altar", "Two lit incense burners", "Dragon bones"],
+        "xpPerHourLow": 269640,
+        "xpPerHourHigh": 269640,
+        "gpPerHour": -4268401,
+        "notes": "Low effort, not truly AFK: this is the rate when you do not use each bone on the altar by hand.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 99,
+        "method": "Offer superior dragon bones at a gilded altar",
+        "requirements": [
+          "Construction 75 or a host's gilded altar",
+          "Two lit incense burners",
+          "Superior dragon bones"
+        ],
+        "xpPerHourLow": 561750,
+        "xpPerHourHigh": 561750,
+        "gpPerHour": -21082478,
+        "notes": "Low effort, not truly AFK: this is the rate when you do not use each bone on the altar by hand.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Do four quests with Prayer XP",
+        "requirements": [
+          "The Restless Ghost",
+          "Priest in Peril",
+          "Recruitment Drive",
+          "Holy Grail",
+          "Black Knights' Fortress",
+          "Druidic Ritual",
+          "Merlin's Crystal",
+          "Attack 20",
+          "12 quest points"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No Prayer method makes a profit, so this track is the cheapest; these quests give 14,531 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 70,
+        "method": "Reanimate ensouled bear heads",
+        "requirements": ["Magic 16", "Arceuus spellbook", "Ensouled bear heads"],
+        "xpPerHourLow": 105600,
+        "xpPerHourHigh": 105600,
+        "gpPerHour": -191136,
+        "notes": "A small loss; the rate needs high combat stats, and few heads trade, so buy them ahead.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 99,
+        "method": "Reanimate ensouled giant heads",
+        "requirements": ["Magic 41", "Arceuus spellbook", "Ensouled giant heads"],
+        "xpPerHourLow": 143000,
+        "xpPerHourHigh": 143000,
+        "gpPerHour": -284570,
+        "notes": "A small loss; the rate needs high combat stats, and few heads trade, so buy them ahead.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Prayer_training"
+      }
+    ]
+  }
+}
