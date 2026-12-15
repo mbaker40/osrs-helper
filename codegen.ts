@@ -1,0 +1,27 @@
+import type { CodegenConfig } from '@graphql-codegen/cli';
+
+// One schema file is the source of truth for both packages.
+const config: CodegenConfig = {
+  overwrite: true,
+  schema: 'server/src/schema.graphql',
+  ignoreNoDocuments: true,
+  generates: {
+    'server/src/__generated__/resolvers-types.ts': {
+      plugins: ['typescript', 'typescript-resolvers'],
+      config: {
+        contextType: '../context.js#Context',
+        useIndexSignature: true,
+        useTypeImports: true,
+        defaultScalarType: 'unknown',
+      },
+    },
+    'client/src/gql/': {
+      documents: ['client/src/**/*.{ts,tsx}', '!client/src/gql/**'],
+      preset: 'client',
+      config: { useTypeImports: true, defaultScalarType: 'unknown', enumsAsTypes: true },
+      presetConfig: { fragmentMasking: false },
+    },
+  },
+};
+
+export default config;

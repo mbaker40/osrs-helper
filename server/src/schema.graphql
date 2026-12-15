@@ -1,0 +1,299 @@
+"""
+osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+generates server resolver types and client operation types from it.
+"""
+type Query {
+  "Levels and XP for every skill from the official OSRS Hiscores."
+  hiscores(username: String!): Hiscores!
+  "Latest Grand Exchange prices (OSRS Wiki prices API) for the given item names."
+  prices(itemNames: [String!]!): [ItemPrice!]!
+  "Everything the planner shows for one account at one Sailing level."
+  plan(input: PlanInput!): Plan!
+  "Levels where the recommended method, boats, crew slots or quests change."
+  breakpoints(input: PlanInput!): [Breakpoint!]!
+  "When the hand-maintained data was last checked, and where it came from."
+  dataInfo: DataInfo!
+  "Sailing recipes found in the OSRS Wiki's structured data (for debugging the wiki source)."
+  wikiRecipes: [WikiRecipe!]!
+}
+
+type Hiscores {
+  username: String!
+  skills: [Skill!]!
+  "Null if the Hiscores don't list Sailing for this player."
+  sailing: Skill
+  fetchedAt: String!
+}
+
+type Skill {
+  name: String!
+  level: Int!
+  "Float, not Int: Overall XP can pass GraphQL's 32-bit Int limit."
+  xp: Float!
+  "Null when the player is unranked in this skill."
+  rank: Int
+}
+
+type ItemPrice {
+  itemId: Int!
+  name: String!
+  "Latest instant-buy price."
+  high: Int
+  "Latest instant-sell price."
+  low: Int
+  "Unix seconds of the latest instant-buy trade."
+  highTime: Int
+}
+
+"Quests, diaries and other non-Sailing unlocks that gate Sailing content."
+input AccountInput {
+  regicide: Boolean = false
+  touristTrap: Boolean = false
+  dragonSlayerI: Boolean = false
+  restlessGhost: Boolean = false
+  songOfTheElves: Boolean = false
+  lunarDiplomacy: Boolean = false
+  inAidOfTheMyreque: Boolean = false
+  fremennikTrials: Boolean = false
+  rfdPiratePete: Boolean = false
+  childrenOfTheSun: Boolean = false
+  royalTrouble: Boolean = false
+  fremennikExiles: Boolean = false
+  makingFriendsWithMyArm: Boolean = false
+  animalMagnetism: Boolean = false
+  hardFremennikDiary: Boolean = false
+  swanSong: Boolean = false
+  corsairCurse: Boolean = false
+  temporossSubdues: Int = 0
+}
+
+input PlanInput {
+  sailing: Int!
+  construction: Int!
+  fishing: Int!
+  magic: Int = 1
+  "Exact Sailing XP, if known (from the Hiscores or typed in)."
+  sailingXp: Int
+  "Target level for the XP-to-goal estimate. Defaults to the next breakpoint."
+  goalLevel: Int
+  "Ids of everything ticked off in the browser (upgrades, quests, pickups, crew)."
+  done: [String!]!
+  account: AccountInput!
+  "How many levels ahead the shopping list looks. Defaults to 10."
+  lookahead: Int = 10
+}
+
+type Plan {
+  level: Int!
+  active: Method!
+  semiAfk: Method!
+  fullAfk: Method!
+  "Charting, courier, bounty and trawling options at this level."
+  extras: [Method!]!
+  nextActions: [Action!]!
+  boats: [Boat!]!
+  boatSlots: Int!
+  crew: CrewPlan!
+  waters: [Water!]!
+  loadouts: [Loadout!]!
+  unlocksNow: [String!]!
+  quests: [Quest!]!
+  checklist: [ChecklistGroup!]!
+  shopping: ShoppingList!
+  xpGoal: XpGoal!
+  portTaskSlots: Int!
+}
+
+type Method {
+  kind: String!
+  title: String!
+  "Human-readable XP rate, for example \"~20–24k/hr\"."
+  rate: String!
+  "Low end of the XP/hr estimate, if numeric."
+  xpPerHourLow: Int
+  "High end of the XP/hr estimate, if numeric."
+  xpPerHourHigh: Int
+  detail: String!
+  "Why this method can't be done yet, if something is missing."
+  blockedBy: [String!]!
+  "The method to do instead while blocked."
+  fallback: String
+  "True when the rate is a rough estimate rather than a wiki figure."
+  estimated: Boolean!
+}
+
+type Action {
+  id: String!
+  kind: String!
+  title: String!
+  detail: String!
+  "Id to tick off when done (may differ from id)."
+  checkId: String
+}
+
+type Boat {
+  id: String!
+  name: String!
+  type: String!
+  role: String!
+  cost: Int!
+  parts: [BoatPart!]!
+}
+
+type BoatPart {
+  key: String!
+  label: String!
+  count: Int!
+  "Built tier, from your ticks. Null if nothing ticked."
+  built: Tier
+  "Best tier your Sailing and Construction levels allow."
+  best: Tier
+  "The next tier above `best`."
+  next: Tier
+  "A tier your Sailing level allows but your Construction level doesn't."
+  constructionBlocked: Tier
+  info: String!
+  "Ids to tick, one per tier at or below `best`."
+  checkIds: [String!]!
+  "True when `built` is below `best`."
+  upgradeAvailable: Boolean!
+  "Facility (single-tier) rather than a tiered part."
+  facility: Boolean!
+  "Where the levels and materials came from: wiki or curated."
+  source: String!
+}
+
+type Tier {
+  index: Int!
+  name: String!
+  sailing: Int!
+  construction: Int!
+  materials: [Material!]!
+  "Extra things you need that aren't bought (schematics, trial rewards)."
+  notes: String
+}
+
+type Material {
+  item: String!
+  quantity: Int!
+  price: ItemPrice
+}
+
+type CrewPlan {
+  slots: Int!
+  note: String!
+  assignments: [CrewAssignment!]!
+  recruits: [Crewmate!]!
+}
+
+type CrewAssignment {
+  activity: String!
+  crew: String!
+}
+
+type Crewmate {
+  id: String!
+  name: String!
+  level: Int!
+  "Helmsmanship / Privateering / Deckhandiness."
+  stats: String!
+  location: String!
+  requirements: String!
+  available: Boolean!
+  "Missing non-Sailing requirements."
+  missing: [String!]!
+  recruited: Boolean!
+}
+
+type Water {
+  name: String!
+  where: String!
+  protection: String!
+  level: Int!
+  "Which of your boats can enter, from your ticks."
+  boatsProtected: [String!]!
+  unlockable: Boolean!
+}
+
+type Loadout {
+  activity: String!
+  items: [String!]!
+}
+
+type Quest {
+  level: Int!
+  name: String!
+  xp: Int!
+  notes: String!
+  status: String!
+}
+
+type ChecklistGroup {
+  title: String!
+  items: [CheckItem!]!
+}
+
+type CheckItem {
+  id: String!
+  label: String!
+  detail: String!
+  done: Boolean!
+}
+
+type ShoppingList {
+  fromLevel: Int!
+  toLevel: Int!
+  lines: [ShoppingLine!]!
+  "Upgrades the list covers."
+  upgrades: [ShoppingUpgrade!]!
+}
+
+type ShoppingLine {
+  item: String!
+  quantity: Int!
+  forUpgrades: [String!]!
+  price: ItemPrice
+  "quantity × latest price, if a price was found."
+  total: Float
+}
+
+type ShoppingUpgrade {
+  id: String!
+  label: String!
+  sailing: Int!
+}
+
+type XpGoal {
+  currentXp: Int!
+  currentLevel: Int!
+  goalLevel: Int!
+  goalXp: Int!
+  remaining: Int!
+  activeTitle: String!
+  activeHours: Float
+  semiAfkTitle: String!
+  semiAfkHours: Float
+  "True when currentXp is the minimum for the level rather than an exact figure."
+  xpIsEstimate: Boolean!
+}
+
+type Breakpoint {
+  level: Int!
+  changes: [String!]!
+}
+
+type DataInfo {
+  lastChecked: String!
+  sources: [String!]!
+  notes: [String!]!
+}
+
+type WikiRecipe {
+  pageName: String!
+  output: String
+  "raft, skiff or sloop when the wiki has a separate recipe per boat."
+  boat: String
+  sailingLevel: Int
+  constructionLevel: Int
+  materials: [Material!]!
+}

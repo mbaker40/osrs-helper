@@ -1,0 +1,4 @@
+pnpm-lock.yaml
+**/__generated__/**
+client/src/gql/**
+dist
