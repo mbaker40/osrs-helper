@@ -11,8 +11,6 @@
   },
   "dependencies": {
     "@apollo/client": "^4.3.11",
-    "@fontsource/pixelify-sans": "^5.3.1",
-    "@fontsource/source-sans-3": "^5.3.2",
     "@mantine/core": "^9.9.1",
     "@mantine/hooks": "^9.9.1",
     "graphql": "^17.1.0",
