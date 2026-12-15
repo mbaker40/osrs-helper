@@ -8,6 +8,7 @@ import {
   listSkills,
   requireSkill,
 } from './hub/hub.js';
+import { GEAR_DATA_INFO, gearFor } from './hub/gear.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
 import { COOKING_DATA_INFO, cookingHub, gpPerHitpoint } from './skills/cooking/index.js';
@@ -32,6 +33,7 @@ import {
   saleValue,
   smithingHub,
 } from './skills/smithing/index.js';
+import { STRENGTH_DATA_INFO, strengthHub } from './skills/strength/index.js';
 import { WOODCUTTING_DATA_INFO, treeGpPerXp, woodcuttingHub } from './skills/woodcutting/index.js';
 
 export const resolvers: Resolvers = {
@@ -74,6 +76,8 @@ export const resolvers: Resolvers = {
         ...FISHING_DATA_INFO.notes,
         ...FIREMAKING_DATA_INFO.notes,
         ...CONSTRUCTION_DATA_INFO.notes,
+        ...STRENGTH_DATA_INFO.notes,
+        ...GEAR_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -87,6 +91,8 @@ export const resolvers: Resolvers = {
     fishingHub: (_p, _a, ctx) => fishingHub(ctx.snapshots),
     firemakingHub: (_p, _a, ctx) => firemakingHub(ctx.snapshots),
     constructionHub: (_p, _a, ctx) => constructionHub(ctx.snapshots),
+    strengthHub: (_p, _a, ctx) => strengthHub(ctx.snapshots),
+    gear: (_p, { skill }, ctx) => gearFor(skill, ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -208,6 +214,11 @@ export const resolvers: Resolvers = {
   },
   ConstructionSpellRune: {
     price: async (r, _a, ctx) => (await ctx.sources.prices.book()).find(r.itemId, r.item),
+  },
+  GearItem: {
+    // By id only: an item without a GE id is not sold there.
+    price: async (i, _a, ctx) =>
+      i.itemId == null ? null : (await ctx.sources.prices.book()).byId(i.itemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

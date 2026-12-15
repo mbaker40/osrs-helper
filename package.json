@@ -28,6 +28,8 @@
     "sync:fishing": "pnpm --filter server sync:fishing",
     "sync:firemaking": "pnpm --filter server sync:firemaking",
     "sync:construction": "pnpm --filter server sync:construction",
+    "sync:strength": "pnpm --filter server sync:strength",
+    "sync:gear": "pnpm --filter server sync:gear",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

@@ -1,6 +1,11 @@
 {
   "skill": "ranged",
   "variant": "combat",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "gear",
+      "label": "Ranged gear"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Ranged training"
 }

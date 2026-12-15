@@ -21,6 +21,8 @@
     "sync:fishing": "tsx scripts/sync-fishing.ts",
     "sync:firemaking": "tsx scripts/sync-firemaking.ts",
     "sync:construction": "tsx scripts/sync-construction.ts",
+    "sync:strength": "tsx scripts/sync-strength.ts",
+    "sync:gear": "tsx scripts/sync-gear.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

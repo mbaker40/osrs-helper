@@ -63,6 +63,8 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadConstructionHomes: () => null,
   loadConstructionMilestones: () => null,
   loadConstructionPlanks: () => null,
+  loadStrengthMaxHit: () => null,
+  loadGear: () => null,
   listSnapshots: () => [],
   ...over,
 });

@@ -1342,3 +1342,146 @@ export interface ConstructionPlanksSnapshot {
   tripsPerPayment: number;
   servants: ConstructionServantRow[];
 }
+
+/* ---------- Shared gear tab (written by `pnpm sync:gear`, never by hand) ---------- */
+
+/** Skills whose hub shows the gear tab. */
+export const GEAR_SKILLS = ['strength', 'ranged', 'magic'] as const;
+export type GearSkill = (typeof GEAR_SKILLS)[number];
+
+/** Equipment slots as the Wiki names them. `2h` fills the weapon and shield slots. */
+export const GEAR_SLOTS = [
+  'weapon',
+  '2h',
+  'shield',
+  'ammo',
+  'head',
+  'neck',
+  'cape',
+  'body',
+  'legs',
+  'hands',
+  'feet',
+  'ring',
+] as const;
+export type GearSlot = (typeof GEAR_SLOTS)[number];
+
+export interface GearBonuses {
+  stab: number;
+  slash: number;
+  crush: number;
+  ranged: number;
+  magic: number;
+  strength: number;
+  rangedStrength: number;
+  /** Magic damage in percent. Can be a fraction (seers ring (i): 0.5). */
+  magicDamage: number;
+}
+
+/** What the Wiki's level-up tables say an item needs to be worn. */
+export interface GearRequirements {
+  skills: { skill: SkillId; level: number }[];
+  /** Quest names as in shared/quests.json, with " (partial)" when only part is needed. */
+  quests: string[];
+  /** Anything else, as plain text ("Combat level 40"). */
+  other: string[];
+}
+
+export interface GearItem extends GearBonuses {
+  /** Slug of the Wiki page name. Not a saved tick. */
+  id: string;
+  name: string;
+  wikiPage: string;
+  /** Infobox version the bonuses belong to. Null when every usable version has the same ones. */
+  version: string | null;
+  slot: GearSlot;
+  /** Hubs that list the item. */
+  skills: GearSkill[];
+  members: boolean;
+  /** Ticks between attacks. Null for anything but weapons, and when the Wiki has no figure. */
+  speed: number | null;
+  /** Null when no level-up table lists the item: unknown, not "no requirements". */
+  requirements: GearRequirements | null;
+  /** GE id and name of the item or of its tradeable version. Null when none is on the GE. */
+  itemId: number | null;
+  itemName: string | null;
+  /** Other items with the same bonuses whose names extend this one ("Dragon boots (g)"). */
+  variants: string[];
+}
+
+export interface GearSnapshot {
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Items kept per hub, slot, level tier and bonus. */
+  perTier: number;
+  /** The same for items whose requirements are unknown, which form one tier. */
+  perUnknownTier: number;
+  items: GearItem[];
+}
+
+/* ---------- Strength unique tab (written by `pnpm sync:strength`, never by hand) ---------- */
+
+/** A temporary Strength boost: flat + floor(level × percent / 100), from the unboosted level. */
+export interface StrengthBoostRow {
+  id: string;
+  name: string;
+  wikiPage: string;
+  flat: number;
+  percent: number;
+  /** Minigame or raid the boost is limited to. */
+  area: string | null;
+  /** Other items with the same formula and area. */
+  alsoFrom: string[];
+}
+
+export interface StrengthPrayerRow {
+  id: string;
+  name: string;
+  wikiPage: string;
+  /** Prayer level. */
+  level: number;
+  /** Multiplier in percent: 123 for ×1.23. */
+  percent: number;
+  /** Least levels the prayer adds. Only Burst of Strength has one. */
+  minimumBoost: number;
+  members: boolean;
+}
+
+export interface StrengthStyleRow {
+  id: string;
+  name: string;
+  bonus: number;
+}
+
+/** A multiplier applied to the floored base hit. A fraction, because 7/6 has no exact decimal. */
+export interface StrengthEffectRow {
+  id: string;
+  name: string;
+  kind: 'special' | 'passive';
+  numerator: number;
+  denominator: number;
+  /** Hits the attack makes, each with this maximum. */
+  hits: number;
+}
+
+/** skills/strength/max-hit.json */
+export interface StrengthMaxHitSnapshot {
+  skill: 'strength';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Most damage one hit can do. */
+  damageCap: number;
+  /** Void melee armour's multiplier in percent: 110. */
+  voidPercent: number;
+  boosts: StrengthBoostRow[];
+  /**
+   * Dragon battleaxe special: `flat` + floor(sum of floor(level × drainPercent / 100) over
+   * `drainSkills` × `sharePercent` / 100).
+   */
+  battleaxe: { flat: number; drainPercent: number; sharePercent: number; drainSkills: SkillId[] };
+  prayers: StrengthPrayerRow[];
+  styles: StrengthStyleRow[];
+  effects: StrengthEffectRow[];
+  /** Effects on the page whose multiplier depends on something else, so they are not offered. */
+  variableEffects: string[];
+}

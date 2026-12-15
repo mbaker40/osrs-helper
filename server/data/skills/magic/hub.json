@@ -1,6 +1,11 @@
 {
   "skill": "magic",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "gear",
+      "label": "Magic gear"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Magic training"
 }

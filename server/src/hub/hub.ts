@@ -43,6 +43,8 @@ import type {
   ConstructionHomesSnapshot,
   ConstructionMilestonesSnapshot,
   ConstructionPlanksSnapshot,
+  GearSnapshot,
+  StrengthMaxHitSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -97,6 +99,8 @@ export interface SnapshotLoaders {
   loadConstructionHomes(): MaybePromise<ConstructionHomesSnapshot | null>;
   loadConstructionMilestones(): MaybePromise<ConstructionMilestonesSnapshot | null>;
   loadConstructionPlanks(): MaybePromise<ConstructionPlanksSnapshot | null>;
+  loadStrengthMaxHit(): MaybePromise<StrengthMaxHitSnapshot | null>;
+  loadGear(): MaybePromise<GearSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

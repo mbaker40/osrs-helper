@@ -950,6 +950,59 @@ export type ForestryReward = {
   wikiUrl: Scalars['String']['output'];
 };
 
+/** One obtainable item with its best version's bonuses. */
+export type GearItem = {
+  __typename?: 'GearItem';
+  crush: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** GE name, which can be an uncharged version of the item. */
+  itemName?: Maybe<Scalars['String']['output']>;
+  magic: Scalars['Int']['output'];
+  /** Percent. */
+  magicDamage: Scalars['Float']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Latest GE price. Null when the item is not on the GE. */
+  price?: Maybe<ItemPrice>;
+  ranged: Scalars['Int']['output'];
+  rangedStrength: Scalars['Int']['output'];
+  /** Null when the Wiki's level up tables do not list the item: unknown, not none. */
+  requirements?: Maybe<GearRequirements>;
+  slash: Scalars['Int']['output'];
+  /** weapon, 2h, shield, ammo, head, neck, cape, body, legs, hands, feet or ring. */
+  slot: Scalars['String']['output'];
+  /** Ticks between attacks. Null for anything but weapons. */
+  speed?: Maybe<Scalars['Int']['output']>;
+  stab: Scalars['Int']['output'];
+  strength: Scalars['Int']['output'];
+  /** Copies with the same bonuses. */
+  variants: Array<Scalars['String']['output']>;
+  /** Infobox version the bonuses belong to. Null when all usable versions agree. */
+  version?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type GearRequirements = {
+  __typename?: 'GearRequirements';
+  other: Array<Scalars['String']['output']>;
+  /** Quest names; a partial completion ends in (partial). */
+  quests: Array<Scalars['String']['output']>;
+  skills: Array<LevelReq>;
+};
+
+export type GearTab = {
+  __typename?: 'GearTab';
+  items: Array<GearItem>;
+  /** Items kept for each slot, level tier and bonus. */
+  perTier?: Maybe<Scalars['Int']['output']>;
+  /** The same for items with unknown requirements, which form one tier. */
+  perUnknownTier?: Maybe<Scalars['Int']['output']>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:gear` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
 export type Guide = {
   __typename?: 'Guide';
   afk: Array<GuideStep>;
@@ -1200,6 +1253,8 @@ export type Query = {
   firemakingHub: FiremakingHub;
   /** Fishing unique tabs: fishing spots, Tempoross and the fish table. */
   fishingHub: FishingHub;
+  /** The Gear tab of the Strength, Ranged and Magic hubs. Other skills get an empty list. */
+  gear: GearTab;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
   hiscores: Hiscores;
   /** Hunter unique tabs: rumours, bird houses and Hunter areas. */
@@ -1224,6 +1279,8 @@ export type Query = {
   skills: Array<SkillInfo>;
   /** Smithing unique tabs: Blast Furnace, Giants' Foundry and what each metal makes. */
   smithingHub: SmithingHub;
+  /** Strength unique tab: the max hit calculator's numbers. */
+  strengthHub: StrengthHub;
   /** Woodcutting unique tabs: axes, the Forestry shop and trees. */
   woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
@@ -1240,6 +1297,18 @@ export type Query = {
  */
 export type QueryEfficiencyRatesArgs = {
   accountType?: InputMaybe<AccountType>;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryGearArgs = {
+  skill: Scalars['ID']['input'];
 };
 
 
@@ -1850,6 +1919,96 @@ export type SnapshotInfo = {
   syncedAt: Scalars['String']['output'];
 };
 
+/** Dragon battleaxe special: flat + floor(sum of floor(level × drainPercent / 100) × sharePercent / 100). */
+export type StrengthBattleaxe = {
+  __typename?: 'StrengthBattleaxe';
+  drainPercent: Scalars['Int']['output'];
+  drainSkills: Array<Scalars['ID']['output']>;
+  flat: Scalars['Int']['output'];
+  sharePercent: Scalars['Int']['output'];
+};
+
+/** flat + floor(level × percent / 100), from the unboosted Strength level. */
+export type StrengthBoost = {
+  __typename?: 'StrengthBoost';
+  /** Other items with the same formula. */
+  alsoFrom: Array<Scalars['String']['output']>;
+  /** Minigame or raid the boost is limited to. */
+  area?: Maybe<Scalars['String']['output']>;
+  flat: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  percent: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** Multiplies the floored base hit by numerator / denominator. */
+export type StrengthEffect = {
+  __typename?: 'StrengthEffect';
+  denominator: Scalars['Int']['output'];
+  /** Hits the attack makes, each with this maximum. */
+  hits: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  /** special or passive. */
+  kind: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  numerator: Scalars['Int']['output'];
+};
+
+export type StrengthHub = {
+  __typename?: 'StrengthHub';
+  maxHit: StrengthMaxHit;
+};
+
+export type StrengthMaxHit = {
+  __typename?: 'StrengthMaxHit';
+  /** Null until the snapshot exists. */
+  data?: Maybe<StrengthMaxHitData>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:strength` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+/** The numbers in the Wiki's maximum melee hit formula. */
+export type StrengthMaxHitData = {
+  __typename?: 'StrengthMaxHitData';
+  battleaxe: StrengthBattleaxe;
+  /** Potions and drinks, weakest at level 99 first. */
+  boosts: Array<StrengthBoost>;
+  /** Most damage one hit can do. */
+  damageCap: Scalars['Int']['output'];
+  /** Special attacks and passive effects with a fixed multiplier. */
+  effects: Array<StrengthEffect>;
+  /** Lowest level first. */
+  prayers: Array<StrengthPrayer>;
+  styles: Array<StrengthStyle>;
+  /** Effects whose multiplier depends on something else, by name. */
+  variableEffects: Array<Scalars['String']['output']>;
+  /** Void melee armour's multiplier in percent (110). */
+  voidPercent: Scalars['Int']['output'];
+};
+
+export type StrengthPrayer = {
+  __typename?: 'StrengthPrayer';
+  id: Scalars['ID']['output'];
+  /** Prayer level. */
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  /** Least levels the prayer adds. */
+  minimumBoost: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Multiplier in percent: 123 for ×1.23. */
+  percent: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type StrengthStyle = {
+  __typename?: 'StrengthStyle';
+  bonus: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+};
+
 export type TemporossActionXp = {
   __typename?: 'TemporossActionXp';
   /** XP for catching one harpoonfish. */
@@ -2128,6 +2287,9 @@ export type ResolversTypes = ResolversObject<{
   FishingTempoross: ResolverTypeWrapper<FishingTempoross>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
   ForestryReward: ResolverTypeWrapper<ForestryReward>;
+  GearItem: ResolverTypeWrapper<GearItem>;
+  GearRequirements: ResolverTypeWrapper<GearRequirements>;
+  GearTab: ResolverTypeWrapper<GearTab>;
   Guide: ResolverTypeWrapper<Guide>;
   GuideStep: ResolverTypeWrapper<GuideStep>;
   GuildHunter: ResolverTypeWrapper<GuildHunter>;
@@ -2197,6 +2359,14 @@ export type ResolversTypes = ResolversObject<{
   SmithingRange: ResolverTypeWrapper<SmithingRange>;
   SmithingSmithables: ResolverTypeWrapper<SmithingSmithables>;
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
+  StrengthBattleaxe: ResolverTypeWrapper<StrengthBattleaxe>;
+  StrengthBoost: ResolverTypeWrapper<StrengthBoost>;
+  StrengthEffect: ResolverTypeWrapper<StrengthEffect>;
+  StrengthHub: ResolverTypeWrapper<StrengthHub>;
+  StrengthMaxHit: ResolverTypeWrapper<StrengthMaxHit>;
+  StrengthMaxHitData: ResolverTypeWrapper<StrengthMaxHitData>;
+  StrengthPrayer: ResolverTypeWrapper<StrengthPrayer>;
+  StrengthStyle: ResolverTypeWrapper<StrengthStyle>;
   String: ResolverTypeWrapper<Scalars['String']['output']>;
   TemporossActionXp: ResolverTypeWrapper<TemporossActionXp>;
   TemporossHarpoonXp: ResolverTypeWrapper<TemporossHarpoonXp>;
@@ -2283,6 +2453,9 @@ export type ResolversParentTypes = ResolversObject<{
   FishingTempoross: FishingTempoross;
   Float: Scalars['Float']['output'];
   ForestryReward: ForestryReward;
+  GearItem: GearItem;
+  GearRequirements: GearRequirements;
+  GearTab: GearTab;
   Guide: Guide;
   GuideStep: GuideStep;
   GuildHunter: GuildHunter;
@@ -2348,6 +2521,14 @@ export type ResolversParentTypes = ResolversObject<{
   SmithingRange: SmithingRange;
   SmithingSmithables: SmithingSmithables;
   SnapshotInfo: SnapshotInfo;
+  StrengthBattleaxe: StrengthBattleaxe;
+  StrengthBoost: StrengthBoost;
+  StrengthEffect: StrengthEffect;
+  StrengthHub: StrengthHub;
+  StrengthMaxHit: StrengthMaxHit;
+  StrengthMaxHitData: StrengthMaxHitData;
+  StrengthPrayer: StrengthPrayer;
+  StrengthStyle: StrengthStyle;
   String: Scalars['String']['output'];
   TemporossActionXp: TemporossActionXp;
   TemporossHarpoonXp: TemporossHarpoonXp;
@@ -2979,6 +3160,43 @@ export type ForestryRewardResolvers<ContextType = Context, ParentType extends Re
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type GearItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GearItem'] = ResolversParentTypes['GearItem']> = ResolversObject<{
+  crush?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  itemName?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  magic?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  magicDamage?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  ranged?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rangedStrength?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  requirements?: Resolver<Maybe<ResolversTypes['GearRequirements']>, ParentType, ContextType>;
+  slash?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  slot?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  speed?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  stab?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  strength?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  variants?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  version?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type GearRequirementsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GearRequirements'] = ResolversParentTypes['GearRequirements']> = ResolversObject<{
+  other?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  skills?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+}>;
+
+export type GearTabResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GearTab'] = ResolversParentTypes['GearTab']> = ResolversObject<{
+  items?: Resolver<Array<ResolversTypes['GearItem']>, ParentType, ContextType>;
+  perTier?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  perUnknownTier?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
 export type GuideResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Guide'] = ResolversParentTypes['Guide']> = ResolversObject<{
   afk?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   fast?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
@@ -3151,6 +3369,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
   firemakingHub?: Resolver<ResolversTypes['FiremakingHub'], ParentType, ContextType>;
   fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
+  gear?: Resolver<ResolversTypes['GearTab'], ParentType, ContextType, RequireFields<QueryGearArgs, 'skill'>>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
@@ -3163,6 +3382,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
   skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
   smithingHub?: Resolver<ResolversTypes['SmithingHub'], ParentType, ContextType>;
+  strengthHub?: Resolver<ResolversTypes['StrengthHub'], ParentType, ContextType>;
   woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
   xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
@@ -3532,6 +3752,69 @@ export type SnapshotInfoResolvers<ContextType = Context, ParentType extends Reso
   syncedAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type StrengthBattleaxeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthBattleaxe'] = ResolversParentTypes['StrengthBattleaxe']> = ResolversObject<{
+  drainPercent?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  drainSkills?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
+  flat?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sharePercent?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type StrengthBoostResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthBoost'] = ResolversParentTypes['StrengthBoost']> = ResolversObject<{
+  alsoFrom?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  area?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  flat?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  percent?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type StrengthEffectResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthEffect'] = ResolversParentTypes['StrengthEffect']> = ResolversObject<{
+  denominator?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  hits?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  numerator?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type StrengthHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthHub'] = ResolversParentTypes['StrengthHub']> = ResolversObject<{
+  maxHit?: Resolver<ResolversTypes['StrengthMaxHit'], ParentType, ContextType>;
+}>;
+
+export type StrengthMaxHitResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthMaxHit'] = ResolversParentTypes['StrengthMaxHit']> = ResolversObject<{
+  data?: Resolver<Maybe<ResolversTypes['StrengthMaxHitData']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type StrengthMaxHitDataResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthMaxHitData'] = ResolversParentTypes['StrengthMaxHitData']> = ResolversObject<{
+  battleaxe?: Resolver<ResolversTypes['StrengthBattleaxe'], ParentType, ContextType>;
+  boosts?: Resolver<Array<ResolversTypes['StrengthBoost']>, ParentType, ContextType>;
+  damageCap?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  effects?: Resolver<Array<ResolversTypes['StrengthEffect']>, ParentType, ContextType>;
+  prayers?: Resolver<Array<ResolversTypes['StrengthPrayer']>, ParentType, ContextType>;
+  styles?: Resolver<Array<ResolversTypes['StrengthStyle']>, ParentType, ContextType>;
+  variableEffects?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  voidPercent?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type StrengthPrayerResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthPrayer'] = ResolversParentTypes['StrengthPrayer']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  minimumBoost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  percent?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type StrengthStyleResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthStyle'] = ResolversParentTypes['StrengthStyle']> = ResolversObject<{
+  bonus?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type TemporossActionXpResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossActionXp'] = ResolversParentTypes['TemporossActionXp']> = ResolversObject<{
   catching?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -3692,6 +3975,9 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   FishingSpots?: FishingSpotsResolvers<ContextType>;
   FishingTempoross?: FishingTemporossResolvers<ContextType>;
   ForestryReward?: ForestryRewardResolvers<ContextType>;
+  GearItem?: GearItemResolvers<ContextType>;
+  GearRequirements?: GearRequirementsResolvers<ContextType>;
+  GearTab?: GearTabResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
   GuildHunter?: GuildHunterResolvers<ContextType>;
@@ -3754,6 +4040,14 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SmithingRange?: SmithingRangeResolvers<ContextType>;
   SmithingSmithables?: SmithingSmithablesResolvers<ContextType>;
   SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
+  StrengthBattleaxe?: StrengthBattleaxeResolvers<ContextType>;
+  StrengthBoost?: StrengthBoostResolvers<ContextType>;
+  StrengthEffect?: StrengthEffectResolvers<ContextType>;
+  StrengthHub?: StrengthHubResolvers<ContextType>;
+  StrengthMaxHit?: StrengthMaxHitResolvers<ContextType>;
+  StrengthMaxHitData?: StrengthMaxHitDataResolvers<ContextType>;
+  StrengthPrayer?: StrengthPrayerResolvers<ContextType>;
+  StrengthStyle?: StrengthStyleResolvers<ContextType>;
   TemporossActionXp?: TemporossActionXpResolvers<ContextType>;
   TemporossHarpoonXp?: TemporossHarpoonXpResolvers<ContextType>;
   TemporossPermits?: TemporossPermitsResolvers<ContextType>;

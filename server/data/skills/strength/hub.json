@@ -1,6 +1,15 @@
 {
   "skill": "strength",
   "variant": "combat",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "max-hit",
+      "label": "Max hit"
+    },
+    {
+      "id": "gear",
+      "label": "Strength gear"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Melee training"
 }

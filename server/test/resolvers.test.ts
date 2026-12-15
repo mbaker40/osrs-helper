@@ -1146,4 +1146,117 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it("serves Strength's max hit numbers, and gear with live prices", async () => {
+    const stamp = { syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const gear = {
+      version: null,
+      wikiPage: 'Snape grass',
+      slot: 'head' as const,
+      skills: ['strength' as const, 'magic' as const],
+      members: true,
+      stab: 0,
+      slash: 0,
+      crush: 0,
+      ranged: 0,
+      magic: 0,
+      strength: 3,
+      rangedStrength: 0,
+      magicDamage: 0.5,
+      speed: null,
+      variants: [],
+    };
+    const r = await run(
+      `{ strengthHub { maxHit { syncedAt data { damageCap boosts { id flat percent wikiUrl } } } }
+         gear(skill: "magic") { perTier items {
+           id magicDamage price { low } requirements { skills { skill level } quests } } }
+         other: gear(skill: "mining") { items { id } } }`,
+      emptyLoaders({
+        loadStrengthMaxHit: () => ({
+          skill: 'strength' as const,
+          ...stamp,
+          damageCap: 200,
+          voidPercent: 110,
+          battleaxe: { flat: 10, drainPercent: 10, sharePercent: 25, drainSkills: ['attack'] },
+          boosts: [
+            {
+              id: 'super-strength',
+              name: 'Super strength',
+              wikiPage: 'Super strength',
+              flat: 5,
+              percent: 15,
+              area: null,
+              alsoFrom: [],
+            },
+          ],
+          prayers: [],
+          styles: [],
+          effects: [],
+          variableEffects: [],
+        }),
+        loadGear: () => ({
+          ...stamp,
+          perTier: 3,
+          perUnknownTier: 8,
+          items: [
+            {
+              ...gear,
+              id: 'a',
+              name: 'A',
+              itemId: 231,
+              itemName: 'Snape grass',
+              requirements: null,
+            },
+            {
+              ...gear,
+              id: 'b',
+              name: 'B',
+              itemId: null,
+              itemName: null,
+              requirements: {
+                skills: [{ skill: 'defence' as const, level: 40 }],
+                quests: ['Dragon Slayer I'],
+                other: [],
+              },
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data).toEqual({
+      strengthHub: {
+        maxHit: {
+          syncedAt: stamp.syncedAt,
+          data: {
+            damageCap: 200,
+            boosts: [
+              {
+                id: 'super-strength',
+                flat: 5,
+                percent: 15,
+                wikiUrl: 'https://oldschool.runescape.wiki/w/Super_strength',
+              },
+            ],
+          },
+        },
+      },
+      gear: {
+        perTier: 3,
+        items: [
+          { id: 'a', magicDamage: 0.5, price: { low: 280 }, requirements: null },
+          {
+            id: 'b',
+            magicDamage: 0.5,
+            price: null,
+            requirements: {
+              skills: [{ skill: 'defence', level: 40 }],
+              quests: ['Dragon Slayer I'],
+            },
+          },
+        ],
+      },
+      other: { items: [] },
+    });
+  });
 });

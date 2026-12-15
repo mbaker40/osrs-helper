@@ -1,0 +1,25 @@
+/* Layout for Strength's Max hit tab. Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, calc(var(--sidebar-width) * 0.75)), 1fr)
+  );
+  align-items: end;
+  gap: var(--space-12) var(--space-16);
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}

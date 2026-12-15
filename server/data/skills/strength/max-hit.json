@@ -1,0 +1,438 @@
+{
+  "skill": "strength",
+  "syncedAt": "2026-12-15T23:46:31.067Z",
+  "sources": [
+    {
+      "label": "Maximum melee hit",
+      "url": "https://oldschool.runescape.wiki/w/Maximum_melee_hit?action=raw"
+    },
+    {
+      "label": "Temporary skill boost/Strength",
+      "url": "https://oldschool.runescape.wiki/w/Temporary_skill_boost/Strength?action=raw"
+    },
+    {
+      "label": "Prayer",
+      "url": "https://oldschool.runescape.wiki/w/Prayer?action=raw"
+    }
+  ],
+  "damageCap": 200,
+  "voidPercent": 110,
+  "boosts": [
+    {
+      "id": "blood-pint",
+      "name": "Blood pint",
+      "wikiPage": "Blood pint",
+      "flat": 2,
+      "percent": 4,
+      "area": null,
+      "alsoFrom": []
+    },
+    {
+      "id": "brandy",
+      "name": "Brandy",
+      "wikiPage": "Brandy",
+      "flat": 1,
+      "percent": 5,
+      "area": null,
+      "alsoFrom": [
+        "Sun-shine",
+        "Moon-lite",
+        "Short green guy",
+        "Karamjan rum"
+      ]
+    },
+    {
+      "id": "wizard-blizzard",
+      "name": "Wizard blizzard",
+      "wikiPage": "Wizard blizzard",
+      "flat": 1,
+      "percent": 6,
+      "area": null,
+      "alsoFrom": []
+    },
+    {
+      "id": "keg-of-beer",
+      "name": "Keg of beer",
+      "wikiPage": "Keg of beer",
+      "flat": 2,
+      "percent": 10,
+      "area": null,
+      "alsoFrom": []
+    },
+    {
+      "id": "strength-potion",
+      "name": "Strength potion",
+      "wikiPage": "Strength potion",
+      "flat": 3,
+      "percent": 10,
+      "area": null,
+      "alsoFrom": [
+        "Strength mix",
+        "Combat potion",
+        "Combat mix"
+      ]
+    },
+    {
+      "id": "elder",
+      "name": "Elder (-)",
+      "wikiPage": "Elder (-)",
+      "flat": 4,
+      "percent": 10,
+      "area": "Chambers of Xeric",
+      "alsoFrom": [
+        "Overload (-)"
+      ]
+    },
+    {
+      "id": "zamorak-brew",
+      "name": "Zamorak brew",
+      "wikiPage": "Zamorak brew",
+      "flat": 2,
+      "percent": 12,
+      "area": null,
+      "alsoFrom": []
+    },
+    {
+      "id": "elder-potion",
+      "name": "Elder potion",
+      "wikiPage": "Elder potion",
+      "flat": 5,
+      "percent": 13,
+      "area": "Chambers of Xeric",
+      "alsoFrom": [
+        "Overload (Chambers of Xeric)"
+      ]
+    },
+    {
+      "id": "black-warlock-item",
+      "name": "Black warlock",
+      "wikiPage": "Black warlock (item)",
+      "flat": 4,
+      "percent": 15,
+      "area": null,
+      "alsoFrom": [
+        "Black warlock mix",
+        "Bandages (Theatre of Blood)"
+      ]
+    },
+    {
+      "id": "overload-nightmare-zone",
+      "name": "Overload (Nightmare Zone)",
+      "wikiPage": "Overload (Nightmare Zone)",
+      "flat": 5,
+      "percent": 15,
+      "area": "Nightmare Zone",
+      "alsoFrom": []
+    },
+    {
+      "id": "super-strength",
+      "name": "Super strength",
+      "wikiPage": "Super strength",
+      "flat": 5,
+      "percent": 15,
+      "area": null,
+      "alsoFrom": [
+        "Super str. mix",
+        "Divine super strength potion",
+        "Super combat potion",
+        "Divine super combat potion"
+      ]
+    },
+    {
+      "id": "elder-plus",
+      "name": "Elder (+)",
+      "wikiPage": "Elder (+)",
+      "flat": 6,
+      "percent": 16,
+      "area": "Chambers of Xeric",
+      "alsoFrom": [
+        "Overload (+)"
+      ]
+    },
+    {
+      "id": "smelling-salts",
+      "name": "Smelling salts",
+      "wikiPage": "Smelling salts",
+      "flat": 11,
+      "percent": 16,
+      "area": "Tombs of Amascut",
+      "alsoFrom": []
+    }
+  ],
+  "battleaxe": {
+    "flat": 10,
+    "drainPercent": 10,
+    "sharePercent": 25,
+    "drainSkills": [
+      "attack",
+      "defence",
+      "magic",
+      "ranged"
+    ]
+  },
+  "prayers": [
+    {
+      "id": "burst-of-strength",
+      "name": "Burst of Strength",
+      "wikiPage": "Burst of Strength",
+      "level": 4,
+      "percent": 105,
+      "minimumBoost": 1,
+      "members": false
+    },
+    {
+      "id": "superhuman-strength",
+      "name": "Superhuman Strength",
+      "wikiPage": "Superhuman Strength",
+      "level": 13,
+      "percent": 110,
+      "minimumBoost": 0,
+      "members": false
+    },
+    {
+      "id": "ultimate-strength",
+      "name": "Ultimate Strength",
+      "wikiPage": "Ultimate Strength",
+      "level": 31,
+      "percent": 115,
+      "minimumBoost": 0,
+      "members": false
+    },
+    {
+      "id": "chivalry",
+      "name": "Chivalry",
+      "wikiPage": "Chivalry",
+      "level": 60,
+      "percent": 118,
+      "minimumBoost": 0,
+      "members": true
+    },
+    {
+      "id": "piety",
+      "name": "Piety",
+      "wikiPage": "Piety",
+      "level": 70,
+      "percent": 123,
+      "minimumBoost": 0,
+      "members": true
+    },
+    {
+      "id": "zeal",
+      "name": "Zeal",
+      "wikiPage": "Zeal",
+      "level": 84,
+      "percent": 128,
+      "minimumBoost": 0,
+      "members": true
+    }
+  ],
+  "styles": [
+    {
+      "id": "aggressive",
+      "name": "Aggressive",
+      "bonus": 3
+    },
+    {
+      "id": "controlled",
+      "name": "Controlled",
+      "bonus": 1
+    },
+    {
+      "id": "accurate-defensive",
+      "name": "Accurate/Defensive",
+      "bonus": 0
+    }
+  ],
+  "effects": [
+    {
+      "id": "armadyl-godsword",
+      "name": "Armadyl godsword",
+      "kind": "special",
+      "numerator": 11,
+      "denominator": 8,
+      "hits": 1
+    },
+    {
+      "id": "bandos-godsword",
+      "name": "Bandos godsword",
+      "kind": "special",
+      "numerator": 121,
+      "denominator": 100,
+      "hits": 1
+    },
+    {
+      "id": "ancient-saradomin-or-zamorak-godsword",
+      "name": "Ancient, Saradomin or Zamorak godsword",
+      "kind": "special",
+      "numerator": 11,
+      "denominator": 10,
+      "hits": 1
+    },
+    {
+      "id": "dragon-dagger",
+      "name": "Dragon dagger",
+      "kind": "special",
+      "numerator": 23,
+      "denominator": 20,
+      "hits": 2
+    },
+    {
+      "id": "dragon-halberd-or-crystal-halberd",
+      "name": "Dragon halberd or Crystal halberd",
+      "kind": "special",
+      "numerator": 11,
+      "denominator": 10,
+      "hits": 1
+    },
+    {
+      "id": "dragon-longsword",
+      "name": "Dragon longsword",
+      "kind": "special",
+      "numerator": 5,
+      "denominator": 4,
+      "hits": 1
+    },
+    {
+      "id": "dragon-mace",
+      "name": "Dragon mace",
+      "kind": "special",
+      "numerator": 3,
+      "denominator": 2,
+      "hits": 1
+    },
+    {
+      "id": "dragon-warhammer",
+      "name": "Dragon warhammer",
+      "kind": "special",
+      "numerator": 3,
+      "denominator": 2,
+      "hits": 1
+    },
+    {
+      "id": "rune-claws",
+      "name": "Rune claws",
+      "kind": "special",
+      "numerator": 11,
+      "denominator": 10,
+      "hits": 1
+    },
+    {
+      "id": "abyssal-dagger",
+      "name": "Abyssal dagger",
+      "kind": "special",
+      "numerator": 17,
+      "denominator": 20,
+      "hits": 1
+    },
+    {
+      "id": "saradomin-sword",
+      "name": "Saradomin sword",
+      "kind": "special",
+      "numerator": 11,
+      "denominator": 10,
+      "hits": 1
+    },
+    {
+      "id": "saradomins-blessed-sword",
+      "name": "Saradomin's blessed sword",
+      "kind": "special",
+      "numerator": 5,
+      "denominator": 4,
+      "hits": 1
+    },
+    {
+      "id": "berserker-necklace-obsidian-armour-helmet-platebody-platelegs-obsidian-weapon",
+      "name": "Berserker necklace, Obsidian armour (helmet, platebody, platelegs), Obsidian weapon",
+      "kind": "passive",
+      "numerator": 13,
+      "denominator": 10,
+      "hits": 1
+    },
+    {
+      "id": "castle-wars-bracelet",
+      "name": "Castle wars bracelet",
+      "kind": "passive",
+      "numerator": 6,
+      "denominator": 5,
+      "hits": 1
+    },
+    {
+      "id": "blisterwood-flail-vampyres",
+      "name": "Blisterwood flail (vampyres)",
+      "kind": "passive",
+      "numerator": 5,
+      "denominator": 4,
+      "hits": 1
+    },
+    {
+      "id": "ivandis-flail-vampyres",
+      "name": "Ivandis flail (vampyres)",
+      "kind": "passive",
+      "numerator": 6,
+      "denominator": 5,
+      "hits": 1
+    },
+    {
+      "id": "viggoras-chainmace-ursine-chainmace-charged-wilderness",
+      "name": "Viggora's chainmace/Ursine chainmace (charged, wilderness)",
+      "kind": "passive",
+      "numerator": 3,
+      "denominator": 2,
+      "hits": 1
+    },
+    {
+      "id": "black-mask-slayer-helm-slayer-tasks",
+      "name": "Black mask/Slayer helm (slayer tasks)",
+      "kind": "passive",
+      "numerator": 7,
+      "denominator": 6,
+      "hits": 1
+    },
+    {
+      "id": "dragonhunter-lance-draconic",
+      "name": "Dragonhunter Lance (draconic)",
+      "kind": "passive",
+      "numerator": 6,
+      "denominator": 5,
+      "hits": 1
+    },
+    {
+      "id": "salve-amulet-undead",
+      "name": "Salve amulet (undead)",
+      "kind": "passive",
+      "numerator": 7,
+      "denominator": 6,
+      "hits": 1
+    },
+    {
+      "id": "salve-amulet-e-undead",
+      "name": "Salve amulet (e) (undead)",
+      "kind": "passive",
+      "numerator": 6,
+      "denominator": 5,
+      "hits": 1
+    },
+    {
+      "id": "inquisitors-armour-crush",
+      "name": "Inquisitor's armour (crush)",
+      "kind": "passive",
+      "numerator": 41,
+      "denominator": 40,
+      "hits": 1
+    },
+    {
+      "id": "osmumtens-fang",
+      "name": "Osmumten's fang",
+      "kind": "passive",
+      "numerator": 17,
+      "denominator": 20,
+      "hits": 1
+    }
+  ],
+  "variableEffects": [
+    "Dragon hasta",
+    "Abyssal bludgeon",
+    "Dharok the Wretched's equipment",
+    "Colossal blade"
+  ]
+}

@@ -25,6 +25,8 @@ pnpm sync:cooking              # refresh Cooking's Burn levels and Healing food 
 pnpm sync:fishing              # refresh Fishing's Fishing spots, Tempoross and Fish tabs
 pnpm sync:firemaking           # refresh Firemaking's Wintertodt, Shades of Mort'ton and Log burning costs tabs
 pnpm sync:construction         # refresh Construction's Mahogany Homes, House milestones and Planks and servants tabs
+pnpm sync:strength             # refresh Strength's Max hit tab
+pnpm sync:gear                 # refresh the gear tab shared by Strength, Ranged and Magic
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

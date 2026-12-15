@@ -1,0 +1,192 @@
+{
+  "skill": "strength",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 34,
+        "method": "Early Strength quests",
+        "requirements": [
+          "Prayer 31",
+          "Alfred Grimhand's Barcrawl"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Waterfall Quest (13,750 XP) and Scorpion Catcher (6,625 XP) reach 34 Strength with no training; only Scorpion Catcher has requirements.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 55,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it moves about every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 75,
+        "method": "Sulphur Naguas",
+        "requirements": [
+          "Perilous Moons (partial)",
+          "Attack 55",
+          "Slayer 48",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 75000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "75,000 is at 60 Strength; 130,000 is at 75 with dual macuahuitl (70 Attack), Blood Moon armour and Piety.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 99,
+        "method": "Maniacal monkeys with Hallowfell",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Attack 75",
+          "Hallowfell",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 200000,
+        "xpPerHourHigh": 300000,
+        "gpPerHour": null,
+        "notes": "Stack monkeys so Hallowfell hits three at once; 300,000 needs very good strength gear, Death Charge and a lightbearer.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Sand Crabs",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Hosidius south coast or the Avium Savannah; walk away to reset aggression every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it moves about every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 99,
+        "method": "Nightmare Zone with absorptions",
+        "requirements": [
+          "Five Nightmare Zone quests"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 105000,
+        "gpPerHour": null,
+        "notes": "Customisable normal rumble with absorption potions; click once every 20 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 34,
+        "method": "Early Strength quests",
+        "requirements": [
+          "Prayer 31",
+          "Alfred Grimhand's Barcrawl"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The wiki advises against melee training for profit at low levels, so this repeats the quest route.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 50,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The 16 highest damage dealers mine three uncut gems from its shell each time it burrows.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 55,
+        "method": "Scurrius",
+        "requirements": [
+          "Attack 50",
+          "Prayer 40"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 100000,
+        "gpPerHour": null,
+        "notes": "Drops cover the cost of supplies; the figure is for base 70 stats.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 80,
+        "method": "Sulphur Naguas",
+        "requirements": [
+          "Perilous Moons (partial)",
+          "Attack 55",
+          "Slayer 48",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 75000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "Decent profit from noted ores and runes; 75,000 XP is at 60 Strength and 130,000 at 75 with the best setup.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Gargoyles",
+        "requirements": [
+          "Slayer 75",
+          "Rock hammer",
+          "Priest in Peril"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": 700000,
+        "notes": "The wiki gives at least 700,000 GP an hour and much slower XP than the other options.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      }
+    ]
+  }
+}

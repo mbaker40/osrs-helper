@@ -52,6 +52,10 @@ type Query {
   firemakingHub: FiremakingHub!
   "Construction unique tabs: Mahogany Homes, house milestones, and planks and servants."
   constructionHub: ConstructionHub!
+  "Strength unique tab: the max hit calculator's numbers."
+  strengthHub: StrengthHub!
+  "The Gear tab of the Strength, Ranged and Magic hubs. Other skills get an empty list."
+  gear(skill: ID!): GearTab!
 }
 
 enum AccountType {
@@ -1718,4 +1722,136 @@ type ConstructionServant {
   tripTicks: Int!
   tripSeconds: Float!
   wikiUrl: String!
+}
+
+type StrengthHub {
+  maxHit: StrengthMaxHit!
+}
+
+type StrengthMaxHit {
+  "When the snapshot was synced. Null until `pnpm sync:strength` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Null until the snapshot exists."
+  data: StrengthMaxHitData
+}
+
+"The numbers in the Wiki's maximum melee hit formula."
+type StrengthMaxHitData {
+  "Most damage one hit can do."
+  damageCap: Int!
+  "Void melee armour's multiplier in percent (110)."
+  voidPercent: Int!
+  "Potions and drinks, weakest at level 99 first."
+  boosts: [StrengthBoost!]!
+  battleaxe: StrengthBattleaxe!
+  "Lowest level first."
+  prayers: [StrengthPrayer!]!
+  styles: [StrengthStyle!]!
+  "Special attacks and passive effects with a fixed multiplier."
+  effects: [StrengthEffect!]!
+  "Effects whose multiplier depends on something else, by name."
+  variableEffects: [String!]!
+}
+
+"flat + floor(level × percent / 100), from the unboosted Strength level."
+type StrengthBoost {
+  id: ID!
+  name: String!
+  flat: Int!
+  percent: Int!
+  "Minigame or raid the boost is limited to."
+  area: String
+  "Other items with the same formula."
+  alsoFrom: [String!]!
+  wikiUrl: String!
+}
+
+"Dragon battleaxe special: flat + floor(sum of floor(level × drainPercent / 100) × sharePercent / 100)."
+type StrengthBattleaxe {
+  flat: Int!
+  drainPercent: Int!
+  sharePercent: Int!
+  drainSkills: [ID!]!
+}
+
+type StrengthPrayer {
+  id: ID!
+  name: String!
+  "Prayer level."
+  level: Int!
+  "Multiplier in percent: 123 for ×1.23."
+  percent: Int!
+  "Least levels the prayer adds."
+  minimumBoost: Int!
+  members: Boolean!
+  wikiUrl: String!
+}
+
+type StrengthStyle {
+  id: ID!
+  name: String!
+  bonus: Int!
+}
+
+"Multiplies the floored base hit by numerator / denominator."
+type StrengthEffect {
+  id: ID!
+  name: String!
+  "special or passive."
+  kind: String!
+  numerator: Int!
+  denominator: Int!
+  "Hits the attack makes, each with this maximum."
+  hits: Int!
+}
+
+type GearTab {
+  "When the snapshot was synced. Null until `pnpm sync:gear` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Items kept for each slot, level tier and bonus."
+  perTier: Int
+  "The same for items with unknown requirements, which form one tier."
+  perUnknownTier: Int
+  items: [GearItem!]!
+}
+
+"One obtainable item with its best version's bonuses."
+type GearItem {
+  id: ID!
+  name: String!
+  "Infobox version the bonuses belong to. Null when all usable versions agree."
+  version: String
+  "weapon, 2h, shield, ammo, head, neck, cape, body, legs, hands, feet or ring."
+  slot: String!
+  members: Boolean!
+  stab: Int!
+  slash: Int!
+  crush: Int!
+  ranged: Int!
+  magic: Int!
+  strength: Int!
+  rangedStrength: Int!
+  "Percent."
+  magicDamage: Float!
+  "Ticks between attacks. Null for anything but weapons."
+  speed: Int
+  "Null when the Wiki's level up tables do not list the item: unknown, not none."
+  requirements: GearRequirements
+  itemId: Int
+  "GE name, which can be an uncharged version of the item."
+  itemName: String
+  "Latest GE price. Null when the item is not on the GE."
+  price: ItemPrice
+  "Copies with the same bonuses."
+  variants: [String!]!
+  wikiUrl: String!
+}
+
+type GearRequirements {
+  skills: [LevelReq!]!
+  "Quest names; a partial completion ends in (partial)."
+  quests: [String!]!
+  other: [String!]!
 }

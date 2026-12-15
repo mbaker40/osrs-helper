@@ -139,6 +139,8 @@ export interface LevelTableEntry {
   label: string;
   /** The line's other requirements as plain text, without the leading "with". */
   requirements: string;
+  /** Other pages an `equip` line links before its requirements ("X and its [[X (max)|...]]"). */
+  also?: string[];
 }
 
 /** "(with Prayer 10 and X completed)" or "- Tiers 2-5 require ..." after the item link. */
@@ -208,6 +210,9 @@ export function parseLevelUpTable(wikitext: string): LevelTableEntry[] {
     const pic = params.find((p) => p.startsWith('pic='))?.slice(4);
     // Drop a plural suffix glued to the link ("{{plink|oak shield}}s").
     const rest = text.slice(tpl.end).replace(/^[a-z]+/, '');
+    const also = [...rest.split(/ \((?:with|only)\b/)[0]!.matchAll(/\[\[([^\]|#]+)/g)].map((m) =>
+      pageName(m[1]!),
+    );
     out.push({
       level,
       members,
@@ -216,6 +221,7 @@ export function parseLevelUpTable(wikitext: string): LevelTableEntry[] {
       pic: pic ? pageName(pic) : null,
       label: page,
       requirements: requirementText(plainText(rest)),
+      ...(also.length ? { also } : {}),
     });
   }
   return out;

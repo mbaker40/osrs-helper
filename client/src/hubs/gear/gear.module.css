@@ -1,0 +1,14 @@
+/* Layout for the Gear tab shared by the Strength, Ranged and Magic hubs. Tokens only. */
+
+.control {
+  flex: 1 1 calc(var(--sidebar-width) * 0.5);
+  max-width: var(--sidebar-width);
+  min-width: 0;
+}
+.skeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,447 @@
+{
+  "skill": "strength",
+  "writtenAt": "2026-12-15",
+  "methods": [
+    {
+      "id": "early-quests",
+      "name": "Early Strength quests",
+      "style": "Quest XP rewards",
+      "trains": [
+        "strength",
+        "attack"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Prayer 31",
+        "Alfred Grimhand's Barcrawl"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Waterfall Quest (13,750 XP) and Scorpion Catcher (6,625 XP) reach 34 Strength with no training; only Scorpion Catcher has requirements.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "later-quests",
+      "name": "Later Strength quests",
+      "style": "Quest XP rewards",
+      "trains": [
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "32 quest points",
+        "Agility 35",
+        "Crafting 35",
+        "Alfred Grimhand's Barcrawl",
+        "Priest in Peril"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Haunted Mine gives 22,000 Strength XP, Dragon Slayer I 18,650 and Horror from the Deep 4,662.5.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "sand-crabs",
+      "name": "Sand Crabs",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Hosidius south coast or the Avium Savannah; walk away to reset aggression every 10 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+    },
+    {
+      "id": "ammonite-crabs",
+      "name": "Ammonite Crabs",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Bone Voyage"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "They have 100 Hitpoints against 60 for Sand Crabs, but are spaced further apart.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+    },
+    {
+      "id": "bandits-afk",
+      "name": "Desert Bandit Camp",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Saradomin or Zamorak item"
+      ],
+      "xpPerHourLow": 30000,
+      "xpPerHourHigh": 130000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Bandits attack anyone wearing a god item; the top figure needs Hallowfell.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Bandit_(Bandit_Camp)"
+    },
+    {
+      "id": "slayer-aggressive",
+      "name": "Slayer tasks on aggressive",
+      "style": "Melee, aggressive on task",
+      "trains": [
+        "strength",
+        "slayer",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": 5000,
+      "xpPerHourHigh": 105800,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Wise Old Man credits 1 Strength XP per Slayer XP, from its 5,000 an hour at Slayer 1 to 105,800 at 99.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "barbarian-fishing",
+      "name": "Barbarian Fishing",
+      "style": "Heavy rod fishing",
+      "trains": [
+        "strength",
+        "fishing",
+        "agility"
+      ],
+      "fromLevel": 15,
+      "requirements": [
+        "Fishing 48",
+        "Agility 15"
+      ],
+      "xpPerHourLow": 2300,
+      "xpPerHourHigh": 5200,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Passive Strength XP without fighting, from Fishing 48 to 99; the better fish need Strength and Agility 30 and 45.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Barbarian_Training"
+    },
+    {
+      "id": "pest-control-novice",
+      "name": "Pest Control points, novice lander",
+      "style": "Commendation points spent on Strength XP",
+      "trains": [
+        "strength"
+      ],
+      "fromLevel": 25,
+      "requirements": [
+        "Combat level 40"
+      ],
+      "xpPerHourLow": 3465,
+      "xpPerHourHigh": 24255,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 3 points traded 100 at a time, from Strength 25 up to Strength 65 to 69.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "soul-wars-zeal",
+      "name": "Soul Wars zeal",
+      "style": "Zeal Tokens spent on Strength XP",
+      "trains": [
+        "strength"
+      ],
+      "fromLevel": 30,
+      "requirements": [
+        "Soul Wars tutorial",
+        "Combat level 40",
+        "Total level 500"
+      ],
+      "xpPerHourLow": 3600,
+      "xpPerHourHigh": 86400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 3 games an hour at 40 to 60 zeal, worth 30 XP each at Strength 30 and 480 at Strength 98.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Zeal_Tokens"
+    },
+    {
+      "id": "gemstone-crab",
+      "name": "Gemstone Crab",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 30,
+      "requirements": [
+        "Children of the Sun"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it moves about every 10 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+    },
+    {
+      "id": "halberd-specials-monkeys",
+      "name": "Halberd specials at maniacal monkeys",
+      "style": "Aggressive (swipe) specials while training Ranged or Magic",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 35,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Hard Western Provinces Diary",
+        "Attack 70",
+        "Agility 50"
+      ],
+      "xpPerHourLow": 50000,
+      "xpPerHourHigh": 50000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Crystal halberd specials add this on top of the Ranged or Magic XP; the wiki does not say which levels the figure assumes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "scurrius",
+      "name": "Scurrius",
+      "style": "Melee, aggressive with a bone mace",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Attack 50",
+        "Prayer 40"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "The figure is the wiki minimum for base 70 stats soloing the group variant.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-hard-overload",
+      "name": "Nightmare Zone hard rumble",
+      "style": "Melee, aggressive with overloads",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Five Nightmare Zone quests"
+      ],
+      "xpPerHourLow": 50000,
+      "xpPerHourHigh": 80000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Customisable hard rumble with overloads; the range is for levels 50 to 75.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "sulphur-naguas",
+      "name": "Sulphur Naguas",
+      "style": "Melee, aggressive with a double-hit weapon",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 55,
+      "requirements": [
+        "Perilous Moons (partial)",
+        "Attack 55",
+        "Slayer 48",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 75000,
+      "xpPerHourHigh": 130000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "75,000 is at 60 Strength; 130,000 is at 75 with dual macuahuitl (70 Attack), Blood Moon armour and Piety.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-absorption-afk",
+      "name": "Nightmare Zone normal rumble, absorptions",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 60,
+      "requirements": [
+        "Five Nightmare Zone quests"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 105000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Customisable normal rumble with absorption potions; click once every 20 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "nmz-prayer-piety",
+      "name": "Nightmare Zone hard rumble, Piety",
+      "style": "Melee, aggressive with Protect from Melee",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 60,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Prayer 70"
+      ],
+      "xpPerHourLow": 90000,
+      "xpPerHourHigh": 90000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "The figure is the wiki maximum; bring prayer potions instead of absorptions.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "nmz-controlled",
+      "name": "Nightmare Zone on controlled",
+      "style": "Controlled (abyssal whip)",
+      "trains": [
+        "strength",
+        "attack",
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 60,
+      "requirements": [
+        "Five Nightmare Zone quests"
+      ],
+      "xpPerHourLow": 33333,
+      "xpPerHourHigh": 35000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "One third of the absorption rate, because controlled gives 1.33 XP per damage to each of Attack, Strength and Defence.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "pest-control-veteran",
+      "name": "Pest Control points, veteran lander",
+      "style": "Commendation points spent on Strength XP",
+      "trains": [
+        "strength"
+      ],
+      "fromLevel": 70,
+      "requirements": [
+        "Combat level 100"
+      ],
+      "xpPerHourLow": 46200,
+      "xpPerHourHigh": 92400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 5 points traded 100 at a time; Hard combat achievements raise it to 8 points.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "maniacal-monkeys-hallowfell",
+      "name": "Maniacal monkeys with Hallowfell",
+      "style": "Melee, aggressive (slash or smash)",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 75,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Attack 75",
+        "Hallowfell",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 200000,
+      "xpPerHourHigh": 300000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Stack monkeys so Hallowfell hits three at once; 300,000 needs very good strength gear, Death Charge and a lightbearer.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-hard-hallowfell",
+      "name": "Nightmare Zone hard rumble, Hallowfell",
+      "style": "Melee, aggressive (slash or smash) with overloads",
+      "trains": [
+        "strength",
+        "hitpoints"
+      ],
+      "fromLevel": 75,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Attack 75",
+        "Hallowfell"
+      ],
+      "xpPerHourLow": 120000,
+      "xpPerHourHigh": 120000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "The figure is the wiki minimum with strength gear and overloads.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "gargoyles",
+      "name": "Gargoyles",
+      "style": "Melee, aggressive",
+      "trains": [
+        "strength",
+        "slayer",
+        "hitpoints"
+      ],
+      "fromLevel": 80,
+      "requirements": [
+        "Slayer 75",
+        "Rock hammer",
+        "Priest in Peril"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": 700000,
+      "attention": "medium",
+      "notes": "The wiki gives at least 700,000 GP an hour and much slower XP than the other options.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    }
+  ]
+}

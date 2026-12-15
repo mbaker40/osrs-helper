@@ -43,6 +43,8 @@ import {
   loadConstructionHomes,
   loadConstructionMilestones,
   loadConstructionPlanks,
+  loadStrengthMaxHit,
+  loadGear,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -85,6 +87,8 @@ const snapshots: SnapshotLoaders = {
   loadConstructionHomes,
   loadConstructionMilestones,
   loadConstructionPlanks,
+  loadStrengthMaxHit,
+  loadGear,
   listSnapshots,
 };
 

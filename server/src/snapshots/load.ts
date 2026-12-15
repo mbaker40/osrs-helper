@@ -21,6 +21,8 @@ import {
   type ConstructionHomesSnapshot,
   type ConstructionMilestonesSnapshot,
   type ConstructionPlanksSnapshot,
+  type GearSnapshot,
+  type StrengthMaxHitSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -205,6 +207,15 @@ export function loadConstructionMilestones(): ConstructionMilestonesSnapshot | n
 
 export function loadConstructionPlanks(): ConstructionPlanksSnapshot | null {
   return read<ConstructionPlanksSnapshot>('skills/construction/planks.json');
+}
+
+export function loadStrengthMaxHit(): StrengthMaxHitSnapshot | null {
+  return read<StrengthMaxHitSnapshot>('skills/strength/max-hit.json');
+}
+
+/** Shared by the Strength, Ranged and Magic hubs. */
+export function loadGear(): GearSnapshot | null {
+  return read<GearSnapshot>('shared/gear.json');
 }
 
 export interface SnapshotInfo {
@@ -413,6 +424,13 @@ export function listSnapshots(): SnapshotInfo[] {
       syncedAt: planks.syncedAt,
       rows: planks.planks.length + planks.servants.length,
     });
+  const maxHit = loadStrengthMaxHit();
+  if (maxHit)
+    out.push({
+      name: 'skills/strength/max-hit',
+      syncedAt: maxHit.syncedAt,
+      rows: maxHit.boosts.length + maxHit.prayers.length + maxHit.effects.length,
+    });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });
@@ -422,5 +440,7 @@ export function listSnapshots(): SnapshotInfo[] {
   const money = read<MoneyMakersSnapshot>('shared/moneymakers.json');
   if (money)
     out.push({ name: 'shared/moneymakers', syncedAt: money.syncedAt, rows: money.guides.length });
+  const gear = loadGear();
+  if (gear) out.push({ name: 'shared/gear', syncedAt: gear.syncedAt, rows: gear.items.length });
   return out;
 }
