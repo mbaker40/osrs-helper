@@ -1,0 +1,1005 @@
+{
+  "skill": "ranged",
+  "syncedAt": "2026-12-15T23:27:49.402Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Ranged').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "alchemical-hydra-heads-mounted",
+      "name": "Alchemical hydra heads (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed hydra heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Alchemical hydra heads (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Alchemical hydra heads (mounted)"
+    },
+    {
+      "id": "archery-target",
+      "name": "Archery target",
+      "category": "Other",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Archery target"
+    },
+    {
+      "id": "dartboard",
+      "name": "Dartboard",
+      "category": "Other",
+      "level": 1,
+      "xp": 7.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dartboard"
+    },
+    {
+      "id": "gnome-goal",
+      "name": "Gnome goal",
+      "category": "Other",
+      "level": 1,
+      "xp": 4,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gnomeball",
+          "itemId": 751,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Gnome goal"
+    },
+    {
+      "id": "gnome-goal--2",
+      "name": "Gnome goal",
+      "category": "Other",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gnomeball",
+          "itemId": 751,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Gnome goal"
+    },
+    {
+      "id": "gnome-goal--3",
+      "name": "Gnome goal",
+      "category": "Other",
+      "level": 1,
+      "xp": 6,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gnomeball",
+          "itemId": 751,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Gnome goal"
+    },
+    {
+      "id": "gnome-goal--4",
+      "name": "Gnome goal",
+      "category": "Other",
+      "level": 1,
+      "xp": 7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gnomeball",
+          "itemId": 751,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Gnome goal"
+    },
+    {
+      "id": "gnome-goal--5",
+      "name": "Gnome goal",
+      "category": "Other",
+      "level": 1,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gnomeball",
+          "itemId": 751,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 30
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Gnome goal"
+    },
+    {
+      "id": "hoop-and-stick",
+      "name": "Hoop and stick",
+      "category": "Other",
+      "level": 1,
+      "xp": 2.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Hoop and stick"
+    },
+    {
+      "id": "kalphite-queen-head-mounted",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head (tattered)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kalphite-queen-head-mounted--2",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kbd-head-mounted",
+      "name": "Kbd head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kbd heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kbd head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kbd head (mounted)"
+    },
+    {
+      "id": "vorkaths-head-mounted",
+      "name": "Vorkath's head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Vorkath's stuffed head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Vorkath's head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Vorkath's head (mounted)"
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "category": "Crossbow (weapon)",
+      "level": 19,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 37,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 11,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rough wall (Falador)"
+    },
+    {
+      "id": "wall--2",
+      "name": "Wall",
+      "category": "Crossbow (weapon)",
+      "level": 21,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 38,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 39,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Wall (Yanille)"
+    },
+    {
+      "id": "rocks",
+      "name": "Rocks",
+      "category": "Crossbow (weapon)",
+      "level": 24,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mith grapple",
+          "itemId": 9419,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 28,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 23,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rocks (Observatory)"
+    },
+    {
+      "id": "rocks--2",
+      "name": "Rocks",
+      "category": "Crossbow (weapon)",
+      "level": 35,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 35,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 32,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rocks (Catherby)"
+    },
+    {
+      "id": "broken-raft",
+      "name": "Broken Raft",
+      "category": "Crossbow (weapon)",
+      "level": 37,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 19,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 8,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Broken Raft"
+    },
+    {
+      "id": "crossbow-tree",
+      "name": "Crossbow Tree",
+      "category": "Crossbow (weapon)",
+      "level": 39,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 22,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 36,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Crossbow Tree"
+    },
+    {
+      "id": "target-ranging-guild",
+      "name": "Target (Ranging Guild)",
+      "category": "bow",
+      "level": 40,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bronze arrow",
+          "itemId": 882,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Target (Ranging Guild)"
+    },
+    {
+      "id": "target-ranging-guild--2",
+      "name": "Target (Ranging Guild)",
+      "category": "bow",
+      "level": 40,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bronze arrow",
+          "itemId": 882,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Target (Ranging Guild)"
+    },
+    {
+      "id": "target-ranging-guild--3",
+      "name": "Target (Ranging Guild)",
+      "category": "bow",
+      "level": 40,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bronze arrow",
+          "itemId": 882,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Target (Ranging Guild)"
+    },
+    {
+      "id": "target-ranging-guild--4",
+      "name": "Target (Ranging Guild)",
+      "category": "bow",
+      "level": 40,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bronze arrow",
+          "itemId": 882,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Target (Ranging Guild)"
+    },
+    {
+      "id": "target-ranging-guild--5",
+      "name": "Target (Ranging Guild)",
+      "category": "bow",
+      "level": 40,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bronze arrow",
+          "itemId": 882,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Target (Ranging Guild)"
+    },
+    {
+      "id": "strong-tree",
+      "name": "Strong Tree",
+      "category": "Crossbow (weapon)",
+      "level": 42,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 21,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 53,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Strong Tree (Karamja)"
+    },
+    {
+      "id": "avas-accumulator",
+      "name": "Ava's accumulator",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ava's attractor",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Steel arrow",
+          "itemId": 886,
+          "quantity": 75
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ava's accumulator",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ava's accumulator"
+    },
+    {
+      "id": "avas-accumulator--2",
+      "name": "Ava's accumulator",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Coins",
+          "itemId": null,
+          "quantity": 999
+        },
+        {
+          "item": "Steel arrow",
+          "itemId": 886,
+          "quantity": 75
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ava's accumulator",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ava's accumulator"
+    },
+    {
+      "id": "pillar",
+      "name": "Pillar",
+      "category": "Crossbow (weapon)",
+      "level": 62,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple",
+        "Hallowed grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 50
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pillar (Hallowed Sepulchre)"
+    },
+    {
+      "id": "pillar--2",
+      "name": "Pillar",
+      "category": "Crossbow (weapon)",
+      "level": 62,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple",
+        "Hallowed grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 75
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pillar (Hallowed Sepulchre)"
+    },
+    {
+      "id": "pillar--3",
+      "name": "Pillar",
+      "category": "Crossbow (weapon)",
+      "level": 62,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple",
+        "Hallowed grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "agility",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pillar (Hallowed Sepulchre)"
+    },
+    {
+      "id": "dorgesh-kaan-grapple-route-completion-bonus",
+      "name": "Dorgesh-Kaan Grapple Route Completion Bonus",
+      "category": "Other",
+      "level": 70,
+      "xp": 1250,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 70,
+          "xp": 108
+        },
+        {
+          "skill": "agility",
+          "level": 70,
+          "xp": 108
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Dorgesh-Kaan Agility Course"
+    }
+  ]
+}

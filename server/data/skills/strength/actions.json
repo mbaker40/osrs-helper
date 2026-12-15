@@ -1,0 +1,1344 @@
+{
+  "skill": "strength",
+  "syncedAt": "2026-12-15T23:27:44.776Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Strength').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "alchemical-hydra-heads-mounted",
+      "name": "Alchemical hydra heads (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed hydra heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Alchemical hydra heads (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Alchemical hydra heads (mounted)"
+    },
+    {
+      "id": "bone-cage",
+      "name": "Bone cage",
+      "category": "Other",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bone cage"
+    },
+    {
+      "id": "kalphite-queen-head-mounted",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head (tattered)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kalphite-queen-head-mounted--2",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kbd-head-mounted",
+      "name": "Kbd head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kbd heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kbd head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kbd head (mounted)"
+    },
+    {
+      "id": "magical-wheat",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 17,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "magical-wheat--2",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 1,
+      "xp": 2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 17,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "magical-wheat--3",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 1,
+      "xp": 4,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 17,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "marble-door",
+      "name": "Marble door",
+      "category": "None",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Marble door"
+    },
+    {
+      "id": "oak-and-steel-cage",
+      "name": "Oak and steel cage",
+      "category": "Other",
+      "level": 1,
+      "xp": 12.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak and steel cage"
+    },
+    {
+      "id": "oak-cage",
+      "name": "Oak cage",
+      "category": "Other",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak cage"
+    },
+    {
+      "id": "oak-door",
+      "name": "Oak door",
+      "category": "None",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak door"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 21,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--2",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 31,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--3",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 41,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--4",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 51,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--5",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 61,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--6",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 150,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 71,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--7",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 225,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 81,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "sarcophagus-pyramid-plunder--8",
+      "name": "Sarcophagus (Pyramid Plunder)",
+      "category": "Other",
+      "level": 1,
+      "xp": 275,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 91,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sarcophagus (Pyramid Plunder)"
+    },
+    {
+      "id": "spiked-cage",
+      "name": "Spiked cage",
+      "category": "Other",
+      "level": 1,
+      "xp": 17.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spiked cage"
+    },
+    {
+      "id": "steam-pump",
+      "name": "Steam Pump",
+      "category": "Other",
+      "level": 1,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam Pump"
+    },
+    {
+      "id": "steel-cage",
+      "name": "Steel cage",
+      "category": "Other",
+      "level": 1,
+      "xp": 17.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steel cage (Oubliette)"
+    },
+    {
+      "id": "steel-plated-door",
+      "name": "Steel-plated door",
+      "category": "None",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steel-plated door"
+    },
+    {
+      "id": "vorkaths-head-mounted",
+      "name": "Vorkath's head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Vorkath's stuffed head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Vorkath's head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "attack",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Vorkath's head (mounted)"
+    },
+    {
+      "id": "leaping-trout",
+      "name": "Leaping trout",
+      "category": "Fishing spot (barbarian)",
+      "level": 15,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping trout",
+          "itemId": 11328,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 48,
+          "xp": 50
+        },
+        {
+          "skill": "agility",
+          "level": 15,
+          "xp": 5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping trout"
+    },
+    {
+      "id": "broken-raft",
+      "name": "Broken Raft",
+      "category": "Crossbow (weapon)",
+      "level": 19,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 37,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 8,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Broken Raft"
+    },
+    {
+      "id": "strong-tree",
+      "name": "Strong Tree",
+      "category": "Crossbow (weapon)",
+      "level": 21,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 42,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 53,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Strong Tree (Karamja)"
+    },
+    {
+      "id": "crossbow-tree",
+      "name": "Crossbow Tree",
+      "category": "Crossbow (weapon)",
+      "level": 22,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 39,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 36,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Crossbow Tree"
+    },
+    {
+      "id": "rocks",
+      "name": "Rocks",
+      "category": "Crossbow (weapon)",
+      "level": 28,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mith grapple",
+          "itemId": 9419,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 24,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 23,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rocks (Observatory)"
+    },
+    {
+      "id": "leaping-salmon",
+      "name": "Leaping salmon",
+      "category": "Fishing spot (barbarian)",
+      "level": 30,
+      "xp": 6,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping salmon",
+          "itemId": 11330,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 58,
+          "xp": 70
+        },
+        {
+          "skill": "agility",
+          "level": 30,
+          "xp": 6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping salmon"
+    },
+    {
+      "id": "pump-blast-furnace",
+      "name": "Pump (Blast Furnace)",
+      "category": "Other",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pump (Blast Furnace)"
+    },
+    {
+      "id": "raw-tuna",
+      "name": "Raw tuna",
+      "category": "Fishing spot (cage, harpoon)",
+      "level": 35,
+      "xp": 8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw tuna",
+          "itemId": 359,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 55,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw tuna"
+    },
+    {
+      "id": "rocks--2",
+      "name": "Rocks",
+      "category": "Crossbow (weapon)",
+      "level": 35,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 35,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 32,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rocks (Catherby)"
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "category": "Crossbow (weapon)",
+      "level": 37,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 19,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 11,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rough wall (Falador)"
+    },
+    {
+      "id": "wall--2",
+      "name": "Wall",
+      "category": "Crossbow (weapon)",
+      "level": 38,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crossbow (weapon)",
+        "Mith grapple"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 21,
+          "xp": 0
+        },
+        {
+          "skill": "agility",
+          "level": 39,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Wall (Yanille)"
+    },
+    {
+      "id": "leaping-sturgeon",
+      "name": "Leaping sturgeon",
+      "category": "Fishing spot (barbarian)",
+      "level": 45,
+      "xp": 7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping sturgeon",
+          "itemId": 11332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 70,
+          "xp": 80
+        },
+        {
+          "skill": "agility",
+          "level": 45,
+          "xp": 7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping sturgeon"
+    },
+    {
+      "id": "18lb-shot",
+      "name": "18lb shot",
+      "category": "Other",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "18lb shot"
+    },
+    {
+      "id": "22lb-shot",
+      "name": "22lb shot",
+      "category": "Other",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "22lb shot"
+    },
+    {
+      "id": "ancient-gate",
+      "name": "Ancient Gate",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ancient Gate"
+    },
+    {
+      "id": "heavy-door",
+      "name": "Heavy door",
+      "category": "Other",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Heavy door"
+    },
+    {
+      "id": "raw-swordfish",
+      "name": "Raw swordfish",
+      "category": "Fishing spot (cage, harpoon)",
+      "level": 50,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw swordfish",
+          "itemId": 371,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 70,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw swordfish"
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "category": "Other",
+      "level": 60,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boulder (God Wars Dungeon)"
+    },
+    {
+      "id": "boulder--2",
+      "name": "Boulder",
+      "category": "Other",
+      "level": 60,
+      "xp": 5.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boulder (Wilderness God Wars Dungeon)"
+    },
+    {
+      "id": "dorgesh-kaan-grapple-route-completion-bonus",
+      "name": "Dorgesh-Kaan Grapple Route Completion Bonus",
+      "category": "Other",
+      "level": 70,
+      "xp": 108,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "ranged",
+          "level": 70,
+          "xp": 1250
+        },
+        {
+          "skill": "agility",
+          "level": 70,
+          "xp": 108
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Dorgesh-Kaan Agility Course"
+    },
+    {
+      "id": "raw-shark",
+      "name": "Raw shark",
+      "category": "Fishing spot (big net, harpoon)",
+      "level": 76,
+      "xp": 11,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw shark",
+          "itemId": 383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 96,
+          "xp": 110
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw shark"
+    }
+  ]
+}

@@ -396,9 +396,11 @@ describe('actions snapshot validation', () => {
   });
 
   it('picks the hub variant', () => {
-    expect(hubVariant(false, 9)).toBe('combat');
-    expect(hubVariant(false, 50)).toBe('standard');
-    expect(hubVariant(true, 0)).toBe('standard');
+    expect(hubVariant('sailing', false, 9)).toBe('combat');
+    expect(hubVariant('sailing', false, 50)).toBe('standard');
+    expect(hubVariant('sailing', true, 0)).toBe('standard');
+    expect(hubVariant('strength', false, 54)).toBe('combat');
+    expect(hubVariant('magic', true, 277)).toBe('standard');
   });
 });
 

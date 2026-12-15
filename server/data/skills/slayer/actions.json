@@ -1,0 +1,985 @@
+{
+  "skill": "slayer",
+  "syncedAt": "2026-12-15T23:27:56.518Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Slayer').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "champions-lamp",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 1280,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 1280
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--2",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 1600,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 1600
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--3",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 2320,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 2320
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--4",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 2400,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 2400
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--5",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 2800,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 2800
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--6",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 4000,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 4000
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--7",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 4320,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 4320
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--8",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 4800,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 4800
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--9",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 4920,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 4920
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "champions-lamp--10",
+      "name": "Champion's lamp",
+      "category": "Other",
+      "level": 1,
+      "xp": 5920,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 5920
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Champion's lamp"
+    },
+    {
+      "id": "earth-warrior-champion",
+      "name": "Earth Warrior Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 432,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 432
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Earth Warrior Champion"
+    },
+    {
+      "id": "ghoul-champion",
+      "name": "Ghoul Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 400,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 400
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ghoul Champion"
+    },
+    {
+      "id": "giant-champion",
+      "name": "Giant Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 280,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 280
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Giant Champion"
+    },
+    {
+      "id": "goblin-champion",
+      "name": "Goblin Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 128,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 128
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Goblin Champion"
+    },
+    {
+      "id": "hobgoblin-champion",
+      "name": "Hobgoblin Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 232,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 232
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Hobgoblin Champion"
+    },
+    {
+      "id": "imp-champion",
+      "name": "Imp Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 160,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 160
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Imp Champion"
+    },
+    {
+      "id": "jogre-champion",
+      "name": "Jogre Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 480,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 480
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Jogre Champion"
+    },
+    {
+      "id": "leon-dcour",
+      "name": "Leon d'Cour",
+      "category": "Other",
+      "level": 1,
+      "xp": 492,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 492
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leon d'Cour"
+    },
+    {
+      "id": "lesser-demon-champion",
+      "name": "Lesser Demon Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 592,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 592
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Lesser Demon Champion"
+    },
+    {
+      "id": "skeleton-champion",
+      "name": "Skeleton Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 232,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 232
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Skeleton Champion"
+    },
+    {
+      "id": "zombies-champion",
+      "name": "Zombies Champion",
+      "category": "Other",
+      "level": 1,
+      "xp": 240,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hitpoints",
+          "level": 1,
+          "xp": 240
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Zombies Champion"
+    },
+    {
+      "id": "crawling-hand-mounted",
+      "name": "Crawling hand (mounted)",
+      "category": "Other",
+      "level": 5,
+      "xp": 261,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed crawling hand",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crawling hand (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Crawling hand (mounted)"
+    },
+    {
+      "id": "crawling-hand-mounted--2",
+      "name": "Crawling hand (mounted)",
+      "category": "Other",
+      "level": 5,
+      "xp": 261,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed crawling hand",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crawling hand (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 58,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Crawling hand (mounted)"
+    },
+    {
+      "id": "crawling-hand-mounted--3",
+      "name": "Crawling hand (mounted)",
+      "category": "Other",
+      "level": 5,
+      "xp": 261,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed crawling hand",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crawling hand (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 38,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Crawling hand (mounted)"
+    },
+    {
+      "id": "cockatrice-head-mounted",
+      "name": "Cockatrice head (mounted)",
+      "category": "Other",
+      "level": 25,
+      "xp": 294,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed cockatrice head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cockatrice head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 44
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Cockatrice head (mounted)"
+    },
+    {
+      "id": "cockatrice-head-mounted--2",
+      "name": "Cockatrice head (mounted)",
+      "category": "Other",
+      "level": 25,
+      "xp": 294,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed cockatrice head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cockatrice head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 58,
+          "xp": 44
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Cockatrice head (mounted)"
+    },
+    {
+      "id": "cockatrice-head-mounted--3",
+      "name": "Cockatrice head (mounted)",
+      "category": "Other",
+      "level": 25,
+      "xp": 294,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed cockatrice head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cockatrice head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 38,
+          "xp": 44
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Cockatrice head (mounted)"
+    },
+    {
+      "id": "basilisk-head-mounted",
+      "name": "Basilisk head (mounted)",
+      "category": "Other",
+      "level": 40,
+      "xp": 343,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed basilisk head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Basilisk head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Basilisk head (mounted)"
+    },
+    {
+      "id": "basilisk-head-mounted--2",
+      "name": "Basilisk head (mounted)",
+      "category": "Other",
+      "level": 40,
+      "xp": 343,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed basilisk head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Basilisk head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 58,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Basilisk head (mounted)"
+    },
+    {
+      "id": "basilisk-head-mounted--3",
+      "name": "Basilisk head (mounted)",
+      "category": "Other",
+      "level": 40,
+      "xp": 343,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed basilisk head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Basilisk head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 38,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Basilisk head (mounted)"
+    },
+    {
+      "id": "kurask-head-mounted",
+      "name": "Kurask head (mounted)",
+      "category": "Other",
+      "level": 70,
+      "xp": 657,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kurask head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kurask head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 77
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kurask head (mounted)"
+    },
+    {
+      "id": "kurask-head-mounted--2",
+      "name": "Kurask head (mounted)",
+      "category": "Other",
+      "level": 70,
+      "xp": 657,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kurask head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kurask head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 58,
+          "xp": 77
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kurask head (mounted)"
+    },
+    {
+      "id": "abyssal-demon-head-mounted",
+      "name": "Abyssal demon head (mounted)",
+      "category": "Other",
+      "level": 85,
+      "xp": 889,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed abyssal head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Abyssal demon head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 109
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Abyssal demon head (mounted)"
+    },
+    {
+      "id": "abyssal-demon-head-mounted--2",
+      "name": "Abyssal demon head (mounted)",
+      "category": "Other",
+      "level": 85,
+      "xp": 889,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (head trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed abyssal head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Abyssal demon head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 58,
+          "xp": 109
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Abyssal demon head (mounted)"
+    }
+  ]
+}

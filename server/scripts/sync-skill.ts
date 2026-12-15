@@ -78,7 +78,7 @@ async function main(): Promise<void> {
   sources.push({ label: 'GE item mapping', url: MAPPING_URL });
 
   const { actions, stats } = mergeActions(recipes, calc, items);
-  const variant = hubVariant(lua != null, recipeRows.length);
+  const variant = hubVariant(skill, lua != null, recipeRows.length);
   const snapshot: ActionsSnapshot = { skill, syncedAt: new Date().toISOString(), sources, actions };
   const errors = validateActionsSnapshot(snapshot, variant);
 

@@ -412,9 +412,29 @@ export function mergeActions(
   };
 }
 
-/** "combat" when the wiki has no calc module for the skill and fewer than 50 recipe rows. */
-export function hubVariant(hasCalcModule: boolean, recipeRows: number): HubConfig['variant'] {
-  return !hasCalcModule && recipeRows < 50 ? 'combat' : 'standard';
+/**
+ * Skills trained by fighting, always "combat": their few recipe rows are incidental. Magic and
+ * Prayer are not here, because spells and bones make a real actions table.
+ */
+const COMBAT_HUBS: ReadonlySet<SkillId> = new Set([
+  'attack',
+  'strength',
+  'defence',
+  'ranged',
+  'hitpoints',
+  'slayer',
+]);
+
+/**
+ * "combat" for the skills trained by fighting, and when the wiki has no calc module for the
+ * skill and fewer than 50 recipe rows.
+ */
+export function hubVariant(
+  skill: SkillId,
+  hasCalcModule: boolean,
+  recipeRows: number,
+): HubConfig['variant'] {
+  return COMBAT_HUBS.has(skill) || (!hasCalcModule && recipeRows < 50) ? 'combat' : 'standard';
 }
 
 const isItemQty = (i: ItemQty) =>

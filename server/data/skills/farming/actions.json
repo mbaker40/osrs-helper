@@ -1,0 +1,7131 @@
+{
+  "skill": "farming",
+  "syncedAt": "2026-12-15T23:28:05.678Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Farming').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Farming",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Farming?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "arder-mushroom",
+      "name": "Arder mushroom",
+      "category": "Arder mushrooms",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [
+        "Arder mushrooms"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Arder mushroom"
+    },
+    {
+      "id": "bluebells",
+      "name": "Bluebells",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 122,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged bluebells",
+          "itemId": 8455,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bluebells",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 122
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Bluebells"
+    },
+    {
+      "id": "bush-construction",
+      "name": "Bush (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 2",
+          "itemId": 8433,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bush (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 6,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Bush (Construction)"
+    },
+    {
+      "id": "compost",
+      "name": "Compost",
+      "category": "Any un-composted farming patch",
+      "level": 1,
+      "xp": 18,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Compost",
+          "itemId": 6032,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Any un-composted farming patch"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Compost"
+    },
+    {
+      "id": "compost-compost-bin",
+      "name": "Compost (Compost bin)",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 4.5,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 15
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Compost",
+          "itemId": 6032,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Compost"
+    },
+    {
+      "id": "daffodils",
+      "name": "Daffodils",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged daffodils",
+          "itemId": 8453,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Daffodils",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 71,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Daffodils"
+    },
+    {
+      "id": "dock-leaf",
+      "name": "Dock leaf",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 31,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 1",
+          "itemId": 8431,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dock leaf",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 1,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Dock leaf"
+    },
+    {
+      "id": "fancy-hedge",
+      "name": "Fancy hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 158,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Fancy hedge (bagged)",
+          "itemId": 8445,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fancy hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 72,
+          "xp": 158
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fancy hedge"
+    },
+    {
+      "id": "fern-big-plant",
+      "name": "Fern (big plant)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 31,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 1",
+          "itemId": 8431,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fern (big plant)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 1,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fern (big plant)"
+    },
+    {
+      "id": "fern-small-plant",
+      "name": "Fern (small plant)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 3",
+          "itemId": 8435,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fern (small plant)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 12,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fern (small plant)"
+    },
+    {
+      "id": "grand-seed-pod",
+      "name": "Grand seed pod",
+      "category": "Other",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Grand seed pod",
+          "itemId": 9469,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Grand seed pod"
+    },
+    {
+      "id": "herbs",
+      "name": "Herbs",
+      "category": "Other",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Herbs (Sorceress's Garden)"
+    },
+    {
+      "id": "huge-plant",
+      "name": "Huge plant",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 3",
+          "itemId": 8435,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Huge plant",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 12,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Huge plant"
+    },
+    {
+      "id": "large-leaf-bush",
+      "name": "Large leaf bush",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 2",
+          "itemId": 8433,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Large leaf bush",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 6,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Large leaf bush"
+    },
+    {
+      "id": "linum-tirinum",
+      "name": "Linum tirinum",
+      "category": "None",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Linum tirinum (corrupted)"
+    },
+    {
+      "id": "linum-tirinum--2",
+      "name": "Linum tirinum",
+      "category": "None",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Linum tirinum"
+    },
+    {
+      "id": "magic-tree-construction",
+      "name": "Magic tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 223,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged magic tree",
+          "itemId": 8429,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 75,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic tree (Construction)"
+    },
+    {
+      "id": "maple-tree-construction",
+      "name": "Maple tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 122,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged maple tree",
+          "itemId": 8425,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 45,
+          "xp": 122
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Maple tree (Construction)"
+    },
+    {
+      "id": "marigolds-construction",
+      "name": "Marigolds (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged marigolds",
+          "itemId": 8459,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Marigolds (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 71,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Marigolds (Construction)"
+    },
+    {
+      "id": "musca-mushroom",
+      "name": "Musca mushroom",
+      "category": "Musca mushrooms",
+      "level": 1,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [
+        "Musca mushrooms"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Musca mushroom"
+    },
+    {
+      "id": "nice-hedge",
+      "name": "Nice hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Nice hedge (bagged)",
+          "itemId": 8439,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nice hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 60,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nice hedge"
+    },
+    {
+      "id": "nice-tree",
+      "name": "Nice tree",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 44,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged nice tree",
+          "itemId": 8419,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nice tree",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 10,
+          "xp": 44
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nice tree"
+    },
+    {
+      "id": "oak-tree-construction",
+      "name": "Oak tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged oak tree",
+          "itemId": 8421,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 15,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Oak tree (Construction)"
+    },
+    {
+      "id": "plant",
+      "name": "Plant",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 31,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 1",
+          "itemId": 8431,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Plant",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 1,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Plant"
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "Allotment",
+      "level": 1,
+      "xp": 9,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Potato seed",
+          "itemId": 5318,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Potato",
+          "itemId": 1942,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Potato"
+    },
+    {
+      "id": "reeds",
+      "name": "Reeds",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 3",
+          "itemId": 8435,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Reeds",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 12,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Reeds"
+    },
+    {
+      "id": "rosemary-construction",
+      "name": "Rosemary (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged flower",
+          "itemId": 8451,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosemary (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 66,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosemary (Construction)"
+    },
+    {
+      "id": "roses",
+      "name": "Roses",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 122,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged roses",
+          "itemId": 8461,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Roses",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 122
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Roses"
+    },
+    {
+      "id": "rotten-tomato-compost-bin",
+      "name": "Rotten tomato (Compost bin)",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 4.5,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Tomato",
+          "itemId": 1982,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rotten tomato",
+          "itemId": null,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rotten tomato"
+    },
+    {
+      "id": "short-plant",
+      "name": "Short plant",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 31,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 1",
+          "itemId": 8431,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Short plant",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 1,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Short plant"
+    },
+    {
+      "id": "small-box-hedge",
+      "name": "Small box hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 122,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Small box hedge (bagged)",
+          "itemId": 8441,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Small box hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 64,
+          "xp": 122
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Small box hedge"
+    },
+    {
+      "id": "small-fern",
+      "name": "Small fern",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 2",
+          "itemId": 8433,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Small fern",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 6,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Small fern"
+    },
+    {
+      "id": "sqirk-tree",
+      "name": "Sq'irk tree",
+      "category": "None",
+      "level": 1,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 1,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sq'irk tree"
+    },
+    {
+      "id": "sqirk-tree--2",
+      "name": "Sq'irk tree",
+      "category": "None",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 25,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sq'irk tree"
+    },
+    {
+      "id": "sqirk-tree--3",
+      "name": "Sq'irk tree",
+      "category": "None",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 45,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sq'irk tree"
+    },
+    {
+      "id": "sqirk-tree--4",
+      "name": "Sq'irk tree",
+      "category": "None",
+      "level": 1,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "thieving",
+          "level": 65,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sq'irk tree"
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged sunflower",
+          "itemId": 8457,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sunflower",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 66,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Sunflower"
+    },
+    {
+      "id": "supercompost",
+      "name": "Supercompost",
+      "category": "Any un-supercomposted farming patch",
+      "level": 1,
+      "xp": 26,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Any un-supercomposted farming patch"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "supercompost-compost-bin",
+      "name": "Supercompost (Compost bin)",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 60,
+      "inputs": [
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 15
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "supercompost-compost-potion-bin",
+      "name": "Supercompost (Compost potion (bin))",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 60,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 15
+        },
+        {
+          "item": "Compost potion(1)",
+          "itemId": 6476,
+          "quantity": 1
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "supercompost-saltpetre",
+      "name": "Supercompost (Saltpetre)",
+      "category": "Other",
+      "level": 1,
+      "xp": 2,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Compost",
+          "itemId": 6032,
+          "quantity": 1
+        },
+        {
+          "item": "Saltpetre",
+          "itemId": 13421,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "tall-box-hedge",
+      "name": "Tall box hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 316,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Tall box hedge (bagged)",
+          "itemId": 8449,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tall box hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 80,
+          "xp": 316
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Tall box hedge"
+    },
+    {
+      "id": "tall-fancy-hedge",
+      "name": "Tall fancy hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 223,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Tall fancy hedge (bagged)",
+          "itemId": 8447,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tall fancy hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Tall fancy hedge"
+    },
+    {
+      "id": "tall-plant",
+      "name": "Tall plant",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 3",
+          "itemId": 8435,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tall plant",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 12,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Tall plant"
+    },
+    {
+      "id": "thistle-construction",
+      "name": "Thistle (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged plant 2",
+          "itemId": 8433,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Thistle (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 6,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Thistle (Construction)"
+    },
+    {
+      "id": "thorny-hedge",
+      "name": "Thorny hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 70,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Thorny hedge (bagged)",
+          "itemId": 8437,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Thorny hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 56,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Thorny hedge"
+    },
+    {
+      "id": "topiary-bush",
+      "name": "Topiary bush",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 141,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Topiary hedge (bagged)",
+          "itemId": 8443,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Topiary bush",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 65,
+          "xp": 141
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Topiary bush"
+    },
+    {
+      "id": "topiary-hedge",
+      "name": "Topiary hedge",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 141,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Topiary hedge (bagged)",
+          "itemId": 8443,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Topiary hedge",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 68,
+          "xp": 141
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Topiary hedge"
+    },
+    {
+      "id": "tree-construction",
+      "name": "Tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 31,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged dead tree",
+          "itemId": 8417,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 5,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Tree (Construction)"
+    },
+    {
+      "id": "ultracompost",
+      "name": "Ultracompost",
+      "category": "Any un-ultracomposted farming patch",
+      "level": 1,
+      "xp": 36,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Any un-ultracomposted farming patch"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "ultracompost-compost-bin",
+      "name": "Ultracompost (Compost bin)",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": 60,
+      "inputs": [
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 15
+        },
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 25
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "ultracompost-compost-potion",
+      "name": "Ultracompost (Compost potion)",
+      "category": "Compost Bin",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": 60,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 15
+        },
+        {
+          "item": "Compost potion(1)",
+          "itemId": 6476,
+          "quantity": 1
+        },
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 25
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 15
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "ultracompost-direct-addition",
+      "name": "Ultracompost (Direct addition)",
+      "category": "Other",
+      "level": 1,
+      "xp": 1.1,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 1
+        },
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 2
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "vines-tar-swamp",
+      "name": "Vines (Tar Swamp)",
+      "category": "Rake",
+      "level": 1,
+      "xp": 2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Rake"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Vines (Tar Swamp)"
+    },
+    {
+      "id": "weeds",
+      "name": "Weeds",
+      "category": "Rake",
+      "level": 1,
+      "xp": 4,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Rake"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weeds"
+    },
+    {
+      "id": "willow-tree-construction",
+      "name": "Willow tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged willow tree",
+          "itemId": 8423,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 30,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Willow tree (Construction)"
+    },
+    {
+      "id": "yew-tree-construction",
+      "name": "Yew tree (Construction)",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 141,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bagged yew tree",
+          "itemId": 8427,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 60,
+          "xp": 141
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew tree (Construction)"
+    },
+    {
+      "id": "zen-theme",
+      "name": "Zen theme",
+      "category": "Watering can",
+      "level": 1,
+      "xp": 474,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Bagged nice tree",
+          "itemId": 8419,
+          "quantity": 1
+        },
+        {
+          "item": "Pink dye",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Bucket of sand",
+          "itemId": 1783,
+          "quantity": 6
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Zen theme",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 65,
+          "xp": 474
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Zen theme"
+    },
+    {
+      "id": "marigolds",
+      "name": "Marigolds",
+      "category": "Flower",
+      "level": 2,
+      "xp": 55.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Marigold seed",
+          "itemId": 5096,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Marigolds",
+          "itemId": 6010,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Marigolds"
+    },
+    {
+      "id": "barley",
+      "name": "Barley",
+      "category": "Hops",
+      "level": 3,
+      "xp": 9.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Barley seed",
+          "itemId": 5305,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Barley",
+          "itemId": 6006,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Barley"
+    },
+    {
+      "id": "hammerstone-hops",
+      "name": "Hammerstone hops",
+      "category": "Hops",
+      "level": 4,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Hammerstone hops",
+          "itemId": 5994,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Hammerstone hops"
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "category": "Allotment",
+      "level": 5,
+      "xp": 10.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Onion seed",
+          "itemId": 5319,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Onion",
+          "itemId": 1957,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Onion"
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "category": "Allotment",
+      "level": 7,
+      "xp": 11.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cabbage seed",
+          "itemId": 5324,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cabbage",
+          "itemId": 1965,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cabbage"
+    },
+    {
+      "id": "asgarnian-hops",
+      "name": "Asgarnian hops",
+      "category": "Hops",
+      "level": 8,
+      "xp": 12,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asgarnian seed",
+          "itemId": 5308,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asgarnian hops",
+          "itemId": 5996,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Asgarnian hops"
+    },
+    {
+      "id": "guam-leaf",
+      "name": "Guam leaf",
+      "category": "Herb",
+      "level": 9,
+      "xp": 12.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Guam seed",
+          "itemId": 5291,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Guam leaf",
+          "itemId": 249,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Guam leaf"
+    },
+    {
+      "id": "barren-patch",
+      "name": "Barren patch",
+      "category": "Other",
+      "level": 10,
+      "xp": 0.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barren patch"
+    },
+    {
+      "id": "dry-patch",
+      "name": "Dry patch",
+      "category": "Other",
+      "level": 10,
+      "xp": 0.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dry patch"
+    },
+    {
+      "id": "flax",
+      "name": "Flax",
+      "category": "Other",
+      "level": 10,
+      "xp": 0.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Flax (Miscellania)"
+    },
+    {
+      "id": "herbs--2",
+      "name": "Herbs",
+      "category": "Other",
+      "level": 10,
+      "xp": 0.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Herbs (Miscellania)"
+    },
+    {
+      "id": "redberries",
+      "name": "Redberries",
+      "category": "Bush",
+      "level": 10,
+      "xp": 4.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redberry seed",
+          "itemId": 5101,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redberries",
+          "itemId": 1951,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Redberries"
+    },
+    {
+      "id": "weedy-patch",
+      "name": "Weedy patch",
+      "category": "Other",
+      "level": 10,
+      "xp": 0.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weedy patch"
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "category": "Flower",
+      "level": 11,
+      "xp": 78.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosemary seed",
+          "itemId": 5097,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosemary",
+          "itemId": 6014,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Rosemary"
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "category": "Allotment",
+      "level": 12,
+      "xp": 14,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Tomato seed",
+          "itemId": 5322,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tomato",
+          "itemId": 1982,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Tomato"
+    },
+    {
+      "id": "jute-fibre",
+      "name": "Jute fibre",
+      "category": "Hops",
+      "level": 13,
+      "xp": 14.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Jute seed",
+          "itemId": 5306,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Jute fibre",
+          "itemId": 5931,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Jute fibre"
+    },
+    {
+      "id": "marrentill",
+      "name": "Marrentill",
+      "category": "Herb",
+      "level": 14,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Marrentill seed",
+          "itemId": 5292,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Marrentill"
+    },
+    {
+      "id": "oak-sapling",
+      "name": "Oak sapling",
+      "category": "Other",
+      "level": 15,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Oak seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak sapling",
+          "itemId": 5370,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak sapling"
+    },
+    {
+      "id": "oak-seedling",
+      "name": "Oak seedling",
+      "category": "Gardening trowel",
+      "level": 15,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Acorn",
+          "itemId": 5312,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak seedling"
+    },
+    {
+      "id": "oak-seedling--2",
+      "name": "Oak seedling",
+      "category": "Watering can",
+      "level": 15,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Oak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak seedling"
+    },
+    {
+      "id": "oak-tree",
+      "name": "Oak tree",
+      "category": "Tree",
+      "level": 15,
+      "xp": 481.3,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Acorn",
+          "itemId": 5312,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Oak (Farming)"
+    },
+    {
+      "id": "papaya-seedling",
+      "name": "Papaya seedling",
+      "category": "Watering can",
+      "level": 15,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Papaya seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Papaya seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Papaya seedling"
+    },
+    {
+      "id": "yanillian-hops",
+      "name": "Yanillian hops",
+      "category": "Hops",
+      "level": 16,
+      "xp": 16,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yanillian seed",
+          "itemId": 5309,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yanillian hops",
+          "itemId": 5998,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Yanillian hops"
+    },
+    {
+      "id": "tarromin",
+      "name": "Tarromin",
+      "category": "Herb",
+      "level": 19,
+      "xp": 18,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Tarromin seed",
+          "itemId": 5293,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tarromin",
+          "itemId": 253,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Tarromin"
+    },
+    {
+      "id": "sweetcorn",
+      "name": "Sweetcorn",
+      "category": "Allotment",
+      "level": 20,
+      "xp": 19,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Sweetcorn seed",
+          "itemId": 5320,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sweetcorn",
+          "itemId": 5986,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Sweetcorn"
+    },
+    {
+      "id": "krandorian-hops",
+      "name": "Krandorian hops",
+      "category": "Hops",
+      "level": 21,
+      "xp": 19.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Krandorian seed",
+          "itemId": 5310,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Krandorian hops",
+          "itemId": 6000,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Krandorian hops"
+    },
+    {
+      "id": "cadava-berries",
+      "name": "Cadava berries",
+      "category": "Bush",
+      "level": 22,
+      "xp": 7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cadavaberry seed",
+          "itemId": 5102,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cadava berries",
+          "itemId": 753,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cadava berries"
+    },
+    {
+      "id": "giant-seaweed",
+      "name": "Giant seaweed",
+      "category": "Special",
+      "level": 23,
+      "xp": 21,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Seaweed spore",
+          "itemId": 21490,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Giant seaweed",
+          "itemId": 21504,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Giant seaweed"
+    },
+    {
+      "id": "scarecrow",
+      "name": "Scarecrow",
+      "category": "Other",
+      "level": 23,
+      "xp": 25,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Hay sack",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Bronze spear",
+          "itemId": 1237,
+          "quantity": 1
+        },
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Scarecrow",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Scarecrow"
+    },
+    {
+      "id": "nasturtiums",
+      "name": "Nasturtiums",
+      "category": "Flower",
+      "level": 24,
+      "xp": 130.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Nasturtium seed",
+          "itemId": 5098,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nasturtiums",
+          "itemId": 6012,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Nasturtiums"
+    },
+    {
+      "id": "white-tree-sapling",
+      "name": "White tree sapling",
+      "category": "Other",
+      "level": 25,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "White tree shoot (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "White tree sapling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White tree sapling"
+    },
+    {
+      "id": "white-tree-shoot-pot",
+      "name": "White tree shoot (pot)",
+      "category": "Gardening trowel",
+      "level": 25,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "White tree shoot",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "White tree shoot (pot)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White tree shoot"
+    },
+    {
+      "id": "white-tree-shoot-w",
+      "name": "White tree shoot (w)",
+      "category": "Watering can",
+      "level": 25,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "White tree shoot",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "White tree shoot (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White tree shoot"
+    },
+    {
+      "id": "woad-leaf",
+      "name": "Woad leaf",
+      "category": "Flower",
+      "level": 25,
+      "xp": 136,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Woad seed",
+          "itemId": 5099,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Woad leaf",
+          "itemId": 1793,
+          "quantity": 3
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Woad leaf"
+    },
+    {
+      "id": "harralander",
+      "name": "Harralander",
+      "category": "Herb",
+      "level": 26,
+      "xp": 24,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Harralander seed",
+          "itemId": 5294,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Harralander",
+          "itemId": 255,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Harralander"
+    },
+    {
+      "id": "limpwurt-root",
+      "name": "Limpwurt root",
+      "category": "Flower",
+      "level": 26,
+      "xp": 141.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Limpwurt seed",
+          "itemId": 5100,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Limpwurt root",
+          "itemId": 225,
+          "quantity": 3
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Limpwurt root"
+    },
+    {
+      "id": "apple-sapling",
+      "name": "Apple sapling",
+      "category": "Other",
+      "level": 27,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Apple seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Apple sapling",
+          "itemId": 5496,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Apple sapling"
+    },
+    {
+      "id": "apple-seedling-planting",
+      "name": "Apple seedling (Planting)",
+      "category": "Gardening trowel",
+      "level": 27,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Apple tree seed",
+          "itemId": 5283,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Apple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Apple seedling"
+    },
+    {
+      "id": "apple-seedling-w-watering",
+      "name": "Apple seedling (w) (Watering)",
+      "category": "Watering can",
+      "level": 27,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Apple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Apple seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Apple seedling"
+    },
+    {
+      "id": "apple-tree",
+      "name": "Apple tree",
+      "category": "Fruit tree",
+      "level": 27,
+      "xp": 1272.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Apple tree seed",
+          "itemId": 5283,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cooking apple",
+          "itemId": 1955,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Apple tree"
+    },
+    {
+      "id": "wildblood-hops",
+      "name": "Wildblood hops",
+      "category": "Hops",
+      "level": 28,
+      "xp": 26,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Wildblood seed",
+          "itemId": 5311,
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wildblood hops",
+          "itemId": 6002,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Wildblood hops"
+    },
+    {
+      "id": "goutweed",
+      "name": "Goutweed",
+      "category": "Herb",
+      "level": 29,
+      "xp": 45,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Gout tuber",
+          "itemId": 6311,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Goutweed"
+    },
+    {
+      "id": "willow-sapling",
+      "name": "Willow sapling",
+      "category": "Other",
+      "level": 30,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow sapling",
+          "itemId": 5371,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow sapling"
+    },
+    {
+      "id": "willow-seedling",
+      "name": "Willow seedling",
+      "category": "Gardening trowel",
+      "level": 30,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Willow seed",
+          "itemId": 5313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow seedling"
+    },
+    {
+      "id": "willow-seedling--2",
+      "name": "Willow seedling",
+      "category": "Watering can",
+      "level": 30,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Willow seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow seedling"
+    },
+    {
+      "id": "willow-tree",
+      "name": "Willow tree",
+      "category": "Tree",
+      "level": 30,
+      "xp": 1481.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow seed",
+          "itemId": 5313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Willow Tree (Farming)"
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "category": "Allotment",
+      "level": 31,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Strawberry seed",
+          "itemId": 5323,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Strawberry",
+          "itemId": 5504,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Strawberry"
+    },
+    {
+      "id": "ranarr-weed",
+      "name": "Ranarr weed",
+      "category": "Herb",
+      "level": 32,
+      "xp": 30.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ranarr seed",
+          "itemId": 5295,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ranarr weed",
+          "itemId": 257,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Ranarr weed"
+    },
+    {
+      "id": "banana-sapling",
+      "name": "Banana sapling",
+      "category": "Other",
+      "level": 33,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Banana seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Banana sapling",
+          "itemId": 5497,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Banana sapling"
+    },
+    {
+      "id": "banana-seedling-planting",
+      "name": "Banana seedling (Planting)",
+      "category": "Gardening trowel",
+      "level": 33,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Banana tree seed",
+          "itemId": 5284,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Banana seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Banana seedling"
+    },
+    {
+      "id": "banana-seedling-watering",
+      "name": "Banana seedling (Watering)",
+      "category": "Watering can",
+      "level": 33,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Banana seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Banana seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Banana seedling"
+    },
+    {
+      "id": "banana-tree",
+      "name": "Banana tree",
+      "category": "Fruit tree",
+      "level": 33,
+      "xp": 1841.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Banana tree seed",
+          "itemId": 5284,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Banana",
+          "itemId": 1963,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Banana tree"
+    },
+    {
+      "id": "teak-sapling",
+      "name": "Teak sapling",
+      "category": "Other",
+      "level": 35,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak sapling",
+          "itemId": 21477,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak sapling"
+    },
+    {
+      "id": "teak-seedling",
+      "name": "Teak seedling",
+      "category": "Gardening trowel",
+      "level": 35,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Teak seed",
+          "itemId": 21486,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak seedling"
+    },
+    {
+      "id": "teak-seedling--2",
+      "name": "Teak seedling",
+      "category": "Watering can",
+      "level": 35,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Teak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak seedling"
+    },
+    {
+      "id": "teak-tree",
+      "name": "Teak tree",
+      "category": "Special",
+      "level": 35,
+      "xp": 7325,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak seed",
+          "itemId": 21486,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Teak tree"
+    },
+    {
+      "id": "dwellberries",
+      "name": "Dwellberries",
+      "category": "Bush",
+      "level": 36,
+      "xp": 12,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Dwellberry seed",
+          "itemId": 5103,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dwellberries",
+          "itemId": 2126,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Dwellberries"
+    },
+    {
+      "id": "grapes",
+      "name": "Grapes",
+      "category": "Special",
+      "level": 36,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Grape seed",
+          "itemId": 13657,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Grapes",
+          "itemId": 1987,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Grapes"
+    },
+    {
+      "id": "sulphurous-fertiliser",
+      "name": "Sulphurous fertiliser",
+      "category": "Other",
+      "level": 36,
+      "xp": 2,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Compost",
+          "itemId": 6032,
+          "quantity": 1
+        },
+        {
+          "item": "Saltpetre",
+          "itemId": 13421,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sulphurous fertiliser",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sulphurous fertiliser"
+    },
+    {
+      "id": "toadflax",
+      "name": "Toadflax",
+      "category": "Herb",
+      "level": 38,
+      "xp": 38.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Toadflax seed",
+          "itemId": 5296,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Toadflax",
+          "itemId": 2998,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Toadflax"
+    },
+    {
+      "id": "orange-sapling",
+      "name": "Orange sapling",
+      "category": "Other",
+      "level": 39,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Orange seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Orange sapling",
+          "itemId": 5498,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Orange sapling"
+    },
+    {
+      "id": "orange-seedling",
+      "name": "Orange seedling",
+      "category": "Gardening trowel",
+      "level": 39,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Orange tree seed",
+          "itemId": 5285,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Orange seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Orange seedling"
+    },
+    {
+      "id": "orange-seedling--2",
+      "name": "Orange seedling",
+      "category": "Watering can",
+      "level": 39,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Orange seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Orange seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Orange seedling"
+    },
+    {
+      "id": "orange-tree",
+      "name": "Orange tree",
+      "category": "Fruit tree",
+      "level": 39,
+      "xp": 2586.7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Orange tree seed",
+          "itemId": 5285,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Orange",
+          "itemId": 2108,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Orange tree"
+    },
+    {
+      "id": "curry-sapling",
+      "name": "Curry sapling",
+      "category": "Other",
+      "level": 42,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Curry seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Curry sapling",
+          "itemId": 5499,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Curry sapling"
+    },
+    {
+      "id": "curry-seedling",
+      "name": "Curry seedling",
+      "category": "Gardening trowel",
+      "level": 42,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Curry tree seed",
+          "itemId": 5286,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Curry seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Curry seedling"
+    },
+    {
+      "id": "curry-seedling--2",
+      "name": "Curry seedling",
+      "category": "Watering can",
+      "level": 42,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Curry seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Curry seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Curry seedling"
+    },
+    {
+      "id": "curry-tree",
+      "name": "Curry tree",
+      "category": "Fruit tree",
+      "level": 42,
+      "xp": 3036.9,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Curry tree seed",
+          "itemId": 5286,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Curry leaf",
+          "itemId": 5970,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Curry tree"
+    },
+    {
+      "id": "irit-leaf",
+      "name": "Irit leaf",
+      "category": "Herb",
+      "level": 44,
+      "xp": 48.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Irit seed",
+          "itemId": 5297,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Irit leaf",
+          "itemId": 259,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Irit leaf"
+    },
+    {
+      "id": "compost-big-compost-bin",
+      "name": "Compost (Big compost bin)",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 4.5,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 30
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Compost",
+          "itemId": 6032,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Compost"
+    },
+    {
+      "id": "maple-sapling",
+      "name": "Maple sapling",
+      "category": "Other",
+      "level": 45,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple sapling",
+          "itemId": 5372,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple sapling"
+    },
+    {
+      "id": "maple-seedling",
+      "name": "Maple seedling",
+      "category": "Gardening trowel",
+      "level": 45,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Maple seed",
+          "itemId": 5314,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple seedling"
+    },
+    {
+      "id": "maple-seedling--2",
+      "name": "Maple seedling",
+      "category": "Watering can",
+      "level": 45,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Maple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple seedling"
+    },
+    {
+      "id": "maple-tree",
+      "name": "Maple tree",
+      "category": "Tree",
+      "level": 45,
+      "xp": 3448.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple seed",
+          "itemId": 5314,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Maple tree"
+    },
+    {
+      "id": "rotten-tomato-big-compost-bin",
+      "name": "Rotten tomato (Big compost bin)",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 4.5,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Tomato",
+          "itemId": 1982,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rotten tomato",
+          "itemId": null,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rotten tomato"
+    },
+    {
+      "id": "supercompost-big-compost-bin",
+      "name": "Supercompost (Big compost bin)",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 120,
+      "inputs": [
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 30
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "supercompost-compost-potion-big-bin",
+      "name": "Supercompost (Compost potion (big bin))",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 120,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 30
+        },
+        {
+          "item": "Compost potion(1)",
+          "itemId": 6476,
+          "quantity": 1
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Supercompost",
+          "itemId": 6034,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "ultracompost-big-compost-bin",
+      "name": "Ultracompost (Big compost bin)",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 10,
+      "members": true,
+      "ticks": 120,
+      "inputs": [
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 30
+        },
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 50
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "ultracompost-compost-potion-big-bin",
+      "name": "Ultracompost (Compost potion (big bin))",
+      "category": "Big Compost Bin",
+      "level": 45,
+      "xp": 10,
+      "members": true,
+      "ticks": 120,
+      "inputs": [
+        {
+          "item": "Weeds",
+          "itemId": 6055,
+          "quantity": 30
+        },
+        {
+          "item": "Compost potion(1)",
+          "itemId": 6476,
+          "quantity": 1
+        },
+        {
+          "item": "Volcanic ash",
+          "itemId": 21622,
+          "quantity": 50
+        },
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 30
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ultracompost",
+          "itemId": 21483,
+          "quantity": 30
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Big Compost Bin"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ultracompost"
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "category": "Allotment",
+      "level": 47,
+      "xp": 54.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Watermelon seed",
+          "itemId": 5321,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Watermelon",
+          "itemId": 5982,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Watermelon"
+    },
+    {
+      "id": "jangerberries",
+      "name": "Jangerberries",
+      "category": "Bush",
+      "level": 48,
+      "xp": 19,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Jangerberry seed",
+          "itemId": 5104,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Jangerberries",
+          "itemId": 247,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Jangerberries"
+    },
+    {
+      "id": "starflower",
+      "name": "Starflower",
+      "category": "Other",
+      "level": 49,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Starflower (scenery)"
+    },
+    {
+      "id": "avantoe",
+      "name": "Avantoe",
+      "category": "Herb",
+      "level": 50,
+      "xp": 61.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avantoe seed",
+          "itemId": 5298,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Avantoe"
+    },
+    {
+      "id": "nature-offerings",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Avantoe",
+          "itemId": 261,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--2",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--3",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--4",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy avantoe",
+          "itemId": 211,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--5",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy cadantine",
+          "itemId": 215,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--6",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy dwarf weed",
+          "itemId": 217,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--7",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy kwuarm",
+          "itemId": 213,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--8",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy lantadyme",
+          "itemId": 2485,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--9",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy snapdragon",
+          "itemId": 3051,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--10",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Grimy torstol",
+          "itemId": 219,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--11",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Kwuarm",
+          "itemId": 263,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--12",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Lantadyme",
+          "itemId": 2481,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--13",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Snapdragon",
+          "itemId": 3000,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "nature-offerings--14",
+      "name": "Nature offerings",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Ritual mulch",
+          "itemId": 28154,
+          "quantity": 1
+        },
+        {
+          "item": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature offerings",
+          "itemId": 28152,
+          "quantity": 40
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 68,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Nature offerings"
+    },
+    {
+      "id": "pineapple-plant",
+      "name": "Pineapple plant",
+      "category": "Fruit tree",
+      "level": 51,
+      "xp": 4791.7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Pineapple seed",
+          "itemId": 5287,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pineapple",
+          "itemId": 2114,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Pineapple plant"
+    },
+    {
+      "id": "pineapple-sapling",
+      "name": "Pineapple sapling",
+      "category": "Other",
+      "level": 51,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Pineapple seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pineapple sapling",
+          "itemId": 5500,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pineapple sapling"
+    },
+    {
+      "id": "pineapple-seedling",
+      "name": "Pineapple seedling",
+      "category": "Gardening trowel",
+      "level": 51,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Pineapple seed",
+          "itemId": 5287,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pineapple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pineapple seedling"
+    },
+    {
+      "id": "pineapple-seedling--2",
+      "name": "Pineapple seedling",
+      "category": "Watering can",
+      "level": 51,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Pineapple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pineapple seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pineapple seedling"
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "category": "Special",
+      "level": 53,
+      "xp": 407.7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mushroom spore",
+          "itemId": 5282,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mushroom",
+          "itemId": 6004,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Mushroom"
+    },
+    {
+      "id": "cactus-spine",
+      "name": "Cactus spine",
+      "category": "Special",
+      "level": 55,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cactus seed",
+          "itemId": 5280,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cactus spine",
+          "itemId": 6016,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cactus spine"
+    },
+    {
+      "id": "mahogany-sapling",
+      "name": "Mahogany sapling",
+      "category": "Other",
+      "level": 55,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany sapling",
+          "itemId": 21480,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany sapling"
+    },
+    {
+      "id": "mahogany-seedling",
+      "name": "Mahogany seedling",
+      "category": "Gardening trowel",
+      "level": 55,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Mahogany seed",
+          "itemId": 21488,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany seedling"
+    },
+    {
+      "id": "mahogany-seedling--2",
+      "name": "Mahogany seedling",
+      "category": "Watering can",
+      "level": 55,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Mahogany seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany seedling"
+    },
+    {
+      "id": "mahogany-tree",
+      "name": "Mahogany tree",
+      "category": "Special",
+      "level": 55,
+      "xp": 15783,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany seed",
+          "itemId": 21488,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Mahogany tree"
+    },
+    {
+      "id": "kwuarm",
+      "name": "Kwuarm",
+      "category": "Herb",
+      "level": 56,
+      "xp": 78,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Kwuarm seed",
+          "itemId": 5299,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kwuarm",
+          "itemId": 263,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Kwuarm"
+    },
+    {
+      "id": "papaya-sapling",
+      "name": "Papaya sapling",
+      "category": "Other",
+      "level": 57,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Papaya seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Papaya sapling",
+          "itemId": 5501,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Papaya sapling"
+    },
+    {
+      "id": "papaya-seedling--2",
+      "name": "Papaya seedling",
+      "category": "Gardening trowel",
+      "level": 57,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Papaya tree seed",
+          "itemId": 5288,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Papaya seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Papaya seedling"
+    },
+    {
+      "id": "papaya-tree",
+      "name": "Papaya tree",
+      "category": "Fruit tree",
+      "level": 57,
+      "xp": 6380.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Papaya tree seed",
+          "itemId": 5288,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Papaya fruit",
+          "itemId": 5972,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Papaya tree"
+    },
+    {
+      "id": "white-lily",
+      "name": "White lily",
+      "category": "Flower",
+      "level": 58,
+      "xp": 292,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "White lily seed",
+          "itemId": 22887,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "White lily",
+          "itemId": 22932,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "White lily"
+    },
+    {
+      "id": "white-berries",
+      "name": "White berries",
+      "category": "Bush",
+      "level": 59,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Whiteberry seed",
+          "itemId": 5105,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "White berries",
+          "itemId": 239,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "White berries"
+    },
+    {
+      "id": "yew-sapling",
+      "name": "Yew sapling",
+      "category": "Other",
+      "level": 60,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew sapling",
+          "itemId": 5373,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew sapling"
+    },
+    {
+      "id": "yew-seedling",
+      "name": "Yew seedling",
+      "category": "Gardening trowel",
+      "level": 60,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Yew seed",
+          "itemId": 5315,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew seedling"
+    },
+    {
+      "id": "yew-seedling--2",
+      "name": "Yew seedling",
+      "category": "Watering can",
+      "level": 60,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Yew seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew seedling"
+    },
+    {
+      "id": "yew-tree",
+      "name": "Yew tree",
+      "category": "Tree",
+      "level": 60,
+      "xp": 7150.9,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew seed",
+          "itemId": 5315,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Yew tree"
+    },
+    {
+      "id": "snape-grass",
+      "name": "Snape grass",
+      "category": "Allotment",
+      "level": 61,
+      "xp": 82,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Snape grass seed",
+          "itemId": 22879,
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Snape grass",
+          "itemId": 231,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Snape grass"
+    },
+    {
+      "id": "snapdragon",
+      "name": "Snapdragon",
+      "category": "Herb",
+      "level": 62,
+      "xp": 98.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Snapdragon seed",
+          "itemId": 5300,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Snapdragon",
+          "itemId": 3000,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Snapdragon"
+    },
+    {
+      "id": "cave-nightshade",
+      "name": "Cave nightshade",
+      "category": "Special",
+      "level": 63,
+      "xp": 603,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Belladonna seed",
+          "itemId": 5281,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cave nightshade"
+    },
+    {
+      "id": "potato-cactus",
+      "name": "Potato cactus",
+      "category": "Special",
+      "level": 64,
+      "xp": 68,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Potato cactus seed",
+          "itemId": 22873,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Potato cactus",
+          "itemId": 3138,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Potato cactus"
+    },
+    {
+      "id": "hespori",
+      "name": "Hespori",
+      "category": "Special",
+      "level": 65,
+      "xp": 12662,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Hespori seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Hespori"
+    },
+    {
+      "id": "huasca",
+      "name": "Huasca",
+      "category": "Herb",
+      "level": 65,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Huasca seed",
+          "itemId": 30088,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Huasca",
+          "itemId": 30097,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Huasca"
+    },
+    {
+      "id": "camphor-sapling",
+      "name": "Camphor sapling",
+      "category": "Other",
+      "level": 66,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor sapling",
+          "itemId": 31502,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor sapling"
+    },
+    {
+      "id": "camphor-seedling-planting",
+      "name": "Camphor seedling (Planting)",
+      "category": "Gardening trowel",
+      "level": 66,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Camphor seed",
+          "itemId": 31547,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor seedling"
+    },
+    {
+      "id": "camphor-seedling-watering",
+      "name": "Camphor seedling (Watering)",
+      "category": "Watering can",
+      "level": 66,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Camphor seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor seedling"
+    },
+    {
+      "id": "camphor-tree",
+      "name": "Camphor tree",
+      "category": "Special",
+      "level": 66,
+      "xp": 17840,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor seed",
+          "itemId": 31547,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Camphor tree"
+    },
+    {
+      "id": "cadantine",
+      "name": "Cadantine",
+      "category": "Herb",
+      "level": 67,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cadantine seed",
+          "itemId": 5301,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cadantine",
+          "itemId": 265,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cadantine"
+    },
+    {
+      "id": "palm-sapling",
+      "name": "Palm sapling",
+      "category": "Other",
+      "level": 68,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Palm seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Palm sapling",
+          "itemId": 5502,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Palm sapling"
+    },
+    {
+      "id": "palm-seedling",
+      "name": "Palm seedling",
+      "category": "Gardening trowel",
+      "level": 68,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Palm tree seed",
+          "itemId": 5289,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Palm seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Palm seedling"
+    },
+    {
+      "id": "palm-seedling--2",
+      "name": "Palm seedling",
+      "category": "Watering can",
+      "level": 68,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Palm seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Palm seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Palm seedling"
+    },
+    {
+      "id": "palm-tree",
+      "name": "Palm tree",
+      "category": "Fruit tree",
+      "level": 68,
+      "xp": 10509.6,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Palm tree seed",
+          "itemId": 5289,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Coconut",
+          "itemId": 5974,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Palm tree"
+    },
+    {
+      "id": "poison-ivy-berries",
+      "name": "Poison ivy berries",
+      "category": "Bush",
+      "level": 70,
+      "xp": 45,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Poison ivy seed",
+          "itemId": 5106,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Poison ivy berries",
+          "itemId": 6018,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Poison ivy berries"
+    },
+    {
+      "id": "calquat-fruit",
+      "name": "Calquat fruit",
+      "category": "Special",
+      "level": 72,
+      "xp": 12516.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Calquat tree seed",
+          "itemId": 5290,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Calquat fruit",
+          "itemId": 5980,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Calquat fruit"
+    },
+    {
+      "id": "calquat-sapling",
+      "name": "Calquat sapling",
+      "category": "Other",
+      "level": 72,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Calquat seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Calquat sapling",
+          "itemId": 5503,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Calquat sapling"
+    },
+    {
+      "id": "calquat-seedling",
+      "name": "Calquat seedling",
+      "category": "Gardening trowel",
+      "level": 72,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Calquat tree seed",
+          "itemId": 5290,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Calquat seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Calquat seedling"
+    },
+    {
+      "id": "calquat-seedling--2",
+      "name": "Calquat seedling",
+      "category": "Watering can",
+      "level": 72,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Calquat seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Calquat seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Calquat seedling"
+    },
+    {
+      "id": "lantadyme",
+      "name": "Lantadyme",
+      "category": "Herb",
+      "level": 73,
+      "xp": 151.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Lantadyme seed",
+          "itemId": 5302,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lantadyme",
+          "itemId": 2481,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Lantadyme"
+    },
+    {
+      "id": "crystal-sapling",
+      "name": "Crystal sapling",
+      "category": "Other",
+      "level": 74,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Crystal seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crystal sapling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal sapling"
+    },
+    {
+      "id": "crystal-seedling",
+      "name": "Crystal seedling",
+      "category": "Gardening trowel",
+      "level": 74,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Crystal acorn",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crystal seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal seedling"
+    },
+    {
+      "id": "crystal-seedling-w",
+      "name": "Crystal seedling (w)",
+      "category": "Watering can",
+      "level": 74,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Crystal seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Crystal seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal seedling"
+    },
+    {
+      "id": "crystal-tree",
+      "name": "Crystal tree",
+      "category": "Special",
+      "level": 74,
+      "xp": 13366,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Crystal acorn",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Crystal tree"
+    },
+    {
+      "id": "magic-sapling",
+      "name": "Magic sapling",
+      "category": "Other",
+      "level": 75,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic sapling",
+          "itemId": 5374,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic sapling"
+    },
+    {
+      "id": "magic-seedling",
+      "name": "Magic seedling",
+      "category": "Gardening trowel",
+      "level": 75,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Magic seed",
+          "itemId": 5316,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic seedling"
+    },
+    {
+      "id": "magic-seedling--2",
+      "name": "Magic seedling",
+      "category": "Watering can",
+      "level": 75,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Magic seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic seedling"
+    },
+    {
+      "id": "magic-tree",
+      "name": "Magic tree",
+      "category": "Tree",
+      "level": 75,
+      "xp": 13913.8,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic seed",
+          "itemId": 5316,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Magic tree"
+    },
+    {
+      "id": "attas",
+      "name": "Attas",
+      "category": "Special",
+      "level": 76,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Attas seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Attas"
+    },
+    {
+      "id": "iasor",
+      "name": "Iasor",
+      "category": "Special",
+      "level": 76,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Iasor seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Iasor"
+    },
+    {
+      "id": "kronos",
+      "name": "Kronos",
+      "category": "Special",
+      "level": 76,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Kronos seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Kronos"
+    },
+    {
+      "id": "dwarf-weed",
+      "name": "Dwarf weed",
+      "category": "Herb",
+      "level": 79,
+      "xp": 192,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Dwarf weed seed",
+          "itemId": 5303,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dwarf weed",
+          "itemId": 267,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Dwarf weed"
+    },
+    {
+      "id": "ironwood-sapling",
+      "name": "Ironwood sapling",
+      "category": "Other",
+      "level": 80,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood sapling",
+          "itemId": 31505,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood sapling"
+    },
+    {
+      "id": "ironwood-seedling-planting",
+      "name": "Ironwood seedling (Planting)",
+      "category": "Gardening trowel",
+      "level": 80,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Ironwood seed",
+          "itemId": 31549,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood seedling"
+    },
+    {
+      "id": "ironwood-seedling-watering",
+      "name": "Ironwood seedling (Watering)",
+      "category": "Watering can",
+      "level": 80,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Ironwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood seedling"
+    },
+    {
+      "id": "ironwood-tree",
+      "name": "Ironwood tree",
+      "category": "Special",
+      "level": 80,
+      "xp": 20380,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood seed",
+          "itemId": 31549,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Ironwood tree"
+    },
+    {
+      "id": "dragonfruit-sapling",
+      "name": "Dragonfruit sapling",
+      "category": "Other",
+      "level": 81,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Dragonfruit seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dragonfruit sapling",
+          "itemId": 22866,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dragonfruit sapling"
+    },
+    {
+      "id": "dragonfruit-seedling",
+      "name": "Dragonfruit seedling",
+      "category": "Gardening trowel",
+      "level": 81,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Dragonfruit tree seed",
+          "itemId": 22877,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dragonfruit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dragonfruit seedling"
+    },
+    {
+      "id": "dragonfruit-seedling--2",
+      "name": "Dragonfruit seedling",
+      "category": "Watering can",
+      "level": 81,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Dragonfruit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dragonfruit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dragonfruit seedling"
+    },
+    {
+      "id": "dragonfruit-tree",
+      "name": "Dragonfruit tree",
+      "category": "Fruit tree",
+      "level": 81,
+      "xp": 17895,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Dragonfruit tree seed",
+          "itemId": 22877,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dragonfruit",
+          "itemId": 22929,
+          "quantity": 6
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Dragonfruit tree"
+    },
+    {
+      "id": "spirit-sapling",
+      "name": "Spirit sapling",
+      "category": "Other",
+      "level": 83,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Spirit seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Spirit sapling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spirit sapling"
+    },
+    {
+      "id": "spirit-seedling",
+      "name": "Spirit seedling",
+      "category": "Gardening trowel",
+      "level": 83,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Spirit seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Spirit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spirit seedling"
+    },
+    {
+      "id": "spirit-seedling--2",
+      "name": "Spirit seedling",
+      "category": "Watering can",
+      "level": 83,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Spirit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Spirit seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spirit seedling"
+    },
+    {
+      "id": "spirit-tree",
+      "name": "Spirit tree",
+      "category": "Special",
+      "level": 83,
+      "xp": 19500.3,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Spirit seed",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Spirit tree"
+    },
+    {
+      "id": "spirit-tree-fairy-ring",
+      "name": "Spirit tree & fairy ring",
+      "category": "Watering can",
+      "level": 83,
+      "xp": 885,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Spirit sapling",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Mushroom",
+          "itemId": 6004,
+          "quantity": 10
+        },
+        {
+          "item": "Fairy enchantment",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Spirit tree & fairy ring",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 95,
+          "xp": 885
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Spirit tree & fairy ring"
+    },
+    {
+      "id": "spirit-tree-construction",
+      "name": "Spirit tree (Construction)",
+      "category": "Watering can",
+      "level": 83,
+      "xp": 350,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Spirit sapling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Spirit tree (Construction)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 75,
+          "xp": 350
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Spirit tree (Construction)"
+    },
+    {
+      "id": "celastrus-sapling",
+      "name": "Celastrus sapling",
+      "category": "Other",
+      "level": 85,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Celastrus seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Celastrus sapling",
+          "itemId": 22856,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Celastrus sapling"
+    },
+    {
+      "id": "celastrus-seedling",
+      "name": "Celastrus seedling",
+      "category": "Gardening trowel",
+      "level": 85,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Celastrus seed",
+          "itemId": 22869,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Celastrus seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Celastrus seedling"
+    },
+    {
+      "id": "celastrus-seedling--2",
+      "name": "Celastrus seedling",
+      "category": "Watering can",
+      "level": 85,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Celastrus seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Celastrus seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Celastrus seedling"
+    },
+    {
+      "id": "celastrus-tree",
+      "name": "Celastrus tree",
+      "category": "Special",
+      "level": 85,
+      "xp": 23.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Celastrus seed",
+          "itemId": 22869,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Celastrus bark",
+          "itemId": 22935,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Celastrus tree"
+    },
+    {
+      "id": "torstol",
+      "name": "Torstol",
+      "category": "Herb",
+      "level": 85,
+      "xp": 224.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Torstol seed",
+          "itemId": 5304,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Torstol",
+          "itemId": 269,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Torstol"
+    },
+    {
+      "id": "redwood-sapling",
+      "name": "Redwood sapling",
+      "category": "Other",
+      "level": 90,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood sapling",
+          "itemId": 22859,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood sapling"
+    },
+    {
+      "id": "redwood-seedling",
+      "name": "Redwood seedling",
+      "category": "Gardening trowel",
+      "level": 90,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Redwood tree seed",
+          "itemId": 22871,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood seedling"
+    },
+    {
+      "id": "redwood-seedling--2",
+      "name": "Redwood seedling",
+      "category": "Watering can",
+      "level": 90,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Redwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood seedling"
+    },
+    {
+      "id": "redwood-tree",
+      "name": "Redwood tree",
+      "category": "Special",
+      "level": 90,
+      "xp": 22680,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood tree seed",
+          "itemId": 22871,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Redwood tree"
+    },
+    {
+      "id": "rosewood-sapling",
+      "name": "Rosewood sapling",
+      "category": "Other",
+      "level": 92,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood seedling (w)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood sapling",
+          "itemId": 31508,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood sapling"
+    },
+    {
+      "id": "rosewood-seedling-planting",
+      "name": "Rosewood seedling (Planting)",
+      "category": "Gardening trowel",
+      "level": 92,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Filled plant pot",
+          "itemId": 5354,
+          "quantity": 1
+        },
+        {
+          "item": "Rosewood seed",
+          "itemId": 31551,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Gardening trowel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood seedling"
+    },
+    {
+      "id": "rosewood-seedling-watering",
+      "name": "Rosewood seedling (Watering)",
+      "category": "Watering can",
+      "level": 92,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Rosewood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood seedling",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Watering can"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood seedling"
+    },
+    {
+      "id": "rosewood-tree",
+      "name": "Rosewood tree",
+      "category": "Special",
+      "level": 92,
+      "xp": 23100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood seed",
+          "itemId": 31551,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Rosewood tree"
+    }
+  ]
+}
