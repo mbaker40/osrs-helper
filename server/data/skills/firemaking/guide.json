@@ -86,66 +86,58 @@
       {
         "fromLevel": 50,
         "toLevel": 60,
-        "method": "Steal artefacts while burning mahogany logs",
+        "method": "Burn mahogany logs",
         "requirements": [
-          "Thieving 49",
-          "Lockpick",
           "Tinderbox"
         ],
-        "xpPerHourLow": 135900,
-        "xpPerHourHigh": 135900,
+        "xpPerHourLow": 233887,
+        "xpPerHourHigh": 233887,
         "gpPerHour": null,
-        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 160,500 Thieving XP an hour as well.",
-        "estimated": true,
-        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+        "notes": "Same method with mahogany logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
       },
       {
         "fromLevel": 60,
         "toLevel": 75,
-        "method": "Steal artefacts while burning yew logs",
+        "method": "Burn yew logs",
         "requirements": [
-          "Thieving 49",
-          "Lockpick",
           "Tinderbox"
         ],
-        "xpPerHourLow": 174700,
-        "xpPerHourHigh": 174700,
+        "xpPerHourLow": 300712,
+        "xpPerHourHigh": 300712,
         "gpPerHour": null,
-        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 191,000 Thieving XP an hour as well.",
-        "estimated": true,
-        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+        "notes": "Same method with yew logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
       },
       {
         "fromLevel": 75,
         "toLevel": 90,
-        "method": "Steal artefacts while burning magic logs",
+        "method": "Burn magic logs",
         "requirements": [
-          "Thieving 49",
-          "Lockpick",
           "Tinderbox"
         ],
-        "xpPerHourLow": 262100,
-        "xpPerHourHigh": 262100,
+        "xpPerHourLow": 451143,
+        "xpPerHourHigh": 451143,
         "gpPerHour": null,
-        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 220,600 Thieving XP an hour as well.",
-        "estimated": true,
-        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+        "notes": "Same method with magic logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
       },
       {
         "fromLevel": 90,
         "toLevel": 99,
-        "method": "Steal artefacts while burning redwood logs",
+        "method": "Burn redwood logs",
         "requirements": [
-          "Thieving 49",
-          "Lockpick",
           "Tinderbox"
         ],
-        "xpPerHourLow": 302000,
-        "xpPerHourHigh": 302000,
+        "xpPerHourLow": 519750,
+        "xpPerHourHigh": 519750,
         "gpPerHour": null,
-        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 242,200 Thieving XP an hour as well.",
-        "estimated": true,
-        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+        "notes": "Same method with redwood logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
       }
     ],
     "afk": [
