@@ -16,6 +16,7 @@ pnpm codegen                   # after any change to schema.graphql or a client 
 pnpm sync:skill <id>           # refresh one skill's Wiki snapshot
 pnpm sync:shared               # refresh quests, diaries, money makers
 pnpm sync:defence              # refresh Defence's Armour and Milestones tabs
+pnpm sync:runecraft            # refresh Runecraft's Runes, Pouches and Rift rewards tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

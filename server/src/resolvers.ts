@@ -10,6 +10,7 @@ import {
 } from './hub/hub.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
+import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 
 export const resolvers: Resolvers = {
@@ -39,10 +40,16 @@ export const resolvers: Resolvers = {
         rows,
       })),
       sources: [...DATA_SOURCES, ...SAILING_DATA_INFO.sources],
-      notes: [...DATA_NOTES, ...SAILING_DATA_INFO.notes, ...DEFENCE_DATA_INFO.notes],
+      notes: [
+        ...DATA_NOTES,
+        ...SAILING_DATA_INFO.notes,
+        ...DEFENCE_DATA_INFO.notes,
+        ...RUNECRAFT_DATA_INFO.notes,
+      ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
     defenceHub: (_p, _a, ctx) => defenceHub(ctx.snapshots),
+    runecraftHub: (_p, _a, ctx) => runecraftHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -66,6 +73,15 @@ export const resolvers: Resolvers = {
   },
   ArmourPiece: {
     price: async (p, _a, ctx) => (await ctx.sources.prices.book()).find(p.itemId, p.name),
+  },
+  Rune: {
+    price: async (r, _a, ctx) => (await ctx.sources.prices.book()).find(r.itemId, r.name),
+  },
+  RuneEssence: {
+    price: async (e, _a, ctx) => (await ctx.sources.prices.book()).find(e.itemId, e.name),
+  },
+  RiftReward: {
+    price: async (r, _a, ctx) => (await ctx.sources.prices.book()).find(r.itemId, r.name),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

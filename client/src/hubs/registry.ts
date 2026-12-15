@@ -23,5 +23,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'armour', label: 'Armour', load: () => import('./defence/ArmourTab') },
     { id: 'milestones', label: 'Milestones', load: () => import('./defence/MilestonesTab') },
   ],
+  runecraft: [
+    { id: 'runes', label: 'Runes', load: () => import('./runecraft/RunesTab') },
+    { id: 'pouches', label: 'Pouches', load: () => import('./runecraft/PouchesTab') },
+    { id: 'rift', label: 'Rift rewards', load: () => import('./runecraft/RiftTab') },
+  ],
   // hub-registry:insert
 };

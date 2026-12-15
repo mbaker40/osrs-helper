@@ -234,6 +234,36 @@ export type DiaryTier = {
   wikiUrl: Scalars['String']['output'];
 };
 
+/** A drop rate as the Wiki writes it: num in den searches. */
+export type DropRate = {
+  __typename?: 'DropRate';
+  den: Scalars['Int']['output'];
+  num: Scalars['Int']['output'];
+};
+
+export type EssencePouch = {
+  __typename?: 'EssencePouch';
+  /** The most the pouch holds. */
+  capacity: Scalars['Int']['output'];
+  /** Ascending by level; the pouch holds the last step at or below the player's level. */
+  capacityByLevel: Array<PouchCapacityStep>;
+  /** Stable tick id, e.g. pouch-small. */
+  id: Scalars['ID']['output'];
+  /** Level to use the pouch at all. */
+  level: Scalars['Int']['output'];
+  /** Upper end of the level range the Wiki gives (colossal: 85). */
+  levelMax?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The Wiki's footnote for the row. Empty when none. */
+  note: Scalars['String']['output'];
+  obtainedBy: Scalars['String']['output'];
+  /** True when the pouch is carried instead of the smaller pouches, not with them (colossal). */
+  replacesPrevious: Scalars['Boolean']['output'];
+  /** The Wiki's uses before decay, as written (No decay, 45). */
+  usesBeforeDecay: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type Guide = {
   __typename?: 'Guide';
   afk: Array<GuideStep>;
@@ -356,6 +386,12 @@ export type MoneyMaker = {
   wikiUrl: Scalars['String']['output'];
 };
 
+export type PouchCapacityStep = {
+  __typename?: 'PouchCapacityStep';
+  capacity: Scalars['Int']['output'];
+  level: Scalars['Int']['output'];
+};
+
 export type PriceAverage = {
   __typename?: 'PriceAverage';
   avgHigh?: Maybe<Scalars['Float']['output']>;
@@ -403,6 +439,8 @@ export type Query = {
   prices: Array<ItemPrice>;
   /** Every quest with skill and quest requirements and XP rewards. */
   quests: Array<QuestInfo>;
+  /** Runecraft unique tabs: runes per essence, essence pouches and Guardians of the Rift rewards. */
+  runecraftHub: RunecraftHub;
   /** Sailing unique tabs: boats, crew and shopping for one account at one Sailing level. */
   sailingPlan: SailingPlan;
   /** Everything a skill hub shows that does not depend on the player. */
@@ -554,6 +592,109 @@ export type RateMethod = {
   rate: Scalars['Float']['output'];
   startLevel: Scalars['Int']['output'];
   startXp: Scalars['Float']['output'];
+};
+
+export type RiftReward = {
+  __typename?: 'RiftReward';
+  /** The rate once the player owns every essence pouch or a colossal pouch, when the Wiki gives one. */
+  altRarity?: Maybe<DropRate>;
+  /** Rewards with the same value share one roll: at most one of them drops per search. */
+  exclusiveGroup?: Maybe<Scalars['String']['output']>;
+  /** Stable tick id, e.g. rift-abyssal-needle. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  noted: Scalars['Boolean']['output'];
+  /** The Wiki's footnotes for the line. */
+  notes: Array<Scalars['String']['output']>;
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  quantityMax: Scalars['Int']['output'];
+  quantityMin: Scalars['Int']['output'];
+  rarity: DropRate;
+  section: Scalars['String']['output'];
+  unique: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RiftSection = {
+  __typename?: 'RiftSection';
+  name: Scalars['String']['output'];
+  /** The Wiki's line under the heading. Empty when none. */
+  note: Scalars['String']['output'];
+  /** True for the headings whose rewards are uniques (rare reward table, tertiary). */
+  unique: Scalars['Boolean']['output'];
+};
+
+/** One row of the Wiki's rune table. */
+export type Rune = {
+  __typename?: 'Rune';
+  /** Other items one craft consumes besides essence. Not netted from any GP figure. */
+  alsoUses: Array<Scalars['String']['output']>;
+  altars: Array<Scalars['String']['output']>;
+  /** Names of the essences the rune can be crafted from; each is in RunecraftRunes.essences. */
+  essence: Array<Scalars['String']['output']>;
+  /** Stable id, e.g. air-rune, blood-rune-kourend. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Level to craft one rune per essence. */
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  /** Entry i is the level for i + 1 runes per essence; entry 0 equals `level`. A level above 99 needs a boost. */
+  multipleLevels: Array<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The Wiki's footnotes for the row. Empty when none. */
+  note: Scalars['String']['output'];
+  /** Latest Grand Exchange price of one rune. */
+  price?: Maybe<ItemPrice>;
+  /** The Wiki's qualifier for a second row of the same rune (Kourend). */
+  variant?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  xpHigh: Scalars['Float']['output'];
+  /** XP per essence. Combination runes give the lower figure at one altar and the higher at the other. */
+  xpLow: Scalars['Float']['output'];
+};
+
+export type RuneEssence = {
+  __typename?: 'RuneEssence';
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable (dark essence). */
+  price?: Maybe<ItemPrice>;
+};
+
+export type RunecraftHub = {
+  __typename?: 'RunecraftHub';
+  pouches: RunecraftPouches;
+  rift: RunecraftRift;
+  runes: RunecraftRunes;
+};
+
+export type RunecraftPouches = {
+  __typename?: 'RunecraftPouches';
+  /** In the Wiki table's order: smallest first. */
+  pouches: Array<EssencePouch>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type RunecraftRift = {
+  __typename?: 'RunecraftRift';
+  rewards: Array<RiftReward>;
+  /** The Rewards Guardian page's reward headings, in page order. */
+  sections: Array<RiftSection>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type RunecraftRunes = {
+  __typename?: 'RunecraftRunes';
+  /** Every essence a rune row names, with its live price. */
+  essences: Array<RuneEssence>;
+  runes: Array<Rune>;
+  sources: Array<DataSource>;
+  /** When the rune snapshot was synced. Null until `pnpm sync:runecraft` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
 };
 
 export type SailingPlan = {
@@ -825,6 +966,8 @@ export type ResolversTypes = ResolversObject<{
   DefenceMilestone: ResolverTypeWrapper<DefenceMilestone>;
   DefenceMilestoneKind: DefenceMilestoneKind;
   DiaryTier: ResolverTypeWrapper<DiaryTier>;
+  DropRate: ResolverTypeWrapper<DropRate>;
+  EssencePouch: ResolverTypeWrapper<EssencePouch>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
   Guide: ResolverTypeWrapper<Guide>;
   GuideStep: ResolverTypeWrapper<GuideStep>;
@@ -841,12 +984,21 @@ export type ResolversTypes = ResolversObject<{
   Lookback: Lookback;
   Material: ResolverTypeWrapper<Material>;
   MoneyMaker: ResolverTypeWrapper<MoneyMakerModel>;
+  PouchCapacityStep: ResolverTypeWrapper<PouchCapacityStep>;
   PriceAverage: ResolverTypeWrapper<PriceAverage>;
   PricePoint: ResolverTypeWrapper<PricePoint>;
   Query: ResolverTypeWrapper<Record<PropertyKey, never>>;
   QuestInfo: ResolverTypeWrapper<QuestInfo>;
   QuestSkillReq: ResolverTypeWrapper<QuestSkillReq>;
   RateMethod: ResolverTypeWrapper<RateMethod>;
+  RiftReward: ResolverTypeWrapper<RiftReward>;
+  RiftSection: ResolverTypeWrapper<RiftSection>;
+  Rune: ResolverTypeWrapper<Rune>;
+  RuneEssence: ResolverTypeWrapper<RuneEssence>;
+  RunecraftHub: ResolverTypeWrapper<RunecraftHub>;
+  RunecraftPouches: ResolverTypeWrapper<RunecraftPouches>;
+  RunecraftRift: ResolverTypeWrapper<RunecraftRift>;
+  RunecraftRunes: ResolverTypeWrapper<RunecraftRunes>;
   SailingPlan: ResolverTypeWrapper<SailingPlan>;
   SailingPlanInput: SailingPlanInput;
   ShoppingLine: ResolverTypeWrapper<ShoppingLine>;
@@ -885,6 +1037,8 @@ export type ResolversParentTypes = ResolversObject<{
   DefenceHub: DefenceHub;
   DefenceMilestone: DefenceMilestone;
   DiaryTier: DiaryTier;
+  DropRate: DropRate;
+  EssencePouch: EssencePouch;
   Float: Scalars['Float']['output'];
   Guide: Guide;
   GuideStep: GuideStep;
@@ -898,12 +1052,21 @@ export type ResolversParentTypes = ResolversObject<{
   LevelReq: LevelReq;
   Material: Material;
   MoneyMaker: MoneyMakerModel;
+  PouchCapacityStep: PouchCapacityStep;
   PriceAverage: PriceAverage;
   PricePoint: PricePoint;
   Query: Record<PropertyKey, never>;
   QuestInfo: QuestInfo;
   QuestSkillReq: QuestSkillReq;
   RateMethod: RateMethod;
+  RiftReward: RiftReward;
+  RiftSection: RiftSection;
+  Rune: Rune;
+  RuneEssence: RuneEssence;
+  RunecraftHub: RunecraftHub;
+  RunecraftPouches: RunecraftPouches;
+  RunecraftRift: RunecraftRift;
+  RunecraftRunes: RunecraftRunes;
   SailingPlan: SailingPlan;
   SailingPlanInput: SailingPlanInput;
   ShoppingLine: ShoppingLine;
@@ -1059,6 +1222,25 @@ export type DiaryTierResolvers<ContextType = Context, ParentType extends Resolve
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type DropRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DropRate'] = ResolversParentTypes['DropRate']> = ResolversObject<{
+  den?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  num?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type EssencePouchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['EssencePouch'] = ResolversParentTypes['EssencePouch']> = ResolversObject<{
+  capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  capacityByLevel?: Resolver<Array<ResolversTypes['PouchCapacityStep']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  levelMax?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  obtainedBy?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  replacesPrevious?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  usesBeforeDecay?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type GuideResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Guide'] = ResolversParentTypes['Guide']> = ResolversObject<{
   afk?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   fast?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
@@ -1145,6 +1327,11 @@ export type MoneyMakerResolvers<ContextType = Context, ParentType extends Resolv
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type PouchCapacityStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PouchCapacityStep'] = ResolversParentTypes['PouchCapacityStep']> = ResolversObject<{
+  capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
 export type PriceAverageResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PriceAverage'] = ResolversParentTypes['PriceAverage']> = ResolversObject<{
   avgHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   avgLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
@@ -1171,6 +1358,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
   quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
+  runecraftHub?: Resolver<ResolversTypes['RunecraftHub'], ParentType, ContextType>;
   sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
   skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
@@ -1201,6 +1389,79 @@ export type RateMethodResolvers<ContextType = Context, ParentType extends Resolv
   rate?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
   startLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   startXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type RiftRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RiftReward'] = ResolversParentTypes['RiftReward']> = ResolversObject<{
+  altRarity?: Resolver<Maybe<ResolversTypes['DropRate']>, ParentType, ContextType>;
+  exclusiveGroup?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  noted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  notes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantityMax?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quantityMin?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['DropRate'], ParentType, ContextType>;
+  section?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RiftSectionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RiftSection'] = ResolversParentTypes['RiftSection']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type RuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Rune'] = ResolversParentTypes['Rune']> = ResolversObject<{
+  alsoUses?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  altars?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  essence?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  multipleLevels?: Resolver<Array<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  variant?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpHigh?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpLow?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type RuneEssenceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RuneEssence'] = ResolversParentTypes['RuneEssence']> = ResolversObject<{
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftHub'] = ResolversParentTypes['RunecraftHub']> = ResolversObject<{
+  pouches?: Resolver<ResolversTypes['RunecraftPouches'], ParentType, ContextType>;
+  rift?: Resolver<ResolversTypes['RunecraftRift'], ParentType, ContextType>;
+  runes?: Resolver<ResolversTypes['RunecraftRunes'], ParentType, ContextType>;
+}>;
+
+export type RunecraftPouchesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftPouches'] = ResolversParentTypes['RunecraftPouches']> = ResolversObject<{
+  pouches?: Resolver<Array<ResolversTypes['EssencePouch']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftRiftResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftRift'] = ResolversParentTypes['RunecraftRift']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['RiftReward']>, ParentType, ContextType>;
+  sections?: Resolver<Array<ResolversTypes['RiftSection']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type RunecraftRunesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunecraftRunes'] = ResolversParentTypes['RunecraftRunes']> = ResolversObject<{
+  essences?: Resolver<Array<ResolversTypes['RuneEssence']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['Rune']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
 export type SailingPlanResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SailingPlan'] = ResolversParentTypes['SailingPlan']> = ResolversObject<{
@@ -1338,6 +1599,8 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   DefenceHub?: DefenceHubResolvers<ContextType>;
   DefenceMilestone?: DefenceMilestoneResolvers<ContextType>;
   DiaryTier?: DiaryTierResolvers<ContextType>;
+  DropRate?: DropRateResolvers<ContextType>;
+  EssencePouch?: EssencePouchResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;
@@ -1348,12 +1611,21 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   LevelReq?: LevelReqResolvers<ContextType>;
   Material?: MaterialResolvers<ContextType>;
   MoneyMaker?: MoneyMakerResolvers<ContextType>;
+  PouchCapacityStep?: PouchCapacityStepResolvers<ContextType>;
   PriceAverage?: PriceAverageResolvers<ContextType>;
   PricePoint?: PricePointResolvers<ContextType>;
   Query?: QueryResolvers<ContextType>;
   QuestInfo?: QuestInfoResolvers<ContextType>;
   QuestSkillReq?: QuestSkillReqResolvers<ContextType>;
   RateMethod?: RateMethodResolvers<ContextType>;
+  RiftReward?: RiftRewardResolvers<ContextType>;
+  RiftSection?: RiftSectionResolvers<ContextType>;
+  Rune?: RuneResolvers<ContextType>;
+  RuneEssence?: RuneEssenceResolvers<ContextType>;
+  RunecraftHub?: RunecraftHubResolvers<ContextType>;
+  RunecraftPouches?: RunecraftPouchesResolvers<ContextType>;
+  RunecraftRift?: RunecraftRiftResolvers<ContextType>;
+  RunecraftRunes?: RunecraftRunesResolvers<ContextType>;
   SailingPlan?: SailingPlanResolvers<ContextType>;
   ShoppingLine?: ShoppingLineResolvers<ContextType>;
   ShoppingList?: ShoppingListResolvers<ContextType>;

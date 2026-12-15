@@ -1,0 +1,19 @@
+{
+  "skill": "runecraft",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "runes",
+      "label": "Runes"
+    },
+    {
+      "id": "pouches",
+      "label": "Pouches"
+    },
+    {
+      "id": "rift",
+      "label": "Rift rewards"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Runecraft training"
+}

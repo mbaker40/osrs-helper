@@ -863,3 +863,27 @@ describe('money maker skill filing', () => {
     expect(parseSkillCategory('Combat')).toEqual([]);
   });
 });
+
+describe('recipe rows with the wiki -1 XP placeholder', () => {
+  const cell = (craftingXp: string) => ({
+    page_name: 'Weak cell',
+    uses_skill: ['Runecraft'],
+    production_json: JSON.stringify({
+      name: 'Using weak cell',
+      materials: [],
+      skills: [
+        { experience: '30', level: '27', name: 'Runecraft', boostable: '' },
+        { experience: craftingXp, level: '', name: 'Crafting', boostable: '' },
+      ],
+      output: '',
+    }),
+  });
+  it('drops a secondary skill that has -1 XP and no level', () => {
+    const p = parseRecipeRow(cell('-1'), 'runecraft');
+    expect(p.ok && p.value.otherSkills).toEqual([]);
+  });
+  it('keeps a secondary skill that gives XP', () => {
+    const p = parseRecipeRow(cell('80'), 'runecraft');
+    expect(p.ok && p.value.otherSkills).toEqual([{ skill: 'crafting', level: 1, xp: 80 }]);
+  });
+});

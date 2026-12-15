@@ -34,6 +34,8 @@ type Query {
   sailingPlan(input: SailingPlanInput!): SailingPlan!
   "Defence unique tabs: armour gated by Defence level, and level milestones."
   defenceHub: DefenceHub!
+  "Runecraft unique tabs: runes per essence, essence pouches and Guardians of the Rift rewards."
+  runecraftHub: RunecraftHub!
 }
 
 enum AccountType {
@@ -563,4 +565,132 @@ type DefenceMilestone {
   url: String
   "Id of the hub tab that lists what the row summarises (armour, quests)."
   tab: String
+}
+
+type RunecraftHub {
+  runes: RunecraftRunes!
+  pouches: RunecraftPouches!
+  rift: RunecraftRift!
+}
+
+type RunecraftRunes {
+  "When the rune snapshot was synced. Null until `pnpm sync:runecraft` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Every essence a rune row names, with its live price."
+  essences: [RuneEssence!]!
+  runes: [Rune!]!
+}
+
+type RuneEssence {
+  name: String!
+  itemId: Int
+  "Latest Grand Exchange price. Null when untradeable (dark essence)."
+  price: ItemPrice
+}
+
+"One row of the Wiki's rune table."
+type Rune {
+  "Stable id, e.g. air-rune, blood-rune-kourend."
+  id: ID!
+  name: String!
+  "The Wiki's qualifier for a second row of the same rune (Kourend)."
+  variant: String
+  itemId: Int
+  wikiUrl: String!
+  "Level to craft one rune per essence."
+  level: Int!
+  "XP per essence. Combination runes give the lower figure at one altar and the higher at the other."
+  xpLow: Float!
+  xpHigh: Float!
+  members: Boolean!
+  "Names of the essences the rune can be crafted from; each is in RunecraftRunes.essences."
+  essence: [String!]!
+  altars: [String!]!
+  "Entry i is the level for i + 1 runes per essence; entry 0 equals `level`. A level above 99 needs a boost."
+  multipleLevels: [Int!]!
+  "Other items one craft consumes besides essence. Not netted from any GP figure."
+  alsoUses: [String!]!
+  "The Wiki's footnotes for the row. Empty when none."
+  note: String!
+  "Latest Grand Exchange price of one rune."
+  price: ItemPrice
+}
+
+type RunecraftPouches {
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki table's order: smallest first."
+  pouches: [EssencePouch!]!
+}
+
+type EssencePouch {
+  "Stable tick id, e.g. pouch-small."
+  id: ID!
+  name: String!
+  wikiUrl: String!
+  "Level to use the pouch at all."
+  level: Int!
+  "Upper end of the level range the Wiki gives (colossal: 85)."
+  levelMax: Int
+  "The most the pouch holds."
+  capacity: Int!
+  "Ascending by level; the pouch holds the last step at or below the player's level."
+  capacityByLevel: [PouchCapacityStep!]!
+  "True when the pouch is carried instead of the smaller pouches, not with them (colossal)."
+  replacesPrevious: Boolean!
+  "The Wiki's uses before decay, as written (No decay, 45)."
+  usesBeforeDecay: String!
+  obtainedBy: String!
+  "The Wiki's footnote for the row. Empty when none."
+  note: String!
+}
+
+type PouchCapacityStep {
+  level: Int!
+  capacity: Int!
+}
+
+type RunecraftRift {
+  syncedAt: String
+  sources: [DataSource!]!
+  "The Rewards Guardian page's reward headings, in page order."
+  sections: [RiftSection!]!
+  rewards: [RiftReward!]!
+}
+
+type RiftSection {
+  name: String!
+  "The Wiki's line under the heading. Empty when none."
+  note: String!
+  "True for the headings whose rewards are uniques (rare reward table, tertiary)."
+  unique: Boolean!
+}
+
+"A drop rate as the Wiki writes it: num in den searches."
+type DropRate {
+  num: Int!
+  den: Int!
+}
+
+type RiftReward {
+  "Stable tick id, e.g. rift-abyssal-needle."
+  id: ID!
+  name: String!
+  itemId: Int
+  wikiUrl: String!
+  section: String!
+  unique: Boolean!
+  quantityMin: Int!
+  quantityMax: Int!
+  noted: Boolean!
+  rarity: DropRate!
+  "The rate once the player owns every essence pouch or a colossal pouch, when the Wiki gives one."
+  altRarity: DropRate
+  "The Wiki's footnotes for the line."
+  notes: [String!]!
+  "Rewards with the same value share one roll: at most one of them drops per search."
+  exclusiveGroup: String
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
 }

@@ -16,6 +16,9 @@ import type {
   MoneyMakersSnapshot,
   QuestSnapshotRow,
   QuestsSnapshot,
+  RunecraftPouchesSnapshot,
+  RunecraftRiftSnapshot,
+  RunecraftRunesSnapshot,
   SkillAction,
   SkillId,
   SkillReq,
@@ -45,6 +48,9 @@ export interface SnapshotLoaders {
   loadMoneyMakers(): MaybePromise<MoneyMakersSnapshot | null>;
   loadDefenceArmour(): MaybePromise<DefenceArmourSnapshot | null>;
   loadDefenceMilestones(): MaybePromise<DefenceMilestonesSnapshot | null>;
+  loadRunecraftRunes(): MaybePromise<RunecraftRunesSnapshot | null>;
+  loadRunecraftPouches(): MaybePromise<RunecraftPouchesSnapshot | null>;
+  loadRunecraftRift(): MaybePromise<RunecraftRiftSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

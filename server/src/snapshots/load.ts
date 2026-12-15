@@ -16,6 +16,9 @@ import {
   type MethodsSnapshot,
   type MoneyMakersSnapshot,
   type QuestsSnapshot,
+  type RunecraftPouchesSnapshot,
+  type RunecraftRiftSnapshot,
+  type RunecraftRunesSnapshot,
   type SkillId,
 } from './types.js';
 
@@ -77,6 +80,18 @@ export function loadDefenceMilestones(): DefenceMilestonesSnapshot | null {
   return read<DefenceMilestonesSnapshot>('skills/defence/milestones.json');
 }
 
+export function loadRunecraftRunes(): RunecraftRunesSnapshot | null {
+  return read<RunecraftRunesSnapshot>('skills/runecraft/runes.json');
+}
+
+export function loadRunecraftPouches(): RunecraftPouchesSnapshot | null {
+  return read<RunecraftPouchesSnapshot>('skills/runecraft/pouches.json');
+}
+
+export function loadRunecraftRift(): RunecraftRiftSnapshot | null {
+  return read<RunecraftRiftSnapshot>('skills/runecraft/rift.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -109,6 +124,23 @@ export function listSnapshots(): SnapshotInfo[] {
       syncedAt: milestones.syncedAt,
       rows: milestones.milestones.length,
     });
+  const runes = loadRunecraftRunes();
+  if (runes)
+    out.push({
+      name: 'skills/runecraft/runes',
+      syncedAt: runes.syncedAt,
+      rows: runes.runes.length,
+    });
+  const pouches = loadRunecraftPouches();
+  if (pouches)
+    out.push({
+      name: 'skills/runecraft/pouches',
+      syncedAt: pouches.syncedAt,
+      rows: pouches.pouches.length,
+    });
+  const rift = loadRunecraftRift();
+  if (rift)
+    out.push({ name: 'skills/runecraft/rift', syncedAt: rift.syncedAt, rows: rift.rewards.length });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

@@ -19,6 +19,7 @@
     "sync:skill": "pnpm --filter server sync:skill",
     "sync:shared": "pnpm --filter server sync:shared",
     "sync:defence": "pnpm --filter server sync:defence",
+    "sync:runecraft": "pnpm --filter server sync:runecraft",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

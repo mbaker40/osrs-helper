@@ -130,10 +130,14 @@ export function parseRecipeRow(row: Record<string, unknown>, skill: SkillId): Pa
     const id = toSkillId(s.name);
     if (!id || id === skill || otherSkills.some((o) => o.skill === id)) continue;
     const lvl = parseNumber(s.level);
+    const xp = parseNumber(s.experience) ?? 0;
+    // The wiki writes -1 for "no XP in this skill" (Runecraft's charged cells). With no level
+    // either, the entry says nothing, so it is dropped.
+    if (xp < 0 && !validLevel(lvl)) continue;
     otherSkills.push({
       skill: id,
       level: validLevel(lvl) ? lvl : 1,
-      xp: parseNumber(s.experience) ?? 0,
+      xp: Math.max(0, xp),
     });
   }
   otherSkills.sort((a, b) => SKILL_IDS.indexOf(a.skill) - SKILL_IDS.indexOf(b.skill));

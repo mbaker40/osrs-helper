@@ -26,7 +26,8 @@ Read `CLAUDE.md` at the repo root first for the hub conventions.
 The skill id is the lowercase name from `SKILL_IDS` in `server/src/snapshots/types.ts`
 (`runecraft`, not `runecrafting`). If the name is not one of the 24, stop and say so.
 
-Start from a clean tree on a new branch: `git switch -c hub/<id>` from the default branch. If
+Start from a clean tree on a new branch: `git switch -c hub/<id>` from the default branch
+(or from the branch that holds the hub code, if the default branch does not have it yet). If
 the tree is dirty, stop and ask.
 
 ## 1. Run the generator (deterministic)
@@ -39,7 +40,8 @@ It fetches the Wiki `recipe` bucket and `Module:Skill calc/<Skill>`, validates, 
 `server/data/skills/<id>/actions.json` and `hub.json`. It prints row counts and how many items
 had no Grand Exchange id.
 
-- If it exits non-zero, read the error, fix the script only if the Wiki schema changed, and
+- If it exits non-zero, read the error, fix the script only if the Wiki schema changed or
+  it meets a Wiki convention it does not know (for example `-1` for "no XP"), add a test, and
   re-run. Do not write the snapshot by hand.
 - If `server/data/shared/quests.json` is older than 30 days, also run `pnpm sync:shared`.
 - Open `hub.json`. `variant` is `standard` or `combat`; that decides step 2 or 3.
@@ -64,7 +66,10 @@ Sources, in this order of trust:
    `https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main` (send a descriptive
    User-Agent). Its bands are in XP (`startExp`); convert to levels with `levelForXp` in
    `server/src/xp.ts`, rounding a boundary down. Use a band only when its description is not
-   a tick-manipulation method (1t, 2t, 3t) and not "Quests".
+   a tick-manipulation method (1t, 2t, 3t), not "Quests", and does not start at 99. The fast
+   track uses Wise Old Man's method for a band even when the Wiki lists a faster one; say in
+   your final report when it does. If the quest row ends below the next band's start, extend
+   that band's method down to the quest row's `toLevel` and set `estimated: true`.
 3. The Wiki training guide named in `hub.json.wikiTrainingPage` for everything Wise Old Man
    does not cover, and for AFK methods.
 4. `server/data/shared/moneymakers.json` to find profit methods for the skill and their
@@ -204,9 +209,12 @@ For each approved tab:
    template, a category) before considering hand-maintained rows. Add
    `server/scripts/sync-<id>.ts` with pure parsing in `server/scripts/lib/<id>.ts` and tests
    from real responses, wire `sync:<id>` in both `package.json` files, and add a snapshot type
-   in `server/src/snapshots/types.ts`. The script writes
-   `server/data/skills/<id>/<tab>.json`, validates before writing and leaves the old file on
-   failure. Add loaders to `load.ts`, `SnapshotLoaders`, `server/src/index.ts` and
+   in `server/src/snapshots/types.ts`. One script per skill writes one
+   `server/data/skills/<id>/<tab>.json` per approved tab, validates before writing and leaves
+   the old files on failure. If a bucket has the rows but drops structure the tab needs
+   (section headings, footnotes), parse the page and use the bucket as a cross-check that
+   fails the sync on a mismatch. The script may read the skill's `actions.json`; fail with
+   "run `pnpm sync:skill <id>` first" if it is missing. Add loaders to `load.ts`, `SnapshotLoaders`, `server/src/index.ts` and
    `server/test/helpers.ts`, and list the snapshot in `listSnapshots`. Expose it in
    `server/src/schema.graphql` as a field on a `<Skill>Hub` type returned by one `<skill>Hub`
    query (`defenceHub { armour milestones }`); a tab that needs player input takes an input
@@ -246,7 +254,7 @@ Then start the app with `pnpm dev` (or reuse a running one), open
   method table.
 - Quests, Money makers and History render data or a clear empty state.
 - Each unique tab renders; if it has ticks, they persist across a reload.
-- No console errors. Check once at 390px wide.
+- No console errors. Check once at 390px wide (a custom size; the mobile preset is 375).
 
 Stop only the dev server you started.
 

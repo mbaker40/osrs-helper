@@ -1,0 +1,8031 @@
+{
+  "skill": "runecraft",
+  "syncedAt": "2026-12-15T16:55:12.375Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Runecraft').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Runecraft",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Runecraft?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "air-rune",
+      "name": "Air rune",
+      "category": "Regular",
+      "level": 1,
+      "xp": 5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Air talisman"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune"
+    },
+    {
+      "id": "air-rune--2",
+      "name": "Air rune",
+      "category": "Regular",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Air talisman"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune"
+    },
+    {
+      "id": "air-rune--3",
+      "name": "Air rune",
+      "category": "Regular",
+      "level": 1,
+      "xp": 7.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Air talisman"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune"
+    },
+    {
+      "id": "air-tiara",
+      "name": "Air tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 25,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air tiara",
+          "itemId": 5527,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air tiara"
+    },
+    {
+      "id": "blood-tiara",
+      "name": "Blood tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 52.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Blood talisman",
+          "itemId": 1450,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood tiara",
+          "itemId": 5549,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood tiara"
+    },
+    {
+      "id": "body-tiara",
+      "name": "Body tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 37.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Body talisman",
+          "itemId": 1446,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body tiara",
+          "itemId": 5533,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body tiara"
+    },
+    {
+      "id": "catalytic-tiara",
+      "name": "Catalytic tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 60,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Gold tiara",
+          "itemId": 26788,
+          "quantity": 1
+        },
+        {
+          "item": "Catalytic talisman",
+          "itemId": 26798,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Catalytic tiara",
+          "itemId": 26801,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Catalytic runic altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Catalytic tiara"
+    },
+    {
+      "id": "chaos-tiara",
+      "name": "Chaos tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 42.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos talisman",
+          "itemId": 1452,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos tiara",
+          "itemId": 5543,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos tiara"
+    },
+    {
+      "id": "cosmic-tiara",
+      "name": "Cosmic tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Cosmic talisman",
+          "itemId": 1454,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cosmic tiara",
+          "itemId": 5539,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cosmic tiara"
+    },
+    {
+      "id": "dark-essence-block",
+      "name": "Dark essence block",
+      "category": "Dark Altar",
+      "level": 1,
+      "xp": 2.5,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Dense essence block",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dark essence block",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Dark Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dark essence block"
+    },
+    {
+      "id": "death-tiara",
+      "name": "Death tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Death talisman",
+          "itemId": 1456,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Death tiara",
+          "itemId": 5547,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Death tiara"
+    },
+    {
+      "id": "earth-tiara",
+      "name": "Earth tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 32.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth tiara",
+          "itemId": 5535,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth tiara"
+    },
+    {
+      "id": "ecumenical-key",
+      "name": "Ecumenical key",
+      "category": "Other",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Ecumenical key shard",
+          "itemId": null,
+          "quantity": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ecumenical key",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 30
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ecumenical key"
+    },
+    {
+      "id": "elemental-tiara",
+      "name": "Elemental tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Gold tiara",
+          "itemId": 26788,
+          "quantity": 1
+        },
+        {
+          "item": "Elemental talisman",
+          "itemId": 5516,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Elemental tiara",
+          "itemId": 26804,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Elemental runic altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Elemental tiara"
+    },
+    {
+      "id": "fire-tiara",
+      "name": "Fire tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 35,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire tiara",
+          "itemId": 5537,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire tiara"
+    },
+    {
+      "id": "imbued-tephra",
+      "name": "Imbued tephra",
+      "category": "Altar (Zalcano)",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Refined tephra",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Imbued tephra",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Altar (Zalcano)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Imbued tephra"
+    },
+    {
+      "id": "law-tiara",
+      "name": "Law tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 47.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Law talisman",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law tiara",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Law tiara"
+    },
+    {
+      "id": "mind-tiara",
+      "name": "Mind tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 27.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Mind talisman",
+          "itemId": 1448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind tiara",
+          "itemId": 5529,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind tiara"
+    },
+    {
+      "id": "nature-tiara",
+      "name": "Nature tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 45,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Nature talisman",
+          "itemId": 1462,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature tiara",
+          "itemId": 5541,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature tiara"
+    },
+    {
+      "id": "sulphurous-essence",
+      "name": "Sulphurous essence",
+      "category": "Ancient Shrine",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Eyatlalli"
+      ],
+      "facilities": [
+        "Ancient Shrine"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sulphurous essence"
+    },
+    {
+      "id": "water-tiara",
+      "name": "Water tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 30,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water tiara",
+          "itemId": 5531,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water tiara"
+    },
+    {
+      "id": "wrath-tiara",
+      "name": "Wrath tiara",
+      "category": "Tiara",
+      "level": 1,
+      "xp": 52.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Tiara",
+          "itemId": 5525,
+          "quantity": 1
+        },
+        {
+          "item": "Wrath talisman",
+          "itemId": 22118,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wrath tiara",
+          "itemId": 22121,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Wrath Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wrath tiara"
+    },
+    {
+      "id": "mind-rune",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 2,
+      "xp": 5.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mind-rune--2",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 2,
+      "xp": 5.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mind-rune--3",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 2,
+      "xp": 8.2,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mind-rune--4",
+      "name": "Mind rune",
+      "category": "Daeyalt",
+      "level": 2,
+      "xp": 8.25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mind-rune--5",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 2,
+      "xp": 55,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Mind core",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 11
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "water-rune",
+      "name": "Water rune",
+      "category": "Regular",
+      "level": 5,
+      "xp": 6,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Water talisman"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune"
+    },
+    {
+      "id": "water-rune--2",
+      "name": "Water rune",
+      "category": "Regular",
+      "level": 5,
+      "xp": 6,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Water talisman"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune"
+    },
+    {
+      "id": "water-rune--3",
+      "name": "Water rune",
+      "category": "Regular",
+      "level": 5,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Water talisman"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune"
+    },
+    {
+      "id": "mist-rune-air-altar",
+      "name": "Mist rune (Air Altar)",
+      "category": "Combination",
+      "level": 6,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mist-rune-air-altar--2",
+      "name": "Mist rune (Air Altar)",
+      "category": "Combination",
+      "level": 6,
+      "xp": 12,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mist-rune-water-altar",
+      "name": "Mist rune (Water Altar)",
+      "category": "Combination",
+      "level": 6,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mist-rune-water-altar--2",
+      "name": "Mist rune (Water Altar)",
+      "category": "Combination",
+      "level": 6,
+      "xp": 12.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "earth-rune",
+      "name": "Earth rune",
+      "category": "Regular",
+      "level": 9,
+      "xp": 6.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Earth talisman"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "earth-rune--2",
+      "name": "Earth rune",
+      "category": "Regular",
+      "level": 9,
+      "xp": 6.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Earth talisman"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "earth-rune--3",
+      "name": "Earth rune",
+      "category": "Regular",
+      "level": 9,
+      "xp": 9.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Earth talisman"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "earth-rune--4",
+      "name": "Earth rune",
+      "category": "Daeyalt",
+      "level": 9,
+      "xp": 9.75,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "dust-rune-air-altar",
+      "name": "Dust rune (Air Altar)",
+      "category": "Combination",
+      "level": 10,
+      "xp": 8.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "dust-rune-air-altar--2",
+      "name": "Dust rune (Air Altar)",
+      "category": "Combination",
+      "level": 10,
+      "xp": 12.4,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "dust-rune-earth-altar",
+      "name": "Dust rune (Earth Altar)",
+      "category": "Combination",
+      "level": 10,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "dust-rune-earth-altar--2",
+      "name": "Dust rune (Earth Altar)",
+      "category": "Combination",
+      "level": 10,
+      "xp": 13.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "mud-rune-earth-altar",
+      "name": "Mud rune (Earth Altar)",
+      "category": "Combination",
+      "level": 13,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "mud-rune-earth-altar--2",
+      "name": "Mud rune (Earth Altar)",
+      "category": "Combination",
+      "level": 13,
+      "xp": 14.2,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "mud-rune-water-altar",
+      "name": "Mud rune (Water Altar)",
+      "category": "Combination",
+      "level": 13,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "mud-rune-water-altar--2",
+      "name": "Mud rune (Water Altar)",
+      "category": "Combination",
+      "level": 13,
+      "xp": 13.9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "fire-rune",
+      "name": "Fire rune",
+      "category": "Regular",
+      "level": 14,
+      "xp": 7,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Fire talisman"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune"
+    },
+    {
+      "id": "fire-rune--2",
+      "name": "Fire rune",
+      "category": "Regular",
+      "level": 14,
+      "xp": 7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Fire talisman"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune"
+    },
+    {
+      "id": "fire-rune--3",
+      "name": "Fire rune",
+      "category": "Regular",
+      "level": 14,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Fire talisman"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune"
+    },
+    {
+      "id": "rune-case-elemental",
+      "name": "Rune case (Elemental)",
+      "category": "Saw",
+      "level": 14,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak plank",
+          "itemId": 8780,
+          "quantity": 2
+        },
+        {
+          "item": "Molten glass",
+          "itemId": 1775,
+          "quantity": 2
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rune case",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Saw",
+        "Hammer"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 41,
+          "xp": 190
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rune case 1"
+    },
+    {
+      "id": "smoke-rune-air-altar",
+      "name": "Smoke rune (Air Altar)",
+      "category": "Combination",
+      "level": 15,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "smoke-rune-air-altar--2",
+      "name": "Smoke rune (Air Altar)",
+      "category": "Combination",
+      "level": 15,
+      "xp": 12.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "smoke-rune-fire-altar",
+      "name": "Smoke rune (Fire Altar)",
+      "category": "Combination",
+      "level": 15,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "smoke-rune-fire-altar--2",
+      "name": "Smoke rune (Fire Altar)",
+      "category": "Combination",
+      "level": 15,
+      "xp": 14.2,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "amulet-of-air",
+      "name": "Amulet of air",
+      "category": "Amulet",
+      "level": 18,
+      "xp": 50,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Amulet of magic",
+          "itemId": 1727,
+          "quantity": 1
+        },
+        {
+          "item": "Air diamond",
+          "itemId": 34404,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Amulet of air",
+          "itemId": 34407,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amulet of air"
+    },
+    {
+      "id": "amulet-of-water",
+      "name": "Amulet of water",
+      "category": "Amulet",
+      "level": 19,
+      "xp": 75,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Amulet of magic",
+          "itemId": 1727,
+          "quantity": 1
+        },
+        {
+          "item": "Water sapphire",
+          "itemId": 34410,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Amulet of water",
+          "itemId": 34413,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amulet of water"
+    },
+    {
+      "id": "steam-rune-fire-altar",
+      "name": "Steam rune (Fire Altar)",
+      "category": "Combination",
+      "level": 19,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "steam-rune-fire-altar--2",
+      "name": "Steam rune (Fire Altar)",
+      "category": "Combination",
+      "level": 19,
+      "xp": 15,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "steam-rune-water-altar",
+      "name": "Steam rune (Water Altar)",
+      "category": "Combination",
+      "level": 19,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "steam-rune-water-altar--2",
+      "name": "Steam rune (Water Altar)",
+      "category": "Combination",
+      "level": 19,
+      "xp": 13.9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "amulet-of-earth",
+      "name": "Amulet of earth",
+      "category": "Amulet",
+      "level": 20,
+      "xp": 100,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Amulet of magic",
+          "itemId": 1727,
+          "quantity": 1
+        },
+        {
+          "item": "Earth emerald",
+          "itemId": 34416,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Amulet of earth",
+          "itemId": 34419,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amulet of earth"
+    },
+    {
+      "id": "body-rune",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 20,
+      "xp": 7.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Body tiara",
+        "Body talisman"
+      ],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "body-rune--2",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 20,
+      "xp": 7.5,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Rune essence",
+          "itemId": 1436,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Body tiara",
+        "Body talisman"
+      ],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "body-rune--3",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 20,
+      "xp": 11.2,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Body tiara",
+        "Body talisman"
+      ],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "body-rune--4",
+      "name": "Body rune",
+      "category": "Daeyalt",
+      "level": 20,
+      "xp": 11.25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "body-rune--5",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 20,
+      "xp": 75,
+      "members": false,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Body core",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 11
+        }
+      ],
+      "tools": [
+        "Body tiara",
+        "Body talisman"
+      ],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "amulet-of-fire",
+      "name": "Amulet of fire",
+      "category": "Amulet",
+      "level": 21,
+      "xp": 125,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Amulet of magic",
+          "itemId": 1727,
+          "quantity": 1
+        },
+        {
+          "item": "Fire ruby",
+          "itemId": 34422,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Amulet of fire",
+          "itemId": 34425,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Amulet of fire"
+    },
+    {
+      "id": "lava-rune-earth-altar",
+      "name": "Lava rune (Earth Altar)",
+      "category": "Combination",
+      "level": 23,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "lava-rune-earth-altar--2",
+      "name": "Lava rune (Earth Altar)",
+      "category": "Combination",
+      "level": 23,
+      "xp": 15,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "lava-rune-fire-altar",
+      "name": "Lava rune (Fire Altar)",
+      "category": "Combination",
+      "level": 23,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "lava-rune-fire-altar--2",
+      "name": "Lava rune (Fire Altar)",
+      "category": "Combination",
+      "level": 23,
+      "xp": 15.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "colossal-pouch",
+      "name": "Colossal pouch",
+      "category": "Other",
+      "level": 25,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Abyssal needle",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Small pouch",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Medium pouch",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Large pouch",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Giant pouch",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Colossal pouch",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 56,
+          "xp": 1000
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Colossal pouch"
+    },
+    {
+      "id": "air-rune--4",
+      "name": "Air rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune"
+    },
+    {
+      "id": "body-rune--6",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 7.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "cosmic-rune",
+      "name": "Cosmic rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cosmic rune"
+    },
+    {
+      "id": "cosmic-rune--2",
+      "name": "Cosmic rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Cosmic talisman"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cosmic rune"
+    },
+    {
+      "id": "cosmic-rune--3",
+      "name": "Cosmic rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 12,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Cosmic talisman"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cosmic rune"
+    },
+    {
+      "id": "dust-rune-air-altar--3",
+      "name": "Dust rune (Air Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 8.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "dust-rune-earth-altar--3",
+      "name": "Dust rune (Earth Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "earth-rune--5",
+      "name": "Earth rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 6.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "fire-rune--4",
+      "name": "Fire rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune"
+    },
+    {
+      "id": "guardians-of-the-rift",
+      "name": "Guardians of the Rift",
+      "category": "Other",
+      "level": 27,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Guardians of the Rift"
+    },
+    {
+      "id": "lava-rune-earth-altar--3",
+      "name": "Lava rune (Earth Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "lava-rune-fire-altar--3",
+      "name": "Lava rune (Fire Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "medium-cell-cosmic-altar",
+      "name": "Medium cell (Cosmic Altar)",
+      "category": "Cosmic Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Medium cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "medium-cell-water-altar",
+      "name": "Medium cell (Water Altar)",
+      "category": "Water Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Medium cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "mind-rune--6",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 5.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mist-rune-air-altar--3",
+      "name": "Mist rune (Air Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mist-rune-water-altar--3",
+      "name": "Mist rune (Water Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mud-rune-earth-altar--3",
+      "name": "Mud rune (Earth Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "mud-rune-water-altar--3",
+      "name": "Mud rune (Water Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "overcharged-cell-fire-altar",
+      "name": "Overcharged cell (Fire Altar)",
+      "category": "Fire Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Overcharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "smoke-rune-air-altar--3",
+      "name": "Smoke rune (Air Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "smoke-rune-fire-altar--3",
+      "name": "Smoke rune (Fire Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "steam-rune-fire-altar--3",
+      "name": "Steam rune (Fire Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "steam-rune-water-altar--3",
+      "name": "Steam rune (Water Altar)",
+      "category": "Combination",
+      "level": 27,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "strong-cell-earth-altar",
+      "name": "Strong cell (Earth Altar)",
+      "category": "Earth Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Strong cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "using-medium-cell",
+      "name": "Using medium cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "using-medium-cell--2",
+      "name": "Using medium cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "using-medium-cell--3",
+      "name": "Using medium cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "using-medium-cell--4",
+      "name": "Using medium cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "using-overcharged-cell",
+      "name": "Using overcharged cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "using-overcharged-cell--2",
+      "name": "Using overcharged cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 250,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "using-overcharged-cell--3",
+      "name": "Using overcharged cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 250,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "using-overcharged-cell--4",
+      "name": "Using overcharged cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 260,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "using-strong-cell",
+      "name": "Using strong cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "using-strong-cell--2",
+      "name": "Using strong cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "using-strong-cell--3",
+      "name": "Using strong cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "using-strong-cell--4",
+      "name": "Using strong cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 190,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "using-weak-cell",
+      "name": "Using weak cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weak cell"
+    },
+    {
+      "id": "using-weak-cell--2",
+      "name": "Using weak cell",
+      "category": "Other",
+      "level": 27,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Weak cell"
+    },
+    {
+      "id": "water-rune--4",
+      "name": "Water rune",
+      "category": "Regular",
+      "level": 27,
+      "xp": 6,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune"
+    },
+    {
+      "id": "weak-cell-air-altar",
+      "name": "Weak cell (Air Altar)",
+      "category": "Air Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Weak cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weak cell"
+    },
+    {
+      "id": "weak-cell-body-altar",
+      "name": "Weak cell (Body Altar)",
+      "category": "Body Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Weak cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weak cell"
+    },
+    {
+      "id": "weak-cell-mind-altar",
+      "name": "Weak cell (Mind Altar)",
+      "category": "Mind Altar",
+      "level": 27,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Weak cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Weak cell"
+    },
+    {
+      "id": "air-rune-the-slug-menace",
+      "name": "Air rune (The Slug Menace)",
+      "category": "Air Altar",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Blank air rune",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune (The Slug Menace)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Air talisman"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune (The Slug Menace)"
+    },
+    {
+      "id": "earth-rune-the-slug-menace",
+      "name": "Earth rune (The Slug Menace)",
+      "category": "Earth Altar",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Blank earth rune",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune (The Slug Menace)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Earth talisman"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune (The Slug Menace)"
+    },
+    {
+      "id": "elemental-amulet",
+      "name": "Elemental amulet",
+      "category": "Amulet",
+      "level": 30,
+      "xp": 175,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Amulet of air",
+          "itemId": 34407,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of fire",
+          "itemId": 34425,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of earth",
+          "itemId": 34419,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of water",
+          "itemId": 34413,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 500
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 500
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 500
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Elemental amulet",
+          "itemId": 34428,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Runic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Elemental amulet"
+    },
+    {
+      "id": "elemental-amulet--2",
+      "name": "Elemental amulet",
+      "category": "Full Amulet",
+      "level": 30,
+      "xp": 525,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Amulet of air",
+          "itemId": 34407,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of earth",
+          "itemId": 34419,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of fire",
+          "itemId": 34425,
+          "quantity": 1
+        },
+        {
+          "item": "Amulet of water",
+          "itemId": 34413,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 500
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 500
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 500
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Elemental amulet",
+          "itemId": 34428,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Elemental amulet"
+    },
+    {
+      "id": "fire-rune-the-slug-menace",
+      "name": "Fire rune (The Slug Menace)",
+      "category": "Fire Altar",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Blank fire rune",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune (The Slug Menace)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Fire talisman"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune (The Slug Menace)"
+    },
+    {
+      "id": "mind-rune-the-slug-menace",
+      "name": "Mind rune (The Slug Menace)",
+      "category": "Mind Altar",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Blank mind rune",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune (The Slug Menace)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune (The Slug Menace)"
+    },
+    {
+      "id": "water-rune-the-slug-menace",
+      "name": "Water rune (The Slug Menace)",
+      "category": "Water Altar",
+      "level": 30,
+      "xp": 2,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Blank water rune",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune (The Slug Menace)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Water talisman"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune (The Slug Menace)"
+    },
+    {
+      "id": "sunfire-rune",
+      "name": "Sunfire rune",
+      "category": "Shrine of Ralos",
+      "level": 33,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Sunfire splinters",
+          "itemId": 28924,
+          "quantity": 1
+        },
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sunfire rune",
+          "itemId": 28929,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Shrine of Ralos"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunfire rune"
+    },
+    {
+      "id": "sunfire-rune--2",
+      "name": "Sunfire rune",
+      "category": "Shrine of Ralos",
+      "level": 33,
+      "xp": 13.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Sunfire splinters",
+          "itemId": 28924,
+          "quantity": 1
+        },
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sunfire rune",
+          "itemId": 28929,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Shrine of Ralos"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunfire rune"
+    },
+    {
+      "id": "chaos-rune",
+      "name": "Chaos rune",
+      "category": "Regular",
+      "level": 35,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "chaos-rune--2",
+      "name": "Chaos rune",
+      "category": "Regular",
+      "level": 35,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Chaos tiara",
+        "Chaos talisman"
+      ],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "chaos-rune--3",
+      "name": "Chaos rune",
+      "category": "Regular",
+      "level": 35,
+      "xp": 12.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Chaos tiara",
+        "Chaos talisman"
+      ],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "chaos-rune--4",
+      "name": "Chaos rune",
+      "category": "Daeyalt",
+      "level": 35,
+      "xp": 12.75,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "chaos-rune--5",
+      "name": "Chaos rune",
+      "category": "Regular",
+      "level": 35,
+      "xp": 85,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Chaos core",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 11
+        }
+      ],
+      "tools": [
+        "Chaos tiara",
+        "Chaos talisman"
+      ],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "infused-wand",
+      "name": "Infused wand",
+      "category": "Chaos Altar",
+      "level": 35,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Wand (What Lies Below)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 15
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Infused wand",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Infused wand"
+    },
+    {
+      "id": "medium-cell-chaos-altar",
+      "name": "Medium cell (Chaos Altar)",
+      "category": "Chaos Altar",
+      "level": 35,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Medium cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Medium cell"
+    },
+    {
+      "id": "astral-rune",
+      "name": "Astral rune",
+      "category": "Regular",
+      "level": 40,
+      "xp": 8.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Astral Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Astral rune"
+    },
+    {
+      "id": "astral-rune--2",
+      "name": "Astral rune",
+      "category": "Regular",
+      "level": 40,
+      "xp": 13,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Astral Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Astral rune"
+    },
+    {
+      "id": "astral-rune--3",
+      "name": "Astral rune",
+      "category": "Daeyalt",
+      "level": 40,
+      "xp": 13.05,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Astral rune"
+    },
+    {
+      "id": "swampbark-boots",
+      "name": "Swampbark boots",
+      "category": "Nature Altar",
+      "level": 42,
+      "xp": 5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark boots",
+          "itemId": 3393,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Swampbark boots",
+          "itemId": 25395,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swampbark boots"
+    },
+    {
+      "id": "swampbark-gauntlets",
+      "name": "Swampbark gauntlets",
+      "category": "Nature Altar",
+      "level": 42,
+      "xp": 5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark gauntlets",
+          "itemId": 3391,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Swampbark gauntlets",
+          "itemId": 25392,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swampbark gauntlets"
+    },
+    {
+      "id": "nature-rune",
+      "name": "Nature rune",
+      "category": "Regular",
+      "level": 44,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature rune"
+    },
+    {
+      "id": "nature-rune--2",
+      "name": "Nature rune",
+      "category": "Regular",
+      "level": 44,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Nature tiara",
+        "Nature talisman"
+      ],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature rune"
+    },
+    {
+      "id": "nature-rune--3",
+      "name": "Nature rune",
+      "category": "Regular",
+      "level": 44,
+      "xp": 13.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Nature tiara",
+        "Nature talisman"
+      ],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature rune"
+    },
+    {
+      "id": "rune-case-low-catalytic",
+      "name": "Rune case (Low catalytic)",
+      "category": "Saw",
+      "level": 44,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak plank",
+          "itemId": 8780,
+          "quantity": 2
+        },
+        {
+          "item": "Molten glass",
+          "itemId": 1775,
+          "quantity": 2
+        },
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rune case",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Saw",
+        "Hammer"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 41,
+          "xp": 212
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rune case 2"
+    },
+    {
+      "id": "strong-cell-nature-altar",
+      "name": "Strong cell (Nature Altar)",
+      "category": "Nature Altar",
+      "level": 44,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Strong cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "swampbark-helm",
+      "name": "Swampbark helm",
+      "category": "Nature Altar",
+      "level": 46,
+      "xp": 12.5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark helm",
+          "itemId": 3385,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 250
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Swampbark helm",
+          "itemId": 25398,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swampbark helm"
+    },
+    {
+      "id": "swampbark-body",
+      "name": "Swampbark body",
+      "category": "Nature Altar",
+      "level": 48,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark body",
+          "itemId": 3387,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Swampbark body",
+          "itemId": 25389,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swampbark body"
+    },
+    {
+      "id": "swampbark-legs",
+      "name": "Swampbark legs",
+      "category": "Nature Altar",
+      "level": 48,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark legs",
+          "itemId": 3389,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Swampbark legs",
+          "itemId": 25401,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swampbark legs"
+    },
+    {
+      "id": "burnt-page",
+      "name": "Burnt page",
+      "category": "Book of Eternal Flame",
+      "level": 50,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Desiccated page",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Burnt page",
+          "itemId": 20718,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Book of Eternal Flame"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Burnt page"
+    },
+    {
+      "id": "soaked-page",
+      "name": "Soaked page",
+      "category": "Book of Storms",
+      "level": 50,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Desiccated page",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Soaked page",
+          "itemId": 25578,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Book of Storms"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soaked page"
+    },
+    {
+      "id": "soiled-page",
+      "name": "Soiled page",
+      "category": "Book of Earthen Might",
+      "level": 50,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Desiccated page",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Soiled page",
+          "itemId": 30068,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Book of Earthen Might"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soiled page"
+    },
+    {
+      "id": "law-rune",
+      "name": "Law rune",
+      "category": "Regular",
+      "level": 54,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Law rune"
+    },
+    {
+      "id": "law-rune--2",
+      "name": "Law rune",
+      "category": "Regular",
+      "level": 54,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Law tiara",
+        "Law talisman"
+      ],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Law rune"
+    },
+    {
+      "id": "law-rune--3",
+      "name": "Law rune",
+      "category": "Regular",
+      "level": 54,
+      "xp": 14.2,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Law tiara",
+        "Law talisman"
+      ],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Law rune"
+    },
+    {
+      "id": "law-rune--4",
+      "name": "Law rune",
+      "category": "Daeyalt",
+      "level": 54,
+      "xp": 14.25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Law rune"
+    },
+    {
+      "id": "strong-cell-law-altar",
+      "name": "Strong cell (Law Altar)",
+      "category": "Law Altar",
+      "level": 54,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Strong cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Strong cell"
+    },
+    {
+      "id": "infused-arctic-pine-stake",
+      "name": "Infused arctic pine stake",
+      "category": "Runic altar",
+      "level": 55,
+      "xp": 1,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Arctic pine stake",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Soul essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Infused arctic pine stake",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Runic altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Infused arctic pine stake"
+    },
+    {
+      "id": "air-rune--5",
+      "name": "Air rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 256
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Air talisman"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Air rune"
+    },
+    {
+      "id": "astral-rune--4",
+      "name": "Astral rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 8.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Mangled extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 61
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Astral Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Astral rune"
+    },
+    {
+      "id": "avernic-treads-et",
+      "name": "Avernic treads (et)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads",
+          "itemId": 31088,
+          "quantity": 1
+        },
+        {
+          "item": "Eternal boots",
+          "itemId": 13235,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (et)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (et)"
+    },
+    {
+      "id": "avernic-treads-max",
+      "name": "Avernic treads (max)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (pe)(et)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Primordial boots",
+          "itemId": 13239,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (max)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (max)"
+    },
+    {
+      "id": "avernic-treads-max--2",
+      "name": "Avernic treads (max)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (pr)(et)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Pegasian boots",
+          "itemId": 13237,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (max)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (max)"
+    },
+    {
+      "id": "avernic-treads-max--3",
+      "name": "Avernic treads (max)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (pr)(pe)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Eternal boots",
+          "itemId": 13235,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (max)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (max)"
+    },
+    {
+      "id": "avernic-treads-pe",
+      "name": "Avernic treads (pe)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads",
+          "itemId": 31088,
+          "quantity": 1
+        },
+        {
+          "item": "Pegasian boots",
+          "itemId": 13237,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pe)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pe)"
+    },
+    {
+      "id": "avernic-treads-pe-et",
+      "name": "Avernic treads (pe)(et)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (et)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Pegasian boots",
+          "itemId": 13237,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pe)(et)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pe)(et)"
+    },
+    {
+      "id": "avernic-treads-pe-et--2",
+      "name": "Avernic treads (pe)(et)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads (pe)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Eternal boots",
+          "itemId": 13235,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pe)(et)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pe)(et)"
+    },
+    {
+      "id": "avernic-treads-pr",
+      "name": "Avernic treads (pr)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads",
+          "itemId": 31088,
+          "quantity": 1
+        },
+        {
+          "item": "Primordial boots",
+          "itemId": 13239,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pr)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pr)"
+    },
+    {
+      "id": "avernic-treads-pr-et",
+      "name": "Avernic treads (pr)(et)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (et)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Primordial boots",
+          "itemId": 13239,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pr)(et)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pr)(et)"
+    },
+    {
+      "id": "avernic-treads-pr-et--2",
+      "name": "Avernic treads (pr)(et)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads (pr)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Eternal boots",
+          "itemId": 13235,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pr)(et)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pr)(et)"
+    },
+    {
+      "id": "avernic-treads-pr-pe",
+      "name": "Avernic treads (pr)(pe)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Avernic treads (pe)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Primordial boots",
+          "itemId": 13239,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pr)(pe)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pr)(pe)"
+    },
+    {
+      "id": "avernic-treads-pr-pe--2",
+      "name": "Avernic treads (pr)(pe)",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Avernic treads (pr)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Pegasian boots",
+          "itemId": 13237,
+          "quantity": 1
+        },
+        {
+          "item": "Demon tear",
+          "itemId": 31111,
+          "quantity": 4000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Avernic treads (pr)(pe)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 80,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Avernic treads (pr)(pe)"
+    },
+    {
+      "id": "body-rune--7",
+      "name": "Body rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 7.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 252
+        }
+      ],
+      "tools": [
+        "Body tiara",
+        "Body talisman"
+      ],
+      "facilities": [
+        "Body Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Body rune"
+    },
+    {
+      "id": "chaos-rune--6",
+      "name": "Chaos rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Chaos tiara",
+        "Chaos talisman"
+      ],
+      "facilities": [
+        "Chaos Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chaos rune"
+    },
+    {
+      "id": "cosmic-rune--4",
+      "name": "Cosmic rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 62
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Cosmic talisman"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cosmic rune"
+    },
+    {
+      "id": "dust-rune",
+      "name": "Dust rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 8.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "dust-rune--2",
+      "name": "Dust rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dust rune",
+          "itemId": 4696,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dust rune"
+    },
+    {
+      "id": "earth-rune--6",
+      "name": "Earth rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 253
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Earth talisman"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth rune"
+    },
+    {
+      "id": "eternal-boots",
+      "name": "Eternal boots",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Infinity boots",
+          "itemId": 6920,
+          "quantity": 1
+        },
+        {
+          "item": "Eternal crystal",
+          "itemId": 13227,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Eternal boots",
+          "itemId": 13235,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 60,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Eternal boots"
+    },
+    {
+      "id": "fire-rune--5",
+      "name": "Fire rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 252
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Fire talisman"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fire rune"
+    },
+    {
+      "id": "lava-rune",
+      "name": "Lava rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "lava-rune--2",
+      "name": "Lava rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Lava rune",
+          "itemId": 4699,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lava rune"
+    },
+    {
+      "id": "law-rune--5",
+      "name": "Law rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Mangled extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Law tiara",
+        "Law talisman"
+      ],
+      "facilities": [
+        "Law Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Law rune"
+    },
+    {
+      "id": "mind-rune--7",
+      "name": "Mind rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 5.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 255
+        }
+      ],
+      "tools": [
+        "Mind tiara",
+        "Mind talisman"
+      ],
+      "facilities": [
+        "Mind Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mind rune"
+    },
+    {
+      "id": "mist-rune",
+      "name": "Mist rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mist-rune--2",
+      "name": "Mist rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mist rune",
+          "itemId": 4695,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mist rune"
+    },
+    {
+      "id": "mud-rune",
+      "name": "Mud rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Earth talisman",
+          "itemId": 1440,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "mud-rune--2",
+      "name": "Mud rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mud rune",
+          "itemId": 4698,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Earth tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Earth Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mud rune"
+    },
+    {
+      "id": "nature-rune--4",
+      "name": "Nature rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Mangled extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Nature tiara",
+        "Nature talisman"
+      ],
+      "facilities": [
+        "Nature Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature rune"
+    },
+    {
+      "id": "pegasian-boots",
+      "name": "Pegasian boots",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Ranger boots",
+          "itemId": 2577,
+          "quantity": 1
+        },
+        {
+          "item": "Pegasian crystal",
+          "itemId": 13229,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pegasian boots",
+          "itemId": 13237,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 60,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pegasian boots"
+    },
+    {
+      "id": "primordial-boots",
+      "name": "Primordial boots",
+      "category": "Other",
+      "level": 60,
+      "xp": 200,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Dragon boots",
+          "itemId": 11840,
+          "quantity": 1
+        },
+        {
+          "item": "Primordial crystal",
+          "itemId": 13231,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Primordial boots",
+          "itemId": 13239,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "magic",
+          "level": 60,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Primordial boots"
+    },
+    {
+      "id": "smoke-rune",
+      "name": "Smoke rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 8.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Air tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Air Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "smoke-rune--2",
+      "name": "Smoke rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 9.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Air talisman",
+          "itemId": 1438,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Smoke rune",
+          "itemId": 4697,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Smoke rune"
+    },
+    {
+      "id": "steam-rune",
+      "name": "Steam rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 9.3,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Fire talisman",
+          "itemId": 1442,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "steam-rune--2",
+      "name": "Steam rune",
+      "category": "Combination",
+      "level": 60,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        },
+        {
+          "item": "Water talisman",
+          "itemId": 1444,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Steam rune",
+          "itemId": 4694,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Fire tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Fire Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Steam rune"
+    },
+    {
+      "id": "sunfire-rune--3",
+      "name": "Sunfire rune",
+      "category": "Shrine of Ralos",
+      "level": 60,
+      "xp": 9,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Sunfire splinters",
+          "itemId": 28924,
+          "quantity": 1
+        },
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Twisted extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sunfire rune",
+          "itemId": 28929,
+          "quantity": 62
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Shrine of Ralos"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunfire rune"
+    },
+    {
+      "id": "water-rune--5",
+      "name": "Water rune",
+      "category": "Regular",
+      "level": 60,
+      "xp": 6,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Warped extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 254
+        }
+      ],
+      "tools": [
+        "Water tiara",
+        "Water talisman"
+      ],
+      "facilities": [
+        "Water Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water rune"
+    },
+    {
+      "id": "death-rune",
+      "name": "Death rune",
+      "category": "Regular",
+      "level": 65,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Death rune"
+    },
+    {
+      "id": "death-rune--2",
+      "name": "Death rune",
+      "category": "Regular",
+      "level": 65,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Mangled extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Death tiara",
+        "Death talisman"
+      ],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Death rune"
+    },
+    {
+      "id": "death-rune--3",
+      "name": "Death rune",
+      "category": "Regular",
+      "level": 65,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Death tiara",
+        "Death talisman"
+      ],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Death rune"
+    },
+    {
+      "id": "death-rune--4",
+      "name": "Death rune",
+      "category": "Regular",
+      "level": 65,
+      "xp": 15,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Death tiara",
+        "Death talisman"
+      ],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Death rune"
+    },
+    {
+      "id": "overcharged-cell-death-altar",
+      "name": "Overcharged cell (Death Altar)",
+      "category": "Death Altar",
+      "level": 65,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Overcharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Death Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "blood-rune",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune--2",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Scarred extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Blood tiara",
+        "Blood talisman"
+      ],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune--3",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 10.5,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Blood tiara",
+        "Blood talisman"
+      ],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune--4",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 15.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Blood tiara",
+        "Blood talisman"
+      ],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune--5",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 23.8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Dark essence fragments",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Scarred extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 61
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune--6",
+      "name": "Blood rune",
+      "category": "Regular",
+      "level": 77,
+      "xp": 23.8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Dark essence fragments",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "blood-rune-true-altar",
+      "name": "Blood rune (True Altar)",
+      "category": "Daeyalt",
+      "level": 77,
+      "xp": 15.75,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Blood rune"
+    },
+    {
+      "id": "bloodbark-boots",
+      "name": "Bloodbark boots",
+      "category": "Blood Altar",
+      "level": 77,
+      "xp": 5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark boots",
+          "itemId": 3393,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bloodbark boots",
+          "itemId": 25410,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar",
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bloodbark boots"
+    },
+    {
+      "id": "bloodbark-gauntlets",
+      "name": "Bloodbark gauntlets",
+      "category": "Blood Altar",
+      "level": 77,
+      "xp": 5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark gauntlets",
+          "itemId": 3391,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bloodbark gauntlets",
+          "itemId": 25407,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar",
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bloodbark gauntlets"
+    },
+    {
+      "id": "overcharged-cell-blood-altar",
+      "name": "Overcharged cell (Blood Altar)",
+      "category": "Blood Altar",
+      "level": 77,
+      "xp": 10,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Uncharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Overcharged cell",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Overcharged cell"
+    },
+    {
+      "id": "bloodbark-helm",
+      "name": "Bloodbark helm",
+      "category": "Blood Altar",
+      "level": 79,
+      "xp": 12.5,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark helm",
+          "itemId": 3385,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 250
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bloodbark helm",
+          "itemId": 25413,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar",
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bloodbark helm"
+    },
+    {
+      "id": "bloodbark-body",
+      "name": "Bloodbark body",
+      "category": "Blood Altar",
+      "level": 81,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark body",
+          "itemId": 3387,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bloodbark body",
+          "itemId": 25404,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar",
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bloodbark body"
+    },
+    {
+      "id": "bloodbark-legs",
+      "name": "Bloodbark legs",
+      "category": "Blood Altar",
+      "level": 81,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Splitbark legs",
+          "itemId": 3389,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bloodbark legs",
+          "itemId": 25416,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Blood Altar",
+        "Blood Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bloodbark legs"
+    },
+    {
+      "id": "aether-rune",
+      "name": "Aether rune",
+      "category": "Combination",
+      "level": 90,
+      "xp": 20,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Guardian essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Aether catalyst",
+          "itemId": 30771,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Aether rune",
+          "itemId": 30843,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Aether rune"
+    },
+    {
+      "id": "aether-rune--2",
+      "name": "Aether rune",
+      "category": "Combination",
+      "level": 90,
+      "xp": 20,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Aether catalyst",
+          "itemId": 30771,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Aether rune",
+          "itemId": 30843,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Aether rune"
+    },
+    {
+      "id": "aether-rune--3",
+      "name": "Aether rune",
+      "category": "Combination",
+      "level": 90,
+      "xp": 20,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Aether catalyst",
+          "itemId": 30771,
+          "quantity": 61
+        },
+        {
+          "item": "Scarred extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Aether rune",
+          "itemId": 30843,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Aether rune"
+    },
+    {
+      "id": "aether-rune--4",
+      "name": "Aether rune",
+      "category": "Combination",
+      "level": 90,
+      "xp": 30,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Aether catalyst",
+          "itemId": 30771,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Aether rune",
+          "itemId": 30843,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cosmic tiara",
+        "Binding necklace",
+        "Magic Imbue"
+      ],
+      "facilities": [
+        "Cosmic Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Aether rune"
+    },
+    {
+      "id": "rune-case-high-catalytic",
+      "name": "Rune case (High catalytic)",
+      "category": "Saw",
+      "level": 90,
+      "xp": 25,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak plank",
+          "itemId": 8780,
+          "quantity": 2
+        },
+        {
+          "item": "Molten glass",
+          "itemId": 1775,
+          "quantity": 2
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rune case",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Saw",
+        "Hammer"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 41,
+          "xp": 247
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rune case 3"
+    },
+    {
+      "id": "soul-rune",
+      "name": "Soul rune",
+      "category": "Regular",
+      "level": 90,
+      "xp": 29.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Dark essence fragments",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Scarred extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 61
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Soul Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soul rune"
+    },
+    {
+      "id": "soul-rune--2",
+      "name": "Soul rune",
+      "category": "Regular",
+      "level": 90,
+      "xp": 29.7,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Dark essence fragments",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Soul Altar (Kourend)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Soul rune"
+    },
+    {
+      "id": "wrath-rune",
+      "name": "Wrath rune",
+      "category": "Regular",
+      "level": 95,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        },
+        {
+          "item": "Scarred extract",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 61
+        }
+      ],
+      "tools": [
+        "Wrath tiara",
+        "wrath talisman"
+      ],
+      "facilities": [
+        "Wrath Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wrath rune"
+    },
+    {
+      "id": "wrath-rune--2",
+      "name": "Wrath rune",
+      "category": "Regular",
+      "level": 95,
+      "xp": 8,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Pure essence",
+          "itemId": 7936,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Wrath tiara",
+        "Wrath talisman"
+      ],
+      "facilities": [
+        "Wrath Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wrath rune"
+    },
+    {
+      "id": "wrath-rune--3",
+      "name": "Wrath rune",
+      "category": "Regular",
+      "level": 95,
+      "xp": 12,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Daeyalt essence",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Wrath tiara",
+        "Wrath talisman"
+      ],
+      "facilities": [
+        "Wrath Altar"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wrath rune"
+    }
+  ]
+}

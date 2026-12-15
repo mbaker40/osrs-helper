@@ -12,6 +12,7 @@
     "sync:skill": "tsx scripts/sync-skill.ts",
     "sync:shared": "tsx scripts/sync-shared.ts",
     "sync:defence": "tsx scripts/sync-defence.ts",
+    "sync:runecraft": "tsx scripts/sync-runecraft.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

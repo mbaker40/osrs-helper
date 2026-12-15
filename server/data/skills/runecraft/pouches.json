@@ -1,0 +1,118 @@
+{
+  "skill": "runecraft",
+  "syncedAt": "2026-12-15T17:33:39.404Z",
+  "sources": [
+    {
+      "label": "Runecraft",
+      "url": "https://oldschool.runescape.wiki/w/Runecraft?action=raw"
+    },
+    {
+      "label": "Colossal pouch",
+      "url": "https://oldschool.runescape.wiki/w/Colossal_pouch?action=raw"
+    }
+  ],
+  "pouches": [
+    {
+      "id": "pouch-small",
+      "name": "Small pouch",
+      "level": 1,
+      "levelMax": null,
+      "capacity": 3,
+      "cumulativeCapacity": 3,
+      "capacityByLevel": [
+        {
+          "level": 1,
+          "capacity": 3
+        }
+      ],
+      "replacesPrevious": false,
+      "usesBeforeDecay": "No decay",
+      "obtainedBy": "Abyssal guardian, leech, walker, or Dark mage",
+      "note": ""
+    },
+    {
+      "id": "pouch-medium",
+      "name": "Medium pouch",
+      "level": 25,
+      "levelMax": null,
+      "capacity": 6,
+      "cumulativeCapacity": 9,
+      "capacityByLevel": [
+        {
+          "level": 25,
+          "capacity": 6
+        }
+      ],
+      "replacesPrevious": false,
+      "usesBeforeDecay": "45",
+      "obtainedBy": "Abyssal guardian, leech, walker",
+      "note": ""
+    },
+    {
+      "id": "pouch-large",
+      "name": "Large pouch",
+      "level": 50,
+      "levelMax": null,
+      "capacity": 9,
+      "cumulativeCapacity": 18,
+      "capacityByLevel": [
+        {
+          "level": 50,
+          "capacity": 9
+        }
+      ],
+      "replacesPrevious": false,
+      "usesBeforeDecay": "29",
+      "obtainedBy": "Abyssal guardian, leech, walker",
+      "note": ""
+    },
+    {
+      "id": "pouch-giant",
+      "name": "Giant pouch",
+      "level": 75,
+      "levelMax": null,
+      "capacity": 12,
+      "cumulativeCapacity": 30,
+      "capacityByLevel": [
+        {
+          "level": 75,
+          "capacity": 12
+        }
+      ],
+      "replacesPrevious": false,
+      "usesBeforeDecay": "10",
+      "obtainedBy": "Abyssal guardian, leech, walker",
+      "note": ""
+    },
+    {
+      "id": "pouch-colossal",
+      "name": "Colossal pouch",
+      "level": 25,
+      "levelMax": 85,
+      "capacity": 40,
+      "cumulativeCapacity": 40,
+      "capacityByLevel": [
+        {
+          "level": 25,
+          "capacity": 8
+        },
+        {
+          "level": 50,
+          "capacity": 16
+        },
+        {
+          "level": 75,
+          "capacity": 27
+        },
+        {
+          "level": 85,
+          "capacity": 40
+        }
+      ],
+      "replacesPrevious": true,
+      "usesBeforeDecay": "8",
+      "obtainedBy": "Created using all previous pouches and an abyssal needle",
+      "note": "Capacity varies based on Runecrafting level, ranging from 8 at level 25 to 40 at level 85. It degrades after 320 essence stored, for 8 uses at level 85."
+    }
+  ]
+}

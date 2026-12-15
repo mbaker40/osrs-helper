@@ -272,3 +272,134 @@ export interface DefenceMilestonesSnapshot {
   sources: SnapshotSource[];
   milestones: DefenceMilestoneRow[];
 }
+
+/* ---------- Runecraft unique tabs (written by `pnpm sync:runecraft`, never by hand) ---------- */
+
+/** One row of the Runecraft page's "Crafting runes" table. */
+export interface RuneRow {
+  /** Stable slug: "air-rune", "blood-rune-kourend". */
+  id: string;
+  /** Item name, which is also the wiki page ("Blood rune"). */
+  name: string;
+  /** The table's qualifier for a second row of the same rune ("Kourend"), else null. */
+  variant: string | null;
+  /** Grand Exchange item id. Prices are never stored. */
+  itemId: number | null;
+  /** Level to craft one rune per essence. */
+  level: number;
+  /** XP per essence. Combination runes give the lower figure at one altar, the higher at the other. */
+  xpLow: number;
+  xpHigh: number;
+  /** The table's "Members? Craft" column. */
+  members: boolean;
+  /** Essence the table accepts, as linked item pages ("Rune essence", "Pure essence", "Dark essence block"). */
+  essence: string[];
+  /** Altars from actions.json (the recipe bucket's facilities) for this rune. */
+  altars: string[];
+  /**
+   * Levels from the "Multiple runes" table: entry i is the level for i + 1 runes per essence, so
+   * entry 0 equals `level`. A rune the table does not list has only that one entry. A level
+   * above 99 is kept as written (earth runes: 104, reachable only with a boost).
+   */
+  multipleLevels: number[];
+  /** Other items one craft consumes besides essence, from actions.json. Not netted from GP figures. */
+  alsoUses: string[];
+  /** The tables' footnotes for the row, as plain text. Empty when none. */
+  note: string;
+}
+
+export interface RunecraftRunesSnapshot {
+  skill: 'runecraft';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Every essence a row names, with its Grand Exchange id (null when untradeable). */
+  essences: { name: string; itemId: number | null }[];
+  runes: RuneRow[];
+}
+
+/** One row of the Runecraft page's "Essence pouches" table. */
+export interface EssencePouchRow {
+  /** Stable tick id: "pouch-small". Saved in players' browsers. */
+  id: string;
+  name: string;
+  /** Level to use the pouch at all. */
+  level: number;
+  /** Upper end of a level range in the table (colossal: 85), else null. */
+  levelMax: number | null;
+  /** The table's capacity: the most the pouch holds. */
+  capacity: number;
+  /** The table's cumulative capacity. */
+  cumulativeCapacity: number;
+  /**
+   * Capacity steps in ascending level order; the pouch holds the last step at or below the
+   * player's level. One step for a fixed pouch. For a pouch with a level range, the steps come
+   * from the "Capacity" table on the pouch's own page.
+   */
+  capacityByLevel: { level: number; capacity: number }[];
+  /**
+   * True when the table's cumulative capacity equals the pouch's own capacity although earlier
+   * rows exist: it is carried instead of the pouches above it, not with them (colossal).
+   */
+  replacesPrevious: boolean;
+  /** The table's "Uses before decay", as written ("No decay", "45"). */
+  usesBeforeDecay: string;
+  /** The table's "Dropped or Obtained by", as plain text. */
+  obtainedBy: string;
+  /** The row's footnote, as plain text. Empty when none. */
+  note: string;
+}
+
+export interface RunecraftPouchesSnapshot {
+  skill: 'runecraft';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  pouches: EssencePouchRow[];
+}
+
+/** A drop rate as the wiki writes it: `num`/`den` per search. */
+export interface DropRate {
+  num: number;
+  den: number;
+}
+
+/** One `{{DropsLineReward}}` line of the Rewards Guardian page. */
+export interface RiftRewardRow {
+  /** Stable tick id: "rift-abyssal-needle". Saved in players' browsers. */
+  id: string;
+  name: string;
+  itemId: number | null;
+  /** The `===heading===` the line sits under. */
+  section: string;
+  /** True when the line's section is one of the page's unique-reward sections. */
+  unique: boolean;
+  quantityMin: number;
+  quantityMax: number;
+  /** True when the quantity says "(noted)". */
+  noted: boolean;
+  rarity: DropRate;
+  /** The line's `altrarity` (the rate once the player owns every pouch), else null. */
+  altRarity: DropRate | null;
+  /** The line's footnotes, as plain text. */
+  notes: string[];
+  /**
+   * Set when a footnote states one combined rate for several lines and their rates add up to
+   * it (the three dyes: "1/400 chance of receiving a dye"): at most one of the group drops per
+   * search. The value is the footnote's name.
+   */
+  exclusiveGroup: string | null;
+}
+
+export interface RiftSection {
+  name: string;
+  /** The italic line under the heading, as plain text. Empty when none. */
+  note: string;
+  unique: boolean;
+}
+
+export interface RunecraftRiftSnapshot {
+  skill: 'runecraft';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  sections: RiftSection[];
+  rewards: RiftRewardRow[];
+}
