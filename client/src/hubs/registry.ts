@@ -56,5 +56,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'burn-levels', label: 'Burn levels', load: () => import('./cooking/BurnLevelsTab') },
     { id: 'food', label: 'Healing food', load: () => import('./cooking/FoodTab') },
   ],
+  fishing: [
+    { id: 'spots', label: 'Fishing spots', load: () => import('./fishing/SpotsTab') },
+    { id: 'tempoross', label: 'Tempoross', load: () => import('./fishing/TemporossTab') },
+    { id: 'fish', label: 'Fish', load: () => import('./fishing/FishTab') },
+  ],
   // hub-registry:insert
 };

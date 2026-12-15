@@ -953,3 +953,112 @@ export interface CookingFoodSnapshot {
   sources: SnapshotSource[];
   foods: HealingFoodRow[];
 }
+
+/* ---------- Fishing unique tabs (written by `pnpm sync:fishing`, never by hand) ---------- */
+
+/** One thing a fishing spot gives. */
+export interface FishingSpotCatch {
+  name: string;
+  /** The Wiki's qualifier: "net", "lure with stripy feathers". Empty when none. */
+  note: string;
+  /** False for boots, caskets and everything else that is not a fish. */
+  fish: boolean;
+  /** Every level it needs, Fishing first. Empty when the Wiki gives no level. */
+  reqs: { skill: SkillId; level: number }[];
+}
+
+/** One row of a table on the Wiki's Fishing spots page. */
+export interface FishingSpotRow {
+  /** Slug of the spot's page. Not a saved tick. */
+  id: string;
+  /** The spot as the table words it: "Net (small)/Bait". */
+  name: string;
+  kind: 'land' | 'boat';
+  /** True for the rows of the "Untradeable catch" table. */
+  untradeable: boolean;
+  /** One entry per way to fish the spot. */
+  tools: string[];
+  catches: FishingSpotCatch[];
+  /** `members` is null for boat spots, whose table has no free-to-play marks. */
+  locations: { name: string; members: boolean | null }[];
+  /** Which boats can fish it. Empty for land spots. */
+  boats: string[];
+  /** Quests or miniquests named in the infobox of the spot's own page. */
+  quests: string[];
+  wikiPage: string;
+}
+
+export interface FishingSpotsSnapshot {
+  skill: 'fishing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  spots: FishingSpotRow[];
+}
+
+export type TemporossHarpoon = 'regular' | 'dragon' | 'infernal' | 'crystal';
+
+/** One row of an "Experience rates" table. Null where the Wiki says the harpoon does not apply. */
+export interface TemporossRateRow {
+  cooking: boolean;
+  level: number;
+  xpPerHour: Record<TemporossHarpoon, number | null>;
+  /** Footnotes on the row's figures. */
+  note: string;
+}
+
+export interface TemporossRewardRow {
+  /** Stable slug of the Wiki item name. The owned tick is `tempoross-<id>`. */
+  id: string;
+  name: string;
+  quantityMin: number;
+  quantityMax: number;
+  rarity: DropRate;
+  /** True for one-off rewards that are worth ticking; false for stackable loot and caskets. */
+  collectable: boolean;
+  notes: string[];
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface FishingTemporossSnapshot {
+  skill: 'fishing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Reward points per activity. `per` is "raw fish" in "20 per raw fish", empty for a flat award. */
+  points: { activity: string; skill: SkillId | null; points: number; per: string }[];
+  /** XP for one action at every level the Wiki's formulas cover, worked out by the sync. */
+  xpPerAction: { level: number; catching: number; loading: number; spiritPool: number }[];
+  rates: TemporossRateRow[];
+  /** One permit at `firstPoints`, then one more for every `stepPoints`, up to `maxPoints` a game. */
+  permits: { firstPoints: number; stepPoints: number; maxPoints: number };
+  rewards: TemporossRewardRow[];
+}
+
+/** One row of the table on the Wiki's Fish page. */
+export interface FishRow {
+  /** Slug of the raw item's page. Not a saved tick. */
+  id: string;
+  name: string;
+  level: number;
+  /** Null when the XP varies. */
+  xp: number | null;
+  /** Level to cook, cut or prepare it. Null when nothing is made from it. */
+  cookingLevel: number | null;
+  /** The Wiki's word for the step: "cooked", "cut", "prepared", "smashed". Null when none. */
+  process: string | null;
+  /** What it turns into: "Shrimps". Null when none. */
+  product: string | null;
+  caughtWith: string[];
+  members: boolean;
+  itemId: number | null;
+  /** Grand Exchange id of the cooked fish. Null unless `process` is "cooked". */
+  cookedItemId: number | null;
+  wikiPage: string;
+}
+
+export interface FishingFishSnapshot {
+  skill: 'fishing';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  fish: FishRow[];
+}

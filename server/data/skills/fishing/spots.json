@@ -1,0 +1,2366 @@
+{
+  "skill": "fishing",
+  "syncedAt": "2026-12-15T22:51:05.713Z",
+  "sources": [
+    {
+      "label": "Fishing spots",
+      "url": "https://oldschool.runescape.wiki/w/Fishing_spots?action=raw"
+    },
+    {
+      "label": "skills/fishing/actions.json (recipe bucket)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Fishing').limit(5000).run()"
+    },
+    {
+      "label": "skills/fishing/actions.json (Module:Skill calc/Fishing)",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Fishing?action=raw"
+    }
+  ],
+  "spots": [
+    {
+      "id": "fishing-spot-tutorial-island",
+      "name": "Fish (Tutorial Island)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Tutorial Island",
+          "members": false
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw shrimps",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (Tutorial Island)"
+    },
+    {
+      "id": "fishing-spot-small-net-bait",
+      "name": "Net (small)/Bait",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net",
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Draynor Village",
+          "members": false
+        },
+        {
+          "name": "Lumbridge Swamp",
+          "members": false
+        },
+        {
+          "name": "Musa Point",
+          "members": false
+        },
+        {
+          "name": "Coastline near Rimmington",
+          "members": false
+        },
+        {
+          "name": "Wilderness Bandit Camp",
+          "members": false
+        },
+        {
+          "name": "Al Kharid",
+          "members": false
+        },
+        {
+          "name": "Corsair Cove",
+          "members": false
+        },
+        {
+          "name": "Catherby",
+          "members": true
+        },
+        {
+          "name": "Entrana",
+          "members": true
+        },
+        {
+          "name": "Feldip Hills",
+          "members": true
+        },
+        {
+          "name": "Rellekka",
+          "members": true
+        },
+        {
+          "name": "Barbarian Outpost",
+          "members": true
+        },
+        {
+          "name": "Fishing Platform",
+          "members": true
+        },
+        {
+          "name": "Piscarilius, west of the bank",
+          "members": true
+        },
+        {
+          "name": "South-West of Kastori",
+          "members": true
+        },
+        {
+          "name": "Northern & North-Western coast of Aldarin",
+          "members": true
+        },
+        {
+          "name": "Land's End",
+          "members": true
+        },
+        {
+          "name": "The Pandemonium",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw shrimps",
+          "note": "net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Raw anchovies",
+          "note": "net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 15
+            }
+          ]
+        },
+        {
+          "name": "Raw sardine",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 5
+            }
+          ]
+        },
+        {
+          "name": "Raw herring",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 10
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (small net, bait)"
+    },
+    {
+      "id": "fishing-spot-frog-spawn-eels",
+      "name": "Net/Bait (frog spawn, eels)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net",
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Lumbridge Swamp Caves",
+          "members": true
+        },
+        {
+          "name": "Dorgesh-Kaan South Dungeon",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Frog spawn",
+          "note": "net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 33
+            }
+          ]
+        },
+        {
+          "name": "Raw slimy eel",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 28
+            }
+          ]
+        },
+        {
+          "name": "Raw cave eel",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 38
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (frog spawn, eels)"
+    },
+    {
+      "id": "rod-fishing-spot-lure-bait",
+      "name": "Lure/Bait",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Fly fishing rod and either Feather or Stripy feather",
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Barbarian Village",
+          "members": false
+        },
+        {
+          "name": "Lumbridge",
+          "members": false
+        },
+        {
+          "name": "Shilo Village",
+          "members": true
+        },
+        {
+          "name": "Between Seers' Village & Sinclair Mansion",
+          "members": true
+        },
+        {
+          "name": "Entrana",
+          "members": true
+        },
+        {
+          "name": "Tree Gnome Stronghold",
+          "members": true
+        },
+        {
+          "name": "South of Baxtorian Falls",
+          "members": true
+        },
+        {
+          "name": "South-west of the Fishing Guild",
+          "members": true
+        },
+        {
+          "name": "Observatory",
+          "members": true
+        },
+        {
+          "name": "Isafdar",
+          "members": true
+        },
+        {
+          "name": "Water Ravine Dungeon",
+          "members": true
+        },
+        {
+          "name": "Fisher Realm",
+          "members": true
+        },
+        {
+          "name": "East of the Hosidius kitchen",
+          "members": true
+        },
+        {
+          "name": "South-east of the Farming Guild",
+          "members": true
+        },
+        {
+          "name": "East of Nemus Retreat",
+          "members": true
+        },
+        {
+          "name": "North-East of Tal Teklan",
+          "members": true
+        },
+        {
+          "name": "South-East of Auburnvale",
+          "members": true
+        },
+        {
+          "name": "North of Ortus Farm",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw trout",
+          "note": "lure",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 20
+            }
+          ]
+        },
+        {
+          "name": "Raw salmon",
+          "note": "lure",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 30
+            }
+          ]
+        },
+        {
+          "name": "Raw rainbow fish",
+          "note": "lure with stripy feathers",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 38
+            }
+          ]
+        },
+        {
+          "name": "Raw pike",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 25
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Rod Fishing spot (lure, bait)"
+    },
+    {
+      "id": "fishing-spot-barbarian",
+      "name": "Use-rod (barbarian)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Barbarian rod with Fishing bait, feather, fish offcuts, etc."
+      ],
+      "locations": [
+        {
+          "name": "Barbarian Outpost",
+          "members": true
+        },
+        {
+          "name": "Mount Quidamortem",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Leaping trout",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 48
+            },
+            {
+              "skill": "strength",
+              "level": 15
+            },
+            {
+              "skill": "agility",
+              "level": 15
+            }
+          ]
+        },
+        {
+          "name": "Leaping salmon",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 58
+            },
+            {
+              "skill": "strength",
+              "level": 30
+            },
+            {
+              "skill": "agility",
+              "level": 30
+            }
+          ]
+        },
+        {
+          "name": "Leaping sturgeon",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 70
+            },
+            {
+              "skill": "strength",
+              "level": 45
+            },
+            {
+              "skill": "agility",
+              "level": 45
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Barbarian Training"
+      ],
+      "wikiPage": "Fishing spot (barbarian)"
+    },
+    {
+      "id": "fishing-spot-swamp",
+      "name": "Bait (swamp)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Mort Myre Swamp",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Slimy eel",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 28
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (swamp)"
+    },
+    {
+      "id": "fishing-spot-the-stranglewood",
+      "name": "Cast (Stranglewood)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "On the far-western dock in The Stranglewood",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw pike",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Lobster pot",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Newspaper",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Old boot",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Casket",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Acorn",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (The Stranglewood)"
+    },
+    {
+      "id": "rod-fishing-spot-anglerfish",
+      "name": "Bait (anglerfish)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Fishing rod and Sandworms/Diabolic worms"
+      ],
+      "locations": [
+        {
+          "name": "Port Piscarilius",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw anglerfish",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Rod Fishing spot (anglerfish)"
+    },
+    {
+      "id": "fishing-spot-cage-harpoon",
+      "name": "Cage/Harpoon",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Lobster pot",
+        "Harpoon or variants"
+      ],
+      "locations": [
+        {
+          "name": "Musa Point",
+          "members": false
+        },
+        {
+          "name": "South of Fountain of Rune",
+          "members": false
+        },
+        {
+          "name": "Corsair Cove Resource Area",
+          "members": false
+        },
+        {
+          "name": "Catherby",
+          "members": true
+        },
+        {
+          "name": "Fishing Guild",
+          "members": true
+        },
+        {
+          "name": "Jatizso",
+          "members": true
+        },
+        {
+          "name": "Feldip Hills",
+          "members": true
+        },
+        {
+          "name": "Rellekka",
+          "members": true
+        },
+        {
+          "name": "Piscarilius, west of the bank",
+          "members": true
+        },
+        {
+          "name": "Ruins of Unkah, South of Bank",
+          "members": true
+        },
+        {
+          "name": "Land's End",
+          "members": true
+        },
+        {
+          "name": "Southern coast of Mistrock on Aldarin",
+          "members": true
+        },
+        {
+          "name": "Isle of Souls",
+          "members": true
+        },
+        {
+          "name": "Shimmering Atoll",
+          "members": true
+        },
+        {
+          "name": "Drumstick Isle",
+          "members": true
+        },
+        {
+          "name": "Wyrmscraig",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw lobster",
+          "note": "cage",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 40
+            }
+          ]
+        },
+        {
+          "name": "Raw tuna",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Raw swordfish",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (cage, harpoon)"
+    },
+    {
+      "id": "fishing-spot-dark-crab",
+      "name": "Cage (Wilderness)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Lobster pot (with or without Dark fishing bait)"
+      ],
+      "locations": [
+        {
+          "name": "South of Fountain of Rune",
+          "members": false
+        },
+        {
+          "name": "Wilderness Resource Area",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw lobster",
+          "note": "cage",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 40
+            }
+          ]
+        },
+        {
+          "name": "Raw dark crab",
+          "note": "cage and dark fishing bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 85
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (dark crab)"
+    },
+    {
+      "id": "fishing-spot-big-net-harpoon",
+      "name": "Big Net/Harpoon",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Big fishing net",
+        "Harpoon or variants"
+      ],
+      "locations": [
+        {
+          "name": "Catherby",
+          "members": true
+        },
+        {
+          "name": "Fishing Guild",
+          "members": true
+        },
+        {
+          "name": "Rellekka",
+          "members": true
+        },
+        {
+          "name": "Burgh de Rott",
+          "members": true
+        },
+        {
+          "name": "Isafdar",
+          "members": true
+        },
+        {
+          "name": "Jatizso",
+          "members": true
+        },
+        {
+          "name": "Ape Atoll",
+          "members": true
+        },
+        {
+          "name": "Isle of Souls",
+          "members": true
+        },
+        {
+          "name": "Southern Hosidius",
+          "members": true
+        },
+        {
+          "name": "Land's End",
+          "members": true
+        },
+        {
+          "name": "Salvager Overlook",
+          "members": true
+        },
+        {
+          "name": "Tal Teklan",
+          "members": true
+        },
+        {
+          "name": "Chinchompa Island",
+          "members": true
+        },
+        {
+          "name": "Laguna Aurorae",
+          "members": true
+        },
+        {
+          "name": "Wyrmscraig",
+          "members": true
+        },
+        {
+          "name": "Drumstick Isle",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw mackerel",
+          "note": "Big Net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 16
+            }
+          ]
+        },
+        {
+          "name": "Raw cod",
+          "note": "Big Net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 23
+            }
+          ]
+        },
+        {
+          "name": "Raw bass",
+          "note": "Big Net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 46
+            }
+          ]
+        },
+        {
+          "name": "Casket",
+          "note": "Big Net",
+          "fish": false,
+          "reqs": []
+        },
+        {
+          "name": "Leather boots",
+          "note": "Big Net",
+          "fish": false,
+          "reqs": []
+        },
+        {
+          "name": "Leather gloves",
+          "note": "Big Net",
+          "fish": false,
+          "reqs": []
+        },
+        {
+          "name": "Oyster",
+          "note": "Big Net",
+          "fish": false,
+          "reqs": []
+        },
+        {
+          "name": "Seaweed",
+          "note": "Big Net",
+          "fish": false,
+          "reqs": []
+        },
+        {
+          "name": "Raw shark",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 76
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (big net, harpoon)"
+    },
+    {
+      "id": "fishing-spot-piscatoris-fishing-colony",
+      "name": "Net (small)/Harpoon",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net",
+        "Harpoon or variants"
+      ],
+      "locations": [
+        {
+          "name": "Piscatoris Fishing Colony",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw tuna",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Raw swordfish",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        },
+        {
+          "name": "Raw monkfish",
+          "note": "net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 62
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Swan Song"
+      ],
+      "wikiPage": "Fishing spot (Piscatoris Fishing Colony)"
+    },
+    {
+      "id": "fishing-spot-karambwan",
+      "name": "Fish (karambwan)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Karambwan vessel and Raw karambwanji"
+      ],
+      "locations": [
+        {
+          "name": "North of the Ship Yard, near fairy ring DKP",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw karambwan",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 65
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Tai Bwo Wannai Trio"
+      ],
+      "wikiPage": "Fishing spot (karambwan)"
+    },
+    {
+      "id": "fishing-spot-aerial-fishing",
+      "name": "Catch (aerial fishing)",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Cormorant's glove with King worm or Fish chunks"
+      ],
+      "locations": [
+        {
+          "name": "Lake Molch",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Bluegill",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 43
+            },
+            {
+              "skill": "hunter",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Common tench",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 56
+            },
+            {
+              "skill": "hunter",
+              "level": 51
+            }
+          ]
+        },
+        {
+          "name": "Mottled eel",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 73
+            },
+            {
+              "skill": "hunter",
+              "level": 68
+            }
+          ]
+        },
+        {
+          "name": "Greater siren",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 91
+            },
+            {
+              "skill": "hunter",
+              "level": 87
+            }
+          ]
+        },
+        {
+          "name": "Golden tench",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 43
+            },
+            {
+              "skill": "hunter",
+              "level": 35
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (aerial fishing)"
+    },
+    {
+      "id": "bubbles",
+      "name": "Bubbles",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Fishing rod and Cave worms"
+      ],
+      "locations": [
+        {
+          "name": "Chambers of Xeric",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw pysk fish (0)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Raw suphi fish (1)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 15
+            }
+          ]
+        },
+        {
+          "name": "Raw leckish fish (2)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 30
+            }
+          ]
+        },
+        {
+          "name": "Raw brawk fish (3)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 45
+            }
+          ]
+        },
+        {
+          "name": "Raw mycil fish (4)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 60
+            }
+          ]
+        },
+        {
+          "name": "Raw roqed fish (5)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 75
+            }
+          ]
+        },
+        {
+          "name": "Raw kyren fish (6)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 90
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Bubbles"
+    },
+    {
+      "id": "fishing-spot-civitas-illa-fortis",
+      "name": "Civitas illa Fortis",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Big fishing net"
+      ],
+      "locations": [
+        {
+          "name": "South of the Cothon",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "House keys",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Casket",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Red topaz",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Jade",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Big fishing net",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Old boot",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Broken glass",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (Civitas illa Fortis)"
+    },
+    {
+      "id": "fishing-spot-lantern",
+      "name": "Lantern",
+      "kind": "land",
+      "untradeable": false,
+      "tools": [
+        "Harpoon or variants, and any lit lantern"
+      ],
+      "locations": [
+        {
+          "name": "The Onyx Crest",
+          "members": true
+        },
+        {
+          "name": "Buccaneers' Haven",
+          "members": true
+        },
+        {
+          "name": "Laguna Aurorae",
+          "members": true
+        },
+        {
+          "name": "Wintumber Island",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw swordtip squid",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 52
+            }
+          ]
+        },
+        {
+          "name": "Raw jumbo squid",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 69
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (lantern)"
+    },
+    {
+      "id": "boat-fishing-spot-small-net-bait",
+      "name": "Small net/Bait",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net",
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Bay of Sarim",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Small net: Raft only",
+        "Bait: any boat"
+      ],
+      "catches": [
+        {
+          "name": "Raw shrimps",
+          "note": "small net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Raw anchovies",
+          "note": "small net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 15
+            }
+          ]
+        },
+        {
+          "name": "Raw sardine",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 5
+            }
+          ]
+        },
+        {
+          "name": "Raw herring",
+          "note": "bait",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 10
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (small net, bait)"
+    },
+    {
+      "id": "boat-fishing-spot-big-net-harpoon",
+      "name": "Big net/Harpoon",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Big fishing net",
+        "Harpoon"
+      ],
+      "locations": [
+        {
+          "name": "Rimmington Strait",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Raft only"
+      ],
+      "catches": [
+        {
+          "name": "Raw mackerel",
+          "note": "big net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 16
+            }
+          ]
+        },
+        {
+          "name": "Raw cod",
+          "note": "big net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 23
+            }
+          ]
+        },
+        {
+          "name": "Raw bass",
+          "note": "big net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 46
+            }
+          ]
+        },
+        {
+          "name": "Raw shark",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 76
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (big net, harpoon)"
+    },
+    {
+      "id": "boat-fishing-spot-cage-harpoon",
+      "name": "Cage/Harpoon",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Lobster pot",
+        "Harpoon"
+      ],
+      "locations": [
+        {
+          "name": "Catherby Bay",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Raft only"
+      ],
+      "catches": [
+        {
+          "name": "Raw lobster",
+          "note": "cage",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 40
+            }
+          ]
+        },
+        {
+          "name": "Raw tuna",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Raw swordfish",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (cage, harpoon)"
+    },
+    {
+      "id": "boat-fishing-spot-karambwan",
+      "name": "Fish (karambwan)",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Karambwan vessel and Raw karambwanji"
+      ],
+      "locations": [
+        {
+          "name": "Mudskipper Sound",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Raft only"
+      ],
+      "catches": [
+        {
+          "name": "Raw karambwan",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 65
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (karambwan)"
+    },
+    {
+      "id": "boat-fishing-spot-anglerfish",
+      "name": "Bait (anglerfish)",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Fishing rod and Sandworms/Diabolic worms"
+      ],
+      "locations": [
+        {
+          "name": "Gulf of Kourend",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Any boat"
+      ],
+      "catches": [
+        {
+          "name": "Raw anglerfish",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (anglerfish)"
+    },
+    {
+      "id": "boat-fishing-spot-piscatoris-fishing-colony",
+      "name": "Net/Harpoon",
+      "kind": "boat",
+      "untradeable": false,
+      "tools": [
+        "Small fishing net",
+        "Harpoon"
+      ],
+      "locations": [
+        {
+          "name": "Fremennik Strait",
+          "members": null
+        }
+      ],
+      "boats": [
+        "Raft only"
+      ],
+      "catches": [
+        {
+          "name": "Raw monkfish",
+          "note": "small net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 62
+            }
+          ]
+        },
+        {
+          "name": "Raw tuna",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Raw swordfish",
+          "note": "harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Boat fishing spot (Piscatoris Fishing Colony)"
+    },
+    {
+      "id": "fishing-spot-river",
+      "name": "River",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Big fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Vampyrium",
+          "members": true
+        },
+        {
+          "name": "Streambound Cavern",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Leechfin",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 78
+            }
+          ]
+        },
+        {
+          "name": "Raw bream",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 20
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (river)"
+    },
+    {
+      "id": "fishing-spot-sacred-eel",
+      "name": "Bait (sacred)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Zul-Andra",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Sacred eel",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 87
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Regicide"
+      ],
+      "wikiPage": "Fishing spot (sacred eel)"
+    },
+    {
+      "id": "fishing-spot-lava-eel",
+      "name": "Bait (lava)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Oily fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Taverley Dungeon",
+          "members": true
+        },
+        {
+          "name": "Lava Maze",
+          "members": true
+        },
+        {
+          "name": "Charred Dungeon",
+          "members": true
+        },
+        {
+          "name": "Wyrmscraig Cavern",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw lava eel",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 53
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (lava eel)"
+    },
+    {
+      "id": "rod-fishing-spot-infernal-eel",
+      "name": "Bait (infernal)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Oily fishing rod and Fishing bait"
+      ],
+      "locations": [
+        {
+          "name": "Mor Ul Rek",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Infernal eel",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 80
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Rod Fishing spot (infernal eel)"
+    },
+    {
+      "id": "fishing-spot-minnow",
+      "name": "Net (minnow)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Small fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Fishing Guild",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Minnow",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (minnow)"
+    },
+    {
+      "id": "fishing-spot-karambwanji",
+      "name": "Net (karambwanji)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Small fishing net"
+      ],
+      "locations": [
+        {
+          "name": "South of Tai Bwo Wannai, near fairy ring CKR",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw karambwanji",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 5
+            }
+          ]
+        },
+        {
+          "name": "Raw shrimps",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Tai Bwo Wannai Trio"
+      ],
+      "wikiPage": "Fishing spot (karambwanji)"
+    },
+    {
+      "id": "fishing-spot-camdozaal",
+      "name": "Small Net/Big Net",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Small fishing net",
+        "Big fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Ruins of Camdozaal",
+          "members": false
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw guppy",
+          "note": "small fishing net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 7
+            }
+          ]
+        },
+        {
+          "name": "Raw cavefish",
+          "note": "small fishing net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 20
+            }
+          ]
+        },
+        {
+          "name": "Raw tetra",
+          "note": "small or big fishing net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 33
+            }
+          ]
+        },
+        {
+          "name": "Raw catfish",
+          "note": "big fishing net",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 46
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (Camdozaal)"
+    },
+    {
+      "id": "fishing-spot-tempoross-cove",
+      "name": "Tempoross Cove",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Harpoon or variants"
+      ],
+      "locations": [
+        {
+          "name": "Tempoross Cove",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw harpoonfish",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "name": "Crystallised harpoonfish",
+          "note": "only with crystal harpoon",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 35
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (Tempoross Cove)"
+    },
+    {
+      "id": "fishing-spot-the-gauntlet",
+      "name": "The Gauntlet",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Crystal harpoon or Corrupted harpoon"
+      ],
+      "locations": [
+        {
+          "name": "The Gauntlet",
+          "members": true
+        },
+        {
+          "name": "The Corrupted Gauntlet",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw paddlefish",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Song of the Elves"
+      ],
+      "wikiPage": "Fishing Spot (The Gauntlet)"
+    },
+    {
+      "id": "fishing-spot-hemenster",
+      "name": "Bait (Hemenster)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Fishing rod and Red vine worm",
+        "Fishing rod and Raw slimy eel"
+      ],
+      "locations": [
+        {
+          "name": "Hemenster",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Raw giant carp",
+          "note": "red vine worm",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 10
+            }
+          ]
+        },
+        {
+          "name": "Whitefish",
+          "note": "raw slimy eel",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 40
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Fishing Contest"
+      ],
+      "wikiPage": "Fishing spot (Hemenster)"
+    },
+    {
+      "id": "panning-point",
+      "name": "Panning point",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Panning tray"
+      ],
+      "locations": [
+        {
+          "name": "Digsite",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Special cup",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Nuggets",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Uncut jade",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Uncut opal",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Coins",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        },
+        {
+          "name": "Oyster",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "The Dig Site"
+      ],
+      "wikiPage": "Panning point"
+    },
+    {
+      "id": "aquarium",
+      "name": "Aquarium",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Tiny net and Fishbowl (seaweed)"
+      ],
+      "locations": [
+        {
+          "name": "Catherby (Harry's Fishing Shop.)",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Fishbowl (pet)",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 10
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Aquarium"
+    },
+    {
+      "id": "fishing-spot-braindeath-island",
+      "name": "Fish (Braindeath Island)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Fishbowl and net"
+      ],
+      "locations": [
+        {
+          "name": "Braindeath Island",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Sluglings",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        },
+        {
+          "name": "Karamthulhu",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Rum Deal"
+      ],
+      "wikiPage": "Fishing spot (Braindeath Island)"
+    },
+    {
+      "id": "fishing-spot-scaperune",
+      "name": "Net (ScapeRune)",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Small fishing net or Evil Bob variant"
+      ],
+      "locations": [
+        {
+          "name": "Evil Bob's Island (ScapeRune)",
+          "members": false
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Fishlike thing",
+          "note": "",
+          "fish": true,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "quests": [],
+      "wikiPage": "Fishing spot (ScapeRune)"
+    },
+    {
+      "id": "ominous-fishing-spot",
+      "name": "Ominous Fishing Spot",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Fishing explosive"
+      ],
+      "locations": [
+        {
+          "name": "Mudskipper point",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Nothing (a Mogre will spawn)",
+          "note": "",
+          "fish": false,
+          "reqs": []
+        }
+      ],
+      "quests": [
+        "Skippy and the Mogres"
+      ],
+      "wikiPage": "Ominous Fishing Spot"
+    },
+    {
+      "id": "fishing-spot-enchanted-valley",
+      "name": "Enchanted Valley",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Small fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Enchanted Valley",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Nothing (a River troll will spawn)",
+          "note": "",
+          "fish": false,
+          "reqs": []
+        }
+      ],
+      "quests": [
+        "Fairytale II - Cure a Queen"
+      ],
+      "wikiPage": "Fishing spot (Enchanted Valley)"
+    },
+    {
+      "id": "flotsam",
+      "name": "Flotsam",
+      "kind": "land",
+      "untradeable": true,
+      "tools": [
+        "Big fishing net"
+      ],
+      "locations": [
+        {
+          "name": "Dognose Island during Crab Quest",
+          "members": true
+        }
+      ],
+      "boats": [],
+      "catches": [
+        {
+          "name": "Crab Quest items",
+          "note": "",
+          "fish": false,
+          "reqs": [
+            {
+              "skill": "fishing",
+              "level": 30
+            }
+          ]
+        }
+      ],
+      "quests": [
+        "Crab Quest"
+      ],
+      "wikiPage": "Flotsam"
+    }
+  ]
+}

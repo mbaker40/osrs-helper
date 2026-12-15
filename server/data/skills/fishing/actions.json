@@ -1,0 +1,3506 @@
+{
+  "skill": "fishing",
+  "syncedAt": "2026-12-15T22:41:04.996Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Fishing').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Fishing",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Fishing?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "fishing-spot",
+      "name": "Fishing spot",
+      "category": "Raft",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Raft"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (small net, bait)"
+    },
+    {
+      "id": "fishlike-thing",
+      "name": "Fishlike thing",
+      "category": "Fishing spot (ScapeRune)",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (ScapeRune)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fishlike thing"
+    },
+    {
+      "id": "panning-tray",
+      "name": "Panning tray",
+      "category": "Panning point",
+      "level": 1,
+      "xp": 2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Panning tray"
+      ],
+      "facilities": [
+        "Panning point"
+      ],
+      "otherSkills": [
+        {
+          "skill": "mining",
+          "level": 1,
+          "xp": 2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Panning tray"
+    },
+    {
+      "id": "raw-pysk-fish-0",
+      "name": "Raw pysk fish (0)",
+      "category": "Bubbles",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw pysk fish (0)"
+    },
+    {
+      "id": "raw-shrimps",
+      "name": "Raw shrimps",
+      "category": "Small net",
+      "level": 1,
+      "xp": 10,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Tutorial Island)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw shrimps (Tutorial Island)"
+    },
+    {
+      "id": "raw-shrimps--2",
+      "name": "Raw shrimps",
+      "category": "Small net",
+      "level": 1,
+      "xp": 10,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw shrimps",
+          "itemId": 317,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (small net, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw shrimps"
+    },
+    {
+      "id": "raw-tuna",
+      "name": "Raw tuna",
+      "category": "Harpoon",
+      "level": 1,
+      "xp": 10,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crystal harpoon (The Gauntlet)",
+        "Corrupted harpoon"
+      ],
+      "facilities": [
+        "Fishing Spot (The Gauntlet)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw paddlefish"
+    },
+    {
+      "id": "fishing-spot--2",
+      "name": "Fishing spot",
+      "category": "Raft",
+      "level": 5,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod",
+        "Pearl fishing rod"
+      ],
+      "facilities": [
+        "Raft",
+        "Skiff",
+        "Sloop"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (small net, bait)"
+    },
+    {
+      "id": "raw-karambwanji",
+      "name": "Raw karambwanji",
+      "category": "Small net",
+      "level": 5,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (karambwanji)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw karambwanji"
+    },
+    {
+      "id": "raw-sardine",
+      "name": "Raw sardine",
+      "category": "Bait",
+      "level": 5,
+      "xp": 20,
+      "members": false,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw sardine",
+          "itemId": 327,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (small net, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw sardine"
+    },
+    {
+      "id": "barronite-handle",
+      "name": "Barronite handle",
+      "category": "Fishing spot (Camdozaal)",
+      "level": 7,
+      "xp": 33,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net",
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barronite handle"
+    },
+    {
+      "id": "barronite-shards",
+      "name": "Barronite shards",
+      "category": "Fishing spot (Camdozaal)",
+      "level": 7,
+      "xp": 8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net",
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barronite shards"
+    },
+    {
+      "id": "raw-guppy",
+      "name": "Raw guppy",
+      "category": "Small net",
+      "level": 7,
+      "xp": 8,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw guppy"
+    },
+    {
+      "id": "fishbowl",
+      "name": "Fishbowl",
+      "category": "Aquarium",
+      "level": 10,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishbowl (seaweed)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Tiny net"
+      ],
+      "facilities": [
+        "Aquarium"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fishbowl (pet)"
+    },
+    {
+      "id": "fishing-spot--3",
+      "name": "Fishing spot",
+      "category": "Raft",
+      "level": 10,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod",
+        "Pearl fishing rod"
+      ],
+      "facilities": [
+        "Raft",
+        "Skiff",
+        "Sloop"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (small net, bait)"
+    },
+    {
+      "id": "raw-giant-carp",
+      "name": "Raw giant carp",
+      "category": "Fishing spot (Hemenster)",
+      "level": 10,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Red vine worm",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (Hemenster)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw giant carp"
+    },
+    {
+      "id": "raw-herring",
+      "name": "Raw herring",
+      "category": "Bait",
+      "level": 10,
+      "xp": 30,
+      "members": false,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw herring",
+          "itemId": 345,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (small net, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw herring"
+    },
+    {
+      "id": "fishing-spot--4",
+      "name": "Fishing spot",
+      "category": "Raft",
+      "level": 15,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Raft"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (small net, bait)"
+    },
+    {
+      "id": "raw-anchovies",
+      "name": "Raw anchovies",
+      "category": "Small net",
+      "level": 15,
+      "xp": 40,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw anchovies",
+          "itemId": 321,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (small net, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw anchovies"
+    },
+    {
+      "id": "raw-suphi-fish-1",
+      "name": "Raw suphi fish (1)",
+      "category": "Bubbles",
+      "level": 15,
+      "xp": 23,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw suphi fish (1)"
+    },
+    {
+      "id": "fishing-spot--5",
+      "name": "Fishing spot",
+      "category": "Big fishing net",
+      "level": 16,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (big net, harpoon)"
+    },
+    {
+      "id": "raw-mackerel",
+      "name": "Raw mackerel",
+      "category": "Big net",
+      "level": 16,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw mackerel",
+          "itemId": 353,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw mackerel"
+    },
+    {
+      "id": "raw-bream",
+      "name": "Raw bream",
+      "category": "Fishing spot (river)",
+      "level": 20,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (river)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw bream"
+    },
+    {
+      "id": "raw-cavefish",
+      "name": "Raw cavefish",
+      "category": "Small net",
+      "level": 20,
+      "xp": 16,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw cavefish"
+    },
+    {
+      "id": "raw-trout",
+      "name": "Raw trout",
+      "category": "Fly",
+      "level": 20,
+      "xp": 50,
+      "members": false,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw trout",
+          "itemId": 335,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fly fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (lure, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw trout"
+    },
+    {
+      "id": "raw-cod",
+      "name": "Raw cod",
+      "category": "Big net",
+      "level": 23,
+      "xp": 45,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw cod",
+          "itemId": 341,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw cod"
+    },
+    {
+      "id": "raw-pike",
+      "name": "Raw pike",
+      "category": "Bait",
+      "level": 25,
+      "xp": 60,
+      "members": false,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw pike",
+          "itemId": 349,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (lure, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw pike"
+    },
+    {
+      "id": "raw-slimy-eel",
+      "name": "Raw slimy eel",
+      "category": "Bait",
+      "level": 28,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw slimy eel",
+          "itemId": 3379,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (swamp)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw slimy eel"
+    },
+    {
+      "id": "raw-slimy-eel--2",
+      "name": "Raw slimy eel",
+      "category": "Bait",
+      "level": 28,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw slimy eel",
+          "itemId": 3379,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (frog spawn, eels)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw slimy eel"
+    },
+    {
+      "id": "flotsam",
+      "name": "Flotsam",
+      "category": "Big fishing net",
+      "level": 30,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Flotsam"
+    },
+    {
+      "id": "raw-leckish-fish-2",
+      "name": "Raw leckish fish (2)",
+      "category": "Bubbles",
+      "level": 30,
+      "xp": 26,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw leckish fish (2)"
+    },
+    {
+      "id": "raw-salmon",
+      "name": "Raw salmon",
+      "category": "Fly",
+      "level": 30,
+      "xp": 70,
+      "members": false,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw salmon",
+          "itemId": 331,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fly fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (lure, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw salmon"
+    },
+    {
+      "id": "frog-spawn",
+      "name": "Frog spawn",
+      "category": "Small net",
+      "level": 33,
+      "xp": 75,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (frog spawn, eels)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Frog spawn"
+    },
+    {
+      "id": "raw-tetra",
+      "name": "Raw tetra",
+      "category": "Small net, Big net",
+      "level": 33,
+      "xp": 24,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net",
+        "big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw tetra"
+    },
+    {
+      "id": "swamp-weed",
+      "name": "Swamp weed",
+      "category": "Fishing spot (frog spawn, eels)",
+      "level": 33,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Swamp weed",
+          "itemId": 10978,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (frog spawn, eels)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swamp weed"
+    },
+    {
+      "id": "mounted-harpoonfish",
+      "name": "Mounted harpoonfish",
+      "category": "Other",
+      "level": 35,
+      "xp": 239,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big harpoonfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted harpoonfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 59
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted harpoonfish"
+    },
+    {
+      "id": "mounted-harpoonfish--2",
+      "name": "Mounted harpoonfish",
+      "category": "Other",
+      "level": 35,
+      "xp": 239,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big harpoonfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted harpoonfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 66,
+          "xp": 59
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted harpoonfish"
+    },
+    {
+      "id": "raw-harpoonfish",
+      "name": "Raw harpoonfish",
+      "category": "Fishing spot (Tempoross Cove)",
+      "level": 35,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (Tempoross Cove)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw harpoonfish"
+    },
+    {
+      "id": "raw-tuna--2",
+      "name": "Raw tuna",
+      "category": "Harpoon",
+      "level": 35,
+      "xp": 80,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw tuna",
+          "itemId": 359,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw tuna"
+    },
+    {
+      "id": "raw-cave-eel",
+      "name": "Raw cave eel",
+      "category": "Bait",
+      "level": 38,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw cave eel",
+          "itemId": 5001,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (frog spawn, eels)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw cave eel"
+    },
+    {
+      "id": "raw-rainbow-fish",
+      "name": "Raw rainbow fish",
+      "category": "Fly",
+      "level": 38,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Stripy feather",
+          "itemId": 10087,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw rainbow fish",
+          "itemId": 10138,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fly fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (lure, bait)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw rainbow fish"
+    },
+    {
+      "id": "raw-lobster",
+      "name": "Raw lobster",
+      "category": "Miscellaneous",
+      "level": 40,
+      "xp": 90,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw lobster",
+          "itemId": 377,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Lobster pot"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw lobster"
+    },
+    {
+      "id": "whitefish",
+      "name": "Whitefish",
+      "category": "Fishing spot (Hemenster)",
+      "level": 40,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw slimy eel",
+          "itemId": 3379,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (Hemenster)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Whitefish"
+    },
+    {
+      "id": "bluegill",
+      "name": "Bluegill",
+      "category": "Miscellaneous",
+      "level": 43,
+      "xp": 11.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bluegill",
+          "itemId": 22826,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 35,
+          "xp": 16.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Bluegill"
+    },
+    {
+      "id": "raw-brawk-fish-3",
+      "name": "Raw brawk fish (3)",
+      "category": "Bubbles",
+      "level": 45,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw brawk fish (3)"
+    },
+    {
+      "id": "big-bass",
+      "name": "Big bass",
+      "category": "Fishing spot (big net, harpoon)",
+      "level": 46,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Big bass"
+    },
+    {
+      "id": "mounted-bass",
+      "name": "Mounted bass",
+      "category": "Other",
+      "level": 46,
+      "xp": 151,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted bass"
+    },
+    {
+      "id": "mounted-bass--2",
+      "name": "Mounted bass",
+      "category": "Other",
+      "level": 46,
+      "xp": 151,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Oak display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 38,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted bass"
+    },
+    {
+      "id": "mounted-bass--3",
+      "name": "Mounted bass",
+      "category": "Other",
+      "level": 46,
+      "xp": 151,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted bass",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 56,
+          "xp": 31
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted bass"
+    },
+    {
+      "id": "raw-bass",
+      "name": "Raw bass",
+      "category": "Big net",
+      "level": 46,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw bass",
+          "itemId": 363,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw bass"
+    },
+    {
+      "id": "raw-catfish",
+      "name": "Raw catfish",
+      "category": "Big net",
+      "level": 46,
+      "xp": 33,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Camdozaal)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw catfish"
+    },
+    {
+      "id": "drift-net-fishing",
+      "name": "Drift net fishing",
+      "category": "Other",
+      "level": 47,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 44,
+          "xp": 72
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Drift net fishing"
+    },
+    {
+      "id": "fish-shoal",
+      "name": "Fish shoal",
+      "category": "Drift net",
+      "level": 47,
+      "xp": 77,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Drift net",
+        "Trident"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 44,
+          "xp": 101.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fish shoal"
+    },
+    {
+      "id": "leaping-trout",
+      "name": "Leaping trout",
+      "category": "Miscellaneous",
+      "level": 48,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping trout",
+          "itemId": 11328,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 15,
+          "xp": 5
+        },
+        {
+          "skill": "agility",
+          "level": 15,
+          "xp": 5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping trout"
+    },
+    {
+      "id": "big-swordfish",
+      "name": "Big swordfish",
+      "category": "Fishing spot (cage, harpoon)",
+      "level": 50,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Big swordfish"
+    },
+    {
+      "id": "mounted-swordfish",
+      "name": "Mounted swordfish",
+      "category": "Other",
+      "level": 50,
+      "xp": 230,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big swordfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted swordfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 50
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted swordfish"
+    },
+    {
+      "id": "mounted-swordfish--2",
+      "name": "Mounted swordfish",
+      "category": "Other",
+      "level": 50,
+      "xp": 230,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big swordfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted swordfish",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 56,
+          "xp": 50
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted swordfish"
+    },
+    {
+      "id": "raw-swordfish",
+      "name": "Raw swordfish",
+      "category": "Harpoon",
+      "level": 50,
+      "xp": 100,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw swordfish",
+          "itemId": 371,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw swordfish"
+    },
+    {
+      "id": "sluglings",
+      "name": "Sluglings",
+      "category": "Fishbowl and net",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Fishbowl and net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sluglings"
+    },
+    {
+      "id": "raw-swordtip-squid",
+      "name": "Raw swordtip squid",
+      "category": "Lantern harpoon",
+      "level": 52,
+      "xp": 55,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw swordtip squid",
+          "itemId": 31553,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Harpoon",
+        "Lantern"
+      ],
+      "facilities": [
+        "Fishing spot (lantern)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw swordtip squid"
+    },
+    {
+      "id": "raw-lava-eel",
+      "name": "Raw lava eel",
+      "category": "Bait",
+      "level": 53,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Oily fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (lava eel)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw lava eel"
+    },
+    {
+      "id": "raw-tuna--3",
+      "name": "Raw tuna",
+      "category": "Harpoon",
+      "level": 55,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw tuna",
+          "itemId": 359,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 35,
+          "xp": 8
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw tuna"
+    },
+    {
+      "id": "common-tench",
+      "name": "Common tench",
+      "category": "Miscellaneous",
+      "level": 56,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Common tench",
+          "itemId": 22829,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 51,
+          "xp": 45
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Common tench"
+    },
+    {
+      "id": "leaping-salmon",
+      "name": "Leaping salmon",
+      "category": "Miscellaneous",
+      "level": 58,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping salmon",
+          "itemId": 11330,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 30,
+          "xp": 6
+        },
+        {
+          "skill": "agility",
+          "level": 30,
+          "xp": 6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping salmon"
+    },
+    {
+      "id": "raw-mycil-fish-4",
+      "name": "Raw mycil fish (4)",
+      "category": "Bubbles",
+      "level": 60,
+      "xp": 32,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw mycil fish (4)"
+    },
+    {
+      "id": "fresh-monkfish",
+      "name": "Fresh monkfish",
+      "category": "Fishing spot (Swan Song)",
+      "level": 62,
+      "xp": 1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Swan Song)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fresh monkfish"
+    },
+    {
+      "id": "raw-monkfish",
+      "name": "Raw monkfish",
+      "category": "Small net",
+      "level": 62,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw monkfish",
+          "itemId": 7944,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw monkfish"
+    },
+    {
+      "id": "fishing-spot--6",
+      "name": "Fishing spot",
+      "category": "Karambwan vessel",
+      "level": 65,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw karambwanji",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Karambwan vessel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (karambwan)"
+    },
+    {
+      "id": "fishing-spot--7",
+      "name": "Fishing spot",
+      "category": "Karambwan vessel",
+      "level": 65,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw karambwanji",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Karambwan vessel"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Fishing spot (karambwan)"
+    },
+    {
+      "id": "raw-karambwan",
+      "name": "Raw karambwan",
+      "category": "Miscellaneous",
+      "level": 65,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw karambwanji",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw karambwan",
+          "itemId": 3142,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Karambwan vessel"
+      ],
+      "facilities": [
+        "Fishing spot (karambwan)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw karambwan"
+    },
+    {
+      "id": "mounted-giant-blue-krill",
+      "name": "Mounted giant blue krill",
+      "category": "Other",
+      "level": 69,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed giant blue krill",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted giant blue krill",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted giant blue krill"
+    },
+    {
+      "id": "mounted-giant-blue-krill--2",
+      "name": "Mounted giant blue krill",
+      "category": "Other",
+      "level": 69,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed giant blue krill",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted giant blue krill",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 64,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted giant blue krill"
+    },
+    {
+      "id": "raw-giant-krill",
+      "name": "Raw giant krill",
+      "category": "Bait",
+      "level": 69,
+      "xp": 22.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw giant krill",
+          "itemId": 32309,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Giant krill shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw giant krill"
+    },
+    {
+      "id": "raw-giant-krill--2",
+      "name": "Raw giant krill",
+      "category": "Bait",
+      "level": 69,
+      "xp": 112.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw giant krill",
+          "itemId": 32309,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Giant krill shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw giant krill"
+    },
+    {
+      "id": "raw-jumbo-squid",
+      "name": "Raw jumbo squid",
+      "category": "Lantern harpoon",
+      "level": 69,
+      "xp": 75,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw jumbo squid",
+          "itemId": 31561,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Harpoon",
+        "Emerald Lantern",
+        "Sapphire Lantern",
+        "Abyssal Lantern",
+        "Lit bug lantern"
+      ],
+      "facilities": [
+        "Fishing spot (lantern)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw jumbo squid"
+    },
+    {
+      "id": "leaping-sturgeon",
+      "name": "Leaping sturgeon",
+      "category": "Miscellaneous",
+      "level": 70,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        },
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 1
+        },
+        {
+          "item": "Roe",
+          "itemId": 11324,
+          "quantity": 1
+        },
+        {
+          "item": "Caviar",
+          "itemId": 11326,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Leaping sturgeon",
+          "itemId": 11332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Barbarian rod"
+      ],
+      "facilities": [
+        "Fishing spot (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 45,
+          "xp": 7
+        },
+        {
+          "skill": "agility",
+          "level": 45,
+          "xp": 7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Leaping sturgeon"
+    },
+    {
+      "id": "raw-swordfish--2",
+      "name": "Raw swordfish",
+      "category": "Harpoon",
+      "level": 70,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw swordfish",
+          "itemId": 371,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (cage, harpoon)",
+        "Fishing spot (Piscatoris Fishing Colony)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 50,
+          "xp": 10
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw swordfish"
+    },
+    {
+      "id": "mottled-eel",
+      "name": "Mottled eel",
+      "category": "Miscellaneous",
+      "level": 73,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mottled eel",
+          "itemId": 22832,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 68,
+          "xp": 90
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mottled eel"
+    },
+    {
+      "id": "mounted-golden-haddock",
+      "name": "Mounted golden haddock",
+      "category": "Other",
+      "level": 73,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed golden haddock",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted golden haddock",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted golden haddock"
+    },
+    {
+      "id": "mounted-golden-haddock--2",
+      "name": "Mounted golden haddock",
+      "category": "Other",
+      "level": 73,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed golden haddock",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted golden haddock",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 68,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted golden haddock"
+    },
+    {
+      "id": "raw-haddock",
+      "name": "Raw haddock",
+      "category": "Bait",
+      "level": 73,
+      "xp": 25.7,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw haddock",
+          "itemId": 32317,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Haddock shoal",
+        "Shimmering shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw haddock"
+    },
+    {
+      "id": "raw-haddock--2",
+      "name": "Raw haddock",
+      "category": "Bait",
+      "level": 73,
+      "xp": 128.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw haddock",
+          "itemId": 32317,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Haddock shoal",
+        "Shimmering shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw haddock"
+    },
+    {
+      "id": "infernal-harpoon",
+      "name": "Infernal harpoon",
+      "category": "Other",
+      "level": 75,
+      "xp": 200,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Dragon harpoon",
+          "itemId": 21028,
+          "quantity": 1
+        },
+        {
+          "item": "Smouldering stone",
+          "itemId": 13233,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Infernal harpoon",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 85,
+          "xp": 350
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Infernal harpoon"
+    },
+    {
+      "id": "raw-roqed-fish-5",
+      "name": "Raw roqed fish (5)",
+      "category": "Bubbles",
+      "level": 75,
+      "xp": 35,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw roqed fish (5)"
+    },
+    {
+      "id": "big-shark",
+      "name": "Big shark",
+      "category": "Fishing spot (big net, harpoon)",
+      "level": 76,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Big shark"
+    },
+    {
+      "id": "fishing-spot--8",
+      "name": "Fishing spot",
+      "category": "Harpoon",
+      "level": 76,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Harpoon",
+        "Barb-tail harpoon"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boat fishing spot (big net, harpoon)"
+    },
+    {
+      "id": "mounted-shark",
+      "name": "Mounted shark",
+      "category": "Other",
+      "level": 76,
+      "xp": 350,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed big shark",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted shark",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted shark"
+    },
+    {
+      "id": "raw-shark",
+      "name": "Raw shark",
+      "category": "Harpoon",
+      "level": 76,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw shark",
+          "itemId": 383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Harpoon"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw shark"
+    },
+    {
+      "id": "fishing-spot--9",
+      "name": "Fishing spot",
+      "category": "Big net",
+      "level": 78,
+      "xp": 3,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (river)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Leechfin"
+    },
+    {
+      "id": "fishing-spot--10",
+      "name": "Fishing spot",
+      "category": "Big net",
+      "level": 78,
+      "xp": 33.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Big fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (river)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Leechfin"
+    },
+    {
+      "id": "mounted-orangefin",
+      "name": "Mounted orangefin",
+      "category": "Other",
+      "level": 79,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed orangefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted orangefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 76,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted orangefin"
+    },
+    {
+      "id": "mounted-orangefin--2",
+      "name": "Mounted orangefin",
+      "category": "Other",
+      "level": 79,
+      "xp": 250,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Teak display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed orangefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted orangefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 74,
+          "xp": 70
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted orangefin"
+    },
+    {
+      "id": "raw-sea-turtle",
+      "name": "Raw sea turtle",
+      "category": "Miscellaneous",
+      "level": 79,
+      "xp": 38,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw sea turtle",
+          "itemId": 395,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Raw sea turtle"
+    },
+    {
+      "id": "raw-sea-turtle--2",
+      "name": "Raw sea turtle",
+      "category": "Miscellaneous",
+      "level": 79,
+      "xp": 57,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw sea turtle",
+          "itemId": 395,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fishing Trawler"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw sea turtle"
+    },
+    {
+      "id": "raw-yellowfin",
+      "name": "Raw yellowfin",
+      "category": "Bait",
+      "level": 79,
+      "xp": 31.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw yellowfin",
+          "itemId": 32325,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Yellowfin shoal",
+        "Shimmering shoal",
+        "Glistening shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw yellowfin"
+    },
+    {
+      "id": "raw-yellowfin--2",
+      "name": "Raw yellowfin",
+      "category": "Bait",
+      "level": 79,
+      "xp": 155.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw yellowfin",
+          "itemId": 32325,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Yellowfin shoal",
+        "Shimmering shoal",
+        "Glistening shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw yellowfin"
+    },
+    {
+      "id": "infernal-eel",
+      "name": "Infernal eel",
+      "category": "Bait",
+      "level": 80,
+      "xp": 95,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Oily fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (infernal eel)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Infernal eel"
+    },
+    {
+      "id": "raw-manta-ray",
+      "name": "Raw manta ray",
+      "category": "Miscellaneous",
+      "level": 81,
+      "xp": 46,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw manta ray",
+          "itemId": 389,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Raw manta ray"
+    },
+    {
+      "id": "raw-manta-ray--2",
+      "name": "Raw manta ray",
+      "category": "Miscellaneous",
+      "level": 81,
+      "xp": 69,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw manta ray",
+          "itemId": 389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fishing Trawler"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw manta ray"
+    },
+    {
+      "id": "minnow",
+      "name": "Minnow",
+      "category": "Small net",
+      "level": 82,
+      "xp": 26.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Small fishing net"
+      ],
+      "facilities": [
+        "Fishing spot (minnow)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Minnow"
+    },
+    {
+      "id": "raw-anglerfish",
+      "name": "Raw anglerfish",
+      "category": "Bait",
+      "level": 82,
+      "xp": 79.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Diabolic worms",
+          "itemId": 30773,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw anglerfish",
+          "itemId": 13439,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod",
+        "Pearl fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (anglerfish)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw anglerfish"
+    },
+    {
+      "id": "raw-anglerfish--2",
+      "name": "Raw anglerfish",
+      "category": "Bait",
+      "level": 82,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Sandworms",
+          "itemId": 13431,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw anglerfish",
+          "itemId": 13439,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod",
+        "Pearl fishing rod"
+      ],
+      "facilities": [
+        "Rod Fishing spot (anglerfish)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw anglerfish"
+    },
+    {
+      "id": "mounted-huge-halibut",
+      "name": "Mounted huge halibut",
+      "category": "Other",
+      "level": 83,
+      "xp": 354,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed huge halibut",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted huge halibut",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 74
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted huge halibut"
+    },
+    {
+      "id": "raw-halibut",
+      "name": "Raw halibut",
+      "category": "Bait",
+      "level": 83,
+      "xp": 39.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw halibut",
+          "itemId": 32333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Halibut shoal",
+        "Shimmering shoal",
+        "Glistening shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw halibut"
+    },
+    {
+      "id": "raw-halibut--2",
+      "name": "Raw halibut",
+      "category": "Bait",
+      "level": 83,
+      "xp": 195.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw halibut",
+          "itemId": 32333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Halibut shoal",
+        "Shimmering shoal",
+        "Glistening shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw halibut"
+    },
+    {
+      "id": "raw-dark-crab",
+      "name": "Raw dark crab",
+      "category": "Miscellaneous",
+      "level": 85,
+      "xp": 130,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Dark fishing bait",
+          "itemId": 11940,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw dark crab",
+          "itemId": 11934,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Lobster pot"
+      ],
+      "facilities": [
+        "Fishing spot (dark crab)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw dark crab"
+    },
+    {
+      "id": "mounted-purplefin",
+      "name": "Mounted purplefin",
+      "category": "Other",
+      "level": 87,
+      "xp": 357,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed purplefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted purplefin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 82,
+          "xp": 77
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted purplefin"
+    },
+    {
+      "id": "raw-bluefin",
+      "name": "Raw bluefin",
+      "category": "Bait",
+      "level": 87,
+      "xp": 44.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw bluefin",
+          "itemId": 32341,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bluefin shoal",
+        "Glistening shoal",
+        "Vibrant shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw bluefin"
+    },
+    {
+      "id": "raw-bluefin--2",
+      "name": "Raw bluefin",
+      "category": "Bait",
+      "level": 87,
+      "xp": 220.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw bluefin",
+          "itemId": 32341,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Bluefin shoal",
+        "Glistening shoal",
+        "Vibrant shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw bluefin"
+    },
+    {
+      "id": "sacred-eel",
+      "name": "Sacred eel",
+      "category": "Bait",
+      "level": 87,
+      "xp": 105,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fishing bait",
+          "itemId": 313,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Fishing spot (sacred eel)"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sacred eel"
+    },
+    {
+      "id": "raw-kyren-fish-6",
+      "name": "Raw kyren fish (6)",
+      "category": "Bubbles",
+      "level": 90,
+      "xp": 38,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Cave worms",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Bubbles"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw kyren fish (6)"
+    },
+    {
+      "id": "greater-siren",
+      "name": "Greater siren",
+      "category": "Miscellaneous",
+      "level": 91,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Greater siren",
+          "itemId": 22835,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "hunter",
+          "level": 87,
+          "xp": 130
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Greater siren"
+    },
+    {
+      "id": "mounted-swift-marlin",
+      "name": "Mounted swift marlin",
+      "category": "Other",
+      "level": 91,
+      "xp": 360,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Mahogany display (fishing trophy)",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed swift marlin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mounted swift marlin",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 86,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mounted swift marlin"
+    },
+    {
+      "id": "raw-marlin",
+      "name": "Raw marlin",
+      "category": "Bait",
+      "level": 91,
+      "xp": 53.1,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw marlin",
+          "itemId": 32349,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Fishing rod"
+      ],
+      "facilities": [
+        "Marlin shoal",
+        "Glistening shoal",
+        "Vibrant shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw marlin"
+    },
+    {
+      "id": "raw-marlin--2",
+      "name": "Raw marlin",
+      "category": "Bait",
+      "level": 91,
+      "xp": 265.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fine fish offcuts",
+          "itemId": 32307,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Raw marlin",
+          "itemId": 32349,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Trawling net"
+      ],
+      "facilities": [
+        "Marlin shoal",
+        "Glistening shoal",
+        "Vibrant shoal"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw marlin"
+    },
+    {
+      "id": "raw-shark--2",
+      "name": "Raw shark",
+      "category": "Harpoon",
+      "level": 96,
+      "xp": 110,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Raw shark",
+          "itemId": 383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Fishing spot (big net, harpoon)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 76,
+          "xp": 11
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Raw shark"
+    }
+  ]
+}

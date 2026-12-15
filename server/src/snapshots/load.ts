@@ -12,6 +12,9 @@ import {
   type SmithingBlastFurnaceSnapshot,
   type SmithingFoundrySnapshot,
   type SmithingSmithablesSnapshot,
+  type FishingFishSnapshot,
+  type FishingSpotsSnapshot,
+  type FishingTemporossSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -162,6 +165,18 @@ export function loadCookingFood(): CookingFoodSnapshot | null {
   return read<CookingFoodSnapshot>('skills/cooking/food.json');
 }
 
+export function loadFishingSpots(): FishingSpotsSnapshot | null {
+  return read<FishingSpotsSnapshot>('skills/fishing/spots.json');
+}
+
+export function loadFishingTempoross(): FishingTemporossSnapshot | null {
+  return read<FishingTemporossSnapshot>('skills/fishing/tempoross.json');
+}
+
+export function loadFishingFish(): FishingFishSnapshot | null {
+  return read<FishingFishSnapshot>('skills/fishing/fish.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -304,6 +319,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/cooking/food',
       syncedAt: healingFood.syncedAt,
       rows: healingFood.foods.length,
+    });
+  const fishingSpots = loadFishingSpots();
+  if (fishingSpots)
+    out.push({
+      name: 'skills/fishing/spots',
+      syncedAt: fishingSpots.syncedAt,
+      rows: fishingSpots.spots.length,
+    });
+  const tempoross = loadFishingTempoross();
+  if (tempoross)
+    out.push({
+      name: 'skills/fishing/tempoross',
+      syncedAt: tempoross.syncedAt,
+      rows: tempoross.rewards.length,
+    });
+  const fish = loadFishingFish();
+  if (fish)
+    out.push({
+      name: 'skills/fishing/fish',
+      syncedAt: fish.syncedAt,
+      rows: fish.fish.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

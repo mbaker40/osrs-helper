@@ -1,0 +1,19 @@
+{
+  "skill": "fishing",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "spots",
+      "label": "Fishing spots"
+    },
+    {
+      "id": "tempoross",
+      "label": "Tempoross"
+    },
+    {
+      "id": "fish",
+      "label": "Fish"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Fishing training"
+}

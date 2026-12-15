@@ -1,0 +1,251 @@
+{
+  "skill": "fishing",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 27,
+        "method": "Do the three early Fishing XP quests",
+        "requirements": [
+          "Sea Slug",
+          "Fishing Contest",
+          "Recipe for Disaster/Freeing Pirate Pete",
+          "Firemaking 30",
+          "Cooking 31"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Do Sea Slug first, because Fishing Contest needs level 10; together they give 10,612 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 35,
+        "method": "Fly fishing, dropping the fish",
+        "requirements": [
+          "Fly fishing rod",
+          "Feathers"
+        ],
+        "xpPerHourLow": 13000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": null,
+        "notes": "The rates are for levels 20 and 30; Barbarian Village has spots.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 47,
+        "method": "Tempoross without cooking",
+        "requirements": [
+          "Harpoon"
+        ],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 30000,
+        "gpPerHour": null,
+        "notes": "Join a mass world; the rate is for level 35 with a regular harpoon.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Tempoross"
+      },
+      {
+        "fromLevel": 47,
+        "toLevel": 60,
+        "method": "Drift net fishing",
+        "requirements": [
+          "Bone Voyage",
+          "Recipe for Disaster/Freeing Pirate Pete (partial)",
+          "Hunter 44",
+          "Flippers",
+          "Drift nets"
+        ],
+        "xpPerHourLow": 53130,
+        "xpPerHourHigh": 74900,
+        "gpPerHour": -302910,
+        "notes": "Fossil Island underwater; this is the Fishing share only, and Hunter XP comes on top.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Drift_net_fishing"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 70,
+        "method": "Drift net fishing",
+        "requirements": [
+          "Bone Voyage",
+          "Recipe for Disaster/Freeing Pirate Pete (partial)",
+          "Hunter 44",
+          "Flippers",
+          "Drift nets"
+        ],
+        "xpPerHourLow": 72450,
+        "xpPerHourHigh": 90500,
+        "gpPerHour": -302910,
+        "notes": "This is the Fishing share only, and Hunter XP comes on top.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Drift_net_fishing"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 78,
+        "method": "Drift net fishing",
+        "requirements": [
+          "Bone Voyage",
+          "Recipe for Disaster/Freeing Pirate Pete (partial)",
+          "Hunter 44",
+          "Flippers",
+          "Drift nets"
+        ],
+        "xpPerHourLow": 88550,
+        "xpPerHourHigh": 93300,
+        "gpPerHour": -302910,
+        "notes": "This is the Fishing share only, at level 70 Hunter.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Drift_net_fishing"
+      },
+      {
+        "fromLevel": 78,
+        "toLevel": 99,
+        "method": "Leechfin fishing on Vampyrium",
+        "requirements": [
+          "The Blood Moon Rises",
+          "Big fishing net",
+          "Angler's outfit"
+        ],
+        "xpPerHourLow": 109000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "Needs a click every tick, and fish dropped between waves; the rate is for maximum efficiency.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "method": "Net shrimps and anchovies",
+        "requirements": [
+          "Small fishing net"
+        ],
+        "xpPerHourLow": 1500,
+        "xpPerHourHigh": 9750,
+        "gpPerHour": null,
+        "notes": "Draynor Village; no early method is truly AFK, and anchovies start at level 15.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Free-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 38,
+        "method": "Fly fishing south-east of Prifddinas",
+        "requirements": [
+          "Regicide (partial)",
+          "Fly fishing rod",
+          "Feathers"
+        ],
+        "xpPerHourLow": 13000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": null,
+        "notes": "The spots never move, and the rates are for levels 20 and 30.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 38,
+        "toLevel": 99,
+        "method": "Cave eels in Dorgesh-Kaan South Dungeon",
+        "requirements": [
+          "Death to the Dorgeshuun",
+          "Fish barrel",
+          "Fishing rod",
+          "Fishing bait"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": null,
+        "notes": "The spot never moves; the rate is for level 90, about 6 minutes AFK per trip.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 10,
+        "method": "Net and bank shrimps",
+        "requirements": [
+          "Small fishing net"
+        ],
+        "xpPerHourLow": 2160,
+        "xpPerHourHigh": 2970,
+        "gpPerHour": 7776,
+        "notes": "Draynor Village has the nearest bank.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Catching_shrimp_%26_anchovies"
+      },
+      {
+        "fromLevel": 10,
+        "toLevel": 35,
+        "method": "Bait and bank sardines and herring",
+        "requirements": [
+          "Fishing rod",
+          "Fishing bait"
+        ],
+        "xpPerHourLow": 8310,
+        "xpPerHourHigh": 12220,
+        "gpPerHour": 43487,
+        "notes": "Draynor Village; the profit and top rate are for level 30.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Catching_sardines_%26_herring"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 43,
+        "method": "Tempoross, cooking the fish",
+        "requirements": [
+          "Harpoon",
+          "Rope",
+          "Hammer"
+        ],
+        "xpPerHourLow": 22000,
+        "xpPerHourHigh": 22000,
+        "gpPerHour": 283112,
+        "notes": "The XP is for level 35, but the profit assumes 60 permits an hour above level 81.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Subduing_Tempoross"
+      },
+      {
+        "fromLevel": 43,
+        "toLevel": 73,
+        "method": "Aerial fishing for shark lures",
+        "requirements": [
+          "Hunter 35",
+          "Fish offcuts"
+        ],
+        "xpPerHourLow": 26500,
+        "xpPerHourHigh": 49284,
+        "gpPerHour": 1509863,
+        "notes": "Lake Molch; the profit assumes 99 Fishing and 99 Hunter.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Aerial_fishing"
+      },
+      {
+        "fromLevel": 73,
+        "toLevel": 99,
+        "method": "Aerial fishing for shark lures",
+        "requirements": [
+          "Hunter 68",
+          "Fish offcuts"
+        ],
+        "xpPerHourLow": 47200,
+        "xpPerHourHigh": 93890,
+        "gpPerHour": 1509863,
+        "notes": "The profit and top rate assume 99 Fishing and 99 Hunter.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Aerial_fishing"
+      }
+    ]
+  }
+}

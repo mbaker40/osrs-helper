@@ -22,6 +22,7 @@ pnpm sync:hunter               # refresh Hunter's Rumours, Bird houses and Hunte
 pnpm sync:agility              # refresh Agility's Courses, Shortcuts and Sepulchre shop tabs
 pnpm sync:smithing             # refresh Smithing's Blast Furnace, Giants' Foundry and Smithing table tabs
 pnpm sync:cooking              # refresh Cooking's Burn levels and Healing food tabs
+pnpm sync:fishing              # refresh Fishing's Fishing spots, Tempoross and Fish tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

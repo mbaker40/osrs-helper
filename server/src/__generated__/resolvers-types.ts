@@ -498,6 +498,123 @@ export type EssencePouch = {
   wikiUrl: Scalars['String']['output'];
 };
 
+export type FishingCatch = {
+  __typename?: 'FishingCatch';
+  /** False for boots, caskets and everything else that is not a fish. */
+  fish: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** The Wiki's qualifier, e.g. net. Empty when none. */
+  note: Scalars['String']['output'];
+  /** Every level here is needed. Empty when the Wiki gives none. */
+  reqs: Array<LevelReq>;
+};
+
+export type FishingFish = {
+  __typename?: 'FishingFish';
+  caughtWith: Array<Scalars['String']['output']>;
+  cookedItemId?: Maybe<Scalars['Int']['output']>;
+  /** Latest Grand Exchange price of the cooked fish. Null when it is not cooked or untradeable. */
+  cookedPrice?: Maybe<ItemPrice>;
+  /** Level to cook, cut or prepare it. Null when the Wiki gives none. */
+  cookingLevel?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Fishing level. */
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** What is done to it, e.g. cooked or cut. Null when nothing is. */
+  process?: Maybe<Scalars['String']['output']>;
+  /** What it turns into. Null when nothing. */
+  product?: Maybe<Scalars['String']['output']>;
+  /** Latest Grand Exchange price of the raw fish. Null when untradeable. */
+  rawPrice?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  /** Null when the XP varies. */
+  xp?: Maybe<Scalars['Float']['output']>;
+};
+
+export type FishingFishTable = {
+  __typename?: 'FishingFishTable';
+  fish: Array<FishingFish>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FishingHub = {
+  __typename?: 'FishingHub';
+  fish: FishingFishTable;
+  spots: FishingSpots;
+  tempoross: FishingTempoross;
+};
+
+export type FishingLocation = {
+  __typename?: 'FishingLocation';
+  /** Null for boat spots, which the Wiki does not mark. */
+  members?: Maybe<Scalars['Boolean']['output']>;
+  name: Scalars['String']['output'];
+};
+
+export type FishingReward = {
+  __typename?: 'FishingReward';
+  /** True for one-off rewards, which can be ticked. */
+  collectable: Scalars['Boolean']['output'];
+  /** Stable id from the Wiki item name. The owned tick is tempoross-<id>. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  notes: Array<Scalars['String']['output']>;
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  quantityMax: Scalars['Int']['output'];
+  quantityMin: Scalars['Int']['output'];
+  /** Chance per reward permit. */
+  rarity: DropRate;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FishingSpot = {
+  __typename?: 'FishingSpot';
+  /** Boats that can fish it. Empty for land spots. The Wiki lists no Sailing level. */
+  boats: Array<Scalars['String']['output']>;
+  catches: Array<FishingCatch>;
+  /** Stable id from the spot's Wiki page. */
+  id: Scalars['ID']['output'];
+  /** land or boat. */
+  kind: Scalars['String']['output'];
+  locations: Array<FishingLocation>;
+  /** The spot as the Wiki words it, e.g. Cage/Harpoon. */
+  name: Scalars['String']['output'];
+  /** Quests named on the spot's own page. */
+  quests: Array<Scalars['String']['output']>;
+  /** One entry per way to fish the spot. */
+  tools: Array<Scalars['String']['output']>;
+  /** From the Wiki's Untradeable catch table. */
+  untradeable: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FishingSpots = {
+  __typename?: 'FishingSpots';
+  sources: Array<DataSource>;
+  spots: Array<FishingSpot>;
+  /** When the spot snapshot was synced. Null until `pnpm sync:fishing` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FishingTempoross = {
+  __typename?: 'FishingTempoross';
+  /** Null until synced. */
+  permits?: Maybe<TemporossPermits>;
+  points: Array<TemporossPoints>;
+  rates: Array<TemporossRate>;
+  rewards: Array<FishingReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Every level from 35 to 99. */
+  xpPerAction: Array<TemporossActionXp>;
+};
+
 /** One line of the Forestry Shop's stock table. */
 export type ForestryReward = {
   __typename?: 'ForestryReward';
@@ -770,6 +887,8 @@ export type Query = {
   diaries: Array<DiaryTier>;
   /** Wise Old Man efficiency rates: one meta method per XP bracket, for every skill. */
   efficiencyRates: Array<SkillRates>;
+  /** Fishing unique tabs: fishing spots, Tempoross and the fish table. */
+  fishingHub: FishingHub;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
   hiscores: Hiscores;
   /** Hunter unique tabs: rumours, bird houses and Hunter areas. */
@@ -1420,6 +1539,53 @@ export type SnapshotInfo = {
   syncedAt: Scalars['String']['output'];
 };
 
+export type TemporossActionXp = {
+  __typename?: 'TemporossActionXp';
+  /** XP for catching one harpoonfish. */
+  catching: Scalars['Float']['output'];
+  level: Scalars['Int']['output'];
+  /** XP for loading one fish into the ammunition crate. */
+  loading: Scalars['Float']['output'];
+  /** XP for one action at the spirit pool. */
+  spiritPool: Scalars['Float']['output'];
+};
+
+/** Fishing XP per hour by harpoon. Null where the Wiki lists none. */
+export type TemporossHarpoonXp = {
+  __typename?: 'TemporossHarpoonXp';
+  crystal?: Maybe<Scalars['Int']['output']>;
+  dragon?: Maybe<Scalars['Int']['output']>;
+  infernal?: Maybe<Scalars['Int']['output']>;
+  regular?: Maybe<Scalars['Int']['output']>;
+};
+
+export type TemporossPermits = {
+  __typename?: 'TemporossPermits';
+  /** Points for the first reward permit. */
+  firstPoints: Scalars['Int']['output'];
+  /** The most points one game can give. */
+  maxPoints: Scalars['Int']['output'];
+  /** Points for each permit after that. */
+  stepPoints: Scalars['Int']['output'];
+};
+
+export type TemporossPoints = {
+  __typename?: 'TemporossPoints';
+  activity: Scalars['String']['output'];
+  /** What the points are for one of, e.g. raw fish. Empty for a flat award. */
+  per: Scalars['String']['output'];
+  points: Scalars['Int']['output'];
+  skill?: Maybe<Scalars['ID']['output']>;
+};
+
+export type TemporossRate = {
+  __typename?: 'TemporossRate';
+  cooking: Scalars['Boolean']['output'];
+  level: Scalars['Int']['output'];
+  note: Scalars['String']['output'];
+  xpPerHour: TemporossHarpoonXp;
+};
+
 export type Tier = {
   __typename?: 'Tier';
   construction: Scalars['Int']['output'];
@@ -1616,6 +1782,15 @@ export type ResolversTypes = ResolversObject<{
   DiaryTier: ResolverTypeWrapper<DiaryTier>;
   DropRate: ResolverTypeWrapper<DropRate>;
   EssencePouch: ResolverTypeWrapper<EssencePouch>;
+  FishingCatch: ResolverTypeWrapper<FishingCatch>;
+  FishingFish: ResolverTypeWrapper<FishingFish>;
+  FishingFishTable: ResolverTypeWrapper<FishingFishTable>;
+  FishingHub: ResolverTypeWrapper<FishingHub>;
+  FishingLocation: ResolverTypeWrapper<FishingLocation>;
+  FishingReward: ResolverTypeWrapper<FishingReward>;
+  FishingSpot: ResolverTypeWrapper<FishingSpot>;
+  FishingSpots: ResolverTypeWrapper<FishingSpots>;
+  FishingTempoross: ResolverTypeWrapper<FishingTempoross>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
   ForestryReward: ResolverTypeWrapper<ForestryReward>;
   Guide: ResolverTypeWrapper<Guide>;
@@ -1688,6 +1863,11 @@ export type ResolversTypes = ResolversObject<{
   SmithingSmithables: ResolverTypeWrapper<SmithingSmithables>;
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
   String: ResolverTypeWrapper<Scalars['String']['output']>;
+  TemporossActionXp: ResolverTypeWrapper<TemporossActionXp>;
+  TemporossHarpoonXp: ResolverTypeWrapper<TemporossHarpoonXp>;
+  TemporossPermits: ResolverTypeWrapper<TemporossPermits>;
+  TemporossPoints: ResolverTypeWrapper<TemporossPoints>;
+  TemporossRate: ResolverTypeWrapper<TemporossRate>;
   Tier: ResolverTypeWrapper<Tier>;
   WoodcuttingAxes: ResolverTypeWrapper<WoodcuttingAxes>;
   WoodcuttingForestry: ResolverTypeWrapper<WoodcuttingForestry>;
@@ -1733,6 +1913,15 @@ export type ResolversParentTypes = ResolversObject<{
   DiaryTier: DiaryTier;
   DropRate: DropRate;
   EssencePouch: EssencePouch;
+  FishingCatch: FishingCatch;
+  FishingFish: FishingFish;
+  FishingFishTable: FishingFishTable;
+  FishingHub: FishingHub;
+  FishingLocation: FishingLocation;
+  FishingReward: FishingReward;
+  FishingSpot: FishingSpot;
+  FishingSpots: FishingSpots;
+  FishingTempoross: FishingTempoross;
   Float: Scalars['Float']['output'];
   ForestryReward: ForestryReward;
   Guide: Guide;
@@ -1801,6 +1990,11 @@ export type ResolversParentTypes = ResolversObject<{
   SmithingSmithables: SmithingSmithables;
   SnapshotInfo: SnapshotInfo;
   String: Scalars['String']['output'];
+  TemporossActionXp: TemporossActionXp;
+  TemporossHarpoonXp: TemporossHarpoonXp;
+  TemporossPermits: TemporossPermits;
+  TemporossPoints: TemporossPoints;
+  TemporossRate: TemporossRate;
   Tier: Tier;
   WoodcuttingAxes: WoodcuttingAxes;
   WoodcuttingForestry: WoodcuttingForestry;
@@ -2102,6 +2296,89 @@ export type EssencePouchResolvers<ContextType = Context, ParentType extends Reso
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type FishingCatchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingCatch'] = ResolversParentTypes['FishingCatch']> = ResolversObject<{
+  fish?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  reqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+}>;
+
+export type FishingFishResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingFish'] = ResolversParentTypes['FishingFish']> = ResolversObject<{
+  caughtWith?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  cookedItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  cookedPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  cookingLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  process?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  product?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  rawPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type FishingFishTableResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingFishTable'] = ResolversParentTypes['FishingFishTable']> = ResolversObject<{
+  fish?: Resolver<Array<ResolversTypes['FishingFish']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FishingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingHub'] = ResolversParentTypes['FishingHub']> = ResolversObject<{
+  fish?: Resolver<ResolversTypes['FishingFishTable'], ParentType, ContextType>;
+  spots?: Resolver<ResolversTypes['FishingSpots'], ParentType, ContextType>;
+  tempoross?: Resolver<ResolversTypes['FishingTempoross'], ParentType, ContextType>;
+}>;
+
+export type FishingLocationResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingLocation'] = ResolversParentTypes['FishingLocation']> = ResolversObject<{
+  members?: Resolver<Maybe<ResolversTypes['Boolean']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FishingRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingReward'] = ResolversParentTypes['FishingReward']> = ResolversObject<{
+  collectable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  notes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantityMax?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quantityMin?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['DropRate'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FishingSpotResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingSpot'] = ResolversParentTypes['FishingSpot']> = ResolversObject<{
+  boats?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  catches?: Resolver<Array<ResolversTypes['FishingCatch']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  locations?: Resolver<Array<ResolversTypes['FishingLocation']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  tools?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  untradeable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FishingSpotsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingSpots'] = ResolversParentTypes['FishingSpots']> = ResolversObject<{
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  spots?: Resolver<Array<ResolversTypes['FishingSpot']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FishingTemporossResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingTempoross'] = ResolversParentTypes['FishingTempoross']> = ResolversObject<{
+  permits?: Resolver<Maybe<ResolversTypes['TemporossPermits']>, ParentType, ContextType>;
+  points?: Resolver<Array<ResolversTypes['TemporossPoints']>, ParentType, ContextType>;
+  rates?: Resolver<Array<ResolversTypes['TemporossRate']>, ParentType, ContextType>;
+  rewards?: Resolver<Array<ResolversTypes['FishingReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  xpPerAction?: Resolver<Array<ResolversTypes['TemporossActionXp']>, ParentType, ContextType>;
+}>;
+
 export type ForestryRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ForestryReward'] = ResolversParentTypes['ForestryReward']> = ResolversObject<{
   barkCost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
@@ -2287,6 +2564,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
+  fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
@@ -2668,6 +2946,40 @@ export type SnapshotInfoResolvers<ContextType = Context, ParentType extends Reso
   syncedAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type TemporossActionXpResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossActionXp'] = ResolversParentTypes['TemporossActionXp']> = ResolversObject<{
+  catching?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  loading?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  spiritPool?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type TemporossHarpoonXpResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossHarpoonXp'] = ResolversParentTypes['TemporossHarpoonXp']> = ResolversObject<{
+  crystal?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  dragon?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  infernal?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  regular?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type TemporossPermitsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossPermits'] = ResolversParentTypes['TemporossPermits']> = ResolversObject<{
+  firstPoints?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  maxPoints?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  stepPoints?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type TemporossPointsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossPoints'] = ResolversParentTypes['TemporossPoints']> = ResolversObject<{
+  activity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  per?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  points?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+}>;
+
+export type TemporossRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TemporossRate'] = ResolversParentTypes['TemporossRate']> = ResolversObject<{
+  cooking?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPerHour?: Resolver<ResolversTypes['TemporossHarpoonXp'], ParentType, ContextType>;
+}>;
+
 export type TierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Tier'] = ResolversParentTypes['Tier']> = ResolversObject<{
   construction?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   index?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -2760,6 +3072,15 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   DiaryTier?: DiaryTierResolvers<ContextType>;
   DropRate?: DropRateResolvers<ContextType>;
   EssencePouch?: EssencePouchResolvers<ContextType>;
+  FishingCatch?: FishingCatchResolvers<ContextType>;
+  FishingFish?: FishingFishResolvers<ContextType>;
+  FishingFishTable?: FishingFishTableResolvers<ContextType>;
+  FishingHub?: FishingHubResolvers<ContextType>;
+  FishingLocation?: FishingLocationResolvers<ContextType>;
+  FishingReward?: FishingRewardResolvers<ContextType>;
+  FishingSpot?: FishingSpotResolvers<ContextType>;
+  FishingSpots?: FishingSpotsResolvers<ContextType>;
+  FishingTempoross?: FishingTemporossResolvers<ContextType>;
   ForestryReward?: ForestryRewardResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
@@ -2823,6 +3144,11 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SmithingRange?: SmithingRangeResolvers<ContextType>;
   SmithingSmithables?: SmithingSmithablesResolvers<ContextType>;
   SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
+  TemporossActionXp?: TemporossActionXpResolvers<ContextType>;
+  TemporossHarpoonXp?: TemporossHarpoonXpResolvers<ContextType>;
+  TemporossPermits?: TemporossPermitsResolvers<ContextType>;
+  TemporossPoints?: TemporossPointsResolvers<ContextType>;
+  TemporossRate?: TemporossRateResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
   WoodcuttingAxes?: WoodcuttingAxesResolvers<ContextType>;
   WoodcuttingForestry?: WoodcuttingForestryResolvers<ContextType>;

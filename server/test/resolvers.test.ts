@@ -804,4 +804,134 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('serves the Fishing hub and prices only fish and rewards with a GE id', async () => {
+    const stamp = { skill: 'fishing' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const reward = (name: string, itemId: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      quantityMin: 1,
+      quantityMax: 1,
+      rarity: { num: 1, den: 400 },
+      collectable: true,
+      notes: [],
+      itemId,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ fishingHub {
+        spots { syncedAt spots { id kind catches { name reqs { skill level } } locations { name members } wikiUrl } }
+        tempoross {
+          rates { cooking level xpPerHour { regular crystal } }
+          permits { firstPoints stepPoints maxPoints }
+          rewards { id rarity { num den } price { high } }
+        }
+        fish { fish { id xp rawPrice { low } cookedPrice { low } } }
+      } }`,
+      fixtureLoaders({
+        loadFishingSpots: () => ({
+          ...stamp,
+          spots: [
+            {
+              id: 'boat-fishing-spot-anglerfish',
+              name: 'Bait (anglerfish)',
+              kind: 'boat',
+              untradeable: false,
+              tools: ['Fishing rod and Sandworms'],
+              catches: [
+                {
+                  name: 'Raw anglerfish',
+                  note: '',
+                  fish: true,
+                  reqs: [{ skill: 'fishing', level: 82 }],
+                },
+              ],
+              locations: [{ name: 'Gulf of Kourend', members: null }],
+              boats: ['Any boat'],
+              quests: [],
+              wikiPage: 'Boat fishing spot (anglerfish)',
+            },
+          ],
+        }),
+        loadFishingTempoross: () => ({
+          ...stamp,
+          points: [],
+          xpPerAction: [],
+          rates: [
+            {
+              cooking: false,
+              level: 35,
+              xpPerHour: { regular: 30000, dragon: null, infernal: null, crystal: null },
+              note: '',
+            },
+          ],
+          permits: { firstPoints: 2000, stepPoints: 700, maxPoints: 32000 },
+          // Item id 451 is priced in the fixture price book, and so is the name "Snape grass".
+          rewards: [reward('Dragon harpoon', 451), reward('Snape grass', null)],
+        }),
+        loadFishingFish: () => ({
+          ...stamp,
+          fish: [
+            {
+              id: 'raw-shrimps',
+              name: 'Shrimp',
+              level: 1,
+              xp: 10,
+              cookingLevel: 1,
+              process: 'cooked',
+              product: 'Shrimps',
+              caughtWith: ['Net'],
+              members: false,
+              itemId: 231,
+              cookedItemId: 451,
+              wikiPage: 'Raw shrimps',
+            },
+            {
+              id: 'minnow',
+              name: 'Snape grass',
+              level: 82,
+              xp: 26.1,
+              cookingLevel: null,
+              process: null,
+              product: null,
+              caughtWith: ['Net'],
+              members: true,
+              itemId: null,
+              cookedItemId: null,
+              wikiPage: 'Minnow',
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.fishingHub).toEqual({
+      spots: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        spots: [
+          {
+            id: 'boat-fishing-spot-anglerfish',
+            kind: 'boat',
+            catches: [{ name: 'Raw anglerfish', reqs: [{ skill: 'fishing', level: 82 }] }],
+            locations: [{ name: 'Gulf of Kourend', members: null }],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Boat_fishing_spot_(anglerfish)',
+          },
+        ],
+      },
+      tempoross: {
+        rates: [{ cooking: false, level: 35, xpPerHour: { regular: 30000, crystal: null } }],
+        permits: { firstPoints: 2000, stepPoints: 700, maxPoints: 32000 },
+        rewards: [
+          { id: 'dragon-harpoon', rarity: { num: 1, den: 400 }, price: { high: 11000 } },
+          { id: 'snape-grass', rarity: { num: 1, den: 400 }, price: null },
+        ],
+      },
+      fish: {
+        fish: [
+          { id: 'raw-shrimps', xp: 10, rawPrice: { low: 280 }, cookedPrice: { low: 10800 } },
+          { id: 'minnow', xp: 26.1, rawPrice: null, cookedPrice: null },
+        ],
+      },
+    });
+  });
 });

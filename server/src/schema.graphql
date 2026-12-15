@@ -46,6 +46,8 @@ type Query {
   smithingHub: SmithingHub!
   "Cooking unique tabs: stop-burn levels and healing food."
   cookingHub: CookingHub!
+  "Fishing unique tabs: fishing spots, Tempoross and the fish table."
+  fishingHub: FishingHub!
 }
 
 enum AccountType {
@@ -1280,4 +1282,154 @@ type CookingHealingFood {
   gpPerHitpointLow: Float
   "Instant-buy price over the fewest hitpoints it can heal."
   gpPerHitpointHigh: Float
+}
+
+type FishingHub {
+  spots: FishingSpots!
+  tempoross: FishingTempoross!
+  fish: FishingFishTable!
+}
+
+type FishingSpots {
+  "When the spot snapshot was synced. Null until `pnpm sync:fishing` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  spots: [FishingSpot!]!
+}
+
+type FishingSpot {
+  "Stable id from the spot's Wiki page."
+  id: ID!
+  "The spot as the Wiki words it, e.g. Cage/Harpoon."
+  name: String!
+  "land or boat."
+  kind: String!
+  "From the Wiki's Untradeable catch table."
+  untradeable: Boolean!
+  "One entry per way to fish the spot."
+  tools: [String!]!
+  catches: [FishingCatch!]!
+  locations: [FishingLocation!]!
+  "Boats that can fish it. Empty for land spots. The Wiki lists no Sailing level."
+  boats: [String!]!
+  "Quests named on the spot's own page."
+  quests: [String!]!
+  wikiUrl: String!
+}
+
+type FishingCatch {
+  name: String!
+  "The Wiki's qualifier, e.g. net. Empty when none."
+  note: String!
+  "False for boots, caskets and everything else that is not a fish."
+  fish: Boolean!
+  "Every level here is needed. Empty when the Wiki gives none."
+  reqs: [LevelReq!]!
+}
+
+type FishingLocation {
+  name: String!
+  "Null for boat spots, which the Wiki does not mark."
+  members: Boolean
+}
+
+type FishingTempoross {
+  syncedAt: String
+  sources: [DataSource!]!
+  points: [TemporossPoints!]!
+  "Every level from 35 to 99."
+  xpPerAction: [TemporossActionXp!]!
+  rates: [TemporossRate!]!
+  "Null until synced."
+  permits: TemporossPermits
+  rewards: [FishingReward!]!
+}
+
+type TemporossPoints {
+  activity: String!
+  skill: ID
+  points: Int!
+  "What the points are for one of, e.g. raw fish. Empty for a flat award."
+  per: String!
+}
+
+type TemporossActionXp {
+  level: Int!
+  "XP for catching one harpoonfish."
+  catching: Float!
+  "XP for loading one fish into the ammunition crate."
+  loading: Float!
+  "XP for one action at the spirit pool."
+  spiritPool: Float!
+}
+
+type TemporossRate {
+  cooking: Boolean!
+  level: Int!
+  xpPerHour: TemporossHarpoonXp!
+  note: String!
+}
+
+"Fishing XP per hour by harpoon. Null where the Wiki lists none."
+type TemporossHarpoonXp {
+  regular: Int
+  dragon: Int
+  infernal: Int
+  crystal: Int
+}
+
+type TemporossPermits {
+  "Points for the first reward permit."
+  firstPoints: Int!
+  "Points for each permit after that."
+  stepPoints: Int!
+  "The most points one game can give."
+  maxPoints: Int!
+}
+
+type FishingReward {
+  "Stable id from the Wiki item name. The owned tick is tempoross-<id>."
+  id: ID!
+  name: String!
+  quantityMin: Int!
+  quantityMax: Int!
+  "Chance per reward permit."
+  rarity: DropRate!
+  "True for one-off rewards, which can be ticked."
+  collectable: Boolean!
+  notes: [String!]!
+  itemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
+}
+
+type FishingFishTable {
+  syncedAt: String
+  sources: [DataSource!]!
+  fish: [FishingFish!]!
+}
+
+type FishingFish {
+  id: ID!
+  name: String!
+  "Fishing level."
+  level: Int!
+  "Null when the XP varies."
+  xp: Float
+  "Level to cook, cut or prepare it. Null when the Wiki gives none."
+  cookingLevel: Int
+  "What is done to it, e.g. cooked or cut. Null when nothing is."
+  process: String
+  "What it turns into. Null when nothing."
+  product: String
+  caughtWith: [String!]!
+  members: Boolean!
+  itemId: Int
+  cookedItemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price of the raw fish. Null when untradeable."
+  rawPrice: ItemPrice
+  "Latest Grand Exchange price of the cooked fish. Null when it is not cooked or untradeable."
+  cookedPrice: ItemPrice
 }

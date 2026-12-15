@@ -34,6 +34,9 @@ import {
   loadSmithingSmithables,
   loadCookingBurnLevels,
   loadCookingFood,
+  loadFishingSpots,
+  loadFishingTempoross,
+  loadFishingFish,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -67,6 +70,9 @@ const snapshots: SnapshotLoaders = {
   loadSmithingSmithables,
   loadCookingBurnLevels,
   loadCookingFood,
+  loadFishingSpots,
+  loadFishingTempoross,
+  loadFishingFish,
   listSnapshots,
 };
 

@@ -1,0 +1,824 @@
+{
+  "skill": "fishing",
+  "syncedAt": "2026-12-15T22:49:36.573Z",
+  "sources": [
+    {
+      "label": "Fish",
+      "url": "https://oldschool.runescape.wiki/w/Fish?action=raw"
+    },
+    {
+      "label": "skills/fishing/actions.json (recipe bucket)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Fishing').limit(5000).run()"
+    },
+    {
+      "label": "skills/fishing/actions.json (Module:Skill calc/Fishing)",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Fishing?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "fish": [
+    {
+      "id": "raw-shrimps",
+      "name": "Shrimp",
+      "level": 1,
+      "xp": 10,
+      "cookingLevel": 1,
+      "process": "cooked",
+      "product": "Shrimps",
+      "caughtWith": [
+        "Net"
+      ],
+      "members": false,
+      "itemId": 317,
+      "cookedItemId": 315,
+      "wikiPage": "Raw shrimps"
+    },
+    {
+      "id": "raw-sardine",
+      "name": "Sardine",
+      "level": 5,
+      "xp": 20,
+      "cookingLevel": 1,
+      "process": "cooked",
+      "product": "Sardine",
+      "caughtWith": [
+        "Bait",
+        "Drift net"
+      ],
+      "members": false,
+      "itemId": 327,
+      "cookedItemId": 325,
+      "wikiPage": "Raw sardine"
+    },
+    {
+      "id": "raw-karambwanji",
+      "name": "Karambwanji",
+      "level": 5,
+      "xp": 5,
+      "cookingLevel": 1,
+      "process": "cooked",
+      "product": "Karambwanji",
+      "caughtWith": [
+        "Net"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw karambwanji"
+    },
+    {
+      "id": "raw-guppy",
+      "name": "Guppy",
+      "level": 7,
+      "xp": 8,
+      "cookingLevel": 7,
+      "process": "prepared",
+      "product": "Guppy",
+      "caughtWith": [
+        "Net"
+      ],
+      "members": false,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw guppy"
+    },
+    {
+      "id": "raw-herring",
+      "name": "Herring",
+      "level": 10,
+      "xp": 30,
+      "cookingLevel": 5,
+      "process": "cooked",
+      "product": "Herring",
+      "caughtWith": [
+        "Bait"
+      ],
+      "members": false,
+      "itemId": 345,
+      "cookedItemId": 347,
+      "wikiPage": "Raw herring"
+    },
+    {
+      "id": "raw-anchovies",
+      "name": "Anchovies",
+      "level": 15,
+      "xp": 40,
+      "cookingLevel": 1,
+      "process": "cooked",
+      "product": "Anchovies",
+      "caughtWith": [
+        "Net",
+        "Drift net"
+      ],
+      "members": false,
+      "itemId": 321,
+      "cookedItemId": 319,
+      "wikiPage": "Raw anchovies"
+    },
+    {
+      "id": "raw-mackerel",
+      "name": "Mackerel",
+      "level": 16,
+      "xp": 20,
+      "cookingLevel": 10,
+      "process": "cooked",
+      "product": "Mackerel",
+      "caughtWith": [
+        "Big Net"
+      ],
+      "members": true,
+      "itemId": 353,
+      "cookedItemId": 355,
+      "wikiPage": "Raw mackerel"
+    },
+    {
+      "id": "raw-trout",
+      "name": "Trout",
+      "level": 20,
+      "xp": 50,
+      "cookingLevel": 15,
+      "process": "cooked",
+      "product": "Trout",
+      "caughtWith": [
+        "Fly"
+      ],
+      "members": false,
+      "itemId": 335,
+      "cookedItemId": 333,
+      "wikiPage": "Raw trout"
+    },
+    {
+      "id": "raw-cavefish",
+      "name": "Cavefish",
+      "level": 20,
+      "xp": 16,
+      "cookingLevel": 20,
+      "process": "prepared",
+      "product": "Cavefish",
+      "caughtWith": [
+        "Net"
+      ],
+      "members": false,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw cavefish"
+    },
+    {
+      "id": "raw-bream",
+      "name": "Bream",
+      "level": 20,
+      "xp": null,
+      "cookingLevel": 30,
+      "process": "cooked",
+      "product": "Cooked bream",
+      "caughtWith": [
+        "Big Net"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw bream"
+    },
+    {
+      "id": "raw-cod",
+      "name": "Cod",
+      "level": 23,
+      "xp": 45,
+      "cookingLevel": 18,
+      "process": "cooked",
+      "product": "Cod",
+      "caughtWith": [
+        "Big Net"
+      ],
+      "members": true,
+      "itemId": 341,
+      "cookedItemId": 339,
+      "wikiPage": "Raw cod"
+    },
+    {
+      "id": "raw-pike",
+      "name": "Pike",
+      "level": 25,
+      "xp": 60,
+      "cookingLevel": 20,
+      "process": "cooked",
+      "product": "Pike",
+      "caughtWith": [
+        "Bait"
+      ],
+      "members": false,
+      "itemId": 349,
+      "cookedItemId": 351,
+      "wikiPage": "Raw pike"
+    },
+    {
+      "id": "raw-slimy-eel",
+      "name": "Slimy eel",
+      "level": 28,
+      "xp": 80,
+      "cookingLevel": 28,
+      "process": "cooked",
+      "product": "Cooked slimy eel",
+      "caughtWith": [
+        "Bait"
+      ],
+      "members": true,
+      "itemId": 3379,
+      "cookedItemId": 3381,
+      "wikiPage": "Raw slimy eel"
+    },
+    {
+      "id": "raw-salmon",
+      "name": "Salmon",
+      "level": 30,
+      "xp": 70,
+      "cookingLevel": 25,
+      "process": "cooked",
+      "product": "Salmon",
+      "caughtWith": [
+        "Fly"
+      ],
+      "members": false,
+      "itemId": 331,
+      "cookedItemId": 329,
+      "wikiPage": "Raw salmon"
+    },
+    {
+      "id": "frog-spawn",
+      "name": "Frog spawn",
+      "level": 33,
+      "xp": 75,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Net"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Frog spawn"
+    },
+    {
+      "id": "raw-tetra",
+      "name": "Tetra",
+      "level": 33,
+      "xp": 24,
+      "cookingLevel": 33,
+      "process": "prepared",
+      "product": "Tetra",
+      "caughtWith": [
+        "Net",
+        "Big Net"
+      ],
+      "members": false,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw tetra"
+    },
+    {
+      "id": "raw-tuna",
+      "name": "Tuna",
+      "level": 35,
+      "xp": 80,
+      "cookingLevel": 30,
+      "process": "cooked",
+      "product": "Tuna",
+      "caughtWith": [
+        "Harpoon",
+        "Drift net"
+      ],
+      "members": false,
+      "itemId": 359,
+      "cookedItemId": 361,
+      "wikiPage": "Raw tuna"
+    },
+    {
+      "id": "raw-rainbow-fish",
+      "name": "Rainbow fish",
+      "level": 38,
+      "xp": 80,
+      "cookingLevel": 35,
+      "process": "cooked",
+      "product": "Rainbow fish",
+      "caughtWith": [
+        "Stripy fly fishing"
+      ],
+      "members": true,
+      "itemId": 10138,
+      "cookedItemId": 10136,
+      "wikiPage": "Raw rainbow fish"
+    },
+    {
+      "id": "raw-cave-eel",
+      "name": "Cave eel",
+      "level": 38,
+      "xp": 80,
+      "cookingLevel": 38,
+      "process": "cooked",
+      "product": "Cave eel",
+      "caughtWith": [
+        "Bait"
+      ],
+      "members": true,
+      "itemId": 5001,
+      "cookedItemId": 5003,
+      "wikiPage": "Raw cave eel"
+    },
+    {
+      "id": "raw-lobster",
+      "name": "Lobster",
+      "level": 40,
+      "xp": 90,
+      "cookingLevel": 40,
+      "process": "cooked",
+      "product": "Lobster",
+      "caughtWith": [
+        "Cage",
+        "Drift net"
+      ],
+      "members": false,
+      "itemId": 377,
+      "cookedItemId": 379,
+      "wikiPage": "Raw lobster"
+    },
+    {
+      "id": "bluegill",
+      "name": "Bluegill",
+      "level": 43,
+      "xp": 11.5,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Cormorant"
+      ],
+      "members": true,
+      "itemId": 22826,
+      "cookedItemId": null,
+      "wikiPage": "Bluegill"
+    },
+    {
+      "id": "raw-bass",
+      "name": "Bass",
+      "level": 46,
+      "xp": 100,
+      "cookingLevel": 43,
+      "process": "cooked",
+      "product": "Bass",
+      "caughtWith": [
+        "Big Net"
+      ],
+      "members": true,
+      "itemId": 363,
+      "cookedItemId": 365,
+      "wikiPage": "Raw bass"
+    },
+    {
+      "id": "raw-catfish",
+      "name": "Catfish",
+      "level": 46,
+      "xp": 33,
+      "cookingLevel": 46,
+      "process": "prepared",
+      "product": "Catfish",
+      "caughtWith": [
+        "Big Net"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw catfish"
+    },
+    {
+      "id": "leaping-trout",
+      "name": "Leaping trout",
+      "level": 48,
+      "xp": 50,
+      "cookingLevel": 1,
+      "process": "cut",
+      "product": "Roe",
+      "caughtWith": [
+        "Heavy rod"
+      ],
+      "members": true,
+      "itemId": 11328,
+      "cookedItemId": null,
+      "wikiPage": "Leaping trout"
+    },
+    {
+      "id": "raw-swordfish",
+      "name": "Swordfish",
+      "level": 50,
+      "xp": 100,
+      "cookingLevel": 45,
+      "process": "cooked",
+      "product": "Swordfish",
+      "caughtWith": [
+        "Harpoon",
+        "Drift net"
+      ],
+      "members": false,
+      "itemId": 371,
+      "cookedItemId": 373,
+      "wikiPage": "Raw swordfish"
+    },
+    {
+      "id": "raw-swordtip-squid",
+      "name": "Swordtip squid",
+      "level": 52,
+      "xp": 55,
+      "cookingLevel": 56,
+      "process": "cooked",
+      "product": "Swordtip squid",
+      "caughtWith": [
+        "Lantern harpooning"
+      ],
+      "members": true,
+      "itemId": 31553,
+      "cookedItemId": 31556,
+      "wikiPage": "Raw swordtip squid"
+    },
+    {
+      "id": "raw-lava-eel",
+      "name": "Lava eel",
+      "level": 53,
+      "xp": 60,
+      "cookingLevel": 53,
+      "process": "cooked",
+      "product": "Lava eel",
+      "caughtWith": [
+        "Oily rod with bait"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Raw lava eel"
+    },
+    {
+      "id": "common-tench",
+      "name": "Common tench",
+      "level": 56,
+      "xp": 40,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Cormorant"
+      ],
+      "members": true,
+      "itemId": 22829,
+      "cookedItemId": null,
+      "wikiPage": "Common tench"
+    },
+    {
+      "id": "leaping-salmon",
+      "name": "Leaping salmon",
+      "level": 58,
+      "xp": 70,
+      "cookingLevel": 1,
+      "process": "cut",
+      "product": "Roe",
+      "caughtWith": [
+        "Heavy rod"
+      ],
+      "members": true,
+      "itemId": 11330,
+      "cookedItemId": null,
+      "wikiPage": "Leaping salmon"
+    },
+    {
+      "id": "raw-monkfish",
+      "name": "Monkfish",
+      "level": 62,
+      "xp": 120,
+      "cookingLevel": 62,
+      "process": "cooked",
+      "product": "Monkfish",
+      "caughtWith": [
+        "Net"
+      ],
+      "members": true,
+      "itemId": 7944,
+      "cookedItemId": 7946,
+      "wikiPage": "Raw monkfish"
+    },
+    {
+      "id": "raw-karambwan",
+      "name": "Karambwan",
+      "level": 65,
+      "xp": 50,
+      "cookingLevel": 30,
+      "process": "cooked",
+      "product": "Cooked karambwan",
+      "caughtWith": [
+        "Vessel"
+      ],
+      "members": true,
+      "itemId": 3142,
+      "cookedItemId": 3144,
+      "wikiPage": "Raw karambwan"
+    },
+    {
+      "id": "raw-giant-krill",
+      "name": "Giant krill",
+      "level": 69,
+      "xp": 112.5,
+      "cookingLevel": 69,
+      "process": "cooked",
+      "product": "Giant krill",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32309,
+      "cookedItemId": 32312,
+      "wikiPage": "Raw giant krill"
+    },
+    {
+      "id": "raw-jumbo-squid",
+      "name": "Jumbo squid",
+      "level": 69,
+      "xp": 75,
+      "cookingLevel": 71,
+      "process": "cooked",
+      "product": "Jumbo squid",
+      "caughtWith": [
+        "Lantern harpooning"
+      ],
+      "members": true,
+      "itemId": 31561,
+      "cookedItemId": 31564,
+      "wikiPage": "Raw jumbo squid"
+    },
+    {
+      "id": "leaping-sturgeon",
+      "name": "Leaping sturgeon",
+      "level": 70,
+      "xp": 80,
+      "cookingLevel": 1,
+      "process": "cut",
+      "product": "Caviar",
+      "caughtWith": [
+        "Heavy rod"
+      ],
+      "members": true,
+      "itemId": 11332,
+      "cookedItemId": null,
+      "wikiPage": "Leaping sturgeon"
+    },
+    {
+      "id": "raw-haddock",
+      "name": "Haddock",
+      "level": 73,
+      "xp": 128.5,
+      "cookingLevel": 73,
+      "process": "cooked",
+      "product": "Haddock",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32317,
+      "cookedItemId": 32320,
+      "wikiPage": "Raw haddock"
+    },
+    {
+      "id": "mottled-eel",
+      "name": "Mottled eel",
+      "level": 73,
+      "xp": 65,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Cormorant"
+      ],
+      "members": true,
+      "itemId": 22832,
+      "cookedItemId": null,
+      "wikiPage": "Mottled eel"
+    },
+    {
+      "id": "raw-shark",
+      "name": "Shark",
+      "level": 76,
+      "xp": 110,
+      "cookingLevel": 80,
+      "process": "cooked",
+      "product": "Shark",
+      "caughtWith": [
+        "Harpoon",
+        "Drift net"
+      ],
+      "members": true,
+      "itemId": 383,
+      "cookedItemId": 385,
+      "wikiPage": "Raw shark"
+    },
+    {
+      "id": "raw-sea-turtle",
+      "name": "Sea turtle",
+      "level": 79,
+      "xp": 38,
+      "cookingLevel": 82,
+      "process": "cooked",
+      "product": "Sea turtle",
+      "caughtWith": [
+        "Fishing Trawler",
+        "Drift net"
+      ],
+      "members": true,
+      "itemId": 395,
+      "cookedItemId": 397,
+      "wikiPage": "Raw sea turtle"
+    },
+    {
+      "id": "raw-yellowfin",
+      "name": "Yellowfin",
+      "level": 79,
+      "xp": 155.5,
+      "cookingLevel": 79,
+      "process": "cooked",
+      "product": "Yellowfin",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32325,
+      "cookedItemId": 32328,
+      "wikiPage": "Raw yellowfin"
+    },
+    {
+      "id": "infernal-eel",
+      "name": "Infernal eel",
+      "level": 80,
+      "xp": 95,
+      "cookingLevel": null,
+      "process": "smashed",
+      "product": "Tokkul",
+      "caughtWith": [
+        "Oily rod with bait"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Infernal eel"
+    },
+    {
+      "id": "raw-manta-ray",
+      "name": "Manta ray",
+      "level": 81,
+      "xp": 69,
+      "cookingLevel": 91,
+      "process": "cooked",
+      "product": "Manta ray",
+      "caughtWith": [
+        "Fishing Trawler",
+        "Drift net"
+      ],
+      "members": true,
+      "itemId": 389,
+      "cookedItemId": 391,
+      "wikiPage": "Raw manta ray"
+    },
+    {
+      "id": "minnow",
+      "name": "Minnow",
+      "level": 82,
+      "xp": 26.1,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Net"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Minnow"
+    },
+    {
+      "id": "raw-anglerfish",
+      "name": "Anglerfish",
+      "level": 82,
+      "xp": 120,
+      "cookingLevel": 84,
+      "process": "cooked",
+      "product": "Anglerfish",
+      "caughtWith": [
+        "Sandworms",
+        "Diabolic worms"
+      ],
+      "members": true,
+      "itemId": 13439,
+      "cookedItemId": 13441,
+      "wikiPage": "Raw anglerfish"
+    },
+    {
+      "id": "raw-halibut",
+      "name": "Halibut",
+      "level": 83,
+      "xp": 195.5,
+      "cookingLevel": 83,
+      "process": "cooked",
+      "product": "Halibut",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32333,
+      "cookedItemId": 32336,
+      "wikiPage": "Raw halibut"
+    },
+    {
+      "id": "raw-dark-crab",
+      "name": "Dark crab",
+      "level": 85,
+      "xp": 130,
+      "cookingLevel": 90,
+      "process": "cooked",
+      "product": "Dark crab",
+      "caughtWith": [
+        "Cage with dark bait"
+      ],
+      "members": true,
+      "itemId": 11934,
+      "cookedItemId": 11936,
+      "wikiPage": "Raw dark crab"
+    },
+    {
+      "id": "raw-bluefin",
+      "name": "Bluefin",
+      "level": 87,
+      "xp": 220.5,
+      "cookingLevel": 87,
+      "process": "cooked",
+      "product": "Bluefin",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32341,
+      "cookedItemId": 32344,
+      "wikiPage": "Raw bluefin"
+    },
+    {
+      "id": "sacred-eel",
+      "name": "Sacred eel",
+      "level": 87,
+      "xp": 105,
+      "cookingLevel": 72,
+      "process": "cut",
+      "product": "Zulrah's scales",
+      "caughtWith": [
+        "Bait"
+      ],
+      "members": true,
+      "itemId": null,
+      "cookedItemId": null,
+      "wikiPage": "Sacred eel"
+    },
+    {
+      "id": "greater-siren",
+      "name": "Greater siren",
+      "level": 91,
+      "xp": 100,
+      "cookingLevel": null,
+      "process": null,
+      "product": null,
+      "caughtWith": [
+        "Cormorant"
+      ],
+      "members": true,
+      "itemId": 22835,
+      "cookedItemId": null,
+      "wikiPage": "Greater siren"
+    },
+    {
+      "id": "raw-marlin",
+      "name": "Marlin",
+      "level": 91,
+      "xp": 265.5,
+      "cookingLevel": 91,
+      "process": "cooked",
+      "product": "Marlin",
+      "caughtWith": [
+        "Deep sea trawling",
+        "Rod"
+      ],
+      "members": true,
+      "itemId": 32349,
+      "cookedItemId": 32352,
+      "wikiPage": "Raw marlin"
+    }
+  ]
+}

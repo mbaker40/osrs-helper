@@ -1,0 +1,717 @@
+{
+  "skill": "fishing",
+  "syncedAt": "2026-12-15T22:49:36.573Z",
+  "sources": [
+    {
+      "label": "Tempoross",
+      "url": "https://oldschool.runescape.wiki/w/Tempoross?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "points": [
+    {
+      "activity": "Fishing harpoonfish",
+      "skill": "fishing",
+      "points": 5,
+      "per": "fish"
+    },
+    {
+      "activity": "Cooking harpoonfish",
+      "skill": "cooking",
+      "points": 10,
+      "per": "fish"
+    },
+    {
+      "activity": "Depositing harpoonfish",
+      "skill": "fishing",
+      "points": 20,
+      "per": "raw fish"
+    },
+    {
+      "activity": "Depositing harpoonfish",
+      "skill": "fishing",
+      "points": 20,
+      "per": "crystallised fish"
+    },
+    {
+      "activity": "Depositing harpoonfish",
+      "skill": "fishing",
+      "points": 65,
+      "per": "cooked fish"
+    },
+    {
+      "activity": "Repairing totems/masts",
+      "skill": "construction",
+      "points": 40,
+      "per": ""
+    },
+    {
+      "activity": "Dousing fires",
+      "skill": null,
+      "points": 40,
+      "per": ""
+    },
+    {
+      "activity": "Surviving the wave",
+      "skill": null,
+      "points": 10,
+      "per": ""
+    },
+    {
+      "activity": "Fishing the spirit pool",
+      "skill": "fishing",
+      "points": 55,
+      "per": "scatter"
+    }
+  ],
+  "xpPerAction": [
+    {
+      "level": 35,
+      "catching": 4.5,
+      "loading": 45,
+      "spiritPool": 49.5
+    },
+    {
+      "level": 36,
+      "catching": 4.58,
+      "loading": 45.8,
+      "spiritPool": 50.38
+    },
+    {
+      "level": 37,
+      "catching": 4.67,
+      "loading": 46.7,
+      "spiritPool": 51.37
+    },
+    {
+      "level": 38,
+      "catching": 4.75,
+      "loading": 47.5,
+      "spiritPool": 52.25
+    },
+    {
+      "level": 39,
+      "catching": 4.84,
+      "loading": 48.4,
+      "spiritPool": 53.24
+    },
+    {
+      "level": 40,
+      "catching": 4.92,
+      "loading": 49.2,
+      "spiritPool": 54.12
+    },
+    {
+      "level": 41,
+      "catching": 5.01,
+      "loading": 50.1,
+      "spiritPool": 55.11
+    },
+    {
+      "level": 42,
+      "catching": 5.1,
+      "loading": 51,
+      "spiritPool": 56.1
+    },
+    {
+      "level": 43,
+      "catching": 5.18,
+      "loading": 51.8,
+      "spiritPool": 56.98
+    },
+    {
+      "level": 44,
+      "catching": 5.27,
+      "loading": 52.7,
+      "spiritPool": 57.97
+    },
+    {
+      "level": 45,
+      "catching": 5.35,
+      "loading": 53.5,
+      "spiritPool": 58.85
+    },
+    {
+      "level": 46,
+      "catching": 5.44,
+      "loading": 54.4,
+      "spiritPool": 59.84
+    },
+    {
+      "level": 47,
+      "catching": 5.53,
+      "loading": 55.3,
+      "spiritPool": 60.83
+    },
+    {
+      "level": 48,
+      "catching": 5.61,
+      "loading": 56.1,
+      "spiritPool": 61.71
+    },
+    {
+      "level": 49,
+      "catching": 5.7,
+      "loading": 57,
+      "spiritPool": 62.7
+    },
+    {
+      "level": 50,
+      "catching": 5.78,
+      "loading": 57.8,
+      "spiritPool": 63.58
+    },
+    {
+      "level": 51,
+      "catching": 5.87,
+      "loading": 58.7,
+      "spiritPool": 64.57
+    },
+    {
+      "level": 52,
+      "catching": 5.96,
+      "loading": 59.6,
+      "spiritPool": 65.56
+    },
+    {
+      "level": 53,
+      "catching": 6.04,
+      "loading": 60.4,
+      "spiritPool": 66.44
+    },
+    {
+      "level": 54,
+      "catching": 6.13,
+      "loading": 61.3,
+      "spiritPool": 67.43
+    },
+    {
+      "level": 55,
+      "catching": 6.21,
+      "loading": 62.1,
+      "spiritPool": 68.31
+    },
+    {
+      "level": 56,
+      "catching": 6.3,
+      "loading": 63,
+      "spiritPool": 69.3
+    },
+    {
+      "level": 57,
+      "catching": 6.39,
+      "loading": 63.9,
+      "spiritPool": 70.29
+    },
+    {
+      "level": 58,
+      "catching": 6.47,
+      "loading": 64.7,
+      "spiritPool": 71.17
+    },
+    {
+      "level": 59,
+      "catching": 6.56,
+      "loading": 65.6,
+      "spiritPool": 72.16
+    },
+    {
+      "level": 60,
+      "catching": 6.64,
+      "loading": 66.4,
+      "spiritPool": 73.04
+    },
+    {
+      "level": 61,
+      "catching": 6.73,
+      "loading": 67.3,
+      "spiritPool": 74.03
+    },
+    {
+      "level": 62,
+      "catching": 6.82,
+      "loading": 68.2,
+      "spiritPool": 75.02
+    },
+    {
+      "level": 63,
+      "catching": 6.9,
+      "loading": 69,
+      "spiritPool": 75.9
+    },
+    {
+      "level": 64,
+      "catching": 6.99,
+      "loading": 69.9,
+      "spiritPool": 76.89
+    },
+    {
+      "level": 65,
+      "catching": 7.07,
+      "loading": 70.7,
+      "spiritPool": 77.77
+    },
+    {
+      "level": 66,
+      "catching": 7.16,
+      "loading": 71.6,
+      "spiritPool": 78.76
+    },
+    {
+      "level": 67,
+      "catching": 7.25,
+      "loading": 72.5,
+      "spiritPool": 79.75
+    },
+    {
+      "level": 68,
+      "catching": 7.33,
+      "loading": 73.3,
+      "spiritPool": 80.63
+    },
+    {
+      "level": 69,
+      "catching": 7.42,
+      "loading": 74.2,
+      "spiritPool": 81.62
+    },
+    {
+      "level": 70,
+      "catching": 8.9,
+      "loading": 89,
+      "spiritPool": 97.9
+    },
+    {
+      "level": 71,
+      "catching": 8.93,
+      "loading": 89.3,
+      "spiritPool": 98.23
+    },
+    {
+      "level": 72,
+      "catching": 8.97,
+      "loading": 89.7,
+      "spiritPool": 98.67
+    },
+    {
+      "level": 73,
+      "catching": 9.01,
+      "loading": 90.1,
+      "spiritPool": 99.11
+    },
+    {
+      "level": 74,
+      "catching": 9.05,
+      "loading": 90.5,
+      "spiritPool": 99.55
+    },
+    {
+      "level": 75,
+      "catching": 9.08,
+      "loading": 90.8,
+      "spiritPool": 99.88
+    },
+    {
+      "level": 76,
+      "catching": 9.12,
+      "loading": 91.2,
+      "spiritPool": 100.32
+    },
+    {
+      "level": 77,
+      "catching": 9.16,
+      "loading": 91.6,
+      "spiritPool": 100.76
+    },
+    {
+      "level": 78,
+      "catching": 9.2,
+      "loading": 92,
+      "spiritPool": 101.2
+    },
+    {
+      "level": 79,
+      "catching": 9.24,
+      "loading": 92.4,
+      "spiritPool": 101.64
+    },
+    {
+      "level": 80,
+      "catching": 9.27,
+      "loading": 92.7,
+      "spiritPool": 101.97
+    },
+    {
+      "level": 81,
+      "catching": 9.31,
+      "loading": 93.1,
+      "spiritPool": 102.41
+    },
+    {
+      "level": 82,
+      "catching": 9.35,
+      "loading": 93.5,
+      "spiritPool": 102.85
+    },
+    {
+      "level": 83,
+      "catching": 9.39,
+      "loading": 93.9,
+      "spiritPool": 103.29
+    },
+    {
+      "level": 84,
+      "catching": 9.43,
+      "loading": 94.3,
+      "spiritPool": 103.73
+    },
+    {
+      "level": 85,
+      "catching": 9.46,
+      "loading": 94.6,
+      "spiritPool": 104.06
+    },
+    {
+      "level": 86,
+      "catching": 9.5,
+      "loading": 95,
+      "spiritPool": 104.5
+    },
+    {
+      "level": 87,
+      "catching": 9.54,
+      "loading": 95.4,
+      "spiritPool": 104.94
+    },
+    {
+      "level": 88,
+      "catching": 9.58,
+      "loading": 95.8,
+      "spiritPool": 105.38
+    },
+    {
+      "level": 89,
+      "catching": 9.62,
+      "loading": 96.2,
+      "spiritPool": 105.82
+    },
+    {
+      "level": 90,
+      "catching": 9.65,
+      "loading": 96.5,
+      "spiritPool": 106.15
+    },
+    {
+      "level": 91,
+      "catching": 9.69,
+      "loading": 96.9,
+      "spiritPool": 106.59
+    },
+    {
+      "level": 92,
+      "catching": 9.73,
+      "loading": 97.3,
+      "spiritPool": 107.03
+    },
+    {
+      "level": 93,
+      "catching": 9.77,
+      "loading": 97.7,
+      "spiritPool": 107.47
+    },
+    {
+      "level": 94,
+      "catching": 9.81,
+      "loading": 98.1,
+      "spiritPool": 107.91
+    },
+    {
+      "level": 95,
+      "catching": 9.84,
+      "loading": 98.4,
+      "spiritPool": 108.24
+    },
+    {
+      "level": 96,
+      "catching": 9.88,
+      "loading": 98.8,
+      "spiritPool": 108.68
+    },
+    {
+      "level": 97,
+      "catching": 9.92,
+      "loading": 99.2,
+      "spiritPool": 109.12
+    },
+    {
+      "level": 98,
+      "catching": 9.96,
+      "loading": 99.6,
+      "spiritPool": 109.56
+    },
+    {
+      "level": 99,
+      "catching": 10,
+      "loading": 100,
+      "spiritPool": 110
+    }
+  ],
+  "rates": [
+    {
+      "cooking": false,
+      "level": 35,
+      "xpPerHour": {
+        "regular": 30000,
+        "dragon": null,
+        "infernal": null,
+        "crystal": null
+      },
+      "note": ""
+    },
+    {
+      "cooking": false,
+      "level": 70,
+      "xpPerHour": {
+        "regular": 62000,
+        "dragon": 66000,
+        "infernal": null,
+        "crystal": 77000
+      },
+      "note": ""
+    },
+    {
+      "cooking": false,
+      "level": 80,
+      "xpPerHour": {
+        "regular": 65000,
+        "dragon": 69000,
+        "infernal": 71000,
+        "crystal": 85000
+      },
+      "note": ""
+    },
+    {
+      "cooking": false,
+      "level": 90,
+      "xpPerHour": {
+        "regular": 68000,
+        "dragon": 72000,
+        "infernal": 74000,
+        "crystal": 92000
+      },
+      "note": ""
+    },
+    {
+      "cooking": false,
+      "level": 99,
+      "xpPerHour": {
+        "regular": 74000,
+        "dragon": 74000,
+        "infernal": 76000,
+        "crystal": 95000
+      },
+      "note": "When playing a solo game, over 100,000 XP/hour is possible."
+    },
+    {
+      "cooking": true,
+      "level": 35,
+      "xpPerHour": {
+        "regular": 22000,
+        "dragon": null,
+        "infernal": null,
+        "crystal": null
+      },
+      "note": ""
+    },
+    {
+      "cooking": true,
+      "level": 70,
+      "xpPerHour": {
+        "regular": 52000,
+        "dragon": 54000,
+        "infernal": null,
+        "crystal": 58000
+      },
+      "note": ""
+    },
+    {
+      "cooking": true,
+      "level": 80,
+      "xpPerHour": {
+        "regular": 56000,
+        "dragon": 58000,
+        "infernal": 60000,
+        "crystal": 62000
+      },
+      "note": ""
+    },
+    {
+      "cooking": true,
+      "level": 90,
+      "xpPerHour": {
+        "regular": 60000,
+        "dragon": 62000,
+        "infernal": 64000,
+        "crystal": 66000
+      },
+      "note": ""
+    },
+    {
+      "cooking": true,
+      "level": 99,
+      "xpPerHour": {
+        "regular": 66000,
+        "dragon": 66000,
+        "infernal": 68000,
+        "crystal": 70000
+      },
+      "note": ""
+    }
+  ],
+  "permits": {
+    "firstPoints": 2000,
+    "stepPoints": 700,
+    "maxPoints": 32000
+  },
+  "rewards": [
+    {
+      "id": "spirit-flakes",
+      "name": "Spirit flakes",
+      "quantityMin": 32,
+      "quantityMax": 64,
+      "rarity": {
+        "num": 40,
+        "den": 160
+      },
+      "collectable": false,
+      "notes": [],
+      "itemId": null,
+      "wikiPage": "Spirit flakes"
+    },
+    {
+      "id": "casket-reward-pool",
+      "name": "Casket (Reward pool)",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 8,
+        "den": 160
+      },
+      "collectable": false,
+      "notes": [],
+      "itemId": null,
+      "wikiPage": "Casket (Reward pool)"
+    },
+    {
+      "id": "soaked-page",
+      "name": "Soaked page",
+      "quantityMin": 5,
+      "quantityMax": 25,
+      "rarity": {
+        "num": 149,
+        "den": 8000
+      },
+      "collectable": false,
+      "notes": [],
+      "itemId": 25578,
+      "wikiPage": "Soaked page"
+    },
+    {
+      "id": "fish-barrel",
+      "name": "Fish barrel",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 400
+      },
+      "collectable": true,
+      "notes": [
+        "Replaced with 25 Soaked Pages if already owned.",
+        "Can be traded in to the Retired sailor for 25 Soaked Pages."
+      ],
+      "itemId": null,
+      "wikiPage": "Fish barrel"
+    },
+    {
+      "id": "tackle-box",
+      "name": "Tackle box",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 400
+      },
+      "collectable": true,
+      "notes": [
+        "Replaced with 25 Soaked Pages if already owned.",
+        "Can be traded in to the Retired sailor for 25 Soaked Pages."
+      ],
+      "itemId": null,
+      "wikiPage": "Tackle box"
+    },
+    {
+      "id": "big-harpoonfish",
+      "name": "Big harpoonfish",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 1600
+      },
+      "collectable": true,
+      "notes": [
+        "Can be traded in to the Retired sailor for 25 Soaked Pages."
+      ],
+      "itemId": null,
+      "wikiPage": "Big harpoonfish"
+    },
+    {
+      "id": "tome-of-water-empty",
+      "name": "Tome of Water (empty)",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 1600
+      },
+      "collectable": true,
+      "notes": [
+        "Can be traded in to the Retired sailor for 25 Soaked Pages."
+      ],
+      "itemId": 25576,
+      "wikiPage": "Tome of Water (empty)"
+    },
+    {
+      "id": "dragon-harpoon",
+      "name": "Dragon harpoon",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 8000
+      },
+      "collectable": true,
+      "notes": [],
+      "itemId": 21028,
+      "wikiPage": "Dragon harpoon"
+    },
+    {
+      "id": "tiny-tempor",
+      "name": "Tiny tempor",
+      "quantityMin": 1,
+      "quantityMax": 1,
+      "rarity": {
+        "num": 1,
+        "den": 8000
+      },
+      "collectable": true,
+      "notes": [],
+      "itemId": null,
+      "wikiPage": "Tiny tempor"
+    }
+  ]
+}
