@@ -59,6 +59,9 @@ import {
   loadCraftingJewellery,
   loadCraftingHides,
   loadCraftingGems,
+  loadFletchingBows,
+  loadFletchingProjectiles,
+  loadFletchingValeTotems,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -117,6 +120,9 @@ const snapshots: SnapshotLoaders = {
   loadCraftingJewellery,
   loadCraftingHides,
   loadCraftingGems,
+  loadFletchingBows,
+  loadFletchingProjectiles,
+  loadFletchingValeTotems,
   listSnapshots,
 };
 

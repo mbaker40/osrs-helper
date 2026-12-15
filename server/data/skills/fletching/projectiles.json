@@ -1,0 +1,2339 @@
+{
+  "skill": "fletching",
+  "syncedAt": "2026-12-15T23:46:22.759Z",
+  "sources": [
+    {
+      "label": "Template:Table/Fletching/Arrows",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Arrows?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Ogre arrows",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Ogre_arrows?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Bolts",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Bolts?action=raw"
+    },
+    {
+      "label": "Fletching training",
+      "url": "https://oldschool.runescape.wiki/w/Fletching_training?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Tipped bolts",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Tipped_bolts?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Tipped dragon bolts",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Tipped_dragon_bolts?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Darts",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Darts?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Javelins",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Javelins?action=raw"
+    },
+    {
+      "label": "Fletching",
+      "url": "https://oldschool.runescape.wiki/w/Fletching?action=raw"
+    },
+    {
+      "label": "Fletching/Level up table",
+      "url": "https://oldschool.runescape.wiki/w/Fletching/Level_up_table?action=raw"
+    }
+  ],
+  "dartTipQuest": "The Tourist Trap",
+  "projectiles": [
+    {
+      "id": "headless-arrow",
+      "name": "Headless arrow",
+      "kind": "arrow",
+      "level": 1,
+      "xpPerSet": 15,
+      "inputs": [
+        {
+          "item": "Arrow shaft",
+          "itemId": 52,
+          "quantity": 15
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Headless arrow",
+        "itemId": 53,
+        "quantity": 15
+      },
+      "xpPerHour": 45000,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Headless arrow"
+    },
+    {
+      "id": "bronze-arrow",
+      "name": "Bronze arrow",
+      "kind": "arrow",
+      "level": 1,
+      "xpPerSet": 19.5,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Bronze arrowtips",
+          "itemId": 39,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Bronze arrow",
+        "itemId": 882,
+        "quantity": 15
+      },
+      "xpPerHour": 58500,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Bronze arrow"
+    },
+    {
+      "id": "iron-arrow",
+      "name": "Iron arrow",
+      "kind": "arrow",
+      "level": 15,
+      "xpPerSet": 37.5,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Iron arrowtips",
+          "itemId": 40,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Iron arrow",
+        "itemId": 884,
+        "quantity": 15
+      },
+      "xpPerHour": 112500,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Iron arrow"
+    },
+    {
+      "id": "steel-arrow",
+      "name": "Steel arrow",
+      "kind": "arrow",
+      "level": 30,
+      "xpPerSet": 75,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Steel arrowtips",
+          "itemId": 41,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Steel arrow",
+        "itemId": 886,
+        "quantity": 15
+      },
+      "xpPerHour": 225000,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Steel arrow"
+    },
+    {
+      "id": "mithril-arrow",
+      "name": "Mithril arrow",
+      "kind": "arrow",
+      "level": 45,
+      "xpPerSet": 112.5,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Mithril arrowtips",
+          "itemId": 42,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Mithril arrow",
+        "itemId": 888,
+        "quantity": 15
+      },
+      "xpPerHour": 337500,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Mithril arrow"
+    },
+    {
+      "id": "broad-arrows",
+      "name": "Broad arrows",
+      "kind": "arrow",
+      "level": 52,
+      "xpPerSet": 150,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Broad arrowheads",
+          "itemId": 11874,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Broad arrows",
+        "itemId": null,
+        "quantity": 15
+      },
+      "xpPerHour": 450000,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": "Broader Fletching (300 Slayer reward points)",
+      "wikiPage": "Broad arrows"
+    },
+    {
+      "id": "adamant-arrow",
+      "name": "Adamant arrow",
+      "kind": "arrow",
+      "level": 60,
+      "xpPerSet": 150,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Adamant arrowtips",
+          "itemId": 43,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Adamant arrow",
+        "itemId": 890,
+        "quantity": 15
+      },
+      "xpPerHour": 450000,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Adamant arrow"
+    },
+    {
+      "id": "rune-arrow",
+      "name": "Rune arrow",
+      "kind": "arrow",
+      "level": 75,
+      "xpPerSet": 187.5,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Rune arrowtips",
+          "itemId": 44,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Rune arrow",
+        "itemId": 892,
+        "quantity": 15
+      },
+      "xpPerHour": 562500,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Rune arrow"
+    },
+    {
+      "id": "amethyst-arrow",
+      "name": "Amethyst arrow",
+      "kind": "arrow",
+      "level": 82,
+      "xpPerSet": 202.5,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Amethyst arrowtips",
+          "itemId": 21350,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Amethyst arrow",
+        "itemId": 21326,
+        "quantity": 15
+      },
+      "xpPerHour": 607500,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Amethyst arrow"
+    },
+    {
+      "id": "dragon-arrow",
+      "name": "Dragon arrow",
+      "kind": "arrow",
+      "level": 90,
+      "xpPerSet": 225,
+      "inputs": [
+        {
+          "item": "Headless arrow",
+          "itemId": 53,
+          "quantity": 15
+        },
+        {
+          "item": "Dragon arrowtips",
+          "itemId": 11237,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Dragon arrow",
+        "itemId": 11212,
+        "quantity": 15
+      },
+      "xpPerHour": 675000,
+      "rateNote": "Assumes 3,000 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragon arrow"
+    },
+    {
+      "id": "ogre-arrow-shaft",
+      "name": "Ogre arrow shaft",
+      "kind": "ogre_arrow",
+      "level": 5,
+      "xpPerSet": 6.4,
+      "inputs": [
+        {
+          "item": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Ogre arrow shaft",
+        "itemId": 2864,
+        "quantity": 4
+      },
+      "xpPerHour": 12800,
+      "rateNote": "Assumes 2,000 actions per hour.",
+      "note": "The amount given is random; between two and six will be made.",
+      "requirement": "Big Chompy Bird Hunting",
+      "wikiPage": "Ogre arrow shaft"
+    },
+    {
+      "id": "flighted-ogre-arrow",
+      "name": "Flighted ogre arrow",
+      "kind": "ogre_arrow",
+      "level": 5,
+      "xpPerSet": 5.4,
+      "inputs": [
+        {
+          "item": "Ogre arrow shaft",
+          "itemId": 2864,
+          "quantity": 6
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 24
+        }
+      ],
+      "output": {
+        "item": "Flighted ogre arrow",
+        "itemId": 2865,
+        "quantity": 6
+      },
+      "xpPerHour": 16200,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Flighted ogre arrow"
+    },
+    {
+      "id": "wolfbone-arrowtips",
+      "name": "Wolfbone arrowtips",
+      "kind": "ogre_arrow",
+      "level": 5,
+      "xpPerSet": 10,
+      "inputs": [
+        {
+          "item": "Wolf bones",
+          "itemId": 2859,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Wolfbone arrowtips",
+        "itemId": 2861,
+        "quantity": 4
+      },
+      "xpPerHour": 30000,
+      "rateNote": "",
+      "note": "The amount given is random; between two and six will be made.",
+      "requirement": "Big Chompy Bird Hunting",
+      "wikiPage": "Wolfbone arrowtips"
+    },
+    {
+      "id": "ogre-arrow",
+      "name": "Ogre arrow",
+      "kind": "ogre_arrow",
+      "level": 5,
+      "xpPerSet": 6,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Wolfbone arrowtips",
+          "itemId": 2861,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Ogre arrow",
+        "itemId": 2866,
+        "quantity": 6
+      },
+      "xpPerHour": 18000,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Ogre arrow"
+    },
+    {
+      "id": "bronze-brutal",
+      "name": "Bronze brutal",
+      "kind": "ogre_arrow",
+      "level": 7,
+      "xpPerSet": 8.4,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Bronze nails",
+          "itemId": 4819,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Bronze brutal",
+        "itemId": 4773,
+        "quantity": 6
+      },
+      "xpPerHour": 25200,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Bronze brutal"
+    },
+    {
+      "id": "iron-brutal",
+      "name": "Iron brutal",
+      "kind": "ogre_arrow",
+      "level": 18,
+      "xpPerSet": 15.6,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Iron nails",
+          "itemId": 4820,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Iron brutal",
+        "itemId": 4778,
+        "quantity": 6
+      },
+      "xpPerHour": 46800,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Iron brutal"
+    },
+    {
+      "id": "steel-brutal",
+      "name": "Steel brutal",
+      "kind": "ogre_arrow",
+      "level": 33,
+      "xpPerSet": 30.6,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Steel brutal",
+        "itemId": 4783,
+        "quantity": 6
+      },
+      "xpPerHour": 91800,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Steel brutal"
+    },
+    {
+      "id": "black-brutal",
+      "name": "Black brutal",
+      "kind": "ogre_arrow",
+      "level": 38,
+      "xpPerSet": 39,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Black nails",
+          "itemId": 4821,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Black brutal",
+        "itemId": 4788,
+        "quantity": 6
+      },
+      "xpPerHour": 117000,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Black brutal"
+    },
+    {
+      "id": "mithril-brutal",
+      "name": "Mithril brutal",
+      "kind": "ogre_arrow",
+      "level": 49,
+      "xpPerSet": 45,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Mithril nails",
+          "itemId": 4822,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Mithril brutal",
+        "itemId": 4793,
+        "quantity": 6
+      },
+      "xpPerHour": 135000,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Mithril brutal"
+    },
+    {
+      "id": "adamant-brutal",
+      "name": "Adamant brutal",
+      "kind": "ogre_arrow",
+      "level": 62,
+      "xpPerSet": 61.2,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Adamantite nails",
+          "itemId": 4823,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Adamant brutal",
+        "itemId": 4798,
+        "quantity": 6
+      },
+      "xpPerHour": 183600,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Adamant brutal"
+    },
+    {
+      "id": "rune-brutal",
+      "name": "Rune brutal",
+      "kind": "ogre_arrow",
+      "level": 77,
+      "xpPerSet": 75,
+      "inputs": [
+        {
+          "item": "Flighted ogre arrow",
+          "itemId": 2865,
+          "quantity": 6
+        },
+        {
+          "item": "Rune nails",
+          "itemId": 4824,
+          "quantity": 6
+        }
+      ],
+      "output": {
+        "item": "Rune brutal",
+        "itemId": 4803,
+        "quantity": 6
+      },
+      "xpPerHour": 225000,
+      "rateNote": "",
+      "note": "",
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Rune brutal"
+    },
+    {
+      "id": "bronze-bolts",
+      "name": "Bronze bolts",
+      "kind": "bolt",
+      "level": 9,
+      "xpPerSet": 5,
+      "inputs": [
+        {
+          "item": "Bronze bolts (unf)",
+          "itemId": 9375,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Bronze bolts",
+        "itemId": 877,
+        "quantity": 10
+      },
+      "xpPerHour": 15000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Bronze bolts"
+    },
+    {
+      "id": "blurite-bolts",
+      "name": "Blurite bolts",
+      "kind": "bolt",
+      "level": 24,
+      "xpPerSet": 10,
+      "inputs": [
+        {
+          "item": "Blurite bolts (unf)",
+          "itemId": null,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Blurite bolts",
+        "itemId": null,
+        "quantity": 10
+      },
+      "xpPerHour": 30000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": "The Knight's Sword",
+      "wikiPage": "Blurite bolts"
+    },
+    {
+      "id": "iron-bolts",
+      "name": "Iron bolts",
+      "kind": "bolt",
+      "level": 39,
+      "xpPerSet": 15,
+      "inputs": [
+        {
+          "item": "Iron bolts (unf)",
+          "itemId": 9377,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Iron bolts",
+        "itemId": 9140,
+        "quantity": 10
+      },
+      "xpPerHour": 45000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Iron bolts"
+    },
+    {
+      "id": "silver-bolts",
+      "name": "Silver bolts",
+      "kind": "bolt",
+      "level": 43,
+      "xpPerSet": 25,
+      "inputs": [
+        {
+          "item": "Silver bolts (unf)",
+          "itemId": 9382,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Silver bolts",
+        "itemId": 9145,
+        "quantity": 10
+      },
+      "xpPerHour": 75000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Silver bolts"
+    },
+    {
+      "id": "steel-bolts",
+      "name": "Steel bolts",
+      "kind": "bolt",
+      "level": 46,
+      "xpPerSet": 35,
+      "inputs": [
+        {
+          "item": "Steel bolts (unf)",
+          "itemId": 9378,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Steel bolts",
+        "itemId": 9141,
+        "quantity": 10
+      },
+      "xpPerHour": 105000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Steel bolts"
+    },
+    {
+      "id": "mithril-bolts",
+      "name": "Mithril bolts",
+      "kind": "bolt",
+      "level": 54,
+      "xpPerSet": 50,
+      "inputs": [
+        {
+          "item": "Mithril bolts (unf)",
+          "itemId": 9379,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Mithril bolts",
+        "itemId": 9142,
+        "quantity": 10
+      },
+      "xpPerHour": 150000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Mithril bolts"
+    },
+    {
+      "id": "broad-bolts",
+      "name": "Broad bolts",
+      "kind": "bolt",
+      "level": 55,
+      "xpPerSet": 30,
+      "inputs": [
+        {
+          "item": "Unfinished broad bolts",
+          "itemId": 11876,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Broad bolts",
+        "itemId": 11875,
+        "quantity": 10
+      },
+      "xpPerHour": 90000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": "Broader Fletching (300 Slayer reward points)",
+      "wikiPage": "Broad bolts"
+    },
+    {
+      "id": "adamant-bolts",
+      "name": "Adamant bolts",
+      "kind": "bolt",
+      "level": 61,
+      "xpPerSet": 70,
+      "inputs": [
+        {
+          "item": "Adamant bolts(unf)",
+          "itemId": 9380,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Adamant bolts",
+        "itemId": 9143,
+        "quantity": 10
+      },
+      "xpPerHour": 210000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Adamant bolts"
+    },
+    {
+      "id": "runite-bolts",
+      "name": "Runite bolts",
+      "kind": "bolt",
+      "level": 69,
+      "xpPerSet": 100,
+      "inputs": [
+        {
+          "item": "Runite bolts (unf)",
+          "itemId": 9381,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Runite bolts",
+        "itemId": 9144,
+        "quantity": 10
+      },
+      "xpPerHour": 300000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Runite bolts"
+    },
+    {
+      "id": "dragon-bolts",
+      "name": "Dragon bolts",
+      "kind": "bolt",
+      "level": 84,
+      "xpPerSet": 120,
+      "inputs": [
+        {
+          "item": "Dragon bolts (unf)",
+          "itemId": 21930,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Dragon bolts",
+        "itemId": 21905,
+        "quantity": 10
+      },
+      "xpPerHour": 360000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragon bolts"
+    },
+    {
+      "id": "ascension-bolts",
+      "name": "Ascension bolts",
+      "kind": "bolt",
+      "level": 86,
+      "xpPerSet": 140,
+      "inputs": [
+        {
+          "item": "Ascension shards",
+          "itemId": 34669,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Ascension bolts",
+        "itemId": 34684,
+        "quantity": 10
+      },
+      "xpPerHour": 365000,
+      "rateNote": "Assumes ~2,600 actions per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Ascension bolts"
+    },
+    {
+      "id": "opal-bolts",
+      "name": "Opal bolts",
+      "kind": "tipped_bolt",
+      "level": 11,
+      "xpPerSet": 16,
+      "inputs": [
+        {
+          "item": "Bronze bolts",
+          "itemId": 877,
+          "quantity": 10
+        },
+        {
+          "item": "Opal bolt tips",
+          "itemId": 45,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Opal bolts",
+        "itemId": 879,
+        "quantity": 10
+      },
+      "xpPerHour": 48000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Opal bolts"
+    },
+    {
+      "id": "jade-bolts",
+      "name": "Jade bolts",
+      "kind": "tipped_bolt",
+      "level": 26,
+      "xpPerSet": 24,
+      "inputs": [
+        {
+          "item": "Blurite bolts",
+          "itemId": null,
+          "quantity": 10
+        },
+        {
+          "item": "Jade bolt tips",
+          "itemId": 9187,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Jade bolts",
+        "itemId": null,
+        "quantity": 10
+      },
+      "xpPerHour": 72000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "Blurite bolts in all forms are untradeable.",
+      "requirement": null,
+      "wikiPage": "Jade bolts"
+    },
+    {
+      "id": "pearl-bolts",
+      "name": "Pearl bolts",
+      "kind": "tipped_bolt",
+      "level": 41,
+      "xpPerSet": 32,
+      "inputs": [
+        {
+          "item": "Iron bolts",
+          "itemId": 9140,
+          "quantity": 10
+        },
+        {
+          "item": "Pearl bolt tips",
+          "itemId": 46,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Pearl bolts",
+        "itemId": 880,
+        "quantity": 10
+      },
+      "xpPerHour": 96000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Pearl bolts"
+    },
+    {
+      "id": "topaz-bolts",
+      "name": "Topaz bolts",
+      "kind": "tipped_bolt",
+      "level": 48,
+      "xpPerSet": 39,
+      "inputs": [
+        {
+          "item": "Steel bolts",
+          "itemId": 9141,
+          "quantity": 10
+        },
+        {
+          "item": "Topaz bolt tips",
+          "itemId": 9188,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Topaz bolts",
+        "itemId": 9336,
+        "quantity": 10
+      },
+      "xpPerHour": 117000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Topaz bolts"
+    },
+    {
+      "id": "barbed-bolts",
+      "name": "Barbed bolts",
+      "kind": "tipped_bolt",
+      "level": 51,
+      "xpPerSet": 95,
+      "inputs": [
+        {
+          "item": "Bronze bolts",
+          "itemId": 877,
+          "quantity": 10
+        },
+        {
+          "item": "Barb bolttips",
+          "itemId": 47,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Barbed bolts",
+        "itemId": 881,
+        "quantity": 10
+      },
+      "xpPerHour": 285000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Barbed bolts"
+    },
+    {
+      "id": "sapphire-bolts",
+      "name": "Sapphire bolts",
+      "kind": "tipped_bolt",
+      "level": 56,
+      "xpPerSet": 47,
+      "inputs": [
+        {
+          "item": "Mithril bolts",
+          "itemId": 9142,
+          "quantity": 10
+        },
+        {
+          "item": "Sapphire bolt tips",
+          "itemId": 9189,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Sapphire bolts",
+        "itemId": 9337,
+        "quantity": 10
+      },
+      "xpPerHour": 141000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Sapphire bolts"
+    },
+    {
+      "id": "emerald-bolts",
+      "name": "Emerald bolts",
+      "kind": "tipped_bolt",
+      "level": 58,
+      "xpPerSet": 55,
+      "inputs": [
+        {
+          "item": "Mithril bolts",
+          "itemId": 9142,
+          "quantity": 10
+        },
+        {
+          "item": "Emerald bolt tips",
+          "itemId": 9190,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Emerald bolts",
+        "itemId": 9338,
+        "quantity": 10
+      },
+      "xpPerHour": 165000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Emerald bolts"
+    },
+    {
+      "id": "ruby-bolts",
+      "name": "Ruby bolts",
+      "kind": "tipped_bolt",
+      "level": 63,
+      "xpPerSet": 63,
+      "inputs": [
+        {
+          "item": "Adamant bolts",
+          "itemId": 9143,
+          "quantity": 10
+        },
+        {
+          "item": "Ruby bolt tips",
+          "itemId": 9191,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Ruby bolts",
+        "itemId": 9339,
+        "quantity": 10
+      },
+      "xpPerHour": 189000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Ruby bolts"
+    },
+    {
+      "id": "diamond-bolts",
+      "name": "Diamond bolts",
+      "kind": "tipped_bolt",
+      "level": 65,
+      "xpPerSet": 70,
+      "inputs": [
+        {
+          "item": "Adamant bolts",
+          "itemId": 9143,
+          "quantity": 10
+        },
+        {
+          "item": "Diamond bolt tips",
+          "itemId": 9192,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Diamond bolts",
+        "itemId": 9340,
+        "quantity": 10
+      },
+      "xpPerHour": 210000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Diamond bolts"
+    },
+    {
+      "id": "dragonstone-bolts",
+      "name": "Dragonstone bolts",
+      "kind": "tipped_bolt",
+      "level": 71,
+      "xpPerSet": 82,
+      "inputs": [
+        {
+          "item": "Runite bolts",
+          "itemId": 9144,
+          "quantity": 10
+        },
+        {
+          "item": "Dragonstone bolt tips",
+          "itemId": 9193,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Dragonstone bolts",
+        "itemId": 9341,
+        "quantity": 10
+      },
+      "xpPerHour": 246000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragonstone bolts"
+    },
+    {
+      "id": "onyx-bolts",
+      "name": "Onyx bolts",
+      "kind": "tipped_bolt",
+      "level": 73,
+      "xpPerSet": 94,
+      "inputs": [
+        {
+          "item": "Runite bolts",
+          "itemId": 9144,
+          "quantity": 10
+        },
+        {
+          "item": "Onyx bolt tips",
+          "itemId": 9194,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Onyx bolts",
+        "itemId": 9342,
+        "quantity": 10
+      },
+      "xpPerHour": 282000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Onyx bolts"
+    },
+    {
+      "id": "amethyst-broad-bolts",
+      "name": "Amethyst broad bolts",
+      "kind": "tipped_bolt",
+      "level": 76,
+      "xpPerSet": 106,
+      "inputs": [
+        {
+          "item": "Broad bolts",
+          "itemId": 11875,
+          "quantity": 10
+        },
+        {
+          "item": "Amethyst bolt tips",
+          "itemId": 21338,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Amethyst broad bolts",
+        "itemId": 21316,
+        "quantity": 10
+      },
+      "xpPerHour": 318000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": "Broader Fletching (300 Slayer reward points)",
+      "wikiPage": "Amethyst broad bolts"
+    },
+    {
+      "id": "diamond-ascension-bolts",
+      "name": "Diamond ascension bolts",
+      "kind": "tipped_bolt",
+      "level": 86,
+      "xpPerSet": 70,
+      "inputs": [
+        {
+          "item": "Ascension bolts",
+          "itemId": 34684,
+          "quantity": 10
+        },
+        {
+          "item": "Diamond bolt tips",
+          "itemId": 9192,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Diamond ascension bolts",
+        "itemId": 34690,
+        "quantity": 10
+      },
+      "xpPerHour": 210000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Diamond ascension bolts"
+    },
+    {
+      "id": "onyx-ascension-bolts",
+      "name": "Onyx ascension bolts",
+      "kind": "tipped_bolt",
+      "level": 86,
+      "xpPerSet": 94,
+      "inputs": [
+        {
+          "item": "Ascension bolts",
+          "itemId": 34684,
+          "quantity": 10
+        },
+        {
+          "item": "Onyx bolt tips",
+          "itemId": 9194,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Onyx ascension bolts",
+        "itemId": 34702,
+        "quantity": 10
+      },
+      "xpPerHour": 282000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Onyx ascension bolts"
+    },
+    {
+      "id": "opal-dragon-bolts",
+      "name": "Opal dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 16,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Opal bolt tips",
+          "itemId": 45,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Opal dragon bolts",
+        "itemId": 21955,
+        "quantity": 10
+      },
+      "xpPerHour": 48000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Opal dragon bolts"
+    },
+    {
+      "id": "jade-dragon-bolts",
+      "name": "Jade dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 24,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Jade bolt tips",
+          "itemId": 9187,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Jade dragon bolts",
+        "itemId": 21957,
+        "quantity": 10
+      },
+      "xpPerHour": 72000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Jade dragon bolts"
+    },
+    {
+      "id": "pearl-dragon-bolts",
+      "name": "Pearl dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 32,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Pearl bolt tips",
+          "itemId": 46,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Pearl dragon bolts",
+        "itemId": 21959,
+        "quantity": 10
+      },
+      "xpPerHour": 96000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Pearl dragon bolts"
+    },
+    {
+      "id": "topaz-dragon-bolts",
+      "name": "Topaz dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 39,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Topaz bolt tips",
+          "itemId": 9188,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Topaz dragon bolts",
+        "itemId": 21961,
+        "quantity": 10
+      },
+      "xpPerHour": 120000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Topaz dragon bolts"
+    },
+    {
+      "id": "sapphire-dragon-bolts",
+      "name": "Sapphire dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 47,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Sapphire bolt tips",
+          "itemId": 9189,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Sapphire dragon bolts",
+        "itemId": 21963,
+        "quantity": 10
+      },
+      "xpPerHour": 141000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Sapphire dragon bolts"
+    },
+    {
+      "id": "emerald-dragon-bolts",
+      "name": "Emerald dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 55,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Emerald bolt tips",
+          "itemId": 9190,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Emerald dragon bolts",
+        "itemId": 21965,
+        "quantity": 10
+      },
+      "xpPerHour": 165000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Emerald dragon bolts"
+    },
+    {
+      "id": "ruby-dragon-bolts",
+      "name": "Ruby dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 63,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Ruby bolt tips",
+          "itemId": 9191,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Ruby dragon bolts",
+        "itemId": 21967,
+        "quantity": 10
+      },
+      "xpPerHour": 189000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Ruby dragon bolts"
+    },
+    {
+      "id": "diamond-dragon-bolts",
+      "name": "Diamond dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 70,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Diamond bolt tips",
+          "itemId": 9192,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Diamond dragon bolts",
+        "itemId": 21969,
+        "quantity": 10
+      },
+      "xpPerHour": 210000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Diamond dragon bolts"
+    },
+    {
+      "id": "dragonstone-dragon-bolts",
+      "name": "Dragonstone dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 82,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Dragonstone bolt tips",
+          "itemId": 9193,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Dragonstone dragon bolts",
+        "itemId": 21971,
+        "quantity": 10
+      },
+      "xpPerHour": 246000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragonstone dragon bolts"
+    },
+    {
+      "id": "onyx-dragon-bolts",
+      "name": "Onyx dragon bolts",
+      "kind": "tipped_bolt",
+      "level": 84,
+      "xpPerSet": 94,
+      "inputs": [
+        {
+          "item": "Dragon bolts",
+          "itemId": 21905,
+          "quantity": 10
+        },
+        {
+          "item": "Onyx bolt tips",
+          "itemId": 9194,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Onyx dragon bolts",
+        "itemId": 21973,
+        "quantity": 10
+      },
+      "xpPerHour": 282000,
+      "rateNote": "Assumes 3,000 actions of 10 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Onyx dragon bolts"
+    },
+    {
+      "id": "wasp-dart",
+      "name": "Wasp dart",
+      "kind": "dart",
+      "level": 1,
+      "xpPerSet": 5,
+      "inputs": [
+        {
+          "item": "Wasp sting",
+          "itemId": null,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Wasp dart",
+        "itemId": null,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Wasp dart"
+    },
+    {
+      "id": "bronze-dart",
+      "name": "Bronze dart",
+      "kind": "dart",
+      "level": 10,
+      "xpPerSet": 18,
+      "inputs": [
+        {
+          "item": "Bronze dart tip",
+          "itemId": 819,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Bronze dart",
+        "itemId": 806,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Bronze dart"
+    },
+    {
+      "id": "killer-wasp-dart",
+      "name": "Killer wasp dart",
+      "kind": "dart",
+      "level": 15,
+      "xpPerSet": 25,
+      "inputs": [
+        {
+          "item": "Killer wasp sting",
+          "itemId": null,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Killer wasp dart",
+        "itemId": null,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Killer wasp dart"
+    },
+    {
+      "id": "iron-dart",
+      "name": "Iron dart",
+      "kind": "dart",
+      "level": 22,
+      "xpPerSet": 38,
+      "inputs": [
+        {
+          "item": "Iron dart tip",
+          "itemId": 820,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Iron dart",
+        "itemId": 807,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Iron dart"
+    },
+    {
+      "id": "steel-dart",
+      "name": "Steel dart",
+      "kind": "dart",
+      "level": 37,
+      "xpPerSet": 75,
+      "inputs": [
+        {
+          "item": "Steel dart tip",
+          "itemId": 821,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Steel dart",
+        "itemId": 808,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Steel dart"
+    },
+    {
+      "id": "mithril-dart",
+      "name": "Mithril dart",
+      "kind": "dart",
+      "level": 52,
+      "xpPerSet": 112,
+      "inputs": [
+        {
+          "item": "Mithril dart tip",
+          "itemId": 822,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Mithril dart",
+        "itemId": 809,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Mithril dart"
+    },
+    {
+      "id": "adamant-dart",
+      "name": "Adamant dart",
+      "kind": "dart",
+      "level": 67,
+      "xpPerSet": 150,
+      "inputs": [
+        {
+          "item": "Adamant dart tip",
+          "itemId": 823,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Adamant dart",
+        "itemId": 810,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Adamant dart"
+    },
+    {
+      "id": "rune-dart",
+      "name": "Rune dart",
+      "kind": "dart",
+      "level": 81,
+      "xpPerSet": 188,
+      "inputs": [
+        {
+          "item": "Rune dart tip",
+          "itemId": 824,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Rune dart",
+        "itemId": 811,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Rune dart"
+    },
+    {
+      "id": "amethyst-dart",
+      "name": "Amethyst dart",
+      "kind": "dart",
+      "level": 90,
+      "xpPerSet": 210,
+      "inputs": [
+        {
+          "item": "Amethyst dart tip",
+          "itemId": 25853,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Amethyst dart",
+        "itemId": 25849,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Amethyst dart"
+    },
+    {
+      "id": "dragon-dart",
+      "name": "Dragon dart",
+      "kind": "dart",
+      "level": 95,
+      "xpPerSet": 250,
+      "inputs": [
+        {
+          "item": "Dragon dart tip",
+          "itemId": 11232,
+          "quantity": 10
+        },
+        {
+          "item": "Feather",
+          "itemId": 314,
+          "quantity": 10
+        }
+      ],
+      "output": {
+        "item": "Dragon dart",
+        "itemId": 11230,
+        "quantity": 10
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragon dart"
+    },
+    {
+      "id": "bronze-javelin",
+      "name": "Bronze javelin",
+      "kind": "javelin",
+      "level": 3,
+      "xpPerSet": 15,
+      "inputs": [
+        {
+          "item": "Bronze javelin tips",
+          "itemId": 19570,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Bronze javelin",
+        "itemId": 825,
+        "quantity": 15
+      },
+      "xpPerHour": 45000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Bronze javelin"
+    },
+    {
+      "id": "iron-javelin",
+      "name": "Iron javelin",
+      "kind": "javelin",
+      "level": 17,
+      "xpPerSet": 30,
+      "inputs": [
+        {
+          "item": "Iron javelin tips",
+          "itemId": 19572,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Iron javelin",
+        "itemId": 826,
+        "quantity": 15
+      },
+      "xpPerHour": 90000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Iron javelin"
+    },
+    {
+      "id": "steel-javelin",
+      "name": "Steel javelin",
+      "kind": "javelin",
+      "level": 32,
+      "xpPerSet": 75,
+      "inputs": [
+        {
+          "item": "Steel javelin tips",
+          "itemId": 19574,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Steel javelin",
+        "itemId": 827,
+        "quantity": 15
+      },
+      "xpPerHour": 225000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Steel javelin"
+    },
+    {
+      "id": "mithril-javelin",
+      "name": "Mithril javelin",
+      "kind": "javelin",
+      "level": 47,
+      "xpPerSet": 120,
+      "inputs": [
+        {
+          "item": "Mithril javelin tips",
+          "itemId": 19576,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Mithril javelin",
+        "itemId": 828,
+        "quantity": 15
+      },
+      "xpPerHour": 360000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Mithril javelin"
+    },
+    {
+      "id": "adamant-javelin",
+      "name": "Adamant javelin",
+      "kind": "javelin",
+      "level": 62,
+      "xpPerSet": 150,
+      "inputs": [
+        {
+          "item": "Adamant javelin tips",
+          "itemId": 19578,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Adamant javelin",
+        "itemId": 829,
+        "quantity": 15
+      },
+      "xpPerHour": 450000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Adamant javelin"
+    },
+    {
+      "id": "rune-javelin",
+      "name": "Rune javelin",
+      "kind": "javelin",
+      "level": 77,
+      "xpPerSet": 187.5,
+      "inputs": [
+        {
+          "item": "Rune javelin tips",
+          "itemId": 19580,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Rune javelin",
+        "itemId": 830,
+        "quantity": 15
+      },
+      "xpPerHour": 558000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Rune javelin"
+    },
+    {
+      "id": "amethyst-javelin",
+      "name": "Amethyst javelin",
+      "kind": "javelin",
+      "level": 84,
+      "xpPerSet": 202.5,
+      "inputs": [
+        {
+          "item": "Amethyst javelin tips",
+          "itemId": 21352,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Amethyst javelin",
+        "itemId": 21318,
+        "quantity": 15
+      },
+      "xpPerHour": 607500,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Amethyst javelin"
+    },
+    {
+      "id": "dragon-javelin",
+      "name": "Dragon javelin",
+      "kind": "javelin",
+      "level": 92,
+      "xpPerSet": 225,
+      "inputs": [
+        {
+          "item": "Dragon javelin tips",
+          "itemId": 19582,
+          "quantity": 15
+        },
+        {
+          "item": "Javelin shaft",
+          "itemId": 19584,
+          "quantity": 15
+        }
+      ],
+      "output": {
+        "item": "Dragon javelin",
+        "itemId": 19484,
+        "quantity": 15
+      },
+      "xpPerHour": 675000,
+      "rateNote": "Assumes 3,000 actions of 15 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Dragon javelin"
+    },
+    {
+      "id": "kebbit-bolts",
+      "name": "Kebbit bolts",
+      "kind": "other",
+      "level": 32,
+      "xpPerSet": 5.8,
+      "inputs": [
+        {
+          "item": "Kebbit spike",
+          "itemId": 10105,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Kebbit bolts",
+        "itemId": 10158,
+        "quantity": 12
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Kebbit bolts"
+    },
+    {
+      "id": "long-kebbit-bolts",
+      "name": "Long kebbit bolts",
+      "kind": "other",
+      "level": 42,
+      "xpPerSet": 7.9,
+      "inputs": [
+        {
+          "item": "Long kebbit spike",
+          "itemId": 10107,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Long kebbit bolts",
+        "itemId": 10159,
+        "quantity": 12
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Long kebbit bolts"
+    },
+    {
+      "id": "sunlight-antler-bolts",
+      "name": "Sunlight antler bolts",
+      "kind": "other",
+      "level": 62,
+      "xpPerSet": 10,
+      "inputs": [
+        {
+          "item": "Sunlight antelope antler",
+          "itemId": 29168,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Sunlight antler bolts",
+        "itemId": 28872,
+        "quantity": 12
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Sunlight antler bolts"
+    },
+    {
+      "id": "moonlight-antler-bolts",
+      "name": "Moonlight antler bolts",
+      "kind": "other",
+      "level": 72,
+      "xpPerSet": 12.1,
+      "inputs": [
+        {
+          "item": "Moonlight antelope antler",
+          "itemId": 29171,
+          "quantity": 1
+        }
+      ],
+      "output": {
+        "item": "Moonlight antler bolts",
+        "itemId": 28878,
+        "quantity": 12
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Moonlight antler bolts"
+    },
+    {
+      "id": "atlatl-dart",
+      "name": "Atlatl dart",
+      "kind": "other",
+      "level": 74,
+      "xpPerSet": 30,
+      "inputs": [
+        {
+          "item": "Headless atlatl dart",
+          "itemId": 31010,
+          "quantity": 20
+        },
+        {
+          "item": "Atlatl dart tips",
+          "itemId": 30998,
+          "quantity": 20
+        }
+      ],
+      "output": {
+        "item": "Atlatl dart",
+        "itemId": 28991,
+        "quantity": 20
+      },
+      "xpPerHour": null,
+      "rateNote": "",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Atlatl dart"
+    },
+    {
+      "id": "hunters-spear",
+      "name": "Hunter's spear",
+      "kind": "other",
+      "level": 60,
+      "xpPerSet": 9.5,
+      "inputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        },
+        {
+          "item": "Jerboa tail",
+          "itemId": 29166,
+          "quantity": 5
+        },
+        {
+          "item": "Hunter spear tips",
+          "itemId": 29311,
+          "quantity": 5
+        }
+      ],
+      "output": {
+        "item": "Hunter's spear",
+        "itemId": 29305,
+        "quantity": 5
+      },
+      "xpPerHour": 19000,
+      "rateNote": "Assumes 2,000 actions of 5 per hour.",
+      "note": "",
+      "requirement": null,
+      "wikiPage": "Hunter's spear"
+    }
+  ]
+}

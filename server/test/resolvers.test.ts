@@ -1968,4 +1968,124 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('joins live prices onto the Fletching tabs by item id', async () => {
+    const stamp = {
+      skill: 'fletching' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const grass = { item: 'Snape grass', itemId: 231, quantity: 2 };
+    // Same name as a traded item, but no id: untradeable, so never priced by name.
+    const untradeable = { item: 'Runite ore', itemId: null, quantity: 1 };
+    const r = await run(
+      `{ fletchingHub {
+        bows { syncedAt bows { id kind wikiUrl steps { kind inputs { quantity price { high } } output { price { low } } } } }
+        projectiles { dartTipQuest projectiles { id kind inputs { price { high } } output { quantity } } }
+        valeTotems { level tiers { id logPrice { high } decorations { item level } } rewards { id } }
+      } }`,
+      fixtureLoaders({
+        loadFletchingBows: () => ({
+          ...stamp,
+          bows: [
+            {
+              id: 'comp-ogre-bow',
+              name: 'Comp ogre bow',
+              kind: 'ogre_bow',
+              level: 30,
+              log: 'Achey tree logs',
+              steps: [{ kind: 'cut', xp: 45, inputs: [grass], output: untradeable }],
+              requirement: 'Zogre Flesh Eaters (partial)',
+              wikiPage: 'Comp ogre bow',
+            },
+          ],
+        }),
+        loadFletchingProjectiles: () => ({
+          ...stamp,
+          dartTipQuest: 'The Tourist Trap',
+          projectiles: [
+            {
+              id: 'opal-bolts',
+              name: 'Opal bolts',
+              kind: 'tipped_bolt',
+              level: 11,
+              xpPerSet: 16,
+              inputs: [grass, untradeable],
+              output: { item: 'Opal bolts', itemId: 879, quantity: 10 },
+              xpPerHour: 48000,
+              rateNote: '',
+              note: '',
+              requirement: null,
+              wikiPage: 'Opal bolts',
+            },
+          ],
+        }),
+        loadFletchingValeTotems: () => ({
+          ...stamp,
+          level: 20,
+          miniquest: 'Vale Totems (miniquest)',
+          offeringsPerRoll: 100,
+          decorationsPerTotem: 4,
+          tiers: [
+            {
+              id: 'oak',
+              name: 'Oak',
+              log: 'Snape grass',
+              logItemId: 231,
+              level: 20,
+              buildXp: 12.5,
+              decorationXp: 51.2,
+              xpPerTotem: 254.8,
+              visits: 2,
+              offerings: 20,
+              decorations: [{ item: 'Oak stock', itemId: 9442, level: 24 }],
+            },
+          ],
+          rewards: [],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.fletchingHub).toEqual({
+      bows: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        bows: [
+          {
+            id: 'comp-ogre-bow',
+            kind: 'ogre_bow',
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Comp_ogre_bow',
+            steps: [
+              {
+                kind: 'cut',
+                inputs: [{ quantity: 2, price: { high: 300 } }],
+                output: { price: null },
+              },
+            ],
+          },
+        ],
+      },
+      projectiles: {
+        dartTipQuest: 'The Tourist Trap',
+        projectiles: [
+          {
+            id: 'opal-bolts',
+            kind: 'tipped_bolt',
+            inputs: [{ price: { high: 300 } }, { price: null }],
+            output: { quantity: 10 },
+          },
+        ],
+      },
+      valeTotems: {
+        level: 20,
+        tiers: [
+          {
+            id: 'oak',
+            logPrice: { high: 300 },
+            decorations: [{ item: 'Oak stock', level: 24 }],
+          },
+        ],
+        rewards: [],
+      },
+    });
+  });
 });

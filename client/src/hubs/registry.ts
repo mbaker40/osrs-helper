@@ -115,5 +115,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'hides', label: 'Hides and leather', load: () => import('./crafting/HidesTab') },
     { id: 'gems', label: 'Gems', load: () => import('./crafting/GemsTab') },
   ],
+  fletching: [
+    { id: 'bows', label: 'Bows', load: () => import('./fletching/BowsTab') },
+    { id: 'projectiles', label: 'Projectiles', load: () => import('./fletching/ProjectilesTab') },
+    { id: 'vale-totems', label: 'Vale Totems', load: () => import('./fletching/ValeTotemsTab') },
+  ],
   // hub-registry:insert
 };

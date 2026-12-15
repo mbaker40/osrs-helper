@@ -4,6 +4,7 @@ import type { BirdhouseTierModel } from '../skills/hunter/index.js';
 import type { ContractTierModel } from '../skills/construction/index.js';
 import type { RangedAmmoModel, RangedEnchantedBoltModel } from '../skills/ranged/index.js';
 import type { RemainsXpModel } from '../skills/prayer/index.js';
+import type { FletchingItemModel, ValeTotemModel } from '../skills/fletching/index.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
@@ -1117,6 +1118,119 @@ export type FishingTempoross = {
   xpPerAction: Array<TemporossActionXp>;
 };
 
+/** A finished bow, crossbow or shield and the stages of making it. */
+export type FletchingBow = {
+  __typename?: 'FletchingBow';
+  id: Scalars['ID']['output'];
+  kind: FletchingBowKind;
+  level: Scalars['Int']['output'];
+  log: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  /** Quest or unlock needed. Null when the Wiki names none. */
+  requirement?: Maybe<Scalars['String']['output']>;
+  /** The cut first, the string last. A shield has only the cut. */
+  steps: Array<FletchingStep>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FletchingBowKind =
+  | 'crossbow'
+  | 'longbow'
+  | 'ogre_bow'
+  | 'shield'
+  | 'shortbow';
+
+export type FletchingBows = {
+  __typename?: 'FletchingBows';
+  /** Bows, then crossbows, then shields, in the Wiki's order. */
+  bows: Array<FletchingBow>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:fletching` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FletchingHub = {
+  __typename?: 'FletchingHub';
+  bows: FletchingBows;
+  projectiles: FletchingProjectiles;
+  valeTotems: FletchingValeTotems;
+};
+
+export type FletchingItem = {
+  __typename?: 'FletchingItem';
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Null for an untradeable item. */
+  price?: Maybe<ItemPrice>;
+  quantity: Scalars['Float']['output'];
+};
+
+export type FletchingProjectile = {
+  __typename?: 'FletchingProjectile';
+  id: Scalars['ID']['output'];
+  /** Materials for one set. */
+  inputs: Array<FletchingItem>;
+  kind: FletchingProjectileKind;
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  note: Scalars['String']['output'];
+  /** The finished items. Its quantity is the set size. */
+  output: FletchingItem;
+  /** What the rate assumes. Empty when the Wiki does not say. */
+  rateNote: Scalars['String']['output'];
+  requirement?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** The Wiki table's rate. Null when the table gives none. */
+  xpPerHour?: Maybe<Scalars['Float']['output']>;
+  xpPerSet: Scalars['Float']['output'];
+};
+
+export type FletchingProjectileKind =
+  | 'arrow'
+  | 'bolt'
+  | 'dart'
+  | 'javelin'
+  | 'ogre_arrow'
+  | 'other'
+  | 'tipped_bolt';
+
+export type FletchingProjectiles = {
+  __typename?: 'FletchingProjectiles';
+  /** Quest needed to smith dart tips. Fletching darts does not need it. */
+  dartTipQuest?: Maybe<Scalars['String']['output']>;
+  projectiles: Array<FletchingProjectile>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+/** One stage, which makes one item. */
+export type FletchingStep = {
+  __typename?: 'FletchingStep';
+  inputs: Array<FletchingItem>;
+  kind: FletchingStepKind;
+  output: FletchingItem;
+  xp: Scalars['Float']['output'];
+};
+
+export type FletchingStepKind =
+  | 'cut'
+  | 'limbs'
+  | 'string';
+
+export type FletchingValeTotems = {
+  __typename?: 'FletchingValeTotems';
+  decorationsPerTotem?: Maybe<Scalars['Int']['output']>;
+  /** Fletching level to take part. Null until the snapshot has been synced. */
+  level?: Maybe<Scalars['Int']['output']>;
+  miniquest?: Maybe<Scalars['String']['output']>;
+  /** Offerings used by one rummage, which also gives one research point. */
+  offeringsPerRoll?: Maybe<Scalars['Int']['output']>;
+  rewards: Array<ValeTotemReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  tiers: Array<ValeTotem>;
+};
+
 /** One line of the Forestry Shop's stock table. */
 export type ForestryReward = {
   __typename?: 'ForestryReward';
@@ -1801,6 +1915,8 @@ export type Query = {
   firemakingHub: FiremakingHub;
   /** Fishing unique tabs: fishing spots, Tempoross and the fish table. */
   fishingHub: FishingHub;
+  /** Fletching unique tabs: bows, projectiles and Vale Totems. */
+  fletchingHub: FletchingHub;
   /** The Gear tab of the Strength, Ranged and Magic hubs. Other skills get an empty list. */
   gear: GearTab;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
@@ -2907,6 +3023,50 @@ export type Tier = {
   sailing: Scalars['Int']['output'];
 };
 
+/** One wood a totem can be made of: one log, plus decorations of the same wood. */
+export type ValeTotem = {
+  __typename?: 'ValeTotem';
+  /** XP for the build and for each of the three carvings. */
+  buildXp: Scalars['Float']['output'];
+  /** XP for each decoration. */
+  decorationXp: Scalars['Float']['output'];
+  decorations: Array<ValeTotemDecoration>;
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  log: Scalars['String']['output'];
+  logPrice?: Maybe<ItemPrice>;
+  name: Scalars['String']['output'];
+  /** Offerings over all visits, fully decorated. */
+  offerings: Scalars['Int']['output'];
+  /** Ent visits before it has to be rebuilt. */
+  visits: Scalars['Int']['output'];
+  xpPerTotem: Scalars['Float']['output'];
+};
+
+export type ValeTotemDecoration = {
+  __typename?: 'ValeTotemDecoration';
+  item: Scalars['String']['output'];
+  /** Fletching level to make it. */
+  level: Scalars['Int']['output'];
+};
+
+export type ValeTotemReward = {
+  __typename?: 'ValeTotemReward';
+  /** Chance from one rummage, e.g. 0.005. */
+  chance: Scalars['Float']['output'];
+  /** Vale Research Points. Null when the shop does not sell it. */
+  cost?: Maybe<Scalars['Int']['output']>;
+  description: Scalars['String']['output'];
+  /** Stable id from the Wiki item name. The owned tick of a unique is vale-totems-<id>. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  quantityHigh: Scalars['Int']['output'];
+  quantityLow: Scalars['Int']['output'];
+  /** On the unique roll, not the loot table. */
+  unique: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type WoodcuttingAxes = {
   __typename?: 'WoodcuttingAxes';
   /** In the Wiki's order: standard, felling, then other axes, each lowest level first. */
@@ -3141,6 +3301,17 @@ export type ResolversTypes = ResolversObject<{
   FishingSpot: ResolverTypeWrapper<FishingSpot>;
   FishingSpots: ResolverTypeWrapper<FishingSpots>;
   FishingTempoross: ResolverTypeWrapper<FishingTempoross>;
+  FletchingBow: ResolverTypeWrapper<Omit<FletchingBow, 'steps'> & { steps: Array<ResolversTypes['FletchingStep']> }>;
+  FletchingBowKind: FletchingBowKind;
+  FletchingBows: ResolverTypeWrapper<Omit<FletchingBows, 'bows'> & { bows: Array<ResolversTypes['FletchingBow']> }>;
+  FletchingHub: ResolverTypeWrapper<Omit<FletchingHub, 'bows' | 'projectiles' | 'valeTotems'> & { bows: ResolversTypes['FletchingBows'], projectiles: ResolversTypes['FletchingProjectiles'], valeTotems: ResolversTypes['FletchingValeTotems'] }>;
+  FletchingItem: ResolverTypeWrapper<FletchingItemModel>;
+  FletchingProjectile: ResolverTypeWrapper<Omit<FletchingProjectile, 'inputs' | 'output'> & { inputs: Array<ResolversTypes['FletchingItem']>, output: ResolversTypes['FletchingItem'] }>;
+  FletchingProjectileKind: FletchingProjectileKind;
+  FletchingProjectiles: ResolverTypeWrapper<Omit<FletchingProjectiles, 'projectiles'> & { projectiles: Array<ResolversTypes['FletchingProjectile']> }>;
+  FletchingStep: ResolverTypeWrapper<Omit<FletchingStep, 'inputs' | 'output'> & { inputs: Array<ResolversTypes['FletchingItem']>, output: ResolversTypes['FletchingItem'] }>;
+  FletchingStepKind: FletchingStepKind;
+  FletchingValeTotems: ResolverTypeWrapper<Omit<FletchingValeTotems, 'tiers'> & { tiers: Array<ResolversTypes['ValeTotem']> }>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
   ForestryReward: ResolverTypeWrapper<ForestryReward>;
   GearItem: ResolverTypeWrapper<GearItem>;
@@ -3285,6 +3456,9 @@ export type ResolversTypes = ResolversObject<{
   TemporossPoints: ResolverTypeWrapper<TemporossPoints>;
   TemporossRate: ResolverTypeWrapper<TemporossRate>;
   Tier: ResolverTypeWrapper<Tier>;
+  ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
+  ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
+  ValeTotemReward: ResolverTypeWrapper<ValeTotemReward>;
   WoodcuttingAxes: ResolverTypeWrapper<WoodcuttingAxes>;
   WoodcuttingForestry: ResolverTypeWrapper<WoodcuttingForestry>;
   WoodcuttingHub: ResolverTypeWrapper<WoodcuttingHub>;
@@ -3378,6 +3552,14 @@ export type ResolversParentTypes = ResolversObject<{
   FishingSpot: FishingSpot;
   FishingSpots: FishingSpots;
   FishingTempoross: FishingTempoross;
+  FletchingBow: Omit<FletchingBow, 'steps'> & { steps: Array<ResolversParentTypes['FletchingStep']> };
+  FletchingBows: Omit<FletchingBows, 'bows'> & { bows: Array<ResolversParentTypes['FletchingBow']> };
+  FletchingHub: Omit<FletchingHub, 'bows' | 'projectiles' | 'valeTotems'> & { bows: ResolversParentTypes['FletchingBows'], projectiles: ResolversParentTypes['FletchingProjectiles'], valeTotems: ResolversParentTypes['FletchingValeTotems'] };
+  FletchingItem: FletchingItemModel;
+  FletchingProjectile: Omit<FletchingProjectile, 'inputs' | 'output'> & { inputs: Array<ResolversParentTypes['FletchingItem']>, output: ResolversParentTypes['FletchingItem'] };
+  FletchingProjectiles: Omit<FletchingProjectiles, 'projectiles'> & { projectiles: Array<ResolversParentTypes['FletchingProjectile']> };
+  FletchingStep: Omit<FletchingStep, 'inputs' | 'output'> & { inputs: Array<ResolversParentTypes['FletchingItem']>, output: ResolversParentTypes['FletchingItem'] };
+  FletchingValeTotems: Omit<FletchingValeTotems, 'tiers'> & { tiers: Array<ResolversParentTypes['ValeTotem']> };
   Float: Scalars['Float']['output'];
   ForestryReward: ForestryReward;
   GearItem: GearItem;
@@ -3510,6 +3692,9 @@ export type ResolversParentTypes = ResolversObject<{
   TemporossPoints: TemporossPoints;
   TemporossRate: TemporossRate;
   Tier: Tier;
+  ValeTotem: ValeTotemModel;
+  ValeTotemDecoration: ValeTotemDecoration;
+  ValeTotemReward: ValeTotemReward;
   WoodcuttingAxes: WoodcuttingAxes;
   WoodcuttingForestry: WoodcuttingForestry;
   WoodcuttingHub: WoodcuttingHub;
@@ -4269,6 +4454,76 @@ export type FishingTemporossResolvers<ContextType = Context, ParentType extends 
   xpPerAction?: Resolver<Array<ResolversTypes['TemporossActionXp']>, ParentType, ContextType>;
 }>;
 
+export type FletchingBowResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingBow'] = ResolversParentTypes['FletchingBow']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['FletchingBowKind'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  log?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirement?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  steps?: Resolver<Array<ResolversTypes['FletchingStep']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FletchingBowsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingBows'] = ResolversParentTypes['FletchingBows']> = ResolversObject<{
+  bows?: Resolver<Array<ResolversTypes['FletchingBow']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FletchingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingHub'] = ResolversParentTypes['FletchingHub']> = ResolversObject<{
+  bows?: Resolver<ResolversTypes['FletchingBows'], ParentType, ContextType>;
+  projectiles?: Resolver<ResolversTypes['FletchingProjectiles'], ParentType, ContextType>;
+  valeTotems?: Resolver<ResolversTypes['FletchingValeTotems'], ParentType, ContextType>;
+}>;
+
+export type FletchingItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingItem'] = ResolversParentTypes['FletchingItem']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FletchingProjectileResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingProjectile'] = ResolversParentTypes['FletchingProjectile']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['FletchingItem']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['FletchingProjectileKind'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  output?: Resolver<ResolversTypes['FletchingItem'], ParentType, ContextType>;
+  rateNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirement?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPerHour?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  xpPerSet?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FletchingProjectilesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingProjectiles'] = ResolversParentTypes['FletchingProjectiles']> = ResolversObject<{
+  dartTipQuest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  projectiles?: Resolver<Array<ResolversTypes['FletchingProjectile']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FletchingStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingStep'] = ResolversParentTypes['FletchingStep']> = ResolversObject<{
+  inputs?: Resolver<Array<ResolversTypes['FletchingItem']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['FletchingStepKind'], ParentType, ContextType>;
+  output?: Resolver<ResolversTypes['FletchingItem'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FletchingValeTotemsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FletchingValeTotems'] = ResolversParentTypes['FletchingValeTotems']> = ResolversObject<{
+  decorationsPerTotem?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  miniquest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  offeringsPerRoll?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  rewards?: Resolver<Array<ResolversTypes['ValeTotemReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tiers?: Resolver<Array<ResolversTypes['ValeTotem']>, ParentType, ContextType>;
+}>;
+
 export type ForestryRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ForestryReward'] = ResolversParentTypes['ForestryReward']> = ResolversObject<{
   barkCost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
@@ -4738,6 +4993,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
   firemakingHub?: Resolver<ResolversTypes['FiremakingHub'], ParentType, ContextType>;
   fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
+  fletchingHub?: Resolver<ResolversTypes['FletchingHub'], ParentType, ContextType>;
   gear?: Resolver<ResolversTypes['GearTab'], ParentType, ContextType, RequireFields<QueryGearArgs, 'skill'>>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
   hitpointsHub?: Resolver<ResolversTypes['HitpointsHub'], ParentType, ContextType>;
@@ -5407,6 +5663,37 @@ export type TierResolvers<ContextType = Context, ParentType extends ResolversPar
   sailing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
+export type ValeTotemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ValeTotem'] = ResolversParentTypes['ValeTotem']> = ResolversObject<{
+  buildXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  decorationXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  decorations?: Resolver<Array<ResolversTypes['ValeTotemDecoration']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  log?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  logPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  offerings?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  visits?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  xpPerTotem?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type ValeTotemDecorationResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ValeTotemDecoration'] = ResolversParentTypes['ValeTotemDecoration']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type ValeTotemRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ValeTotemReward'] = ResolversParentTypes['ValeTotemReward']> = ResolversObject<{
+  chance?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  cost?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quantityHigh?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quantityLow?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type WoodcuttingAxesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingAxes'] = ResolversParentTypes['WoodcuttingAxes']> = ResolversObject<{
   axes?: Resolver<Array<ResolversTypes['Axe']>, ParentType, ContextType>;
   sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
@@ -5539,6 +5826,14 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   FishingSpot?: FishingSpotResolvers<ContextType>;
   FishingSpots?: FishingSpotsResolvers<ContextType>;
   FishingTempoross?: FishingTemporossResolvers<ContextType>;
+  FletchingBow?: FletchingBowResolvers<ContextType>;
+  FletchingBows?: FletchingBowsResolvers<ContextType>;
+  FletchingHub?: FletchingHubResolvers<ContextType>;
+  FletchingItem?: FletchingItemResolvers<ContextType>;
+  FletchingProjectile?: FletchingProjectileResolvers<ContextType>;
+  FletchingProjectiles?: FletchingProjectilesResolvers<ContextType>;
+  FletchingStep?: FletchingStepResolvers<ContextType>;
+  FletchingValeTotems?: FletchingValeTotemsResolvers<ContextType>;
   ForestryReward?: ForestryRewardResolvers<ContextType>;
   GearItem?: GearItemResolvers<ContextType>;
   GearRequirements?: GearRequirementsResolvers<ContextType>;
@@ -5666,6 +5961,9 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   TemporossPoints?: TemporossPointsResolvers<ContextType>;
   TemporossRate?: TemporossRateResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
+  ValeTotem?: ValeTotemResolvers<ContextType>;
+  ValeTotemDecoration?: ValeTotemDecorationResolvers<ContextType>;
+  ValeTotemReward?: ValeTotemRewardResolvers<ContextType>;
   WoodcuttingAxes?: WoodcuttingAxesResolvers<ContextType>;
   WoodcuttingForestry?: WoodcuttingForestryResolvers<ContextType>;
   WoodcuttingHub?: WoodcuttingHubResolvers<ContextType>;

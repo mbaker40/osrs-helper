@@ -1,0 +1,430 @@
+{
+  "skill": "fletching",
+  "syncedAt": "2026-12-15T23:45:26.007Z",
+  "sources": [
+    {
+      "label": "Vale Totems",
+      "url": "https://oldschool.runescape.wiki/w/Vale_Totems?action=raw"
+    },
+    {
+      "label": "Template:Vale Totem creation",
+      "url": "https://oldschool.runescape.wiki/w/Template:Vale_Totem_creation?action=raw"
+    },
+    {
+      "label": "Vale offerings",
+      "url": "https://oldschool.runescape.wiki/w/Vale_offerings?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "level": 20,
+  "miniquest": "Vale Totems (miniquest)",
+  "offeringsPerRoll": 100,
+  "decorationsPerTotem": 4,
+  "tiers": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "log": "Oak logs",
+      "logItemId": 1521,
+      "level": 20,
+      "buildXp": 12.5,
+      "decorationXp": 51.2,
+      "xpPerTotem": 254.8,
+      "visits": 2,
+      "offerings": 20,
+      "decorations": [
+        {
+          "item": "Oak shortbow (u)",
+          "level": 20,
+          "itemId": 54
+        },
+        {
+          "item": "Oak shortbow",
+          "level": 20,
+          "itemId": 843
+        },
+        {
+          "item": "Oak longbow (u)",
+          "level": 25,
+          "itemId": 56
+        },
+        {
+          "item": "Oak longbow",
+          "level": 25,
+          "itemId": 845
+        },
+        {
+          "item": "Oak shield",
+          "level": 27,
+          "itemId": 22251
+        },
+        {
+          "item": "Oak stock",
+          "level": 24,
+          "itemId": 9442
+        }
+      ]
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "log": "Willow logs",
+      "logItemId": 1519,
+      "level": 35,
+      "buildXp": 31.7,
+      "decorationXp": 126.9,
+      "xpPerTotem": 634.4,
+      "visits": 3,
+      "offerings": 30,
+      "decorations": [
+        {
+          "item": "Willow shortbow (u)",
+          "level": 35,
+          "itemId": 60
+        },
+        {
+          "item": "Willow shortbow",
+          "level": 35,
+          "itemId": 849
+        },
+        {
+          "item": "Willow longbow (u)",
+          "level": 40,
+          "itemId": 58
+        },
+        {
+          "item": "Willow longbow",
+          "level": 40,
+          "itemId": 847
+        },
+        {
+          "item": "Willow shield",
+          "level": 42,
+          "itemId": 22254
+        },
+        {
+          "item": "Willow stock",
+          "level": 39,
+          "itemId": 9444
+        }
+      ]
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "log": "Maple logs",
+      "logItemId": 1517,
+      "level": 50,
+      "buildXp": 50.8,
+      "decorationXp": 201,
+      "xpPerTotem": 1007.2,
+      "visits": 4,
+      "offerings": 40,
+      "decorations": [
+        {
+          "item": "Maple shortbow (u)",
+          "level": 50,
+          "itemId": 64
+        },
+        {
+          "item": "Maple shortbow",
+          "level": 50,
+          "itemId": 853
+        },
+        {
+          "item": "Maple longbow (u)",
+          "level": 55,
+          "itemId": 62
+        },
+        {
+          "item": "Maple longbow",
+          "level": 55,
+          "itemId": 851
+        },
+        {
+          "item": "Maple shield",
+          "level": 57,
+          "itemId": 22257
+        },
+        {
+          "item": "Maple stock",
+          "level": 54,
+          "itemId": 9448
+        }
+      ]
+    },
+    {
+      "id": "yew",
+      "name": "Yew",
+      "log": "Yew logs",
+      "logItemId": 1515,
+      "level": 65,
+      "buildXp": 82.6,
+      "decorationXp": 326.2,
+      "xpPerTotem": 1635.2,
+      "visits": 5,
+      "offerings": 65,
+      "decorations": [
+        {
+          "item": "Yew shortbow (u)",
+          "level": 65,
+          "itemId": 68
+        },
+        {
+          "item": "Yew shortbow",
+          "level": 65,
+          "itemId": 857
+        },
+        {
+          "item": "Yew longbow (u)",
+          "level": 70,
+          "itemId": 66
+        },
+        {
+          "item": "Yew longbow",
+          "level": 70,
+          "itemId": 855
+        },
+        {
+          "item": "Yew shield",
+          "level": 72,
+          "itemId": 22260
+        },
+        {
+          "item": "Yew stock",
+          "level": 69,
+          "itemId": 9452
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "log": "Magic logs",
+      "logItemId": 1513,
+      "level": 80,
+      "buildXp": 156.1,
+      "decorationXp": 619.8,
+      "xpPerTotem": 3103.6,
+      "visits": 6,
+      "offerings": 90,
+      "decorations": [
+        {
+          "item": "Magic shortbow (u)",
+          "level": 80,
+          "itemId": 72
+        },
+        {
+          "item": "Magic shortbow",
+          "level": 80,
+          "itemId": 861
+        },
+        {
+          "item": "Magic longbow (u)",
+          "level": 85,
+          "itemId": 70
+        },
+        {
+          "item": "Magic longbow",
+          "level": 85,
+          "itemId": 859
+        },
+        {
+          "item": "Magic shield",
+          "level": 87,
+          "itemId": 22263
+        },
+        {
+          "item": "Magic stock",
+          "level": 78,
+          "itemId": 21952
+        }
+      ]
+    },
+    {
+      "id": "redwood",
+      "name": "Redwood",
+      "log": "Redwood logs",
+      "logItemId": 19669,
+      "level": 90,
+      "buildXp": 221.3,
+      "decorationXp": 725.5,
+      "xpPerTotem": 3787.2,
+      "visits": 7,
+      "offerings": 105,
+      "decorations": [
+        {
+          "item": "Redwood hiking staff",
+          "level": 90,
+          "itemId": 31049
+        },
+        {
+          "item": "Redwood shield",
+          "level": 92,
+          "itemId": 22266
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "bow-string-spool",
+      "name": "Bow string spool",
+      "itemId": null,
+      "chance": 0.005,
+      "cost": 250,
+      "quantityLow": 1,
+      "quantityHigh": 1,
+      "unique": true,
+      "description": "A spool for holding many bow strings.",
+      "wikiPage": "Bow string spool"
+    },
+    {
+      "id": "fletching-knife",
+      "name": "Fletching knife",
+      "itemId": null,
+      "chance": 0.003,
+      "cost": 350,
+      "quantityLow": 1,
+      "quantityHigh": 1,
+      "unique": true,
+      "description": "A crafty looking knife.",
+      "wikiPage": "Fletching knife"
+    },
+    {
+      "id": "greenman-mask",
+      "name": "Greenman mask",
+      "itemId": 31034,
+      "chance": 0.002,
+      "cost": 500,
+      "quantityLow": 1,
+      "quantityHigh": 1,
+      "unique": true,
+      "description": "Makes you feel at one with nature.",
+      "wikiPage": "Greenman mask"
+    },
+    {
+      "id": "dirty-arrowtips",
+      "name": "Dirty arrowtips",
+      "itemId": null,
+      "chance": 0.200501,
+      "cost": null,
+      "quantityLow": 26,
+      "quantityHigh": 32,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Dirty arrowtips"
+    },
+    {
+      "id": "ent-branch",
+      "name": "Ent branch",
+      "itemId": 31032,
+      "chance": 0.162907,
+      "cost": 20,
+      "quantityLow": 1,
+      "quantityHigh": 1,
+      "unique": false,
+      "description": "A branch from an ent.",
+      "wikiPage": "Ent branch"
+    },
+    {
+      "id": "bale-of-flax",
+      "name": "Bale of flax",
+      "itemId": 31045,
+      "chance": 0.125313,
+      "cost": null,
+      "quantityLow": 5,
+      "quantityHigh": 6,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Bale of flax"
+    },
+    {
+      "id": "blessed-bone-shards",
+      "name": "Blessed bone shards",
+      "itemId": null,
+      "chance": 0.087719,
+      "cost": null,
+      "quantityLow": 70,
+      "quantityHigh": 90,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Blessed bone shards"
+    },
+    {
+      "id": "anima-infused-bark",
+      "name": "Anima-infused bark",
+      "itemId": null,
+      "chance": 0.062657,
+      "cost": null,
+      "quantityLow": 70,
+      "quantityHigh": 90,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Anima-infused bark"
+    },
+    {
+      "id": "feather",
+      "name": "Feather",
+      "itemId": 314,
+      "chance": 0.037594,
+      "cost": null,
+      "quantityLow": 400,
+      "quantityHigh": 500,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Feather"
+    },
+    {
+      "id": "magic-roots",
+      "name": "Magic roots",
+      "itemId": 6051,
+      "chance": 0.018045,
+      "cost": null,
+      "quantityLow": 2,
+      "quantityHigh": 3,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Magic roots"
+    },
+    {
+      "id": "yew-roots",
+      "name": "Yew roots",
+      "itemId": 6049,
+      "chance": 0.018045,
+      "cost": null,
+      "quantityLow": 3,
+      "quantityHigh": 4,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Yew roots"
+    },
+    {
+      "id": "maple-roots",
+      "name": "Maple roots",
+      "itemId": 6047,
+      "chance": 0.01203,
+      "cost": null,
+      "quantityLow": 3,
+      "quantityHigh": 4,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Maple roots"
+    },
+    {
+      "id": "willow-roots",
+      "name": "Willow roots",
+      "itemId": 6045,
+      "chance": 0.01203,
+      "cost": null,
+      "quantityLow": 3,
+      "quantityHigh": 4,
+      "unique": false,
+      "description": "",
+      "wikiPage": "Willow roots"
+    }
+  ]
+}

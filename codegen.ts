@@ -24,6 +24,8 @@ const config: CodegenConfig = {
           RangedAmmo: '../skills/ranged/index.js#RangedAmmoModel',
           RangedEnchantedBolt: '../skills/ranged/index.js#RangedEnchantedBoltModel',
           PrayerRemainsMethod: '../skills/prayer/index.js#RemainsXpModel',
+          FletchingItem: '../skills/fletching/index.js#FletchingItemModel',
+          ValeTotem: '../skills/fletching/index.js#ValeTotemModel',
         },
       },
     },

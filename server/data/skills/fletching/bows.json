@@ -1,0 +1,1367 @@
+{
+  "skill": "fletching",
+  "syncedAt": "2026-12-15T23:46:22.759Z",
+  "sources": [
+    {
+      "label": "Fletching",
+      "url": "https://oldschool.runescape.wiki/w/Fletching?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Crossbows",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Crossbows?action=raw"
+    },
+    {
+      "label": "Template:Table/Fletching/Shields",
+      "url": "https://oldschool.runescape.wiki/w/Template:Table/Fletching/Shields?action=raw"
+    },
+    {
+      "label": "Fletching/Level up table",
+      "url": "https://oldschool.runescape.wiki/w/Fletching/Level_up_table?action=raw"
+    }
+  ],
+  "bows": [
+    {
+      "id": "shortbow",
+      "name": "Shortbow",
+      "kind": "shortbow",
+      "level": 5,
+      "log": "Logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 5,
+          "inputs": [
+            {
+              "item": "Logs",
+              "itemId": 1511,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Shortbow (u)",
+            "itemId": 50,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 5,
+          "inputs": [
+            {
+              "item": "Shortbow (u)",
+              "itemId": 50,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Shortbow",
+            "itemId": 841,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Shortbow"
+    },
+    {
+      "id": "longbow",
+      "name": "Longbow",
+      "kind": "longbow",
+      "level": 10,
+      "log": "Logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 10,
+          "inputs": [
+            {
+              "item": "Logs",
+              "itemId": 1511,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Longbow (u)",
+            "itemId": 48,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 10,
+          "inputs": [
+            {
+              "item": "Longbow (u)",
+              "itemId": 48,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Longbow",
+            "itemId": 839,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Longbow"
+    },
+    {
+      "id": "oak-shortbow",
+      "name": "Oak shortbow",
+      "kind": "shortbow",
+      "level": 20,
+      "log": "Oak logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 16.5,
+          "inputs": [
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Oak shortbow (u)",
+            "itemId": 54,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 16.5,
+          "inputs": [
+            {
+              "item": "Oak shortbow (u)",
+              "itemId": 54,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Oak shortbow",
+            "itemId": 843,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Oak shortbow"
+    },
+    {
+      "id": "oak-longbow",
+      "name": "Oak longbow",
+      "kind": "longbow",
+      "level": 25,
+      "log": "Oak logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 25,
+          "inputs": [
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Oak longbow (u)",
+            "itemId": 56,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 25,
+          "inputs": [
+            {
+              "item": "Oak longbow (u)",
+              "itemId": 56,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Oak longbow",
+            "itemId": 845,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Oak longbow"
+    },
+    {
+      "id": "comp-ogre-bow",
+      "name": "Comp ogre bow",
+      "kind": "ogre_bow",
+      "level": 30,
+      "log": "Achey tree logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 45,
+          "inputs": [
+            {
+              "item": "Achey tree logs",
+              "itemId": 2862,
+              "quantity": 1
+            },
+            {
+              "item": "Wolf bones",
+              "itemId": 2859,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Unstrung comp bow",
+            "itemId": 4825,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 45,
+          "inputs": [
+            {
+              "item": "Unstrung comp bow",
+              "itemId": 4825,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Comp ogre bow",
+            "itemId": 4827,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": "Zogre Flesh Eaters (partial)",
+      "wikiPage": "Comp ogre bow"
+    },
+    {
+      "id": "willow-shortbow",
+      "name": "Willow shortbow",
+      "kind": "shortbow",
+      "level": 35,
+      "log": "Willow logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 33.3,
+          "inputs": [
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Willow shortbow (u)",
+            "itemId": 60,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 33.2,
+          "inputs": [
+            {
+              "item": "Willow shortbow (u)",
+              "itemId": 60,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Willow shortbow",
+            "itemId": 849,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Willow shortbow"
+    },
+    {
+      "id": "willow-longbow",
+      "name": "Willow longbow",
+      "kind": "longbow",
+      "level": 40,
+      "log": "Willow logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 41.5,
+          "inputs": [
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Willow longbow (u)",
+            "itemId": 58,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 41.5,
+          "inputs": [
+            {
+              "item": "Willow longbow (u)",
+              "itemId": 58,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Willow longbow",
+            "itemId": 847,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Willow longbow"
+    },
+    {
+      "id": "maple-shortbow",
+      "name": "Maple shortbow",
+      "kind": "shortbow",
+      "level": 50,
+      "log": "Maple logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 50,
+          "inputs": [
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Maple shortbow (u)",
+            "itemId": 64,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 50,
+          "inputs": [
+            {
+              "item": "Maple shortbow (u)",
+              "itemId": 64,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Maple shortbow",
+            "itemId": 853,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Maple shortbow"
+    },
+    {
+      "id": "maple-longbow",
+      "name": "Maple longbow",
+      "kind": "longbow",
+      "level": 55,
+      "log": "Maple logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 58.3,
+          "inputs": [
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Maple longbow (u)",
+            "itemId": 62,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 58.2,
+          "inputs": [
+            {
+              "item": "Maple longbow (u)",
+              "itemId": 62,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Maple longbow",
+            "itemId": 851,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Maple longbow"
+    },
+    {
+      "id": "yew-shortbow",
+      "name": "Yew shortbow",
+      "kind": "shortbow",
+      "level": 65,
+      "log": "Yew logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 67.5,
+          "inputs": [
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Yew shortbow (u)",
+            "itemId": 68,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 67.5,
+          "inputs": [
+            {
+              "item": "Yew shortbow (u)",
+              "itemId": 68,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Yew shortbow",
+            "itemId": 857,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Yew shortbow"
+    },
+    {
+      "id": "yew-longbow",
+      "name": "Yew longbow",
+      "kind": "longbow",
+      "level": 70,
+      "log": "Yew logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 75,
+          "inputs": [
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Yew longbow (u)",
+            "itemId": 66,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 75,
+          "inputs": [
+            {
+              "item": "Yew longbow (u)",
+              "itemId": 66,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Yew longbow",
+            "itemId": 855,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Yew longbow"
+    },
+    {
+      "id": "magic-shortbow",
+      "name": "Magic shortbow",
+      "kind": "shortbow",
+      "level": 80,
+      "log": "Magic logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 83.3,
+          "inputs": [
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Magic shortbow (u)",
+            "itemId": 72,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 83.3,
+          "inputs": [
+            {
+              "item": "Magic shortbow (u)",
+              "itemId": 72,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Magic shortbow",
+            "itemId": 861,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Magic shortbow"
+    },
+    {
+      "id": "magic-longbow",
+      "name": "Magic longbow",
+      "kind": "longbow",
+      "level": 85,
+      "log": "Magic logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 91.5,
+          "inputs": [
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Magic longbow (u)",
+            "itemId": 70,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 91.5,
+          "inputs": [
+            {
+              "item": "Magic longbow (u)",
+              "itemId": 70,
+              "quantity": 1
+            },
+            {
+              "item": "Bow string",
+              "itemId": 1777,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Magic longbow",
+            "itemId": 859,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Magic longbow"
+    },
+    {
+      "id": "bronze-crossbow",
+      "name": "Bronze crossbow",
+      "kind": "crossbow",
+      "level": 9,
+      "log": "Logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 6,
+          "inputs": [
+            {
+              "item": "Logs",
+              "itemId": 1511,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Wooden stock",
+            "itemId": 9440,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 12,
+          "inputs": [
+            {
+              "item": "Wooden stock",
+              "itemId": 9440,
+              "quantity": 1
+            },
+            {
+              "item": "Bronze limbs",
+              "itemId": 9420,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Bronze crossbow (u)",
+            "itemId": 9454,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 6,
+          "inputs": [
+            {
+              "item": "Bronze crossbow (u)",
+              "itemId": 9454,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Bronze crossbow",
+            "itemId": 9174,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Bronze crossbow"
+    },
+    {
+      "id": "blurite-crossbow",
+      "name": "Blurite crossbow",
+      "kind": "crossbow",
+      "level": 24,
+      "log": "Oak logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 16,
+          "inputs": [
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Oak stock",
+            "itemId": 9442,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 32,
+          "inputs": [
+            {
+              "item": "Oak stock",
+              "itemId": 9442,
+              "quantity": 1
+            },
+            {
+              "item": "Blurite limbs",
+              "itemId": null,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Blurite crossbow (u)",
+            "itemId": null,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 16,
+          "inputs": [
+            {
+              "item": "Blurite crossbow (u)",
+              "itemId": null,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Blurite crossbow",
+            "itemId": null,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": "The Knight's Sword",
+      "wikiPage": "Blurite crossbow"
+    },
+    {
+      "id": "iron-crossbow",
+      "name": "Iron crossbow",
+      "kind": "crossbow",
+      "level": 39,
+      "log": "Willow logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 22,
+          "inputs": [
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Willow stock",
+            "itemId": 9444,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 44,
+          "inputs": [
+            {
+              "item": "Willow stock",
+              "itemId": 9444,
+              "quantity": 1
+            },
+            {
+              "item": "Iron limbs",
+              "itemId": 9423,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Iron crossbow (u)",
+            "itemId": 9457,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 22,
+          "inputs": [
+            {
+              "item": "Iron crossbow (u)",
+              "itemId": 9457,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Iron crossbow",
+            "itemId": 9177,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Iron crossbow"
+    },
+    {
+      "id": "steel-crossbow",
+      "name": "Steel crossbow",
+      "kind": "crossbow",
+      "level": 46,
+      "log": "Teak logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 27,
+          "inputs": [
+            {
+              "item": "Teak logs",
+              "itemId": 6333,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Teak stock",
+            "itemId": 9446,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 54,
+          "inputs": [
+            {
+              "item": "Teak stock",
+              "itemId": 9446,
+              "quantity": 1
+            },
+            {
+              "item": "Steel limbs",
+              "itemId": 9425,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Steel crossbow (u)",
+            "itemId": 9459,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 27,
+          "inputs": [
+            {
+              "item": "Steel crossbow (u)",
+              "itemId": 9459,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Steel crossbow",
+            "itemId": 9179,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Steel crossbow"
+    },
+    {
+      "id": "mithril-crossbow",
+      "name": "Mithril crossbow",
+      "kind": "crossbow",
+      "level": 54,
+      "log": "Maple logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 32,
+          "inputs": [
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Maple stock",
+            "itemId": 9448,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 64,
+          "inputs": [
+            {
+              "item": "Maple stock",
+              "itemId": 9448,
+              "quantity": 1
+            },
+            {
+              "item": "Mithril limbs",
+              "itemId": 9427,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Mithril crossbow (u)",
+            "itemId": 9461,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 32,
+          "inputs": [
+            {
+              "item": "Mithril crossbow (u)",
+              "itemId": 9461,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Mithril crossbow",
+            "itemId": 9181,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Mithril crossbow"
+    },
+    {
+      "id": "adamant-crossbow",
+      "name": "Adamant crossbow",
+      "kind": "crossbow",
+      "level": 61,
+      "log": "Mahogany logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 41,
+          "inputs": [
+            {
+              "item": "Mahogany logs",
+              "itemId": 6332,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Mahogany stock",
+            "itemId": 9450,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 82,
+          "inputs": [
+            {
+              "item": "Mahogany stock",
+              "itemId": 9450,
+              "quantity": 1
+            },
+            {
+              "item": "Adamantite limbs",
+              "itemId": 9429,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Adamant crossbow (u)",
+            "itemId": 9463,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 41,
+          "inputs": [
+            {
+              "item": "Adamant crossbow (u)",
+              "itemId": 9463,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Adamant crossbow",
+            "itemId": 9183,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Adamant crossbow"
+    },
+    {
+      "id": "rune-crossbow",
+      "name": "Rune crossbow",
+      "kind": "crossbow",
+      "level": 69,
+      "log": "Yew logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 50,
+          "inputs": [
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Yew stock",
+            "itemId": 9452,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 100,
+          "inputs": [
+            {
+              "item": "Yew stock",
+              "itemId": 9452,
+              "quantity": 1
+            },
+            {
+              "item": "Runite limbs",
+              "itemId": 9431,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Runite crossbow (u)",
+            "itemId": 9465,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 50,
+          "inputs": [
+            {
+              "item": "Runite crossbow (u)",
+              "itemId": 9465,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Rune crossbow",
+            "itemId": 9185,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Rune crossbow"
+    },
+    {
+      "id": "dragon-crossbow",
+      "name": "Dragon crossbow",
+      "kind": "crossbow",
+      "level": 78,
+      "log": "Magic logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 70,
+          "inputs": [
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Magic stock",
+            "itemId": 21952,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "limbs",
+          "xp": 135,
+          "inputs": [
+            {
+              "item": "Magic stock",
+              "itemId": 21952,
+              "quantity": 1
+            },
+            {
+              "item": "Dragon limbs",
+              "itemId": 21918,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Dragon crossbow (u)",
+            "itemId": 21921,
+            "quantity": 1
+          }
+        },
+        {
+          "kind": "string",
+          "xp": 70,
+          "inputs": [
+            {
+              "item": "Dragon crossbow (u)",
+              "itemId": 21921,
+              "quantity": 1
+            },
+            {
+              "item": "Crossbow string",
+              "itemId": 9438,
+              "quantity": 1
+            }
+          ],
+          "output": {
+            "item": "Dragon crossbow",
+            "itemId": 21902,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Dragon crossbow"
+    },
+    {
+      "id": "oak-shield",
+      "name": "Oak shield",
+      "kind": "shield",
+      "level": 27,
+      "log": "Oak logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 50,
+          "inputs": [
+            {
+              "item": "Oak logs",
+              "itemId": 1521,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Oak shield",
+            "itemId": 22251,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Oak shield"
+    },
+    {
+      "id": "willow-shield",
+      "name": "Willow shield",
+      "kind": "shield",
+      "level": 42,
+      "log": "Willow logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 83,
+          "inputs": [
+            {
+              "item": "Willow logs",
+              "itemId": 1519,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Willow shield",
+            "itemId": 22254,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Willow shield"
+    },
+    {
+      "id": "maple-shield",
+      "name": "Maple shield",
+      "kind": "shield",
+      "level": 57,
+      "log": "Maple logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 116.5,
+          "inputs": [
+            {
+              "item": "Maple logs",
+              "itemId": 1517,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Maple shield",
+            "itemId": 22257,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Maple shield"
+    },
+    {
+      "id": "yew-shield",
+      "name": "Yew shield",
+      "kind": "shield",
+      "level": 72,
+      "log": "Yew logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 150,
+          "inputs": [
+            {
+              "item": "Yew logs",
+              "itemId": 1515,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Yew shield",
+            "itemId": 22260,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Yew shield"
+    },
+    {
+      "id": "magic-shield",
+      "name": "Magic shield",
+      "kind": "shield",
+      "level": 87,
+      "log": "Magic logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 183,
+          "inputs": [
+            {
+              "item": "Magic logs",
+              "itemId": 1513,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Magic shield",
+            "itemId": 22263,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Magic shield"
+    },
+    {
+      "id": "redwood-shield",
+      "name": "Redwood shield",
+      "kind": "shield",
+      "level": 92,
+      "log": "Redwood logs",
+      "steps": [
+        {
+          "kind": "cut",
+          "xp": 216,
+          "inputs": [
+            {
+              "item": "Redwood logs",
+              "itemId": 19669,
+              "quantity": 2
+            }
+          ],
+          "output": {
+            "item": "Redwood shield",
+            "itemId": 22266,
+            "quantity": 1
+          }
+        }
+      ],
+      "requirement": null,
+      "wikiPage": "Redwood shield"
+    }
+  ]
+}

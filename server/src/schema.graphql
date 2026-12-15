@@ -68,6 +68,8 @@ type Query {
   slayerHub: SlayerHub!
   "Crafting unique tabs: jewellery, hides and leather, and gems."
   craftingHub: CraftingHub!
+  "Fletching unique tabs: bows, projectiles and Vale Totems."
+  fletchingHub: FletchingHub!
 }
 
 enum AccountType {
@@ -2639,4 +2641,153 @@ type CraftingBoltTips {
   quantity: Int!
   fletchingLevel: Int!
   price: ItemPrice
+}
+
+type FletchingHub {
+  bows: FletchingBows!
+  projectiles: FletchingProjectiles!
+  valeTotems: FletchingValeTotems!
+}
+
+type FletchingItem {
+  item: String!
+  itemId: Int
+  quantity: Float!
+  "Null for an untradeable item."
+  price: ItemPrice
+}
+
+type FletchingBows {
+  "When the snapshot was synced. Null until `pnpm sync:fletching` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Bows, then crossbows, then shields, in the Wiki's order."
+  bows: [FletchingBow!]!
+}
+
+enum FletchingBowKind {
+  shortbow
+  longbow
+  ogre_bow
+  crossbow
+  shield
+}
+
+"A finished bow, crossbow or shield and the stages of making it."
+type FletchingBow {
+  id: ID!
+  name: String!
+  kind: FletchingBowKind!
+  level: Int!
+  log: String!
+  "The cut first, the string last. A shield has only the cut."
+  steps: [FletchingStep!]!
+  "Quest or unlock needed. Null when the Wiki names none."
+  requirement: String
+  wikiUrl: String!
+}
+
+enum FletchingStepKind {
+  cut
+  limbs
+  string
+}
+
+"One stage, which makes one item."
+type FletchingStep {
+  kind: FletchingStepKind!
+  xp: Float!
+  inputs: [FletchingItem!]!
+  output: FletchingItem!
+}
+
+type FletchingProjectiles {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Quest needed to smith dart tips. Fletching darts does not need it."
+  dartTipQuest: String
+  projectiles: [FletchingProjectile!]!
+}
+
+enum FletchingProjectileKind {
+  arrow
+  ogre_arrow
+  bolt
+  tipped_bolt
+  dart
+  javelin
+  other
+}
+
+type FletchingProjectile {
+  id: ID!
+  name: String!
+  kind: FletchingProjectileKind!
+  level: Int!
+  xpPerSet: Float!
+  "Materials for one set."
+  inputs: [FletchingItem!]!
+  "The finished items. Its quantity is the set size."
+  output: FletchingItem!
+  "The Wiki table's rate. Null when the table gives none."
+  xpPerHour: Float
+  "What the rate assumes. Empty when the Wiki does not say."
+  rateNote: String!
+  note: String!
+  requirement: String
+  wikiUrl: String!
+}
+
+type FletchingValeTotems {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Fletching level to take part. Null until the snapshot has been synced."
+  level: Int
+  miniquest: String
+  "Offerings used by one rummage, which also gives one research point."
+  offeringsPerRoll: Int
+  decorationsPerTotem: Int
+  tiers: [ValeTotem!]!
+  rewards: [ValeTotemReward!]!
+}
+
+"One wood a totem can be made of: one log, plus decorations of the same wood."
+type ValeTotem {
+  id: ID!
+  name: String!
+  log: String!
+  logPrice: ItemPrice
+  level: Int!
+  "XP for the build and for each of the three carvings."
+  buildXp: Float!
+  "XP for each decoration."
+  decorationXp: Float!
+  xpPerTotem: Float!
+  "Ent visits before it has to be rebuilt."
+  visits: Int!
+  "Offerings over all visits, fully decorated."
+  offerings: Int!
+  decorations: [ValeTotemDecoration!]!
+}
+
+type ValeTotemDecoration {
+  item: String!
+  "Fletching level to make it."
+  level: Int!
+}
+
+type ValeTotemReward {
+  "Stable id from the Wiki item name. The owned tick of a unique is vale-totems-<id>."
+  id: ID!
+  name: String!
+  "Chance from one rummage, e.g. 0.005."
+  chance: Float!
+  "Vale Research Points. Null when the shop does not sell it."
+  cost: Int
+  quantityLow: Int!
+  quantityHigh: Int!
+  "On the unique roll, not the loot table."
+  unique: Boolean!
+  description: String!
+  wikiUrl: String!
 }

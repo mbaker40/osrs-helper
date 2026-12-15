@@ -1,0 +1,255 @@
+{
+  "skill": "fletching",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Do the five early Fletching XP quests",
+        "requirements": [
+          "Animal Magnetism (18 Slayer, 19 Crafting, 30 Ranged, 35 Woodcutting)",
+          "Big Chompy Bird Hunting (30 Cooking, 30 Ranged)",
+          "Zogre Flesh Eaters (4 Smithing, 8 Herblore, 30 Ranged)",
+          "Temple of Ikov (42 Thieving, 40 Ranged)",
+          "The Fremennik Trials"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Start with Animal Magnetism, because Big Chompy Bird Hunting needs level 5; together they give 14,074 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 45,
+        "method": "Fletch steel arrows",
+        "requirements": [],
+        "xpPerHourLow": 225000,
+        "xpPerHourHigh": 225000,
+        "gpPerHour": -1125000,
+        "notes": "Use headless arrows on steel arrowtips; each action makes a set of 15.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 55,
+        "method": "Fletch mithril arrows",
+        "requirements": [],
+        "xpPerHourLow": 337500,
+        "xpPerHourHigh": 337500,
+        "gpPerHour": -3061125,
+        "notes": "Use headless arrows on mithril arrowtips; each action makes a set of 15.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 67,
+        "method": "Fletch broad bolts by hand",
+        "requirements": [
+          "Broader Fletching (300 Slayer reward points)"
+        ],
+        "xpPerHourLow": 540000,
+        "xpPerHourHigh": 720000,
+        "gpPerHour": -900000,
+        "notes": "Very click-intensive: turn off Make-X for darts and bolts, then make 3 to 4 sets a tick.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Fletching_broad_bolts"
+      },
+      {
+        "fromLevel": 67,
+        "toLevel": 90,
+        "method": "Fletch adamant darts",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Make them during other activities, since you can move while fletching; the Wiki gives no hourly rate, and buying the tips is expensive.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Fletch amethyst darts",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Make them during other activities, since you can move while fletching; the Wiki gives no hourly rate, and buying the tips is expensive.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 10,
+        "method": "Cut logs into arrow shafts",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 10000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "Stand at any bank with a knife and regular logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 10,
+        "toLevel": 25,
+        "method": "Cut longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 18000,
+        "xpPerHourHigh": 18000,
+        "gpPerHour": null,
+        "notes": "An inventory takes 48.6 seconds; a fletching knife from Vale Totems makes every bow 50% faster.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 25,
+        "toLevel": 40,
+        "method": "Cut oak longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 45000,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": null,
+        "notes": "An inventory takes 48.6 seconds; a fletching knife from Vale Totems makes every bow 50% faster.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 55,
+        "method": "Cut willow longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 74700,
+        "xpPerHourHigh": 74700,
+        "gpPerHour": null,
+        "notes": "An inventory takes 48.6 seconds.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 70,
+        "method": "Cut maple longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 87450,
+        "xpPerHourHigh": 104940,
+        "gpPerHour": 153000,
+        "notes": "An inventory takes 48.6 seconds.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Fletching_unstrung_maple_longbows"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 85,
+        "method": "Cut yew longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 112500,
+        "xpPerHourHigh": 135000,
+        "gpPerHour": 207000,
+        "notes": "An inventory takes 48.6 seconds.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Fletching_unstrung_yew_longbows"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Cut magic longbows (u)",
+        "requirements": [
+          "Knife"
+        ],
+        "xpPerHourLow": 164700,
+        "xpPerHourHigh": 164700,
+        "gpPerHour": 210816,
+        "notes": "An inventory takes 48.6 seconds.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 55,
+        "method": "Fletch headless arrows",
+        "requirements": [],
+        "xpPerHourLow": 42855,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": 342840,
+        "notes": "Use feathers on arrow shafts; cut your own shafts once their buy limit of 7,000 runs out.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Fletching_headless_arrows"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 63,
+        "method": "Build maple totems at Vale Totems",
+        "requirements": [
+          "Vale Totems (miniquest)",
+          "Children of the Sun",
+          "Knife",
+          "Log basket"
+        ],
+        "xpPerHourLow": 129002,
+        "xpPerHourHigh": 132395,
+        "gpPerHour": -3733,
+        "notes": "Roughly break-even before rewards: cut maple longbows (u) as decorations while running the eight sites.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Fletching_training"
+      },
+      {
+        "fromLevel": 63,
+        "toLevel": 70,
+        "method": "Tip adamant bolts with ruby tips",
+        "requirements": [],
+        "xpPerHourLow": 170100,
+        "xpPerHourHigh": 189000,
+        "gpPerHour": 432000,
+        "notes": "Margins move a lot, so test one set of prices before buying in bulk.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Fletching_ruby_bolts"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 86,
+        "method": "String yew longbows",
+        "requirements": [],
+        "xpPerHourLow": 180000,
+        "xpPerHourHigh": 183750,
+        "gpPerHour": 578400,
+        "notes": "Buy unstrung yew longbows and bow strings; an inventory takes 16.8 seconds.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Stringing_yew_longbows"
+      },
+      {
+        "fromLevel": 86,
+        "toLevel": 99,
+        "method": "Tip ascension bolts with diamond tips",
+        "requirements": [],
+        "xpPerHourLow": 189000,
+        "xpPerHourHigh": 210000,
+        "gpPerHour": 1296000,
+        "notes": "Buy diamond bolt tips and ascension bolts; one hour uses about 27,000 of each.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Crafting_diamond_ascension_bolts"
+      }
+    ]
+  }
+}

@@ -1,6 +1,19 @@
 {
   "skill": "fletching",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "bows",
+      "label": "Bows"
+    },
+    {
+      "id": "projectiles",
+      "label": "Projectiles"
+    },
+    {
+      "id": "vale-totems",
+      "label": "Vale Totems"
+    }
+  ],
   "wikiTrainingPage": "Fletching training"
 }

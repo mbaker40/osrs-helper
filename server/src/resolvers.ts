@@ -22,6 +22,7 @@ import { MAGIC_DATA_INFO, alchemyItems, magicHub } from './skills/magic/index.js
 import { HITPOINTS_DATA_INFO, healingCost, hitpointsHub } from './skills/hitpoints/index.js';
 import { SLAYER_DATA_INFO, slayerHub } from './skills/slayer/index.js';
 import { CRAFTING_DATA_INFO, craftingHub } from './skills/crafting/index.js';
+import { FLETCHING_DATA_INFO, fletchingHub } from './skills/fletching/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -90,6 +91,7 @@ export const resolvers: Resolvers = {
         ...HITPOINTS_DATA_INFO.notes,
         ...SLAYER_DATA_INFO.notes,
         ...CRAFTING_DATA_INFO.notes,
+        ...FLETCHING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -111,6 +113,7 @@ export const resolvers: Resolvers = {
     hitpointsHub: (_p, _a, ctx) => hitpointsHub(ctx.snapshots),
     slayerHub: (_p, _a, ctx) => slayerHub(ctx.snapshots),
     craftingHub: (_p, _a, ctx) => craftingHub(ctx.snapshots),
+    fletchingHub: (_p, _a, ctx) => fletchingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -323,6 +326,15 @@ export const resolvers: Resolvers = {
   CraftingBoltTips: {
     price: async (r, _a, ctx) =>
       r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+  },
+  // By id only: an item without a GE id is untradeable.
+  FletchingItem: {
+    price: async (i, _a, ctx) =>
+      i.itemId == null ? null : (await ctx.sources.prices.book()).byId(i.itemId),
+  },
+  ValeTotem: {
+    logPrice: async (t, _a, ctx) =>
+      t.logItemId == null ? null : (await ctx.sources.prices.book()).byId(t.logItemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

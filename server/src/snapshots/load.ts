@@ -37,6 +37,9 @@ import {
   type CraftingJewellerySnapshot,
   type CraftingHidesSnapshot,
   type CraftingGemsSnapshot,
+  type FletchingBowsSnapshot,
+  type FletchingProjectilesSnapshot,
+  type FletchingValeTotemsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -286,6 +289,18 @@ export function loadCraftingHides(): CraftingHidesSnapshot | null {
 
 export function loadCraftingGems(): CraftingGemsSnapshot | null {
   return read<CraftingGemsSnapshot>('skills/crafting/gems.json');
+}
+
+export function loadFletchingBows(): FletchingBowsSnapshot | null {
+  return read<FletchingBowsSnapshot>('skills/fletching/bows.json');
+}
+
+export function loadFletchingProjectiles(): FletchingProjectilesSnapshot | null {
+  return read<FletchingProjectilesSnapshot>('skills/fletching/projectiles.json');
+}
+
+export function loadFletchingValeTotems(): FletchingValeTotemsSnapshot | null {
+  return read<FletchingValeTotemsSnapshot>('skills/fletching/vale-totems.json');
 }
 
 export interface SnapshotInfo {
@@ -590,6 +605,27 @@ export function listSnapshots(): SnapshotInfo[] {
   const gems = loadCraftingGems();
   if (gems)
     out.push({ name: 'skills/crafting/gems', syncedAt: gems.syncedAt, rows: gems.gems.length });
+  const bows = loadFletchingBows();
+  if (bows)
+    out.push({
+      name: 'skills/fletching/bows',
+      syncedAt: bows.syncedAt,
+      rows: bows.bows.length,
+    });
+  const projectiles = loadFletchingProjectiles();
+  if (projectiles)
+    out.push({
+      name: 'skills/fletching/projectiles',
+      syncedAt: projectiles.syncedAt,
+      rows: projectiles.projectiles.length,
+    });
+  const vale = loadFletchingValeTotems();
+  if (vale)
+    out.push({
+      name: 'skills/fletching/vale-totems',
+      syncedAt: vale.syncedAt,
+      rows: vale.tiers.length + vale.rewards.length,
+    });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

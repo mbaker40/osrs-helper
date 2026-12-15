@@ -2111,3 +2111,121 @@ export interface CraftingGemsSnapshot {
   sources: SnapshotSource[];
   gems: CraftingGemRow[];
 }
+
+/* ---------- Fletching unique tabs (written by `pnpm sync:fletching`, never by hand) ---------- */
+
+export type FletchingStepKind = 'cut' | 'limbs' | 'string';
+
+/** One stage of making a bow, crossbow or shield. Each makes one item. */
+export interface FletchingStepRow {
+  kind: FletchingStepKind;
+  xp: number;
+  inputs: ItemQty[];
+  output: ItemQty;
+}
+
+export type FletchingBowKind = 'shortbow' | 'longbow' | 'ogre_bow' | 'crossbow' | 'shield';
+
+export interface FletchingBowRow {
+  /** Stable slug of the finished item's Wiki name. */
+  id: string;
+  name: string;
+  kind: FletchingBowKind;
+  level: number;
+  log: string;
+  /** Cut first, string last. A shield has only the cut. */
+  steps: FletchingStepRow[];
+  /** Quest or unlock the Wiki asks for. Null when it names none. */
+  requirement: string | null;
+  wikiPage: string;
+}
+
+export interface FletchingBowsSnapshot {
+  skill: 'fletching';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  bows: FletchingBowRow[];
+}
+
+export type FletchingProjectileKind =
+  'arrow' | 'ogre_arrow' | 'bolt' | 'tipped_bolt' | 'dart' | 'javelin' | 'other';
+
+export interface FletchingProjectileRow {
+  /** Stable slug of the Wiki item name. */
+  id: string;
+  name: string;
+  kind: FletchingProjectileKind;
+  level: number;
+  /** XP for one set. */
+  xpPerSet: number;
+  /** Materials for one set. */
+  inputs: ItemQty[];
+  /** The finished items; `quantity` is the set size. */
+  output: ItemQty;
+  /** The table's XP/h column. Null when the table has none. */
+  xpPerHour: number | null;
+  /** What that rate assumes, in the Wiki's words. Empty when it does not say. */
+  rateNote: string;
+  /** Other footnotes on the row. */
+  note: string;
+  requirement: string | null;
+  wikiPage: string;
+}
+
+export interface FletchingProjectilesSnapshot {
+  skill: 'fletching';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** The quest needed to smith dart tips, which fletching darts does not need. */
+  dartTipQuest: string;
+  projectiles: FletchingProjectileRow[];
+}
+
+/** One wood a vale totem can be made of. A totem takes one log and four decorations. */
+export interface ValeTotemTierRow {
+  id: string;
+  name: string;
+  log: string;
+  logItemId: number | null;
+  level: number;
+  /** XP for the build and for each of the three carvings. */
+  buildXp: number;
+  /** XP for each of the four decorations. */
+  decorationXp: number;
+  xpPerTotem: number;
+  /** Ent visits before the totem has to be rebuilt. */
+  visits: number;
+  /** Offerings over all visits with four decorations. */
+  offerings: number;
+  decorations: { item: string; itemId: number | null; level: number }[];
+}
+
+export interface ValeTotemRewardRow {
+  /** Stable slug of the Wiki item name. The owned tick of a unique is `vale-totems-<id>`. */
+  id: string;
+  name: string;
+  itemId: number | null;
+  /** Chance from one rummage, e.g. 0.005. */
+  chance: number;
+  /** Vale Research Points. Null when the shop does not sell it. */
+  cost: number | null;
+  quantityLow: number;
+  quantityHigh: number;
+  /** On the unique roll, not the loot table. */
+  unique: boolean;
+  description: string;
+  wikiPage: string;
+}
+
+export interface FletchingValeTotemsSnapshot {
+  skill: 'fletching';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  level: number;
+  miniquest: string;
+  /** Offerings used by one rummage, which also gives one research point. */
+  offeringsPerRoll: number;
+  decorationsPerTotem: number;
+  tiers: ValeTotemTierRow[];
+  rewards: ValeTotemRewardRow[];
+}

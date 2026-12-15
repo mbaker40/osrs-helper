@@ -59,6 +59,9 @@ import type {
   CraftingJewellerySnapshot,
   CraftingHidesSnapshot,
   CraftingGemsSnapshot,
+  FletchingBowsSnapshot,
+  FletchingProjectilesSnapshot,
+  FletchingValeTotemsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -129,6 +132,9 @@ export interface SnapshotLoaders {
   loadCraftingJewellery(): MaybePromise<CraftingJewellerySnapshot | null>;
   loadCraftingHides(): MaybePromise<CraftingHidesSnapshot | null>;
   loadCraftingGems(): MaybePromise<CraftingGemsSnapshot | null>;
+  loadFletchingBows(): MaybePromise<FletchingBowsSnapshot | null>;
+  loadFletchingProjectiles(): MaybePromise<FletchingProjectilesSnapshot | null>;
+  loadFletchingValeTotems(): MaybePromise<FletchingValeTotemsSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 
