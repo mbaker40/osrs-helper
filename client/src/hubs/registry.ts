@@ -66,5 +66,18 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'shades', label: "Shades of Mort'ton", load: () => import('./firemaking/ShadesTab') },
     { id: 'logs', label: 'Log burning costs', load: () => import('./firemaking/LogsTab') },
   ],
+  construction: [
+    {
+      id: 'mahogany-homes',
+      label: 'Mahogany Homes',
+      load: () => import('./construction/MahoganyHomesTab'),
+    },
+    {
+      id: 'milestones',
+      label: 'House milestones',
+      load: () => import('./construction/MilestonesTab'),
+    },
+    { id: 'planks', label: 'Planks and servants', load: () => import('./construction/PlanksTab') },
+  ],
   // hub-registry:insert
 };

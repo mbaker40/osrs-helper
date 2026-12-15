@@ -40,6 +40,9 @@ import type {
   FiremakingLogsSnapshot,
   FiremakingShadesSnapshot,
   FiremakingWintertodtSnapshot,
+  ConstructionHomesSnapshot,
+  ConstructionMilestonesSnapshot,
+  ConstructionPlanksSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -91,6 +94,9 @@ export interface SnapshotLoaders {
   loadFiremakingWintertodt(): MaybePromise<FiremakingWintertodtSnapshot | null>;
   loadFiremakingShades(): MaybePromise<FiremakingShadesSnapshot | null>;
   loadFiremakingLogs(): MaybePromise<FiremakingLogsSnapshot | null>;
+  loadConstructionHomes(): MaybePromise<ConstructionHomesSnapshot | null>;
+  loadConstructionMilestones(): MaybePromise<ConstructionMilestonesSnapshot | null>;
+  loadConstructionPlanks(): MaybePromise<ConstructionPlanksSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

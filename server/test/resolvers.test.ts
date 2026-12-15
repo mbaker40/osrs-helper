@@ -1020,4 +1020,130 @@ describe('schema and resolvers', () => {
       },
     });
   });
+  it('serves the Construction hub and prices contracts, planks and runes live', async () => {
+    const stamp = {
+      skill: 'construction' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const tier = {
+      id: 'novice',
+      name: 'Novice',
+      level: 20,
+      points: 3,
+      completionXp: 1250,
+      // Item ids 231 (300 gp) and 451 (11,000 gp) are priced in the fixture price book.
+      plank: 'Snape grass',
+      plankItemId: 231 as number | null,
+      avgPlanks: 10,
+      avgBars: 0.5,
+      avgXp: 1894.1,
+      avgXpWithOutfit: 1941.5,
+      xpPerHourLow: 65000,
+      xpPerHourHigh: 75000,
+      sackXpPerHourLow: 75000,
+      sackXpPerHourHigh: 85000,
+    };
+    const r = await run(
+      `{ constructionHub {
+        mahoganyHomes { syncedAt tiers { id plankPrice { high } costPerContract } rewards { id } }
+        milestones { sections { id rows { id level otherReqs { skill level } wikiUrl } } }
+        planks {
+          planks { id price { low } logPrice { high } }
+          plankMake { runes { item price { high } } }
+          tripsPerPayment
+          servants { id }
+        }
+      } }`,
+      fixtureLoaders({
+        loadConstructionHomes: () => ({
+          ...stamp,
+          bar: 'Runite ore',
+          barItemId: 451,
+          tiers: [tier, { ...tier, id: 'unpriced', plank: 'Unpriced plank', plankItemId: null }],
+          rewards: [],
+        }),
+        loadConstructionMilestones: () => ({
+          ...stamp,
+          sections: [
+            {
+              id: 'teleports',
+              name: 'Teleports',
+              givesLabel: 'Teleport location',
+              rows: [
+                {
+                  id: 'spirit-tree-construction',
+                  name: 'Spirit tree (Construction)',
+                  level: 75,
+                  boostedLevel: 70,
+                  boostNote: 'Using a +5 boost from an orange spicy stew.',
+                  otherReqs: [{ skill: 'farming', level: 83 }],
+                  room: 'Superior garden (Teleport space)',
+                  xp: 350,
+                  gives: ['Unlimited teleports.'],
+                  materials: ['1 Spirit sapling'],
+                  wikiPage: 'Spirit tree (Construction)',
+                },
+              ],
+            },
+          ],
+        }),
+        loadConstructionPlanks: () => ({
+          ...stamp,
+          planks: [
+            {
+              id: 'snape-grass',
+              name: 'Snape grass',
+              itemId: 231,
+              log: 'Unpriced logs',
+              logItemId: null,
+              sawmillFee: 100,
+              plankMakeFee: 70,
+              wikiPage: 'Snape grass',
+            },
+          ],
+          plankMake: {
+            magicLevel: 86,
+            quest: 'Dream Mentor',
+            runes: [{ item: 'Swamp tar', itemId: 1939, quantity: 2 }],
+          },
+          tripsPerPayment: 8,
+          servants: [],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.constructionHub).toEqual({
+      mahoganyHomes: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        tiers: [
+          // 10 × 300 + 0.5 × 11,000.
+          { id: 'novice', plankPrice: { high: 300 }, costPerContract: 8500 },
+          { id: 'unpriced', plankPrice: null, costPerContract: null },
+        ],
+        rewards: [],
+      },
+      milestones: {
+        sections: [
+          {
+            id: 'teleports',
+            rows: [
+              {
+                id: 'spirit-tree-construction',
+                level: 75,
+                otherReqs: [{ skill: 'farming', level: 83 }],
+                wikiUrl: 'https://oldschool.runescape.wiki/w/Spirit_tree_(Construction)',
+              },
+            ],
+          },
+        ],
+      },
+      planks: {
+        planks: [{ id: 'snape-grass', price: { low: 280 }, logPrice: null }],
+        plankMake: { runes: [{ item: 'Swamp tar', price: { high: 4 } }] },
+        tripsPerPayment: 8,
+        servants: [],
+      },
+    });
+  });
 });

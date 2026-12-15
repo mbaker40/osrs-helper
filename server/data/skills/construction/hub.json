@@ -1,0 +1,19 @@
+{
+  "skill": "construction",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "mahogany-homes",
+      "label": "Mahogany Homes"
+    },
+    {
+      "id": "milestones",
+      "label": "House milestones"
+    },
+    {
+      "id": "planks",
+      "label": "Planks and servants"
+    }
+  ],
+  "wikiTrainingPage": "Construction training"
+}

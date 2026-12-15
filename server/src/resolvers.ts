@@ -12,6 +12,11 @@ import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
 import { COOKING_DATA_INFO, cookingHub, gpPerHitpoint } from './skills/cooking/index.js';
 import { FISHING_DATA_INFO, fishingHub } from './skills/fishing/index.js';
+import {
+  CONSTRUCTION_DATA_INFO,
+  constructionHub,
+  contractCost,
+} from './skills/construction/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -68,6 +73,7 @@ export const resolvers: Resolvers = {
         ...COOKING_DATA_INFO.notes,
         ...FISHING_DATA_INFO.notes,
         ...FIREMAKING_DATA_INFO.notes,
+        ...CONSTRUCTION_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -80,6 +86,7 @@ export const resolvers: Resolvers = {
     cookingHub: (_p, _a, ctx) => cookingHub(ctx.snapshots),
     fishingHub: (_p, _a, ctx) => fishingHub(ctx.snapshots),
     firemakingHub: (_p, _a, ctx) => firemakingHub(ctx.snapshots),
+    constructionHub: (_p, _a, ctx) => constructionHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -186,6 +193,21 @@ export const resolvers: Resolvers = {
     // By id only: a log without a GE id is not sold there.
     price: async (l, _a, ctx) =>
       l.itemId == null ? null : (await ctx.sources.prices.book()).byId(l.itemId),
+  },
+  ConstructionContractTier: {
+    plankPrice: async (t, _a, ctx) =>
+      (await ctx.sources.prices.book()).find(t.plankItemId, t.plank),
+    costPerContract: async (t, _a, ctx) => {
+      const book = await ctx.sources.prices.book();
+      return contractCost(t, book.find(t.plankItemId, t.plank), book.find(t.barItemId, t.bar));
+    },
+  },
+  ConstructionPlank: {
+    price: async (p, _a, ctx) => (await ctx.sources.prices.book()).find(p.itemId, p.name),
+    logPrice: async (p, _a, ctx) => (await ctx.sources.prices.book()).find(p.logItemId, p.log),
+  },
+  ConstructionSpellRune: {
+    price: async (r, _a, ctx) => (await ctx.sources.prices.book()).find(r.itemId, r.item),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

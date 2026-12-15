@@ -192,7 +192,7 @@ export const FORESTRY_COLUMNS: Readonly<Record<string, string>> = {
 };
 
 /** Bodies of every `{{name|...}}` template in the text, nested templates included in the body. */
-function templateBodies(text: string, name: string): string[] {
+export function templateBodies(text: string, name: string): string[] {
   const out: string[] = [];
   const open = new RegExp(`\\{\\{\\s*${name}\\s*(?=[|}])`, 'gi');
   for (let m = open.exec(text); m; m = open.exec(text)) {
@@ -219,7 +219,7 @@ function templateBodies(text: string, name: string): string[] {
 }
 
 /** Named parameters of a template body. Throws on a positional parameter that is not empty. */
-function namedParams(body: string, where: string): Map<string, string> {
+export function namedParams(body: string, where: string): Map<string, string> {
   const params = new Map<string, string>();
   for (const p of splitParams(body).slice(1)) {
     const eq = p.indexOf('=');

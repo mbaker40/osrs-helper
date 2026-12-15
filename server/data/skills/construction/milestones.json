@@ -1,0 +1,914 @@
+{
+  "skill": "construction",
+  "syncedAt": "2026-12-15T22:54:24.221Z",
+  "sources": [
+    {
+      "label": "Construction",
+      "url": "https://oldschool.runescape.wiki/w/Construction?action=raw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rooms",
+      "name": "Rooms",
+      "givesLabel": "Uses",
+      "rows": [
+        {
+          "id": "costume-room",
+          "name": "Costume room",
+          "level": 42,
+          "boostedLevel": 37,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "The most notable function of this room is the possibility to store many different items. E.g. minigame rewards, Treasure Trails rewards, armour sets and Holiday rewards."
+          ],
+          "materials": [
+            "50,000 coins"
+          ],
+          "wikiPage": "Costume room"
+        },
+        {
+          "id": "chapel",
+          "name": "Chapel",
+          "level": 45,
+          "boostedLevel": 40,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Player-owned house altars provide a place to sacrifice bones for greater Prayer experience than burying them, with the gilded altar giving up to 350% Prayer experience with both incense burners lit.",
+            "The functionality of incense burners is to boost the Prayer experience bonus."
+          ],
+          "materials": [
+            "50,000 coins"
+          ],
+          "wikiPage": "Chapel"
+        },
+        {
+          "id": "portal-chamber",
+          "name": "Portal chamber",
+          "level": 50,
+          "boostedLevel": 45,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Within a Portal Chamber, players can use their Magic skill to build portals that they and their guests can use to teleport to various locations around Gielinor.",
+            "The centrepiece is required for the house owner to direct the portals."
+          ],
+          "materials": [
+            "100,000 coins"
+          ],
+          "wikiPage": "Portal chamber"
+        },
+        {
+          "id": "superior-garden",
+          "name": "Superior garden",
+          "level": 65,
+          "boostedLevel": 60,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "In this room players can plant a fairy ring (code DIQ) or spirit tree, allowing quick transportation, provided they have completed the quests required to use them.",
+            "Pools will restore certain stats, depending on the type of pool built."
+          ],
+          "materials": [
+            "75,000 coins"
+          ],
+          "wikiPage": "Superior garden"
+        },
+        {
+          "id": "portal-nexus",
+          "name": "Portal nexus",
+          "level": 72,
+          "boostedLevel": 67,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "The portal nexus can be directed to teleport the player to multiple locations. The main advantage over the Portal Chamber is the ability to have all teleports combined into one portal.",
+            "Providing unlimited Xeric's talisman charges.",
+            "Providing unlimited Digsite pendant charges."
+          ],
+          "materials": [
+            "200,000 coins"
+          ],
+          "wikiPage": "Portal nexus"
+        },
+        {
+          "id": "achievement-gallery",
+          "name": "Achievement gallery",
+          "level": 80,
+          "boostedLevel": 75,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "The altar allows players to switch spellbooks without having to travel to the overworld spellbook-switching altars.",
+            "The Adventure log allows players to show off some of their achievements.",
+            "The Jewellery box can store various teleportation jewellery. Each box will provide unlimited teleports to locations provided by the enchanted jewellery.",
+            "The Boss lair display allows a player to build a fancy display showing off various bosses. In order to display a boss lair, players must have killed the boss at least once."
+          ],
+          "materials": [
+            "200,000 coins"
+          ],
+          "wikiPage": "Achievement gallery"
+        }
+      ]
+    },
+    {
+      "id": "teleports",
+      "name": "Teleports",
+      "givesLabel": "Teleport location",
+      "rows": [
+        {
+          "id": "amulet-of-glory-mounted",
+          "name": "Amulet of Glory (mounted)",
+          "level": 47,
+          "boostedLevel": 39,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Quest Hall (Guild trophy space)",
+          "xp": 290,
+          "gives": [
+            "Provides unlimited teleport charges to the destinations of the amulet of glory."
+          ],
+          "materials": [
+            "3 Teak planks",
+            "1 Amulet of glory"
+          ],
+          "wikiPage": "Amulet of Glory (mounted)"
+        },
+        {
+          "id": "teleport-focus",
+          "name": "Teleport focus",
+          "level": 50,
+          "boostedLevel": 45,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Portal Chamber (Centrepiece space)",
+          "xp": 40,
+          "gives": [
+            "In combination with a teak portal, players can choose one of 18 teleport destinations to set up for each portal in the room. This portal will give unlimited teleports to this location.",
+            "Each Portal Chamber gives space for three portals"
+          ],
+          "materials": [
+            "2 Limestone bricks for the teleport focus",
+            "3 Teak planks for the teak portal",
+            "500-1,500 runes of a unique combination to connect the portal to the destination"
+          ],
+          "wikiPage": "Teleport focus"
+        },
+        {
+          "id": "mounted-xerics-talisman",
+          "name": "Mounted xeric's talisman",
+          "level": 72,
+          "boostedLevel": 67,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Portal nexus (Amulet space)",
+          "xp": 500,
+          "gives": [
+            "Players can right-click the Configure option to select which destination becomes the left-click option. These are the same destinations as the teleports for Xeric's talisman, but the mounted talisman has unlimited teleport charges."
+          ],
+          "materials": [
+            "1 Mahogany plank",
+            "1 Gold leaf",
+            "1 Xeric's talisman (inert)",
+            "5,000 Lizardman fangs"
+          ],
+          "wikiPage": "Mounted xeric's talisman"
+        },
+        {
+          "id": "spirit-tree-construction",
+          "name": "Spirit tree (Construction)",
+          "level": 75,
+          "boostedLevel": 70,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [
+            {
+              "skill": "farming",
+              "level": 83
+            }
+          ],
+          "room": "Superior garden (Teleport space)",
+          "xp": 350,
+          "gives": [
+            "Allows unlimited teleports to the locations of other spirit trees."
+          ],
+          "materials": [
+            "1 Spirit sapling",
+            "A watering can with at least 1 dose is required."
+          ],
+          "wikiPage": "Spirit tree (Construction)"
+        },
+        {
+          "id": "obelisk-construction",
+          "name": "Obelisk (Construction)",
+          "level": 80,
+          "boostedLevel": 72,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Superior garden (Teleport space)",
+          "xp": 3000,
+          "gives": [
+            "Allows player a one-way teleport to Wilderness Obelisks. The destination can be selected after the completion of Hard tier of the Wilderness Diary, otherwise it is determined randomly."
+          ],
+          "materials": [
+            "4 Ancient crystals",
+            "4 Marble blocks"
+          ],
+          "wikiPage": "Obelisk (Construction)"
+        },
+        {
+          "id": "basic-jewellery-box",
+          "name": "Basic jewellery box",
+          "level": 81,
+          "boostedLevel": 75,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Jewellery box space)",
+          "xp": 605,
+          "gives": [
+            "It allows unlimited teleports to the locations provided by the ring of dueling and games necklace."
+          ],
+          "materials": [
+            "1 Bolt of cloth",
+            "1 Steel bar",
+            "3 Games necklace(8)",
+            "3 Ring of dueling(8)"
+          ],
+          "wikiPage": "Basic jewellery box"
+        },
+        {
+          "id": "mounted-digsite-pendant",
+          "name": "Mounted digsite pendant",
+          "level": 82,
+          "boostedLevel": 74,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Portal nexus (Amulet space)",
+          "xp": 800,
+          "gives": [
+            "Players can right-click the Configure option to select which destination becomes the left-click option. These are the same destinations as the teleports for the Digsite pendant, but the mounted pendant has unlimited teleport charges."
+          ],
+          "materials": [
+            "1 Mahogany plank",
+            "1 Gold leaf",
+            "1 Curator's medallion"
+          ],
+          "wikiPage": "Mounted digsite pendant"
+        },
+        {
+          "id": "fairy-ring-construction",
+          "name": "Fairy ring (Construction)",
+          "level": 85,
+          "boostedLevel": 80,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [],
+          "room": "Superior garden (Teleport space)",
+          "xp": 535,
+          "gives": [
+            "A place where players can teleport to other fairy rings."
+          ],
+          "materials": [
+            "10 Mushrooms",
+            "1 Fairy enchantment",
+            "A watering can with at least 1 dose is required."
+          ],
+          "wikiPage": "Fairy ring (Construction)"
+        },
+        {
+          "id": "fancy-jewellery-box",
+          "name": "Fancy jewellery box",
+          "level": 86,
+          "boostedLevel": 78,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Jewellery box space)",
+          "xp": 1350,
+          "gives": [
+            "It allows unlimited teleports to the locations provided by the ring of dueling, games necklace, combat bracelet, and skills necklace."
+          ],
+          "materials": [
+            "1 Gold leaf",
+            "5 Skills necklace(4)",
+            "5 Combat bracelet(4)"
+          ],
+          "wikiPage": "Fancy jewellery box"
+        },
+        {
+          "id": "ornate-jewellery-box",
+          "name": "Ornate jewellery box",
+          "level": 91,
+          "boostedLevel": 83,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Jewellery box space)",
+          "xp": 2680,
+          "gives": [
+            "It allows unlimited teleports to locations provided by the ring of dueling, games necklace, combat bracelet, skills necklace, amulet of glory, and ring of wealth."
+          ],
+          "materials": [
+            "2 Gold leaves",
+            "8 Amulet of glory(4)",
+            "8 Ring of wealth (5)"
+          ],
+          "wikiPage": "Ornate jewellery box"
+        },
+        {
+          "id": "crystalline-portal-nexus",
+          "name": "Crystalline portal nexus",
+          "level": 92,
+          "boostedLevel": 84,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Portal nexus (Portal nexus space)",
+          "xp": 2600,
+          "gives": [
+            "It allows unlimited teleports to spellbook locations, after unlocking them at 1000x the spellbook cost."
+          ],
+          "materials": [
+            "4 Gold leaves",
+            "2 Magic stones",
+            "8 Marble blocks"
+          ],
+          "wikiPage": "Crystalline portal nexus"
+        },
+        {
+          "id": "spirit-tree-fairy-ring",
+          "name": "Spirit tree & fairy ring",
+          "level": 95,
+          "boostedLevel": 90,
+          "boostNote": "Using a +5 boost from an orange spicy stew.",
+          "otherReqs": [
+            {
+              "skill": "farming",
+              "level": 83
+            }
+          ],
+          "room": "Superior garden (Teleport space)",
+          "xp": 1770,
+          "gives": [
+            "A place where players can teleport to other fairy rings and spirit trees."
+          ],
+          "materials": [
+            "1 Spirit sapling",
+            "10 Mushrooms",
+            "1 Fairy enchantment",
+            "A watering can with at least 1 dose is required."
+          ],
+          "wikiPage": "Spirit tree & fairy ring"
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "name": "Pool",
+      "givesLabel": "Restores",
+      "rows": [
+        {
+          "id": "restoration-pool",
+          "name": "Restoration pool",
+          "level": 65,
+          "boostedLevel": 60,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Superior garden (Pool space)",
+          "xp": 706,
+          "gives": [
+            "Special attack energy"
+          ],
+          "materials": [
+            "5 Limestone bricks",
+            "5 Buckets of water",
+            "1,000 Soul runes",
+            "1,000 Body runes"
+          ],
+          "wikiPage": "Restoration pool"
+        },
+        {
+          "id": "revitalisation-pool",
+          "name": "Revitalisation pool",
+          "level": 70,
+          "boostedLevel": 62,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Superior garden (Pool space)",
+          "xp": 850,
+          "gives": [
+            "Special attack energy",
+            "Run energy"
+          ],
+          "materials": [
+            "10 Stamina potion(4)"
+          ],
+          "wikiPage": "Revitalisation pool"
+        },
+        {
+          "id": "rejuvenation-pool",
+          "name": "Rejuvenation pool",
+          "level": 80,
+          "boostedLevel": 72,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Superior garden (Pool space)",
+          "xp": 900,
+          "gives": [
+            "Special attack energy",
+            "Run energy",
+            "Prayer points"
+          ],
+          "materials": [
+            "10 Prayer potion(4)"
+          ],
+          "wikiPage": "Rejuvenation pool"
+        },
+        {
+          "id": "fancy-rejuvenation-pool",
+          "name": "Fancy rejuvenation pool",
+          "level": 85,
+          "boostedLevel": 77,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Superior garden (Pool space)",
+          "xp": 1950,
+          "gives": [
+            "Special attack energy",
+            "Run energy",
+            "Prayer points",
+            "Restores reduced stats"
+          ],
+          "materials": [
+            "10 Super restore(4)",
+            "2 Marble blocks"
+          ],
+          "wikiPage": "Fancy rejuvenation pool"
+        },
+        {
+          "id": "ornate-rejuvenation-pool",
+          "name": "Ornate rejuvenation pool",
+          "level": 90,
+          "boostedLevel": 82,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Superior garden (Pool space)",
+          "xp": 3107,
+          "gives": [
+            "Special attack energy",
+            "Run energy",
+            "Prayer points",
+            "Restores reduced stats",
+            "Restores hitpoints, also cures poison and venom"
+          ],
+          "materials": [
+            "10 Anti-venom(4)",
+            "5 Gold leaves",
+            "1,000 Blood runes"
+          ],
+          "wikiPage": "Ornate rejuvenation pool"
+        }
+      ]
+    },
+    {
+      "id": "spellbook-altar",
+      "name": "Spellbook altar",
+      "givesLabel": "Switches to",
+      "rows": [
+        {
+          "id": "ancient-altar",
+          "name": "Ancient altar",
+          "level": 80,
+          "boostedLevel": 75,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Altar space)",
+          "xp": 1490,
+          "gives": [
+            "Ancient Magicks",
+            "Standard spells"
+          ],
+          "materials": [
+            "10 Limestone bricks",
+            "1 Magic stone",
+            "1 Ancient signet",
+            "1 Pharaoh's sceptre"
+          ],
+          "wikiPage": "Ancient altar"
+        },
+        {
+          "id": "lunar-altar",
+          "name": "Lunar altar",
+          "level": 80,
+          "boostedLevel": 75,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Altar space)",
+          "xp": 1957,
+          "gives": [
+            "Lunar spells",
+            "Standard spells"
+          ],
+          "materials": [
+            "10 Limestone bricks",
+            "1 Magic stone",
+            "1 Lunar signet",
+            "10,000 Astral runes"
+          ],
+          "wikiPage": "Lunar altar"
+        },
+        {
+          "id": "dark-altar-construction",
+          "name": "Dark altar",
+          "level": 80,
+          "boostedLevel": 75,
+          "boostNote": "Using a +5 boost from an orange spicy stew. Whilst you can boost to the required level earlier, using the crystal saw; you cannot build the room at that level.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Altar space)",
+          "xp": 3880,
+          "gives": [
+            "Arceuus spellbook",
+            "Standard spells"
+          ],
+          "materials": [
+            "10 Limestone bricks",
+            "1 Magic stone",
+            "1 Arceuus signet",
+            "5,000 Blood runes",
+            "5,000 Soul runes"
+          ],
+          "wikiPage": "Dark altar (Construction)"
+        },
+        {
+          "id": "occult-altar",
+          "name": "Occult altar",
+          "level": 90,
+          "boostedLevel": 82,
+          "boostNote": "Using a +5 boost from an orange spicy stew, together with a +3 boost from a crystal saw.",
+          "otherReqs": [],
+          "room": "Achievement Gallery (Altar space)",
+          "xp": 3445,
+          "gives": [
+            "Ancient Magicks",
+            "Lunar spells",
+            "Arceuus spellbook",
+            "Standard spells"
+          ],
+          "materials": [
+            "10 Limestone bricks",
+            "1 Magic stone",
+            "1 Ancient signet",
+            "1 Lunar signet",
+            "1 Arceuus signet",
+            "1 Pharaoh's sceptre",
+            "10,000 Astral runes",
+            "5,000 Blood runes",
+            "5,000 Soul runes"
+          ],
+          "wikiPage": "Occult altar"
+        }
+      ]
+    },
+    {
+      "id": "shipbuilding",
+      "name": "Shipbuilding",
+      "givesLabel": "Uses",
+      "rows": [
+        {
+          "id": "bronze-salvaging-hook",
+          "name": "Bronze salvaging hook",
+          "level": 1,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 15
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "First salvaging hook for shipwreck salvaging"
+          ],
+          "materials": [],
+          "wikiPage": "Bronze salvaging hook"
+        },
+        {
+          "id": "oak-mast-and-linen-sails",
+          "name": "Oak mast and linen sails",
+          "level": 11,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 24
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Provides partial resistance to storms",
+            "Required for The Tempor Tantrum"
+          ],
+          "materials": [],
+          "wikiPage": "Oak mast and linen sails"
+        },
+        {
+          "id": "iron-helm",
+          "name": "Iron helm",
+          "level": 14,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 17
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Provides resistance to gentle rapids",
+            "Required for The Tempor Tantrum"
+          ],
+          "materials": [],
+          "wikiPage": "Iron helm"
+        },
+        {
+          "id": "bronze-cannon",
+          "name": "Bronze cannon",
+          "level": 21,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 28
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "First cannon for boat combat"
+          ],
+          "materials": [],
+          "wikiPage": "Bronze cannon"
+        },
+        {
+          "id": "keg-facility",
+          "name": "Keg",
+          "level": 25,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 33
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Can be filled with certain ales to provide passive effects"
+          ],
+          "materials": [],
+          "wikiPage": "Keg (facility)"
+        },
+        {
+          "id": "salvaging-station-facility",
+          "name": "Salvaging station",
+          "level": 34,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 42
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Sort salvage from shipwreck salvaging at sea"
+          ],
+          "materials": [],
+          "wikiPage": "Salvaging station (facility)"
+        },
+        {
+          "id": "innoculation-station",
+          "name": "Innoculation station",
+          "level": 37,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 40
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Prevents the hazardous effects of fetid waters",
+            "Required for The Jubbly Jive"
+          ],
+          "materials": [],
+          "wikiPage": "Innoculation station"
+        },
+        {
+          "id": "rope-trawling-net",
+          "name": "Rope trawling net",
+          "level": 45,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 56
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "First trawling net for deep sea trawling"
+          ],
+          "materials": [],
+          "wikiPage": "Rope trawling net"
+        },
+        {
+          "id": "chum-station",
+          "name": "Chum station",
+          "level": 45,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 56
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "First chum station for deep sea trawling"
+          ],
+          "materials": [],
+          "wikiPage": "Chum station"
+        },
+        {
+          "id": "wind-catcher",
+          "name": "Wind catcher",
+          "level": 47,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 55
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Store and release wind motes for boosting speeds at sea"
+          ],
+          "materials": [],
+          "wikiPage": "Wind catcher"
+        },
+        {
+          "id": "teleportation-focus-facility",
+          "name": "Teleport focus",
+          "level": 49,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 55
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Allows player to teleport their boat to the nearest dock"
+          ],
+          "materials": [],
+          "wikiPage": "Teleportation focus (facility)"
+        },
+        {
+          "id": "adamant-helm",
+          "name": "Adamant helm",
+          "level": 59,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 72
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Prevents the hazardous effects of tangled kelp"
+          ],
+          "materials": [],
+          "wikiPage": "Adamant helm"
+        },
+        {
+          "id": "adamant-keel",
+          "name": "Adamant keel",
+          "level": 62,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 66
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Prevents the hazardous effects of crystal-flecked waters",
+            "Required for The Gwenith Glide"
+          ],
+          "materials": [],
+          "wikiPage": "Adamant keel"
+        },
+        {
+          "id": "crystal-extractor",
+          "name": "Crystal extractor",
+          "level": 67,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 73
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Periodically generates wind motes for a wind catcher"
+          ],
+          "materials": [],
+          "wikiPage": "Crystal extractor"
+        },
+        {
+          "id": "greater-teleportation-focus-facility",
+          "name": "Greater teleport focus",
+          "level": 69,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 75
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Allows player to teleport their boat to the nearest dock",
+            "Allows player to teleport to their docked ship"
+          ],
+          "materials": [],
+          "wikiPage": "Greater teleportation focus (facility)"
+        },
+        {
+          "id": "eternal-brazier",
+          "name": "Eternal brazier",
+          "level": 72,
+          "boostedLevel": null,
+          "boostNote": "",
+          "otherReqs": [
+            {
+              "skill": "sailing",
+              "level": 78
+            }
+          ],
+          "room": null,
+          "xp": null,
+          "gives": [
+            "Prevents the hazardous effects of icy seas"
+          ],
+          "materials": [],
+          "wikiPage": "Eternal brazier"
+        }
+      ]
+    }
+  ]
+}

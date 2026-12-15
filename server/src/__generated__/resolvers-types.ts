@@ -1,6 +1,7 @@
 import type { GraphQLResolveInfo } from 'graphql';
 import type { MoneyMakerModel, SkillActionModel } from '../hub/hub.js';
 import type { BirdhouseTierModel } from '../skills/hunter/index.js';
+import type { ContractTierModel } from '../skills/construction/index.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
@@ -267,6 +268,160 @@ export type CombatMethod = {
   trains: Array<Scalars['ID']['output']>;
   xpPerHourHigh?: Maybe<Scalars['Int']['output']>;
   xpPerHourLow?: Maybe<Scalars['Int']['output']>;
+};
+
+export type ConstructionContractReward = {
+  __typename?: 'ConstructionContractReward';
+  /** Carpenter points for one. */
+  cost: Scalars['Int']['output'];
+  description: Scalars['String']['output'];
+  /** Stable id from the Wiki item name. The owned tick is mahogany-homes-<id>. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** One contract tier. Planks, bars and XP are the Wiki's averages per contract. */
+export type ConstructionContractTier = {
+  __typename?: 'ConstructionContractTier';
+  avgBars: Scalars['Float']['output'];
+  avgPlanks: Scalars['Float']['output'];
+  avgXp: Scalars['Float']['output'];
+  /** With the full carpenter's outfit. */
+  avgXpWithOutfit: Scalars['Float']['output'];
+  /** XP for completing the contract, which is part of avgXp. */
+  completionXp: Scalars['Float']['output'];
+  /** Average planks and steel bars at the latest buy prices. Null when either has no price. */
+  costPerContract?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  plank: Scalars['String']['output'];
+  plankPrice?: Maybe<ItemPrice>;
+  /** Carpenter points for one contract. */
+  points: Scalars['Int']['output'];
+  sackXpPerHourHigh: Scalars['Float']['output'];
+  /** With a plank sack. */
+  sackXpPerHourLow: Scalars['Float']['output'];
+  xpPerHourHigh: Scalars['Float']['output'];
+  xpPerHourLow: Scalars['Float']['output'];
+};
+
+export type ConstructionHub = {
+  __typename?: 'ConstructionHub';
+  mahoganyHomes: ConstructionMahoganyHomes;
+  milestones: ConstructionMilestones;
+  planks: ConstructionPlanks;
+};
+
+export type ConstructionMahoganyHomes = {
+  __typename?: 'ConstructionMahoganyHomes';
+  /** The reward shop's stock, in the Wiki's order. */
+  rewards: Array<ConstructionContractReward>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:construction` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Contract tiers, lowest level first. */
+  tiers: Array<ConstructionContractTier>;
+};
+
+export type ConstructionMilestone = {
+  __typename?: 'ConstructionMilestone';
+  boostNote: Scalars['String']['output'];
+  /** The level it can be built from with boosts. Null when the Wiki gives none. */
+  boostedLevel?: Maybe<Scalars['Int']['output']>;
+  gives: Array<Scalars['String']['output']>;
+  /** Stable id from the Wiki page name. The built tick is milestones-<id>. */
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  /** Materials, or a room's cost in coins. */
+  materials: Array<Scalars['String']['output']>;
+  name: Scalars['String']['output'];
+  /** Levels needed in other skills. */
+  otherReqs: Array<LevelReq>;
+  /** The room and hotspot. Null for a room itself and for boat parts. */
+  room?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** XP for building it. */
+  xp?: Maybe<Scalars['Float']['output']>;
+};
+
+/** One subsection of the Wiki's notable milestones, e.g. Teleports. */
+export type ConstructionMilestoneSection = {
+  __typename?: 'ConstructionMilestoneSection';
+  /** What the `gives` column is called on the Wiki, e.g. Restores. */
+  givesLabel: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  rows: Array<ConstructionMilestone>;
+};
+
+export type ConstructionMilestones = {
+  __typename?: 'ConstructionMilestones';
+  sections: Array<ConstructionMilestoneSection>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type ConstructionPlank = {
+  __typename?: 'ConstructionPlank';
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  log: Scalars['String']['output'];
+  logItemId?: Maybe<Scalars['Int']['output']>;
+  logPrice?: Maybe<ItemPrice>;
+  name: Scalars['String']['output'];
+  /** Coins per plank taken by Plank Make, before runes. */
+  plankMakeFee: Scalars['Int']['output'];
+  price?: Maybe<ItemPrice>;
+  /** Coins per plank at a sawmill. */
+  sawmillFee: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ConstructionPlankMake = {
+  __typename?: 'ConstructionPlankMake';
+  magicLevel: Scalars['Int']['output'];
+  quest: Scalars['String']['output'];
+  /** Runes for one cast, which makes one plank. */
+  runes: Array<ConstructionSpellRune>;
+};
+
+export type ConstructionPlanks = {
+  __typename?: 'ConstructionPlanks';
+  /** Null until the snapshot has been synced. */
+  plankMake?: Maybe<ConstructionPlankMake>;
+  planks: Array<ConstructionPlank>;
+  servants: Array<ConstructionServant>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Trips a servant makes for each wage. */
+  tripsPerPayment?: Maybe<Scalars['Int']['output']>;
+};
+
+export type ConstructionServant = {
+  __typename?: 'ConstructionServant';
+  /** Items per trip. */
+  capacity: Scalars['Int']['output'];
+  food: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Takes logs to the sawmill. */
+  sawmill: Scalars['Boolean']['output'];
+  tripSeconds: Scalars['Float']['output'];
+  tripTicks: Scalars['Int']['output'];
+  /** Coins for each payment, which covers tripsPerPayment trips. */
+  wage: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ConstructionSpellRune = {
+  __typename?: 'ConstructionSpellRune';
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  quantity: Scalars['Float']['output'];
 };
 
 export type CookingBurnFood = {
@@ -1029,6 +1184,8 @@ export type Query = {
   __typename?: 'Query';
   /** Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop. */
   agilityHub: AgilityHub;
+  /** Construction unique tabs: Mahogany Homes, house milestones, and planks and servants. */
+  constructionHub: ConstructionHub;
   /** Cooking unique tabs: stop-burn levels and healing food. */
   cookingHub: CookingHub;
   /** When each snapshot was synced, and where the data comes from. */
@@ -1915,6 +2072,18 @@ export type ResolversTypes = ResolversObject<{
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
   CombatMethod: ResolverTypeWrapper<CombatMethod>;
+  ConstructionContractReward: ResolverTypeWrapper<ConstructionContractReward>;
+  ConstructionContractTier: ResolverTypeWrapper<ContractTierModel>;
+  ConstructionHub: ResolverTypeWrapper<Omit<ConstructionHub, 'mahoganyHomes'> & { mahoganyHomes: ResolversTypes['ConstructionMahoganyHomes'] }>;
+  ConstructionMahoganyHomes: ResolverTypeWrapper<Omit<ConstructionMahoganyHomes, 'tiers'> & { tiers: Array<ResolversTypes['ConstructionContractTier']> }>;
+  ConstructionMilestone: ResolverTypeWrapper<ConstructionMilestone>;
+  ConstructionMilestoneSection: ResolverTypeWrapper<ConstructionMilestoneSection>;
+  ConstructionMilestones: ResolverTypeWrapper<ConstructionMilestones>;
+  ConstructionPlank: ResolverTypeWrapper<ConstructionPlank>;
+  ConstructionPlankMake: ResolverTypeWrapper<ConstructionPlankMake>;
+  ConstructionPlanks: ResolverTypeWrapper<ConstructionPlanks>;
+  ConstructionServant: ResolverTypeWrapper<ConstructionServant>;
+  ConstructionSpellRune: ResolverTypeWrapper<ConstructionSpellRune>;
   CookingBurnFood: ResolverTypeWrapper<CookingBurnFood>;
   CookingBurnLevels: ResolverTypeWrapper<CookingBurnLevels>;
   CookingBurnPoint: ResolverTypeWrapper<CookingBurnPoint>;
@@ -2062,6 +2231,18 @@ export type ResolversParentTypes = ResolversObject<{
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
   CombatMethod: CombatMethod;
+  ConstructionContractReward: ConstructionContractReward;
+  ConstructionContractTier: ContractTierModel;
+  ConstructionHub: Omit<ConstructionHub, 'mahoganyHomes'> & { mahoganyHomes: ResolversParentTypes['ConstructionMahoganyHomes'] };
+  ConstructionMahoganyHomes: Omit<ConstructionMahoganyHomes, 'tiers'> & { tiers: Array<ResolversParentTypes['ConstructionContractTier']> };
+  ConstructionMilestone: ConstructionMilestone;
+  ConstructionMilestoneSection: ConstructionMilestoneSection;
+  ConstructionMilestones: ConstructionMilestones;
+  ConstructionPlank: ConstructionPlank;
+  ConstructionPlankMake: ConstructionPlankMake;
+  ConstructionPlanks: ConstructionPlanks;
+  ConstructionServant: ConstructionServant;
+  ConstructionSpellRune: ConstructionSpellRune;
   CookingBurnFood: CookingBurnFood;
   CookingBurnLevels: CookingBurnLevels;
   CookingBurnPoint: CookingBurnPoint;
@@ -2335,6 +2516,121 @@ export type CombatMethodResolvers<ContextType = Context, ParentType extends Reso
   trains?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
   xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionContractRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionContractReward'] = ResolversParentTypes['ConstructionContractReward']> = ResolversObject<{
+  cost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ConstructionContractTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionContractTier'] = ResolversParentTypes['ConstructionContractTier']> = ResolversObject<{
+  avgBars?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  avgPlanks?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  avgXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  avgXpWithOutfit?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  completionXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  costPerContract?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  plank?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  plankPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  points?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sackXpPerHourHigh?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  sackXpPerHourLow?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpPerHourHigh?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpPerHourLow?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type ConstructionHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionHub'] = ResolversParentTypes['ConstructionHub']> = ResolversObject<{
+  mahoganyHomes?: Resolver<ResolversTypes['ConstructionMahoganyHomes'], ParentType, ContextType>;
+  milestones?: Resolver<ResolversTypes['ConstructionMilestones'], ParentType, ContextType>;
+  planks?: Resolver<ResolversTypes['ConstructionPlanks'], ParentType, ContextType>;
+}>;
+
+export type ConstructionMahoganyHomesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionMahoganyHomes'] = ResolversParentTypes['ConstructionMahoganyHomes']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['ConstructionContractReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tiers?: Resolver<Array<ResolversTypes['ConstructionContractTier']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionMilestoneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionMilestone'] = ResolversParentTypes['ConstructionMilestone']> = ResolversObject<{
+  boostNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  boostedLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  gives?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  materials?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  otherReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  room?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionMilestoneSectionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionMilestoneSection'] = ResolversParentTypes['ConstructionMilestoneSection']> = ResolversObject<{
+  givesLabel?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rows?: Resolver<Array<ResolversTypes['ConstructionMilestone']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionMilestonesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionMilestones'] = ResolversParentTypes['ConstructionMilestones']> = ResolversObject<{
+  sections?: Resolver<Array<ResolversTypes['ConstructionMilestoneSection']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionPlankResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionPlank'] = ResolversParentTypes['ConstructionPlank']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  log?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  logItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  logPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  plankMakeFee?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  sawmillFee?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ConstructionPlankMakeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionPlankMake'] = ResolversParentTypes['ConstructionPlankMake']> = ResolversObject<{
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quest?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['ConstructionSpellRune']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionPlanksResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionPlanks'] = ResolversParentTypes['ConstructionPlanks']> = ResolversObject<{
+  plankMake?: Resolver<Maybe<ResolversTypes['ConstructionPlankMake']>, ParentType, ContextType>;
+  planks?: Resolver<Array<ResolversTypes['ConstructionPlank']>, ParentType, ContextType>;
+  servants?: Resolver<Array<ResolversTypes['ConstructionServant']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tripsPerPayment?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type ConstructionServantResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionServant'] = ResolversParentTypes['ConstructionServant']> = ResolversObject<{
+  capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  food?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  sawmill?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  tripSeconds?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  tripTicks?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wage?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ConstructionSpellRuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ConstructionSpellRune'] = ResolversParentTypes['ConstructionSpellRune']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
 export type CookingBurnFoodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingBurnFood'] = ResolversParentTypes['CookingBurnFood']> = ResolversObject<{
@@ -2847,6 +3143,7 @@ export type PricePointResolvers<ContextType = Context, ParentType extends Resolv
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
   agilityHub?: Resolver<ResolversTypes['AgilityHub'], ParentType, ContextType>;
+  constructionHub?: Resolver<ResolversTypes['ConstructionHub'], ParentType, ContextType>;
   cookingHub?: Resolver<ResolversTypes['CookingHub'], ParentType, ContextType>;
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
@@ -3344,6 +3641,18 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
+  ConstructionContractReward?: ConstructionContractRewardResolvers<ContextType>;
+  ConstructionContractTier?: ConstructionContractTierResolvers<ContextType>;
+  ConstructionHub?: ConstructionHubResolvers<ContextType>;
+  ConstructionMahoganyHomes?: ConstructionMahoganyHomesResolvers<ContextType>;
+  ConstructionMilestone?: ConstructionMilestoneResolvers<ContextType>;
+  ConstructionMilestoneSection?: ConstructionMilestoneSectionResolvers<ContextType>;
+  ConstructionMilestones?: ConstructionMilestonesResolvers<ContextType>;
+  ConstructionPlank?: ConstructionPlankResolvers<ContextType>;
+  ConstructionPlankMake?: ConstructionPlankMakeResolvers<ContextType>;
+  ConstructionPlanks?: ConstructionPlanksResolvers<ContextType>;
+  ConstructionServant?: ConstructionServantResolvers<ContextType>;
+  ConstructionSpellRune?: ConstructionSpellRuneResolvers<ContextType>;
   CookingBurnFood?: CookingBurnFoodResolvers<ContextType>;
   CookingBurnLevels?: CookingBurnLevelsResolvers<ContextType>;
   CookingBurnPoint?: CookingBurnPointResolvers<ContextType>;

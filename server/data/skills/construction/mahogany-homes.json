@@ -1,0 +1,144 @@
+{
+  "skill": "construction",
+  "syncedAt": "2026-12-15T22:51:13.215Z",
+  "sources": [
+    {
+      "label": "Mahogany Homes",
+      "url": "https://oldschool.runescape.wiki/w/Mahogany_Homes?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "bar": "Steel bar",
+  "barItemId": 2353,
+  "tiers": [
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "level": 1,
+      "points": 2,
+      "completionXp": 500,
+      "plank": "Plank",
+      "avgPlanks": 10.06,
+      "avgBars": 0.4,
+      "avgXp": 879.3,
+      "avgXpWithOutfit": 901.3,
+      "xpPerHourLow": 30000,
+      "xpPerHourHigh": 35000,
+      "sackXpPerHourLow": 35000,
+      "sackXpPerHourHigh": 40000,
+      "plankItemId": 960
+    },
+    {
+      "id": "novice",
+      "name": "Novice",
+      "level": 20,
+      "points": 3,
+      "completionXp": 1250,
+      "plank": "Oak plank",
+      "avgPlanks": 10.09,
+      "avgBars": 0.4,
+      "avgXp": 1894.1,
+      "avgXpWithOutfit": 1941.5,
+      "xpPerHourLow": 65000,
+      "xpPerHourHigh": 75000,
+      "sackXpPerHourLow": 75000,
+      "sackXpPerHourHigh": 85000,
+      "plankItemId": 8778
+    },
+    {
+      "id": "adept",
+      "name": "Adept",
+      "level": 50,
+      "points": 4,
+      "completionXp": 2250,
+      "plank": "Teak plank",
+      "avgPlanks": 11.63,
+      "avgBars": 0.49,
+      "avgXp": 3260.2,
+      "avgXpWithOutfit": 3341.7,
+      "xpPerHourLow": 130000,
+      "xpPerHourHigh": 150000,
+      "sackXpPerHourLow": 155000,
+      "sackXpPerHourHigh": 200000,
+      "plankItemId": 8780
+    },
+    {
+      "id": "expert",
+      "name": "Expert",
+      "level": 70,
+      "points": 5,
+      "completionXp": 2750,
+      "plank": "Mahogany plank",
+      "avgPlanks": 12.85,
+      "avgBars": 0.52,
+      "avgXp": 4378.8,
+      "avgXpWithOutfit": 4488.3,
+      "xpPerHourLow": 165000,
+      "xpPerHourHigh": 190000,
+      "sackXpPerHourLow": 190000,
+      "sackXpPerHourHigh": 270000,
+      "plankItemId": 8782
+    }
+  ],
+  "rewards": [
+    {
+      "id": "supply-crate-mahogany-homes",
+      "name": "Supply crate",
+      "cost": 25,
+      "description": "Contains Construction materials",
+      "wikiPage": "Supply crate (Mahogany Homes)"
+    },
+    {
+      "id": "amys-saw",
+      "name": "Amy's saw",
+      "cost": 500,
+      "description": "An equipable saw. Can be used for construction.",
+      "wikiPage": "Amy's saw"
+    },
+    {
+      "id": "plank-sack",
+      "name": "Plank sack",
+      "cost": 350,
+      "description": "Holds up to 28 planks.",
+      "wikiPage": "Plank sack"
+    },
+    {
+      "id": "hosidius-blueprints",
+      "name": "Hosidius blueprints",
+      "cost": 2000,
+      "description": "Unlocks the Hosidius Wall Kit.",
+      "wikiPage": "Hosidius blueprints"
+    },
+    {
+      "id": "carpenters-helmet",
+      "name": "Carpenter's helmet",
+      "cost": 400,
+      "description": "A piece of the carpenter's outfit.",
+      "wikiPage": "Carpenter's helmet"
+    },
+    {
+      "id": "carpenters-shirt",
+      "name": "Carpenter's shirt",
+      "cost": 800,
+      "description": "A piece of the carpenter's outfit.",
+      "wikiPage": "Carpenter's shirt"
+    },
+    {
+      "id": "carpenters-trousers",
+      "name": "Carpenter's trousers",
+      "cost": 600,
+      "description": "A piece of the carpenter's outfit.",
+      "wikiPage": "Carpenter's trousers"
+    },
+    {
+      "id": "carpenters-boots",
+      "name": "Carpenter's boots",
+      "cost": 200,
+      "description": "A piece of the carpenter's outfit.",
+      "wikiPage": "Carpenter's boots"
+    }
+  ]
+}

@@ -1202,3 +1202,143 @@ export interface FiremakingLogsSnapshot {
   campfireLogsPerHourHigh: number;
   logs: BurnableLogRow[];
 }
+
+/* ---------- Construction unique tabs (written by `pnpm sync:construction`, never by hand) ---------- */
+
+/** One Mahogany Homes contract tier. Quantities and XP are the Wiki's averages per contract. */
+export interface ConstructionContractTierRow {
+  /** "beginner", "novice", "adept" or "expert". */
+  id: string;
+  name: string;
+  level: number;
+  /** Carpenter points for one contract. */
+  points: number;
+  /** XP given on completion, before the XP for building and repairing. */
+  completionXp: number;
+  plank: string;
+  plankItemId: number | null;
+  avgPlanks: number;
+  avgBars: number;
+  /** All the XP from an average contract, completion included. */
+  avgXp: number;
+  avgXpWithOutfit: number;
+  xpPerHourLow: number;
+  xpPerHourHigh: number;
+  sackXpPerHourLow: number;
+  sackXpPerHourHigh: number;
+}
+
+/** One `{{StoreLine}}` of the Mahogany Homes "Stock" table. */
+export interface ConstructionContractRewardRow {
+  /**
+   * Stable slug of the Wiki item name. The owned tick saved in players' browsers is
+   * `mahogany-homes-<id>`.
+   */
+  id: string;
+  name: string;
+  /** Carpenter points for one. */
+  cost: number;
+  description: string;
+  wikiPage: string;
+}
+
+export interface ConstructionHomesSnapshot {
+  skill: 'construction';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** The bar that repairs use. */
+  bar: string;
+  barItemId: number | null;
+  tiers: ConstructionContractTierRow[];
+  rewards: ConstructionContractRewardRow[];
+}
+
+/** One row of a "Notable milestones" table on the Wiki's Construction page. */
+export interface ConstructionMilestoneRow {
+  /**
+   * Stable slug of the canonical Wiki page name; a name that an earlier section already has
+   * gets its own section added. The built tick saved in players' browsers is `milestones-<id>`.
+   */
+  id: string;
+  name: string;
+  level: number;
+  /** Lowest Construction level the Wiki says boosts can start from. Null when it gives none. */
+  boostedLevel: number | null;
+  /** Which boosts that takes, in the Wiki's words. */
+  boostNote: string;
+  /** Other skill levels needed. */
+  otherReqs: { skill: SkillId; level: number }[];
+  /** "Superior garden (Teleport space)". Null for a room itself and for boat parts. */
+  room: string | null;
+  /** XP for building it, when the table has that column. */
+  xp: number | null;
+  /** What it gives, one entry per bullet. Never empty. */
+  gives: string[];
+  /** Materials, or a room's cost in coins. Empty when the table lists none. */
+  materials: string[];
+  wikiPage: string;
+}
+
+export interface ConstructionMilestoneSection {
+  /** Slug of the heading: "rooms", "teleports", "pool", "spellbook-altar", "shipbuilding". */
+  id: string;
+  name: string;
+  /** The Wiki's heading for the `gives` column: "Uses", "Restores". */
+  givesLabel: string;
+  rows: ConstructionMilestoneRow[];
+}
+
+export interface ConstructionMilestonesSnapshot {
+  skill: 'construction';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  sections: ConstructionMilestoneSection[];
+}
+
+/** One plank and what a sawmill and the Plank Make spell charge for it. */
+export interface ConstructionPlankRow {
+  id: string;
+  name: string;
+  itemId: number | null;
+  log: string;
+  logItemId: number | null;
+  /** Coins per plank at a sawmill. */
+  sawmillFee: number;
+  /** Coins per plank taken by the spell, before runes. */
+  plankMakeFee: number;
+  wikiPage: string;
+}
+
+export interface ConstructionPlankMake {
+  magicLevel: number;
+  quest: string;
+  /** Runes for one cast, which makes one plank. */
+  runes: ItemQty[];
+}
+
+/** One row of the "Types of servants" table. Costs per trip are worked out from `wage`. */
+export interface ConstructionServantRow {
+  id: string;
+  name: string;
+  level: number;
+  /** Coins for each payment, which covers `tripsPerPayment` trips. */
+  wage: number;
+  food: string;
+  /** Takes logs to the sawmill. */
+  sawmill: boolean;
+  /** Items per trip. */
+  capacity: number;
+  tripTicks: number;
+  tripSeconds: number;
+  wikiPage: string;
+}
+
+export interface ConstructionPlanksSnapshot {
+  skill: 'construction';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  planks: ConstructionPlankRow[];
+  plankMake: ConstructionPlankMake;
+  tripsPerPayment: number;
+  servants: ConstructionServantRow[];
+}

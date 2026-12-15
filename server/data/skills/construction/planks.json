@@ -1,0 +1,182 @@
+{
+  "skill": "construction",
+  "syncedAt": "2026-12-15T22:51:13.215Z",
+  "sources": [
+    {
+      "label": "Sawmill",
+      "url": "https://oldschool.runescape.wiki/w/Sawmill?action=raw"
+    },
+    {
+      "label": "Plank Make",
+      "url": "https://oldschool.runescape.wiki/w/Plank_Make?action=raw"
+    },
+    {
+      "label": "Servant",
+      "url": "https://oldschool.runescape.wiki/w/Servant?action=raw"
+    },
+    {
+      "label": "Template:Hiring servants",
+      "url": "https://oldschool.runescape.wiki/w/Template:Hiring_servants?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "planks": [
+    {
+      "id": "plank",
+      "name": "Plank",
+      "itemId": 960,
+      "log": "Logs",
+      "logItemId": 1511,
+      "sawmillFee": 100,
+      "plankMakeFee": 70,
+      "wikiPage": "Plank"
+    },
+    {
+      "id": "oak-plank",
+      "name": "Oak plank",
+      "itemId": 8778,
+      "log": "Oak logs",
+      "logItemId": 1521,
+      "sawmillFee": 250,
+      "plankMakeFee": 175,
+      "wikiPage": "Oak plank"
+    },
+    {
+      "id": "teak-plank",
+      "name": "Teak plank",
+      "itemId": 8780,
+      "log": "Teak logs",
+      "logItemId": 6333,
+      "sawmillFee": 500,
+      "plankMakeFee": 350,
+      "wikiPage": "Teak plank"
+    },
+    {
+      "id": "mahogany-plank",
+      "name": "Mahogany plank",
+      "itemId": 8782,
+      "log": "Mahogany logs",
+      "logItemId": 6332,
+      "sawmillFee": 1500,
+      "plankMakeFee": 1050,
+      "wikiPage": "Mahogany plank"
+    },
+    {
+      "id": "camphor-plank",
+      "name": "Camphor plank",
+      "itemId": 31432,
+      "log": "Camphor logs",
+      "logItemId": 32904,
+      "sawmillFee": 2500,
+      "plankMakeFee": 1750,
+      "wikiPage": "Camphor plank"
+    },
+    {
+      "id": "ironwood-plank",
+      "name": "Ironwood plank",
+      "itemId": 31435,
+      "log": "Ironwood logs",
+      "logItemId": 32907,
+      "sawmillFee": 5000,
+      "plankMakeFee": 3500,
+      "wikiPage": "Ironwood plank"
+    },
+    {
+      "id": "rosewood-plank",
+      "name": "Rosewood plank",
+      "itemId": 31438,
+      "log": "Rosewood logs",
+      "logItemId": 32910,
+      "sawmillFee": 7500,
+      "plankMakeFee": 5250,
+      "wikiPage": "Rosewood plank"
+    }
+  ],
+  "plankMake": {
+    "magicLevel": 86,
+    "quest": "Dream Mentor",
+    "runes": [
+      {
+        "item": "Astral rune",
+        "itemId": 9075,
+        "quantity": 2
+      },
+      {
+        "item": "Nature rune",
+        "itemId": 561,
+        "quantity": 1
+      },
+      {
+        "item": "Earth rune",
+        "itemId": 557,
+        "quantity": 15
+      }
+    ]
+  },
+  "tripsPerPayment": 8,
+  "servants": [
+    {
+      "id": "rick",
+      "name": "Rick",
+      "level": 20,
+      "wage": 500,
+      "food": "Shrimps",
+      "sawmill": false,
+      "capacity": 6,
+      "tripTicks": 100,
+      "tripSeconds": 60,
+      "wikiPage": "Rick"
+    },
+    {
+      "id": "maid",
+      "name": "Maid",
+      "level": 25,
+      "wage": 1000,
+      "food": "Stew",
+      "sawmill": false,
+      "capacity": 10,
+      "tripTicks": 50,
+      "tripSeconds": 30,
+      "wikiPage": "Maid"
+    },
+    {
+      "id": "cook-servant",
+      "name": "Cook",
+      "level": 30,
+      "wage": 3000,
+      "food": "Pineapple pizza",
+      "sawmill": true,
+      "capacity": 16,
+      "tripTicks": 28,
+      "tripSeconds": 16.8,
+      "wikiPage": "Cook (servant)"
+    },
+    {
+      "id": "butler",
+      "name": "Butler",
+      "level": 40,
+      "wage": 5000,
+      "food": "Chocolate cake",
+      "sawmill": true,
+      "capacity": 20,
+      "tripTicks": 20,
+      "tripSeconds": 12,
+      "wikiPage": "Butler"
+    },
+    {
+      "id": "demon-butler",
+      "name": "Demon butler",
+      "level": 50,
+      "wage": 10000,
+      "food": "Curry",
+      "sawmill": true,
+      "capacity": 26,
+      "tripTicks": 12,
+      "tripSeconds": 7.2,
+      "wikiPage": "Demon butler"
+    }
+  ]
+}

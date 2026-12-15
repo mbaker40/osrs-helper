@@ -50,6 +50,8 @@ type Query {
   fishingHub: FishingHub!
   "Firemaking unique tabs: the Wintertodt, Shades of Mort'ton and log burning costs."
   firemakingHub: FiremakingHub!
+  "Construction unique tabs: Mahogany Homes, house milestones, and planks and servants."
+  constructionHub: ConstructionHub!
 }
 
 enum AccountType {
@@ -1574,4 +1576,146 @@ type FiremakingLog {
   wikiUrl: String!
   "Latest Grand Exchange price. Null when it is not sold there."
   price: ItemPrice
+}
+
+type ConstructionHub {
+  mahoganyHomes: ConstructionMahoganyHomes!
+  milestones: ConstructionMilestones!
+  planks: ConstructionPlanks!
+}
+
+type ConstructionMahoganyHomes {
+  "When the snapshot was synced. Null until `pnpm sync:construction` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Contract tiers, lowest level first."
+  tiers: [ConstructionContractTier!]!
+  "The reward shop's stock, in the Wiki's order."
+  rewards: [ConstructionContractReward!]!
+}
+
+"One contract tier. Planks, bars and XP are the Wiki's averages per contract."
+type ConstructionContractTier {
+  id: ID!
+  name: String!
+  level: Int!
+  "Carpenter points for one contract."
+  points: Int!
+  "XP for completing the contract, which is part of avgXp."
+  completionXp: Float!
+  plank: String!
+  avgPlanks: Float!
+  avgBars: Float!
+  avgXp: Float!
+  "With the full carpenter's outfit."
+  avgXpWithOutfit: Float!
+  xpPerHourLow: Float!
+  xpPerHourHigh: Float!
+  "With a plank sack."
+  sackXpPerHourLow: Float!
+  sackXpPerHourHigh: Float!
+  plankPrice: ItemPrice
+  "Average planks and steel bars at the latest buy prices. Null when either has no price."
+  costPerContract: Float
+}
+
+type ConstructionContractReward {
+  "Stable id from the Wiki item name. The owned tick is mahogany-homes-<id>."
+  id: ID!
+  name: String!
+  "Carpenter points for one."
+  cost: Int!
+  description: String!
+  wikiUrl: String!
+}
+
+type ConstructionMilestones {
+  syncedAt: String
+  sources: [DataSource!]!
+  sections: [ConstructionMilestoneSection!]!
+}
+
+"One subsection of the Wiki's notable milestones, e.g. Teleports."
+type ConstructionMilestoneSection {
+  id: ID!
+  name: String!
+  "What the `gives` column is called on the Wiki, e.g. Restores."
+  givesLabel: String!
+  rows: [ConstructionMilestone!]!
+}
+
+type ConstructionMilestone {
+  "Stable id from the Wiki page name. The built tick is milestones-<id>."
+  id: ID!
+  name: String!
+  level: Int!
+  "The level it can be built from with boosts. Null when the Wiki gives none."
+  boostedLevel: Int
+  boostNote: String!
+  "Levels needed in other skills."
+  otherReqs: [LevelReq!]!
+  "The room and hotspot. Null for a room itself and for boat parts."
+  room: String
+  "XP for building it."
+  xp: Float
+  gives: [String!]!
+  "Materials, or a room's cost in coins."
+  materials: [String!]!
+  wikiUrl: String!
+}
+
+type ConstructionPlanks {
+  syncedAt: String
+  sources: [DataSource!]!
+  planks: [ConstructionPlank!]!
+  "Null until the snapshot has been synced."
+  plankMake: ConstructionPlankMake
+  "Trips a servant makes for each wage."
+  tripsPerPayment: Int
+  servants: [ConstructionServant!]!
+}
+
+type ConstructionPlank {
+  id: ID!
+  name: String!
+  itemId: Int
+  log: String!
+  logItemId: Int
+  "Coins per plank at a sawmill."
+  sawmillFee: Int!
+  "Coins per plank taken by Plank Make, before runes."
+  plankMakeFee: Int!
+  wikiUrl: String!
+  price: ItemPrice
+  logPrice: ItemPrice
+}
+
+type ConstructionPlankMake {
+  magicLevel: Int!
+  quest: String!
+  "Runes for one cast, which makes one plank."
+  runes: [ConstructionSpellRune!]!
+}
+
+type ConstructionSpellRune {
+  item: String!
+  itemId: Int
+  quantity: Float!
+  price: ItemPrice
+}
+
+type ConstructionServant {
+  id: ID!
+  name: String!
+  level: Int!
+  "Coins for each payment, which covers tripsPerPayment trips."
+  wage: Int!
+  food: String!
+  "Takes logs to the sawmill."
+  sawmill: Boolean!
+  "Items per trip."
+  capacity: Int!
+  tripTicks: Int!
+  tripSeconds: Float!
+  wikiUrl: String!
 }

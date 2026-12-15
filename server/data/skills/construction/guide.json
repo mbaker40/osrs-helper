@@ -1,0 +1,251 @@
+{
+  "skill": "construction",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 8,
+        "method": "Complete the Daddy's Home quest",
+        "requirements": [
+          "Daddy's Home"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Start with Marlo in north-east Varrock; it gives 944 XP and a house in Rimmington.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Daddy%27s_Home"
+      },
+      {
+        "fromLevel": 8,
+        "toLevel": 16,
+        "method": "Build and remove wooden bookcases",
+        "requirements": [
+          "Steel nails"
+        ],
+        "xpPerHourLow": 54700,
+        "xpPerHourHigh": 54700,
+        "gpPerHour": null,
+        "notes": "Parlour; from level 9 build wooden larders in a kitchen instead.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 16,
+        "toLevel": 22,
+        "method": "Build and remove crafting table 1",
+        "requirements": [],
+        "xpPerHourLow": 54700,
+        "xpPerHourHigh": 54700,
+        "gpPerHour": null,
+        "notes": "Build it in a workshop with oak planks, which need no nails.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 22,
+        "toLevel": 33,
+        "method": "Build and remove oak dining tables",
+        "requirements": [],
+        "xpPerHourLow": 54700,
+        "xpPerHourHigh": 54700,
+        "gpPerHour": null,
+        "notes": "Build them in a dining room, with noted planks exchanged at Phials in Rimmington.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 33,
+        "toLevel": 52,
+        "method": "Build and remove oak larders",
+        "requirements": [],
+        "xpPerHourLow": 450000,
+        "xpPerHourHigh": 500000,
+        "gpPerHour": -4340000,
+        "notes": "Kitchen; the rate assumes perfect clicks and a demon butler, which needs level 50.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 52,
+        "toLevel": 77,
+        "method": "Build and remove mahogany tables",
+        "requirements": [
+          "Demon butler"
+        ],
+        "xpPerHourLow": 900000,
+        "xpPerHourHigh": 950000,
+        "gpPerHour": -12204000,
+        "notes": "Dining room; send the demon butler for 24 planks each trip.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 99,
+        "method": "Build and remove gnome benches",
+        "requirements": [
+          "Demon butler"
+        ],
+        "xpPerHourLow": 1070000,
+        "xpPerHourHigh": 1100000,
+        "gpPerHour": -14916000,
+        "notes": "Superior garden; alternate between the two bench hotspots.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 19,
+        "method": "Make basic repair kits",
+        "requirements": [
+          "Pandemonium"
+        ],
+        "xpPerHourLow": 52200,
+        "xpPerHourHigh": 52200,
+        "gpPerHour": -345564,
+        "notes": "Make them beside any bank from planks, bronze nails and swamp paste.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 19,
+        "toLevel": 30,
+        "method": "Make oak repair kits",
+        "requirements": [
+          "Pandemonium"
+        ],
+        "xpPerHourLow": 108000,
+        "xpPerHourHigh": 108000,
+        "gpPerHour": -1058400,
+        "notes": "Make them at Port Khazard, 5 tiles from the bank; the rate assumes the closer workbench at Red Rock.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 47,
+        "method": "Make teak repair kits",
+        "requirements": [
+          "Pandemonium"
+        ],
+        "xpPerHourLow": 162000,
+        "xpPerHourHigh": 162000,
+        "gpPerHour": -1391580,
+        "notes": "Make them at Port Khazard, 5 tiles from the bank; the rate assumes the closer workbench at Red Rock.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 47,
+        "toLevel": 66,
+        "method": "Make mahogany repair kits",
+        "requirements": [
+          "Pandemonium"
+        ],
+        "xpPerHourLow": 252000,
+        "xpPerHourHigh": 252000,
+        "gpPerHour": -2741760,
+        "notes": "Make them at Port Khazard, 5 tiles from the bank; the rate assumes the closer workbench at Red Rock.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 66,
+        "toLevel": 80,
+        "method": "Make camphor repair kits",
+        "requirements": [
+          "Pandemonium",
+          "The Red Reef (partial)",
+          "Sailing 52"
+        ],
+        "xpPerHourLow": 306000,
+        "xpPerHourHigh": 306000,
+        "gpPerHour": -4795020,
+        "notes": "Use the workbench by the Red Rock bank; each inventory gives up to 29 seconds of idle time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Make ironwood repair kits",
+        "requirements": [
+          "Pandemonium",
+          "The Red Reef (partial)",
+          "Sailing 52"
+        ],
+        "xpPerHourLow": 360000,
+        "xpPerHourHigh": 360000,
+        "gpPerHour": -7074000,
+        "notes": "Use the workbench by the Red Rock bank, and leave inventory space because each craft gives three kits.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 8,
+        "method": "Complete the Daddy's Home quest",
+        "requirements": [
+          "Daddy's Home"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Start with Marlo in north-east Varrock; it gives 944 XP and a house in Rimmington.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Daddy%27s_Home"
+      },
+      {
+        "fromLevel": 8,
+        "toLevel": 20,
+        "method": "Mahogany Homes beginner contracts",
+        "requirements": [
+          "Player-owned house",
+          "Teleports to the four contract towns"
+        ],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 50000,
+        "gpPerHour": -58953,
+        "notes": "No method makes a profit, so this is the cheapest with a known rate; start with Amy in Falador.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 50,
+        "method": "Mahogany Homes novice contracts",
+        "requirements": [
+          "Player-owned house",
+          "Teleports to the four contract towns"
+        ],
+        "xpPerHourLow": 65000,
+        "xpPerHourHigh": 95000,
+        "gpPerHour": -199612,
+        "notes": "No method makes a profit, so this is the cheapest with a known rate; bring oak planks and steel bars.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 99,
+        "method": "Mahogany Homes adept contracts",
+        "requirements": [
+          "Player-owned house",
+          "Teleports to the four contract towns"
+        ],
+        "xpPerHourLow": 130000,
+        "xpPerHourHigh": 150000,
+        "gpPerHour": -361483,
+        "notes": "No method makes a profit, so this is the cheapest at a reasonable speed; bring teak planks and steel bars.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Construction_training"
+      }
+    ]
+  }
+}

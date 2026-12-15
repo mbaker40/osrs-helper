@@ -18,6 +18,9 @@ import {
   type FiremakingLogsSnapshot,
   type FiremakingShadesSnapshot,
   type FiremakingWintertodtSnapshot,
+  type ConstructionHomesSnapshot,
+  type ConstructionMilestonesSnapshot,
+  type ConstructionPlanksSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -190,6 +193,18 @@ export function loadFiremakingShades(): FiremakingShadesSnapshot | null {
 
 export function loadFiremakingLogs(): FiremakingLogsSnapshot | null {
   return read<FiremakingLogsSnapshot>('skills/firemaking/logs.json');
+}
+
+export function loadConstructionHomes(): ConstructionHomesSnapshot | null {
+  return read<ConstructionHomesSnapshot>('skills/construction/mahogany-homes.json');
+}
+
+export function loadConstructionMilestones(): ConstructionMilestonesSnapshot | null {
+  return read<ConstructionMilestonesSnapshot>('skills/construction/milestones.json');
+}
+
+export function loadConstructionPlanks(): ConstructionPlanksSnapshot | null {
+  return read<ConstructionPlanksSnapshot>('skills/construction/planks.json');
 }
 
 export interface SnapshotInfo {
@@ -376,6 +391,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/firemaking/logs',
       syncedAt: burnable.syncedAt,
       rows: burnable.logs.length,
+    });
+  const homes = loadConstructionHomes();
+  if (homes)
+    out.push({
+      name: 'skills/construction/mahogany-homes',
+      syncedAt: homes.syncedAt,
+      rows: homes.tiers.length + homes.rewards.length,
+    });
+  const houseMilestones = loadConstructionMilestones();
+  if (houseMilestones)
+    out.push({
+      name: 'skills/construction/milestones',
+      syncedAt: houseMilestones.syncedAt,
+      rows: houseMilestones.sections.reduce((n, s) => n + s.rows.length, 0),
+    });
+  const planks = loadConstructionPlanks();
+  if (planks)
+    out.push({
+      name: 'skills/construction/planks',
+      syncedAt: planks.syncedAt,
+      rows: planks.planks.length + planks.servants.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
