@@ -204,3 +204,71 @@ export interface MoneyMakersSnapshot {
   sources: SnapshotSource[];
   guides: MoneyMakerRow[];
 }
+
+/* ---------- Defence unique tabs (written by `pnpm sync:defence`, never by hand) ---------- */
+
+export const ARMOUR_SLOTS = ['head', 'body', 'legs', 'feet', 'hands', 'shield'] as const;
+export type ArmourSlot = (typeof ARMOUR_SLOTS)[number];
+export const ARMOUR_CLASSES = ['melee', 'ranged', 'magic'] as const;
+export type ArmourClass = (typeof ARMOUR_CLASSES)[number];
+
+/** One wearable piece that the wiki's Defence level-up table gates behind a Defence level. */
+export interface ArmourPiece {
+  /** Stable slug of the wiki page name. */
+  id: string;
+  /** Wiki page name, which is also the item name. */
+  name: string;
+  /** Grand Exchange item id, null when untradeable or unmatched. Prices are never stored. */
+  itemId: number | null;
+  /** Infobox version the bonuses were read from ("Undamaged", "Active"), when the page has several. */
+  version: string | null;
+  slot: ArmourSlot;
+  /** From the wiki's Melee/Ranged/Magic armour categories, else derived from the item's bonuses. */
+  classes: ArmourClass[];
+  classSource: 'category' | 'bonuses';
+  defenceLevel: number;
+  /**
+   * `level-table`: the level the level-up table lists the piece or its set under.
+   * `item-page`: the piece's own page states a different level from its set's, and wins.
+   */
+  levelSource: 'level-table' | 'item-page';
+  members: boolean;
+  /** Level-up table entry the piece came from, e.g. "Rune armour". Null for single items. */
+  set: string | null;
+  setWikiPage: string | null;
+  /** The level-up table's other requirements for the entry, as plain text. Empty when none. */
+  requirements: string;
+  stab: number;
+  slash: number;
+  crush: number;
+  ranged: number;
+  magic: number;
+  prayer: number;
+}
+
+export interface DefenceArmourSnapshot {
+  skill: 'defence';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  pieces: ArmourPiece[];
+}
+
+/** A non-armour line of the Defence level-up table: a prayer or another content gate. */
+export interface DefenceMilestoneRow {
+  /** Stable slug, e.g. "prayer-piety". */
+  id: string;
+  level: number;
+  kind: 'prayer' | 'other';
+  title: string;
+  /** Other requirements, as plain text. Empty when none. */
+  detail: string;
+  members: boolean;
+  wikiPage: string | null;
+}
+
+export interface DefenceMilestonesSnapshot {
+  skill: 'defence';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  milestones: DefenceMilestoneRow[];
+}

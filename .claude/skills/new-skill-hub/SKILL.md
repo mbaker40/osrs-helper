@@ -128,9 +128,9 @@ Rows:
   XP sources (dummies, guild minigames) share one row.
 - `style`: how the XP is earned ("Burst, defensive casting", "Chinchompas, long range").
 - `trains`: every skill that gains XP, this hub's skill first.
-- `fromLevel`: the lowest level at which the source recommends or allows the method. If it
-  gives none, use 1 and put the real gate (Prayer 43, a combat level, a quest) in
-  `requirements`.
+- `fromLevel`: the lowest level **in this hub's skill** at which the source recommends or
+  allows the method. If it gives none, use 1. A gate in another skill (Ranged 65, Magic 70,
+  Prayer 43), a combat level or a quest goes in `requirements`, never in `fromLevel`.
 - `attention`: `afk`, `low`, `medium` or `high`.
 - `notes`, `requirements`, `gpPerHour`, `estimated` and `sourceUrl` follow step 2's rules.
 
@@ -138,8 +138,20 @@ Rates:
 
 - XP per damage (Wiki "Combat Options"): accurate, aggressive and defensive melee give 4 to
   Attack, Strength or Defence; controlled gives 1.33 to each of the three; ranged long range
-  gives 2 Ranged and 2 Defence; defensive autocast gives 1 Defence per damage on top of Magic
-  XP. All give 1.33 Hitpoints as well.
+  gives 2 Ranged and 2 Defence; standard casting gives 2 Magic per damage plus the spell's
+  base XP, defensive autocast gives 1.33 Magic and 1 Defence per damage plus the base XP. All
+  give 1.33 Hitpoints as well.
+- When a page has its own column for the converted style (Maniacal monkey/Strategies has
+  Defence XP/hr for defensive bursting and barraging), quote it: `estimated: false`.
+- Long range also slows the weapon, so Defence is not half the rapid Ranged rate. For
+  chinchompas use the Wiki's stated share (37.5% of the Medium fuse Ranged rate, on Maniacal
+  monkey/Strategies). For other ranged weapons leave the rate `null` unless a page states the
+  long range rate.
+- Defensive autocast with no Defence column: Defence XP/hr = (standard Magic XP/hr minus base
+  spell XP times casts per hour) divided by 2, with the casts per hour read from a Wiki page.
+- Defence level does not change XP/hr; a rate's "assumes level N" refers to the offensive
+  stats. Put those in `requirements` and set `estimated: true` only when the row's
+  requirements are lower than the stats the rate assumes.
 - A Wiki "melee XP/hr" figure is the trained skill's XP, excluding Hitpoints. On accurate,
   aggressive or defensive it is a direct quote (`estimated: false`). Converted to another
   style it is `estimated: true`, with the conversion named in `notes`.
@@ -149,15 +161,17 @@ Rates:
 - Reward-currency methods (Pest Control, Soul Wars): games per hour times currency per game
   times XP per unit at the level, each read from the Wiki; `estimated: true`, assumptions in
   `notes`, one row per tier.
-- Wise Old Man's Attack, Strength and Defence rates are Slayer bonus XP, not methods. Use WOM
-  here only for the Slayer bonus ratio.
+- Read Wise Old Man's bands for the skill. A band that names a method (Defence: "Chinning in
+  Kruk's Dungeon") applies to the matching row by step 2's union rule. A band that is Slayer
+  bonus XP (Attack, Strength) is not a method: use it only for the Slayer bonus ratio.
 - If neither the Wiki nor WOM states a rate, leave both bounds `null`. Do not use third-party
   guide sites, and do not guess. Say in your final report which core methods have no sourced
   rate.
 
 Then write `guide.json` from the table's rows. For each track pick rows in ascending
 `fromLevel`; a step runs from the previous step's `toLevel` (1 for the first) to the next
-chosen row's `fromLevel`, and the last ends at 99.
+chosen row's `fromLevel`, and the last ends at 99. A quest step ends at the level the source
+says those quests reach, and the next step starts there.
 
 - `fast`: the highest stated XP/hr available at that level.
 - `afk`: rows with `attention: afk`.
@@ -186,19 +200,29 @@ In **refresh** mode, skip this step.
 
 For each approved tab:
 
-1. Data: add a sync function under `server/scripts/lib/` and a snapshot type in
-   `server/src/snapshots/types.ts`; write the snapshot to
-   `server/data/skills/<id>/<tab>.json` through the script. Expose it in
-   `server/src/schema.graphql` as a field on a `<Skill>Hub` type reached from a
-   `<skill><Tab>` query, add the resolver, then run `pnpm codegen`.
+1. Data: find the most structured Wiki source that exists (a bucket, a `{{...}}` table
+   template, a category) before considering hand-maintained rows. Add
+   `server/scripts/sync-<id>.ts` with pure parsing in `server/scripts/lib/<id>.ts` and tests
+   from real responses, wire `sync:<id>` in both `package.json` files, and add a snapshot type
+   in `server/src/snapshots/types.ts`. The script writes
+   `server/data/skills/<id>/<tab>.json`, validates before writing and leaves the old file on
+   failure. Add loaders to `load.ts`, `SnapshotLoaders`, `server/src/index.ts` and
+   `server/test/helpers.ts`, and list the snapshot in `listSnapshots`. Expose it in
+   `server/src/schema.graphql` as a field on a `<Skill>Hub` type returned by one `<skill>Hub`
+   query (`defenceHub { armour milestones }`); a tab that needs player input takes an input
+   argument as `sailingPlan` does. Add the resolver, then run `pnpm codegen`. Prices are
+   joined live in a resolver, never stored.
 2. UI: `client/src/hubs/<id>/<Tab>Tab.tsx`, default export, props `HubTabProps`. Use the shared
    primitives in `client/src/components/` (`Panel`, `DataTable`, `StatTile`, `ProgressBar`,
    `EmptyState`, `ErrorState`). Do not add colours, spacing or font sizes outside
    `client/src/theme/tokens.css`.
 3. Register it: append to the skill's array at the `// hub-registry:insert` marker in
-   `client/src/hubs/registry.ts`, and add `{ id, label }` to `uniqueTabs` in `hub.json`.
-4. Player state for the tab goes in the profile's `done.<skillId>` map through
-   `setSkillTick`. Never rename an id that has shipped.
+   `client/src/hubs/registry.ts`. The tab's sync script adds its `{ id, label }` to
+   `uniqueTabs` in `hub.json`; do not edit `hub.json` by hand, and check that
+   `pnpm sync:skill <id>` keeps the entry.
+4. Add ticks only when they record something the level or the Hiscores cannot. They go in
+   the profile's `done.<skillId>` map through `setSkillTick`. Never rename an id that has
+   shipped.
 
 ## 6. Verify
 
@@ -210,6 +234,7 @@ pnpm codegen
 pnpm typecheck
 pnpm lint
 pnpm test
+pnpm format:check
 ```
 
 Then start the app with `pnpm dev` (or reuse a running one), open
@@ -220,7 +245,7 @@ Then start the app with `pnpm dev` (or reuse a running one), open
 - Actions (standard) lists rows with levels, XP and GP per XP; Methods (combat) lists the
   method table.
 - Quests, Money makers and History render data or a clear empty state.
-- Each unique tab renders and its ticks persist across a reload.
+- Each unique tab renders; if it has ticks, they persist across a reload.
 - No console errors. Check once at 390px wide.
 
 Stop only the dev server you started.

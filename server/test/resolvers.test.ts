@@ -237,4 +237,61 @@ describe('schema and resolvers', () => {
     // lookahead defaults to 10 in the schema.
     expect(d.sailingPlan.shopping).toMatchObject({ fromLevel: 34, toLevel: 44 });
   });
+
+  it('serves the Defence hub and prices armour through the live price book', async () => {
+    const piece = (name: string, itemId: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      itemId,
+      version: null,
+      slot: 'body' as const,
+      classes: ['melee' as const],
+      classSource: 'category' as const,
+      defenceLevel: 40,
+      levelSource: 'level-table' as const,
+      members: false,
+      set: 'Rune armour',
+      setWikiPage: 'Rune armour',
+      requirements: '',
+      stab: 82,
+      slash: 80,
+      crush: 72,
+      ranged: 80,
+      magic: -6,
+      prayer: 0,
+    });
+    const r = await run(
+      `{ defenceHub {
+        armour { syncedAt pieces { name slot classes defenceLevel price { high } } }
+        milestones { id level kind tab }
+      } }`,
+      fixtureLoaders({
+        loadDefenceArmour: () => ({
+          skill: 'defence',
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          // Item id 451 is priced in the fixture price book; the second piece is untradeable.
+          pieces: [piece('Rune platebody', 451), piece('Fighter torso', null)],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    const d = r.data as {
+      defenceHub: {
+        armour: { pieces: { name: string; price: { high: number } | null }[] };
+        milestones: { id: string; kind: string }[];
+      };
+    };
+    expect(d.defenceHub.armour.pieces).toEqual([
+      {
+        name: 'Rune platebody',
+        slot: 'BODY',
+        classes: ['MELEE'],
+        defenceLevel: 40,
+        price: { high: 11000 },
+      },
+      { name: 'Fighter torso', slot: 'BODY', classes: ['MELEE'], defenceLevel: 40, price: null },
+    ]);
+    expect(d.defenceHub.milestones.map((m) => m.id)).toContain('armour-40');
+  });
 });

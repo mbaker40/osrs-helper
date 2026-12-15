@@ -8,6 +8,8 @@ import { fileURLToPath } from 'node:url';
 import {
   SKILL_IDS,
   type ActionsSnapshot,
+  type DefenceArmourSnapshot,
+  type DefenceMilestonesSnapshot,
   type DiariesSnapshot,
   type GuideSnapshot,
   type HubConfig,
@@ -67,6 +69,14 @@ export function loadMoneyMakers(): MoneyMakersSnapshot {
   );
 }
 
+export function loadDefenceArmour(): DefenceArmourSnapshot | null {
+  return read<DefenceArmourSnapshot>('skills/defence/armour.json');
+}
+
+export function loadDefenceMilestones(): DefenceMilestonesSnapshot | null {
+  return read<DefenceMilestonesSnapshot>('skills/defence/milestones.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -74,7 +84,10 @@ export interface SnapshotInfo {
   rows: number;
 }
 
-/** Every synced snapshot present on disk: per-skill actions (in SKILL_IDS order), then shared. */
+/**
+ * Every synced snapshot present on disk: per-skill actions (in SKILL_IDS order), unique-tab
+ * snapshots, then shared.
+ */
 export function listSnapshots(): SnapshotInfo[] {
   const out: SnapshotInfo[] = [];
   for (const skill of SKILL_IDS) {
@@ -82,6 +95,20 @@ export function listSnapshots(): SnapshotInfo[] {
     if (a)
       out.push({ name: `skills/${skill}/actions`, syncedAt: a.syncedAt, rows: a.actions.length });
   }
+  const armour = loadDefenceArmour();
+  if (armour)
+    out.push({
+      name: 'skills/defence/armour',
+      syncedAt: armour.syncedAt,
+      rows: armour.pieces.length,
+    });
+  const milestones = loadDefenceMilestones();
+  if (milestones)
+    out.push({
+      name: 'skills/defence/milestones',
+      syncedAt: milestones.syncedAt,
+      rows: milestones.milestones.length,
+    });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

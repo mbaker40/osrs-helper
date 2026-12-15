@@ -1,0 +1,102 @@
+{
+  "skill": "defence",
+  "syncedAt": "2026-12-15T07:41:32.809Z",
+  "sources": [
+    {
+      "label": "Defence/Level up table",
+      "url": "https://oldschool.runescape.wiki/w/Defence/Level_up_table?action=raw"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "other-highest-possible-requirement-for-the-elite-clue-scrolls",
+      "level": 65,
+      "kind": "other",
+      "title": "Highest possible requirement for the elite clue scrolls",
+      "detail": "",
+      "members": true,
+      "wikiPage": "Clue scroll (elite)"
+    },
+    {
+      "id": "prayer-chivalry",
+      "level": 65,
+      "kind": "prayer",
+      "title": "Chivalry",
+      "detail": "Prayer 60 and completing the Knight Waves Training Grounds",
+      "members": true,
+      "wikiPage": "Chivalry"
+    },
+    {
+      "id": "other-highest-possible-requirement-for-the-master-clue-scrolls",
+      "level": 70,
+      "kind": "other",
+      "title": "Highest possible requirement for the master clue scrolls",
+      "detail": "",
+      "members": true,
+      "wikiPage": "Clue scroll (master)"
+    },
+    {
+      "id": "prayer-augury",
+      "level": 70,
+      "kind": "prayer",
+      "title": "Augury",
+      "detail": "Prayer 77 and unlocked using an arcane prayer scroll",
+      "members": true,
+      "wikiPage": "Augury"
+    },
+    {
+      "id": "prayer-piety",
+      "level": 70,
+      "kind": "prayer",
+      "title": "Piety",
+      "detail": "Prayer 70 and completing the Knight Waves Training Grounds",
+      "members": true,
+      "wikiPage": "Piety"
+    },
+    {
+      "id": "prayer-rigour",
+      "level": 70,
+      "kind": "prayer",
+      "title": "Rigour",
+      "detail": "Prayer 74 and unlocked using a dexterous prayer scroll",
+      "members": true,
+      "wikiPage": "Rigour"
+    },
+    {
+      "id": "prayer-zeal",
+      "level": 70,
+      "kind": "prayer",
+      "title": "Zeal",
+      "detail": "After bringing the Horn of Bran to Camelot with King's Ransom/Knights Waves Training Grounds completed, Prayer 84, Attack 75, and Strength 75",
+      "members": true,
+      "wikiPage": "Zeal"
+    },
+    {
+      "id": "other-buy-the-defence-cape-and-hood-from-harlan-in-lumbridge-and-wear",
+      "level": 99,
+      "kind": "other",
+      "title": "Buy the Defence cape and hood from Harlan in Lumbridge, and wear them",
+      "detail": "",
+      "members": true,
+      "wikiPage": "Defence cape"
+    },
+    {
+      "id": "other-jump-over-the-rockslide-to-reach-macs-island",
+      "level": 99,
+      "kind": "other",
+      "title": "Jump-over the Rockslide to reach Mac's island",
+      "detail": "",
+      "members": true,
+      "wikiPage": "Rockslide (Mac)"
+    },
+    {
+      "id": "other-skill-mastery",
+      "level": 99,
+      "kind": "other",
+      "title": "Skill mastery",
+      "detail": "",
+      "members": false,
+      "wikiPage": "Skill mastery"
+    }
+  ]
+}

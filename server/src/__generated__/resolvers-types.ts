@@ -39,6 +39,53 @@ export type Activity = {
   score?: Maybe<Scalars['Int']['output']>;
 };
 
+export type ArmourClass =
+  | 'MAGIC'
+  | 'MELEE'
+  | 'RANGED';
+
+/** One wearable piece that the wiki's Defence level-up table gates behind a Defence level. */
+export type ArmourPiece = {
+  __typename?: 'ArmourPiece';
+  /** True when the wiki files the piece under no armour category and the class is read from its bonuses. */
+  classFromBonuses: Scalars['Boolean']['output'];
+  /** More than one when the piece suits several styles or leans to none. */
+  classes: Array<ArmourClass>;
+  crush: Scalars['Int']['output'];
+  defenceLevel: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** True when the piece's own page states a different level from its set, and that level is used. */
+  levelFromItemPage: Scalars['Boolean']['output'];
+  magic: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  prayer: Scalars['Int']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  ranged: Scalars['Int']['output'];
+  /** The level-up table's other requirements for the entry, as plain text. Empty when none. */
+  requirements: Scalars['String']['output'];
+  /** The level-up table entry the piece belongs to, e.g. Rune armour. Null for single items. */
+  set?: Maybe<Scalars['String']['output']>;
+  setWikiUrl?: Maybe<Scalars['String']['output']>;
+  slash: Scalars['Int']['output'];
+  slot: ArmourSlot;
+  /** Defence bonuses. */
+  stab: Scalars['Int']['output'];
+  /** Infobox version the bonuses are for (Undamaged, Active), when versions differ. */
+  version?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ArmourSlot =
+  | 'BODY'
+  | 'FEET'
+  | 'HANDS'
+  | 'HEAD'
+  | 'LEGS'
+  | 'SHIELD';
+
 export type Attention =
   | 'AFK'
   | 'HIGH'
@@ -137,6 +184,44 @@ export type DataSource = {
   label: Scalars['String']['output'];
   url: Scalars['String']['output'];
 };
+
+export type DefenceArmour = {
+  __typename?: 'DefenceArmour';
+  pieces: Array<ArmourPiece>;
+  sources: Array<DataSource>;
+  /** When the armour snapshot was synced. Null until `pnpm sync:defence` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type DefenceHub = {
+  __typename?: 'DefenceHub';
+  armour: DefenceArmour;
+  /** Level gates in ascending level order. Does not depend on the player. */
+  milestones: Array<DefenceMilestone>;
+};
+
+export type DefenceMilestone = {
+  __typename?: 'DefenceMilestone';
+  /** Other requirements or a count, when there is one. */
+  detail?: Maybe<Scalars['String']['output']>;
+  /** Stable id, e.g. armour-40, quests-65, prayer-piety. */
+  id: Scalars['ID']['output'];
+  kind: DefenceMilestoneKind;
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  /** Id of the hub tab that lists what the row summarises (armour, quests). */
+  tab?: Maybe<Scalars['String']['output']>;
+  title: Scalars['String']['output'];
+  /** Wiki page for the milestone, when it has a single one. */
+  url?: Maybe<Scalars['String']['output']>;
+};
+
+export type DefenceMilestoneKind =
+  | 'ARMOUR'
+  | 'DIARY'
+  | 'OTHER'
+  | 'PRAYER'
+  | 'QUEST';
 
 export type DiaryTier = {
   __typename?: 'DiaryTier';
@@ -300,6 +385,8 @@ export type Query = {
   __typename?: 'Query';
   /** When each snapshot was synced, and where the data comes from. */
   dataInfo: DataInfo;
+  /** Defence unique tabs: armour gated by Defence level, and level milestones. */
+  defenceHub: DefenceHub;
   /** Every achievement diary tier with its skill and quest requirements. */
   diaries: Array<DiaryTier>;
   /** Wise Old Man efficiency rates: one meta method per XP bracket, for every skill. */
@@ -720,6 +807,9 @@ export type ResolversTypes = ResolversObject<{
   AccountInput: AccountInput;
   AccountType: AccountType;
   Activity: ResolverTypeWrapper<Activity>;
+  ArmourClass: ArmourClass;
+  ArmourPiece: ResolverTypeWrapper<ArmourPiece>;
+  ArmourSlot: ArmourSlot;
   Attention: Attention;
   Boat: ResolverTypeWrapper<Boat>;
   BoatPart: ResolverTypeWrapper<BoatPart>;
@@ -730,6 +820,10 @@ export type ResolversTypes = ResolversObject<{
   Crewmate: ResolverTypeWrapper<Crewmate>;
   DataInfo: ResolverTypeWrapper<DataInfo>;
   DataSource: ResolverTypeWrapper<DataSource>;
+  DefenceArmour: ResolverTypeWrapper<DefenceArmour>;
+  DefenceHub: ResolverTypeWrapper<DefenceHub>;
+  DefenceMilestone: ResolverTypeWrapper<DefenceMilestone>;
+  DefenceMilestoneKind: DefenceMilestoneKind;
   DiaryTier: ResolverTypeWrapper<DiaryTier>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
   Guide: ResolverTypeWrapper<Guide>;
@@ -777,6 +871,7 @@ export type ResolversTypes = ResolversObject<{
 export type ResolversParentTypes = ResolversObject<{
   AccountInput: AccountInput;
   Activity: Activity;
+  ArmourPiece: ArmourPiece;
   Boat: Boat;
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
@@ -786,6 +881,9 @@ export type ResolversParentTypes = ResolversObject<{
   Crewmate: Crewmate;
   DataInfo: DataInfo;
   DataSource: DataSource;
+  DefenceArmour: DefenceArmour;
+  DefenceHub: DefenceHub;
+  DefenceMilestone: DefenceMilestone;
   DiaryTier: DiaryTier;
   Float: Scalars['Float']['output'];
   Guide: Guide;
@@ -829,6 +927,30 @@ export type ActivityResolvers<ContextType = Context, ParentType extends Resolver
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   rank?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   score?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type ArmourPieceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ArmourPiece'] = ResolversParentTypes['ArmourPiece']> = ResolversObject<{
+  classFromBonuses?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  classes?: Resolver<Array<ResolversTypes['ArmourClass']>, ParentType, ContextType>;
+  crush?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  defenceLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  levelFromItemPage?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  magic?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  prayer?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  ranged?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  set?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  setWikiUrl?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  slash?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  slot?: Resolver<ResolversTypes['ArmourSlot'], ParentType, ContextType>;
+  stab?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  version?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type BoatResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Boat'] = ResolversParentTypes['Boat']> = ResolversObject<{
@@ -904,6 +1026,28 @@ export type DataInfoResolvers<ContextType = Context, ParentType extends Resolver
 export type DataSourceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DataSource'] = ResolversParentTypes['DataSource']> = ResolversObject<{
   label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   url?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type DefenceArmourResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceArmour'] = ResolversParentTypes['DefenceArmour']> = ResolversObject<{
+  pieces?: Resolver<Array<ResolversTypes['ArmourPiece']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type DefenceHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceHub'] = ResolversParentTypes['DefenceHub']> = ResolversObject<{
+  armour?: Resolver<ResolversTypes['DefenceArmour'], ParentType, ContextType>;
+  milestones?: Resolver<Array<ResolversTypes['DefenceMilestone']>, ParentType, ContextType>;
+}>;
+
+export type DefenceMilestoneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DefenceMilestone'] = ResolversParentTypes['DefenceMilestone']> = ResolversObject<{
+  detail?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['DefenceMilestoneKind'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  tab?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  url?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
 export type DiaryTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['DiaryTier'] = ResolversParentTypes['DiaryTier']> = ResolversObject<{
@@ -1018,6 +1162,7 @@ export type PricePointResolvers<ContextType = Context, ParentType extends Resolv
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
+  defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
@@ -1180,6 +1325,7 @@ export type XpRewardResolvers<ContextType = Context, ParentType extends Resolver
 
 export type Resolvers<ContextType = Context> = ResolversObject<{
   Activity?: ActivityResolvers<ContextType>;
+  ArmourPiece?: ArmourPieceResolvers<ContextType>;
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
@@ -1188,6 +1334,9 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Crewmate?: CrewmateResolvers<ContextType>;
   DataInfo?: DataInfoResolvers<ContextType>;
   DataSource?: DataSourceResolvers<ContextType>;
+  DefenceArmour?: DefenceArmourResolvers<ContextType>;
+  DefenceHub?: DefenceHubResolvers<ContextType>;
+  DefenceMilestone?: DefenceMilestoneResolvers<ContextType>;
   DiaryTier?: DiaryTierResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;

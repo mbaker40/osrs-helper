@@ -9,6 +9,7 @@ import {
   requireSkill,
 } from './hub/hub.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
+import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 
 export const resolvers: Resolvers = {
@@ -38,9 +39,10 @@ export const resolvers: Resolvers = {
         rows,
       })),
       sources: [...DATA_SOURCES, ...SAILING_DATA_INFO.sources],
-      notes: [...DATA_NOTES, ...SAILING_DATA_INFO.notes],
+      notes: [...DATA_NOTES, ...SAILING_DATA_INFO.notes, ...DEFENCE_DATA_INFO.notes],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
+    defenceHub: (_p, _a, ctx) => defenceHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -61,6 +63,9 @@ export const resolvers: Resolvers = {
     gpPerHour: async (m, _a, ctx) =>
       moneyMakerGpPerHour(m, await ctx.sources.prices.book()).gpPerHour,
     live: async (m, _a, ctx) => moneyMakerGpPerHour(m, await ctx.sources.prices.book()).live,
+  },
+  ArmourPiece: {
+    price: async (p, _a, ctx) => (await ctx.sources.prices.book()).find(p.itemId, p.name),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

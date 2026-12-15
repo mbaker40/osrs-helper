@@ -9,6 +9,8 @@ import { resolvers } from './resolvers.js';
 import {
   listSnapshots,
   loadActions,
+  loadDefenceArmour,
+  loadDefenceMilestones,
   loadDiaries,
   loadGuide,
   loadHub,
@@ -29,6 +31,8 @@ const snapshots: SnapshotLoaders = {
   loadQuests,
   loadDiaries,
   loadMoneyMakers,
+  loadDefenceArmour,
+  loadDefenceMilestones,
   listSnapshots,
 };
 

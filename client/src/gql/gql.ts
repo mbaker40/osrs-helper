@@ -14,6 +14,8 @@ import type { TypedDocumentNode as DocumentNode } from '@graphql-typed-document-
  * Learn more about it here: https://the-guild.dev/graphql/codegen/plugins/presets/preset-client#reducing-bundle-size
  */
 type Documents = {
+    "\n  query DefenceArmour {\n    defenceHub {\n      armour {\n        syncedAt\n        pieces {\n          id\n          name\n          wikiUrl\n          version\n          slot\n          classes\n          classFromBonuses\n          defenceLevel\n          levelFromItemPage\n          members\n          set\n          requirements\n          stab\n          slash\n          crush\n          ranged\n          magic\n          prayer\n          price {\n            itemId\n            high\n          }\n        }\n      }\n    }\n  }\n": typeof types.DefenceArmourDocument,
+    "\n  query DefenceMilestones {\n    defenceHub {\n      milestones {\n        id\n        level\n        kind\n        title\n        detail\n        members\n        url\n        tab\n      }\n    }\n  }\n": typeof types.DefenceMilestonesDocument,
     "\n  query ItemSearch($query: String!, $limit: Int) {\n    itemSearch(query: $query, limit: $limit) {\n      id\n      name\n      members\n      latest {\n        high\n        low\n      }\n    }\n  }\n": typeof types.ItemSearchDocument,
     "\n  query Item($id: Int!) {\n    item(id: $id) {\n      id\n      name\n      examine\n      members\n      limit\n      highAlch\n      latest {\n        high\n        low\n        highTime\n        lowTime\n      }\n      fiveMinute {\n        ...PriceAverageFields\n      }\n      oneHour {\n        ...PriceAverageFields\n      }\n    }\n  }\n\n  fragment PriceAverageFields on PriceAverage {\n    avgHigh\n    avgLow\n    highVolume\n    lowVolume\n  }\n": typeof types.ItemDocument,
     "\n  query ItemSeries($id: Int!, $lookback: Lookback) {\n    itemSeries(id: $id, lookback: $lookback) {\n      timestamp\n      avgHigh\n      avgLow\n      highVolume\n      lowVolume\n    }\n  }\n": typeof types.ItemSeriesDocument,
@@ -30,6 +32,8 @@ type Documents = {
     "\n  query DataInfo {\n    dataInfo {\n      snapshots {\n        name\n        syncedAt\n        rows\n      }\n      sources {\n        label\n        url\n      }\n      notes\n    }\n  }\n": typeof types.DataInfoDocument,
 };
 const documents: Documents = {
+    "\n  query DefenceArmour {\n    defenceHub {\n      armour {\n        syncedAt\n        pieces {\n          id\n          name\n          wikiUrl\n          version\n          slot\n          classes\n          classFromBonuses\n          defenceLevel\n          levelFromItemPage\n          members\n          set\n          requirements\n          stab\n          slash\n          crush\n          ranged\n          magic\n          prayer\n          price {\n            itemId\n            high\n          }\n        }\n      }\n    }\n  }\n": types.DefenceArmourDocument,
+    "\n  query DefenceMilestones {\n    defenceHub {\n      milestones {\n        id\n        level\n        kind\n        title\n        detail\n        members\n        url\n        tab\n      }\n    }\n  }\n": types.DefenceMilestonesDocument,
     "\n  query ItemSearch($query: String!, $limit: Int) {\n    itemSearch(query: $query, limit: $limit) {\n      id\n      name\n      members\n      latest {\n        high\n        low\n      }\n    }\n  }\n": types.ItemSearchDocument,
     "\n  query Item($id: Int!) {\n    item(id: $id) {\n      id\n      name\n      examine\n      members\n      limit\n      highAlch\n      latest {\n        high\n        low\n        highTime\n        lowTime\n      }\n      fiveMinute {\n        ...PriceAverageFields\n      }\n      oneHour {\n        ...PriceAverageFields\n      }\n    }\n  }\n\n  fragment PriceAverageFields on PriceAverage {\n    avgHigh\n    avgLow\n    highVolume\n    lowVolume\n  }\n": types.ItemDocument,
     "\n  query ItemSeries($id: Int!, $lookback: Lookback) {\n    itemSeries(id: $id, lookback: $lookback) {\n      timestamp\n      avgHigh\n      avgLow\n      highVolume\n      lowVolume\n    }\n  }\n": types.ItemSeriesDocument,
@@ -60,6 +64,14 @@ const documents: Documents = {
  */
 export function graphql(source: string): unknown;
 
+/**
+ * The graphql function is used to parse GraphQL queries into a document that can be used by GraphQL clients.
+ */
+export function graphql(source: "\n  query DefenceArmour {\n    defenceHub {\n      armour {\n        syncedAt\n        pieces {\n          id\n          name\n          wikiUrl\n          version\n          slot\n          classes\n          classFromBonuses\n          defenceLevel\n          levelFromItemPage\n          members\n          set\n          requirements\n          stab\n          slash\n          crush\n          ranged\n          magic\n          prayer\n          price {\n            itemId\n            high\n          }\n        }\n      }\n    }\n  }\n"): (typeof documents)["\n  query DefenceArmour {\n    defenceHub {\n      armour {\n        syncedAt\n        pieces {\n          id\n          name\n          wikiUrl\n          version\n          slot\n          classes\n          classFromBonuses\n          defenceLevel\n          levelFromItemPage\n          members\n          set\n          requirements\n          stab\n          slash\n          crush\n          ranged\n          magic\n          prayer\n          price {\n            itemId\n            high\n          }\n        }\n      }\n    }\n  }\n"];
+/**
+ * The graphql function is used to parse GraphQL queries into a document that can be used by GraphQL clients.
+ */
+export function graphql(source: "\n  query DefenceMilestones {\n    defenceHub {\n      milestones {\n        id\n        level\n        kind\n        title\n        detail\n        members\n        url\n        tab\n      }\n    }\n  }\n"): (typeof documents)["\n  query DefenceMilestones {\n    defenceHub {\n      milestones {\n        id\n        level\n        kind\n        title\n        detail\n        members\n        url\n        tab\n      }\n    }\n  }\n"];
 /**
  * The graphql function is used to parse GraphQL queries into a document that can be used by GraphQL clients.
  */

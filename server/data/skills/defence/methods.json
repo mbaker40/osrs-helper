@@ -1,0 +1,505 @@
+{
+  "skill": "defence",
+  "writtenAt": "2026-12-15",
+  "methods": [
+    {
+      "id": "early-quests",
+      "name": "Early Defence quests",
+      "style": "Quest XP rewards",
+      "trains": [
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Attack 20 and Merlin's Crystal for Holy Grail",
+        "32 Quest points for Dragon Slayer I"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Holy Grail gives 15,300 Defence XP, enough for level 31 with no training, and Dragon Slayer I adds 18,650.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "quest-choice-rewards",
+      "name": "Quest lamps and choice rewards",
+      "style": "Quest XP put into Defence",
+      "trains": [
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "The wiki lists 1,442,300 XP of quest rewards that can be put into Defence, including 100,000 three times from Desert Treasure II.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Defence"
+    },
+    {
+      "id": "sand-crabs",
+      "name": "Sand Crabs or Ammonite Crabs",
+      "style": "Melee, defensive",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Hosidius south coast or the Avium Savannah, or Ammonite Crabs with 100 Hitpoints; leave the area to reset aggression every ten minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+    },
+    {
+      "id": "bandits-afk",
+      "name": "Desert Bandit Camp",
+      "style": "Melee, defensive",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Saradomin or Zamorak item"
+      ],
+      "xpPerHourLow": 30000,
+      "xpPerHourHigh": 130000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Bandits attack anyone wearing a god item, and the top figure needs Hallowfell.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Bandit_(Bandit_Camp)"
+    },
+    {
+      "id": "slayer-defensive",
+      "name": "Slayer tasks on defensive",
+      "style": "Melee, defensive on task",
+      "trains": [
+        "defence",
+        "slayer",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": 2465,
+      "xpPerHourHigh": 52159,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Wise Old Man credits 0.493 Defence XP per Slayer XP, applied to its 5,000 Slayer XP an hour at Slayer 1 and 105,800 at 99.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "burst-slayer-tasks",
+      "name": "Bursting Slayer tasks on defensive",
+      "style": "Burst or barrage, defensive casting on task",
+      "trains": [
+        "defence",
+        "magic",
+        "slayer",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 62",
+        "Slayer 65 for dust devils"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Dust devils, Greater Nechryaels, Warped Jellies and smoke devils typically break even or profit, with 1 Defence XP per damage.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+    },
+    {
+      "id": "chin-grey-longrange",
+      "name": "Grey chinchompas at maniacal monkeys",
+      "style": "Chinchompas, long range (Long fuse)",
+      "trains": [
+        "defence",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Ranged 45"
+      ],
+      "xpPerHourLow": 100913,
+      "xpPerHourHigh": 208500,
+      "gpPerHour": -1468076,
+      "attention": "high",
+      "notes": "37.5% of the wiki's Medium fuse Ranged rate at Ranged 45 and 99, its own Long fuse conversion, and 75% of the Medium fuse cost because Long fuse throws 8,550 instead of 11,400 per six hours.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "chin-red-longrange",
+      "name": "Red chinchompas at maniacal monkeys",
+      "style": "Chinchompas, long range (Long fuse)",
+      "trains": [
+        "defence",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Ranged 55"
+      ],
+      "xpPerHourLow": 154350,
+      "xpPerHourHigh": 261900,
+      "gpPerHour": -1941107,
+      "attention": "high",
+      "notes": "37.5% of the wiki's Medium fuse Ranged rate at Ranged 55 and 99, its own Long fuse conversion, and 75% of the Medium fuse cost because Long fuse throws 8,550 instead of 11,400 per six hours.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "chin-black-longrange",
+      "name": "Black chinchompas at maniacal monkeys",
+      "style": "Chinchompas, long range (Long fuse)",
+      "trains": [
+        "defence",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Ranged 65"
+      ],
+      "xpPerHourLow": 207525,
+      "xpPerHourHigh": 420000,
+      "gpPerHour": -5481842,
+      "attention": "high",
+      "notes": "37.5% of the wiki's Medium fuse Ranged rate at Ranged 65 is the low end, Wise Old Man's 420,000 for chinning in Kruk's Dungeon is the top, and the cost is 75% of the Medium fuse cost.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "burst-monkeys-defensive",
+      "name": "Ice Burst at maniacal monkeys",
+      "style": "Burst, defensive casting",
+      "trains": [
+        "defence",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Desert Treasure I",
+        "Magic 70"
+      ],
+      "xpPerHourLow": 78100,
+      "xpPerHourHigh": 117200,
+      "gpPerHour": -785757,
+      "attention": "low",
+      "notes": "The wiki's Defence column for max hits 22 to 33 at 1,085 casts an hour on the low-intensity method, with its kodai wand cost.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "barrage-monkeys-defensive",
+      "name": "Ice Barrage at maniacal monkeys",
+      "style": "Barrage, defensive casting",
+      "trains": [
+        "defence",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Desert Treasure I",
+        "Magic 94"
+      ],
+      "xpPerHourLow": 106600,
+      "xpPerHourHigh": 166900,
+      "gpPerHour": -1355708,
+      "attention": "low",
+      "notes": "The wiki's Defence column for max hits 30 to 47 at 1,085 casts an hour on the low-intensity method, with its kodai wand cost.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "barrage-wilderness-bandits",
+      "name": "Ice Barrage at Wilderness bandits",
+      "style": "Barrage, defensive casting",
+      "trains": [
+        "defence",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 94",
+        "Burning amulet"
+      ],
+      "xpPerHourLow": 81790,
+      "xpPerHourHigh": 121790,
+      "gpPerHour": 750000,
+      "attention": "medium",
+      "notes": "Half of the wiki's 220,000 idle and 300,000 active Magic XP after removing 52 base XP for each of an assumed 1,085 casts, since defensive casting gives 1 Defence XP per damage against 2 Magic XP on standard.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+    },
+    {
+      "id": "halberd-specials-monkeys",
+      "name": "Halberd specials at maniacal monkeys",
+      "style": "Melee, defensive (fend) specials while chinning or bursting",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Crystal or dragon halberd"
+      ],
+      "xpPerHourLow": 50000,
+      "xpPerHourHigh": 50000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "The wiki gives about 50,000 an hour in one melee skill from special attacks used between chinchompa throws or casts.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "pest-control-novice",
+      "name": "Pest Control points, novice lander",
+      "style": "Commendation points spent on Defence XP",
+      "trains": [
+        "defence"
+      ],
+      "fromLevel": 25,
+      "requirements": [
+        "Combat level 40"
+      ],
+      "xpPerHourLow": 3465,
+      "xpPerHourHigh": 24255,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 3 points traded 100 at a time, from Defence 25 up to Defence 65 to 69.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "soul-wars-zeal",
+      "name": "Soul Wars zeal",
+      "style": "Zeal Tokens spent on Defence XP",
+      "trains": [
+        "defence"
+      ],
+      "fromLevel": 30,
+      "requirements": [
+        "Soul Wars tutorial",
+        "Combat level 40",
+        "Total level 500"
+      ],
+      "xpPerHourLow": 3600,
+      "xpPerHourHigh": 86400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 3 games an hour at 40 to 60 zeal, worth 30 XP each at Defence 30 and 480 at Defence 98.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Zeal_Tokens"
+    },
+    {
+      "id": "gemstone-crab",
+      "name": "Gemstone Crab",
+      "style": "Melee, defensive",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 30,
+      "requirements": [
+        "Children of the Sun"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it burrows once every 10 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+    },
+    {
+      "id": "scurrius",
+      "name": "Scurrius",
+      "style": "Melee, defensive with a bone mace",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Prayer 40"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "The figure is the wiki minimum and assumes base 70 combat stats soloing the group variant.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-hard-overload",
+      "name": "Nightmare Zone hard rumble",
+      "style": "Melee, defensive with overloads",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Five Nightmare Zone quests"
+      ],
+      "xpPerHourLow": 50000,
+      "xpPerHourHigh": 80000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Customisable hard rumble with overloads; the range is for levels 50 to 75.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "sulphur-naguas",
+      "name": "Sulphur Naguas",
+      "style": "Melee, defensive with a double-hit weapon",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 55,
+      "requirements": [
+        "Perilous Moons (partial)",
+        "Slayer 48",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 75000,
+      "xpPerHourHigh": 130000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "The low figure is at 60 Strength and the top needs dual macuahuitl, Blood Moon armour and Piety at 75 Strength.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-absorption-afk",
+      "name": "Nightmare Zone normal rumble, absorptions",
+      "style": "Melee, defensive",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 60,
+      "requirements": [
+        "Five Nightmare Zone quests"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 105000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Customisable normal rumble with absorption potions; click once every 20 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "pest-control-veteran",
+      "name": "Pest Control points, veteran lander",
+      "style": "Commendation points spent on Defence XP",
+      "trains": [
+        "defence"
+      ],
+      "fromLevel": 70,
+      "requirements": [
+        "Combat level 100"
+      ],
+      "xpPerHourLow": 46200,
+      "xpPerHourHigh": 92400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 5 points traded 100 at a time, from Defence 70 to Defence 98; Hard combat achievements raise it to 8 points.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "maniacal-monkeys-hallowfell",
+      "name": "Maniacal monkeys with Hallowfell",
+      "style": "Melee, defensive (block)",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 75,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Hallowfell (Attack 75)"
+      ],
+      "xpPerHourLow": 200000,
+      "xpPerHourHigh": 300000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Stack monkeys in Kruk's Dungeon so Hallowfell hits three at once; the top figure needs very good strength gear and Death Charge.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "nmz-hard-hallowfell",
+      "name": "Nightmare Zone hard rumble, Hallowfell",
+      "style": "Melee, defensive (block) with overloads",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 75,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Hallowfell (Attack 75)"
+      ],
+      "xpPerHourLow": 120000,
+      "xpPerHourHigh": 120000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "The figure is the wiki minimum with strength gear and overloads.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "gargoyles",
+      "name": "Gargoyles",
+      "style": "Melee, defensive",
+      "trains": [
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 80,
+      "requirements": [
+        "Slayer 75",
+        "Rock hammer",
+        "Priest in Peril"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": 700000,
+      "attention": "medium",
+      "notes": "The profit figure is the wiki minimum; XP is substantially lower than the other options.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    }
+  ]
+}

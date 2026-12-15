@@ -3,6 +3,8 @@ import { findSkill, SKILLS, type SkillDef } from '../skills/registry.js';
 import type {
   ActionsSnapshot,
   CombatMethod,
+  DefenceArmourSnapshot,
+  DefenceMilestonesSnapshot,
   DiariesSnapshot,
   DiaryTierRow,
   GuideSnapshot,
@@ -41,6 +43,8 @@ export interface SnapshotLoaders {
   loadQuests(): MaybePromise<QuestsSnapshot | null>;
   loadDiaries(): MaybePromise<DiariesSnapshot | null>;
   loadMoneyMakers(): MaybePromise<MoneyMakersSnapshot | null>;
+  loadDefenceArmour(): MaybePromise<DefenceArmourSnapshot | null>;
+  loadDefenceMilestones(): MaybePromise<DefenceMilestonesSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

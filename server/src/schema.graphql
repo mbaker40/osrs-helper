@@ -32,6 +32,8 @@ type Query {
   dataInfo: DataInfo!
   "Sailing unique tabs: boats, crew and shopping for one account at one Sailing level."
   sailingPlan(input: SailingPlanInput!): SailingPlan!
+  "Defence unique tabs: armour gated by Defence level, and level milestones."
+  defenceHub: DefenceHub!
 }
 
 enum AccountType {
@@ -477,4 +479,88 @@ type ShoppingUpgrade {
   id: String!
   label: String!
   sailing: Int!
+}
+
+enum ArmourSlot {
+  HEAD
+  BODY
+  LEGS
+  FEET
+  HANDS
+  SHIELD
+}
+
+enum ArmourClass {
+  MELEE
+  RANGED
+  MAGIC
+}
+
+enum DefenceMilestoneKind {
+  ARMOUR
+  PRAYER
+  QUEST
+  DIARY
+  OTHER
+}
+
+type DefenceHub {
+  armour: DefenceArmour!
+  "Level gates in ascending level order. Does not depend on the player."
+  milestones: [DefenceMilestone!]!
+}
+
+type DefenceArmour {
+  "When the armour snapshot was synced. Null until `pnpm sync:defence` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  pieces: [ArmourPiece!]!
+}
+
+"One wearable piece that the wiki's Defence level-up table gates behind a Defence level."
+type ArmourPiece {
+  id: ID!
+  name: String!
+  itemId: Int
+  wikiUrl: String!
+  "Infobox version the bonuses are for (Undamaged, Active), when versions differ."
+  version: String
+  slot: ArmourSlot!
+  "More than one when the piece suits several styles or leans to none."
+  classes: [ArmourClass!]!
+  "True when the wiki files the piece under no armour category and the class is read from its bonuses."
+  classFromBonuses: Boolean!
+  defenceLevel: Int!
+  "True when the piece's own page states a different level from its set, and that level is used."
+  levelFromItemPage: Boolean!
+  members: Boolean!
+  "The level-up table entry the piece belongs to, e.g. Rune armour. Null for single items."
+  set: String
+  setWikiUrl: String
+  "The level-up table's other requirements for the entry, as plain text. Empty when none."
+  requirements: String!
+  "Defence bonuses."
+  stab: Int!
+  slash: Int!
+  crush: Int!
+  ranged: Int!
+  magic: Int!
+  prayer: Int!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
+}
+
+type DefenceMilestone {
+  "Stable id, e.g. armour-40, quests-65, prayer-piety."
+  id: ID!
+  level: Int!
+  kind: DefenceMilestoneKind!
+  title: String!
+  "Other requirements or a count, when there is one."
+  detail: String
+  members: Boolean!
+  "Wiki page for the milestone, when it has a single one."
+  url: String
+  "Id of the hub tab that lists what the row summarises (armour, quests)."
+  tab: String
 }

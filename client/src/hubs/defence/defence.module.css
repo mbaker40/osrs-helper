@@ -1,0 +1,80 @@
+/* Layout for Defence's unique tabs (Armour, Milestones). Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.control {
+  flex: 1 1 calc(var(--sidebar-width) * 0.5);
+  max-width: var(--sidebar-width);
+  min-width: 0;
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+
+/* ---------- milestones ---------- */
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.groupDone {
+  color: var(--color-text-muted);
+}
+.rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-4) var(--space-12);
+  padding: var(--space-8) var(--space-16);
+  border-top: 1px solid var(--color-border-subtle);
+}
+.row:first-child {
+  border-top: 0;
+}
+.kind {
+  flex: none;
+  width: var(--space-64);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.what {
+  flex: 1 1 calc(var(--sidebar-width) * 0.75);
+  min-width: 0;
+}
+.detail {
+  display: block;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+.links {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  margin-left: auto;
+}
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  white-space: nowrap;
+}

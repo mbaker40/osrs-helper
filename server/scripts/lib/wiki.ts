@@ -174,6 +174,25 @@ export async function fetchPages(
   return out;
 }
 
+/** Page titles in one category (main namespace only), following continuation. */
+export async function fetchCategoryMembers(category: string): Promise<string[]> {
+  const titles: string[] = [];
+  for (let cont = ''; ;) {
+    const url =
+      `${WIKI_API}?action=query&format=json&formatversion=2&list=categorymembers&cmnamespace=0&cmlimit=500` +
+      `&cmtitle=${encodeURIComponent(`Category:${category}`)}` +
+      (cont ? `&cmcontinue=${encodeURIComponent(cont)}` : '');
+    const body = await fetchJson<{
+      continue?: { cmcontinue?: string };
+      query?: { categorymembers?: { title: string }[] };
+    }>(url);
+    if (!body.query?.categorymembers) throw new Error(`Category query failed: ${url}`);
+    titles.push(...body.query.categorymembers.map((m) => m.title));
+    cont = body.continue?.cmcontinue ?? '';
+    if (!cont) return titles;
+  }
+}
+
 export interface MappingEntry {
   id: number;
   name: string;

@@ -18,6 +18,7 @@
     "check-data": "pnpm --filter server check-data",
     "sync:skill": "pnpm --filter server sync:skill",
     "sync:shared": "pnpm --filter server sync:shared",
+    "sync:defence": "pnpm --filter server sync:defence",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

@@ -19,5 +19,9 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'crew', label: 'Crew', load: () => import('./sailing/CrewTab') },
     { id: 'shopping', label: 'Shopping', load: () => import('./sailing/ShoppingTab') },
   ],
+  defence: [
+    { id: 'armour', label: 'Armour', load: () => import('./defence/ArmourTab') },
+    { id: 'milestones', label: 'Milestones', load: () => import('./defence/MilestonesTab') },
+  ],
   // hub-registry:insert
 };

@@ -35,6 +35,8 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadQuests: () => null,
   loadDiaries: () => null,
   loadMoneyMakers: () => null,
+  loadDefenceArmour: () => null,
+  loadDefenceMilestones: () => null,
   listSnapshots: () => [],
   ...over,
 });
