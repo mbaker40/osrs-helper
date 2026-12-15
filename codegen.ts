@@ -19,6 +19,7 @@ const config: CodegenConfig = {
         mappers: {
           MoneyMaker: '../hub/hub.js#MoneyMakerModel',
           SkillAction: '../hub/hub.js#SkillActionModel',
+          BirdhouseTier: '../skills/hunter/index.js#BirdhouseTierModel',
         },
       },
     },

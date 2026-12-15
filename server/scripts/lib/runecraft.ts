@@ -47,7 +47,7 @@ export const DROPSLINE_FIELDS = ['page_name', 'item_name', 'drop_json'];
 /* ---------- wikitext ---------- */
 
 const cap = (s: string) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
-const pageName = (s: string) => cap(s.replaceAll('_', ' ').replace(/\s+/g, ' ').trim());
+export const pageName = (s: string) => cap(s.replaceAll('_', ' ').replace(/\s+/g, ' ').trim());
 
 /** Splits a template body on the pipes that are not inside a nested template or link. */
 export function splitParams(body: string): string[] {
@@ -196,7 +196,7 @@ export function extractFootnotes(wikitext: string): Footnotes {
 }
 
 /** Footnotes whose markers are in `cell`, in order, without repeats. */
-function notesIn(cell: string, notes: Footnotes['notes']): Footnotes['notes'] {
+export function notesIn(cell: string, notes: Footnotes['notes']): Footnotes['notes'] {
   const out: Footnotes['notes'] = [];
   for (const m of cell.matchAll(MARKER)) {
     const n = notes[Number(m[1])];
@@ -204,7 +204,7 @@ function notesIn(cell: string, notes: Footnotes['notes']): Footnotes['notes'] {
   }
   return out;
 }
-const unmarked = (cell: string) => cell.replace(MARKER, '');
+export const unmarked = (cell: string) => cell.replace(MARKER, '');
 
 /* ---------- tables ---------- */
 
@@ -424,7 +424,7 @@ export function buildRunes(
   };
 }
 
-const MARKUP = /[{}[\]\uE000\uE001]|''|<\/?\w/;
+export const MARKUP = /[{}[\]\uE000\uE001]|''|<\/?\w/;
 const validLevel = (n: number) => Number.isInteger(n) && n >= 1 && n <= 99;
 
 export function validateRunes(snapshot: RunecraftRunesSnapshot): string[] {

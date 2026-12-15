@@ -23,6 +23,9 @@ import type {
   SkillId,
   SkillReq,
   SnapshotSource,
+  HunterAreasSnapshot,
+  HunterBirdhousesSnapshot,
+  HunterRumoursSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -57,6 +60,9 @@ export interface SnapshotLoaders {
   loadWoodcuttingAxes(): MaybePromise<WoodcuttingAxesSnapshot | null>;
   loadWoodcuttingForestry(): MaybePromise<WoodcuttingForestrySnapshot | null>;
   loadWoodcuttingTrees(): MaybePromise<WoodcuttingTreesSnapshot | null>;
+  loadHunterRumours(): MaybePromise<HunterRumoursSnapshot | null>;
+  loadHunterBirdhouses(): MaybePromise<HunterBirdhousesSnapshot | null>;
+  loadHunterAreas(): MaybePromise<HunterAreasSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

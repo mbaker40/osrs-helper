@@ -10,6 +10,7 @@ import {
 } from './hub/hub.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
+import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 import { WOODCUTTING_DATA_INFO, treeGpPerXp, woodcuttingHub } from './skills/woodcutting/index.js';
@@ -47,12 +48,14 @@ export const resolvers: Resolvers = {
         ...DEFENCE_DATA_INFO.notes,
         ...RUNECRAFT_DATA_INFO.notes,
         ...WOODCUTTING_DATA_INFO.notes,
+        ...HUNTER_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
     defenceHub: (_p, _a, ctx) => defenceHub(ctx.snapshots),
     runecraftHub: (_p, _a, ctx) => runecraftHub(ctx.snapshots),
     woodcuttingHub: (_p, _a, ctx) => woodcuttingHub(ctx.snapshots),
+    hunterHub: (_p, _a, ctx) => hunterHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -96,6 +99,11 @@ export const resolvers: Resolvers = {
     price: async (t, _a, ctx) => (await ctx.sources.prices.book()).find(t.itemId, t.item),
     gpPerXp: async (t, _a, ctx) =>
       treeGpPerXp(t, (await ctx.sources.prices.book()).find(t.itemId, t.item)),
+  },
+  BirdhouseTier: {
+    logPrice: async (t, _a, ctx) => (await ctx.sources.prices.book()).find(t.logItemId, t.log),
+    logCostPerRun: async (t, _a, ctx) =>
+      logCostPerRun(t, (await ctx.sources.prices.book()).find(t.logItemId, t.log)),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

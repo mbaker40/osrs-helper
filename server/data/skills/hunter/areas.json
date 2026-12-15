@@ -1,0 +1,597 @@
+{
+  "skill": "hunter",
+  "syncedAt": "2026-12-15T22:29:17.816Z",
+  "sources": [
+    {
+      "label": "Hunter",
+      "url": "https://oldschool.runescape.wiki/w/Hunter?action=raw"
+    }
+  ],
+  "rows": [
+    {
+      "id": "aerial-lake-molch-bluegill",
+      "guide": "Aerial",
+      "area": "Lake Molch",
+      "areaPage": "Lake Molch",
+      "level": 35,
+      "creature": "Bluegill",
+      "creaturePage": "Bluegill"
+    },
+    {
+      "id": "aerial-lake-molch-common-tench",
+      "guide": "Aerial",
+      "area": "Lake Molch",
+      "areaPage": "Lake Molch",
+      "level": 51,
+      "creature": "Common tench",
+      "creaturePage": "Common tench"
+    },
+    {
+      "id": "aerial-lake-molch-mottled-eel",
+      "guide": "Aerial",
+      "area": "Lake Molch",
+      "areaPage": "Lake Molch",
+      "level": 68,
+      "creature": "Mottled eel",
+      "creaturePage": "Mottled eel"
+    },
+    {
+      "id": "aerial-lake-molch-greater-siren",
+      "guide": "Aerial",
+      "area": "Lake Molch",
+      "areaPage": "Lake Molch",
+      "level": 87,
+      "creature": "Greater siren",
+      "creaturePage": "Greater siren"
+    },
+    {
+      "id": "ape-atoll-kruks-dungeon-maniacal-monkey",
+      "guide": "Ape Atoll",
+      "area": "Kruk's Dungeon",
+      "areaPage": "Kruk's Dungeon",
+      "level": 60,
+      "creature": "Maniacal monkey",
+      "creaturePage": "Maniacal monkey (Hunter)"
+    },
+    {
+      "id": "desert-east-of-al-kharid-mine-golden-warbler",
+      "guide": "Desert",
+      "area": "East of Al Kharid mine",
+      "areaPage": "Al Kharid mine",
+      "level": 5,
+      "creature": "Golden warbler",
+      "creaturePage": "Golden warbler"
+    },
+    {
+      "id": "desert-uzer-hunter-area-golden-warbler",
+      "guide": "Desert",
+      "area": "Uzer Hunter area",
+      "areaPage": "Uzer Hunter area",
+      "level": 5,
+      "creature": "Golden warbler",
+      "creaturePage": "Golden warbler"
+    },
+    {
+      "id": "desert-uzer-hunter-area-desert-devil",
+      "guide": "Desert",
+      "area": "Uzer Hunter area",
+      "areaPage": "Uzer Hunter area",
+      "level": 13,
+      "creature": "Desert devil",
+      "creaturePage": "Desert devil"
+    },
+    {
+      "id": "desert-uzer-hunter-area-orange-salamander",
+      "guide": "Desert",
+      "area": "Uzer Hunter area",
+      "areaPage": "Uzer Hunter area",
+      "level": 47,
+      "creature": "Orange salamander",
+      "creaturePage": "Orange salamander (Hunter)"
+    },
+    {
+      "id": "desert-necropolis-hunter-area-orange-salamander",
+      "guide": "Desert",
+      "area": "Necropolis Hunter area",
+      "areaPage": "Necropolis Hunter area",
+      "level": 47,
+      "creature": "Orange salamander",
+      "creaturePage": "Orange salamander (Hunter)"
+    },
+    {
+      "id": "jungle-west-of-musa-point-crimson-swift",
+      "guide": "Jungle",
+      "area": "West of Musa Point",
+      "areaPage": "Musa Point",
+      "level": 1,
+      "creature": "Crimson swift",
+      "creaturePage": "Crimson swift"
+    },
+    {
+      "id": "jungle-west-of-musa-point-tropical-wagtail",
+      "guide": "Jungle",
+      "area": "West of Musa Point",
+      "areaPage": "Musa Point",
+      "level": 19,
+      "creature": "Tropical wagtail",
+      "creaturePage": "Tropical wagtail"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-crimson-swift",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 1,
+      "creature": "Crimson swift",
+      "creaturePage": "Crimson swift"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-feldip-weasel",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 7,
+      "creature": "Feldip Weasel",
+      "creaturePage": "Feldip Weasel"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-tropical-wagtail",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 19,
+      "creature": "Tropical wagtail",
+      "creaturePage": "Tropical wagtail"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-spined-larupia",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 31,
+      "creature": "Spined larupia",
+      "creaturePage": "Spined larupia"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-barb-tailed-kebbit",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 33,
+      "creature": "Barb-tailed kebbit",
+      "creaturePage": "Barb-tailed kebbit"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-black-warlock",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 45,
+      "creature": "Black warlock",
+      "creaturePage": "Black warlock"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-wild-broav",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 62,
+      "creature": "Wild broav",
+      "creaturePage": "Wild broav"
+    },
+    {
+      "id": "jungle-feldip-hunter-area-carnivorous-chinchompa",
+      "guide": "Jungle",
+      "area": "Feldip Hunter area",
+      "areaPage": "Feldip Hunter area",
+      "level": 63,
+      "creature": "Carnivorous chinchompa",
+      "creaturePage": "Carnivorous chinchompa"
+    },
+    {
+      "id": "karamja-karamja-hunter-area-horned-graahk",
+      "guide": "Karamja",
+      "area": "Karamja Hunter area",
+      "areaPage": "Karamja Hunter area",
+      "level": 41,
+      "creature": "Horned graahk",
+      "creaturePage": "Horned graahk"
+    },
+    {
+      "id": "lava-ourania-hunter-area-red-salamander",
+      "guide": "Lava",
+      "area": "Ourania Hunter area",
+      "areaPage": "Ourania Hunter area",
+      "level": 59,
+      "creature": "Red salamander",
+      "creaturePage": "Red salamander (Hunter)"
+    },
+    {
+      "id": "lava-bone-yard-hunter-area-black-salamander",
+      "guide": "Lava",
+      "area": "Bone Yard Hunter area",
+      "areaPage": "Bone Yard Hunter area",
+      "level": 67,
+      "creature": "Black salamander",
+      "creaturePage": "Black salamander (Hunter)"
+    },
+    {
+      "id": "savannah-avium-savannah-embertailed-jerboa",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 39,
+      "creature": "Embertailed jerboa",
+      "creaturePage": "Embertailed jerboa"
+    },
+    {
+      "id": "savannah-avium-savannah-pyre-fox",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 57,
+      "creature": "Pyre fox",
+      "creaturePage": "Pyre fox"
+    },
+    {
+      "id": "savannah-avium-savannah-sunlight-moth",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 65,
+      "creature": "Sunlight Moth",
+      "creaturePage": "Sunlight Moth"
+    },
+    {
+      "id": "savannah-avium-savannah-sunlight-antelope",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 72,
+      "creature": "Sunlight antelope",
+      "creaturePage": "Sunlight antelope"
+    },
+    {
+      "id": "savannah-avium-savannah-moonlight-moth",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 75,
+      "creature": "Moonlight moth",
+      "creaturePage": "Moonlight moth"
+    },
+    {
+      "id": "savannah-avium-savannah-tecu-salamander",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 79,
+      "creature": "Tecu salamander",
+      "creaturePage": "Tecu salamander (Hunter)"
+    },
+    {
+      "id": "savannah-avium-savannah-moonlight-antelope",
+      "guide": "Savannah",
+      "area": "Avium Savannah",
+      "areaPage": "Avium Savannah",
+      "level": 91,
+      "creature": "Moonlight antelope",
+      "creaturePage": "Moonlight antelope"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-polar-kebbit",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 1,
+      "creature": "Polar kebbit",
+      "creaturePage": "Polar kebbit"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-cerulean-twitch",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 11,
+      "creature": "Cerulean twitch",
+      "creaturePage": "Cerulean twitch"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-sapphire-glacialis",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 25,
+      "creature": "Sapphire glacialis",
+      "creaturePage": "Sapphire glacialis"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-snowy-knight",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 35,
+      "creature": "Snowy knight",
+      "creaturePage": "Snowy knight"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-sabre-toothed-kebbit",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 51,
+      "creature": "Sabre-toothed kebbit",
+      "creaturePage": "Sabre-toothed kebbit"
+    },
+    {
+      "id": "snow-rellekka-hunter-area-sabre-toothed-kyatt",
+      "guide": "Snow",
+      "area": "Rellekka Hunter area",
+      "areaPage": "Rellekka Hunter area",
+      "level": 55,
+      "creature": "Sabre-toothed kyatt",
+      "creaturePage": "Sabre-toothed kyatt"
+    },
+    {
+      "id": "swamp-canifis-hunter-area-swamp-lizard",
+      "guide": "Swamp",
+      "area": "Canifis Hunter area",
+      "areaPage": "Canifis Hunter area",
+      "level": 29,
+      "creature": "Swamp lizard",
+      "creaturePage": "Swamp lizard (Hunter)"
+    },
+    {
+      "id": "woodland-beas-farm-swarm-of-wasps",
+      "guide": "Woodland",
+      "area": "Bea's farm",
+      "areaPage": "Bea's farm",
+      "level": 1,
+      "creature": "Swarm of wasps",
+      "creaturePage": "Swarm of wasps"
+    },
+    {
+      "id": "woodland-beas-farm-honey-buzzard",
+      "guide": "Woodland",
+      "area": "Bea's farm",
+      "areaPage": "Bea's farm",
+      "level": 1,
+      "creature": "Honey Buzzard",
+      "creaturePage": "Honey Buzzard"
+    },
+    {
+      "id": "woodland-beas-farm-swarm-of-killer-wasps",
+      "guide": "Woodland",
+      "area": "Bea's farm",
+      "areaPage": "Bea's farm",
+      "level": 12,
+      "creature": "Swarm of killer wasps",
+      "creaturePage": "Swarm of killer wasps"
+    },
+    {
+      "id": "woodland-beas-farm-black-honey-buzzard",
+      "guide": "Woodland",
+      "area": "Bea's farm",
+      "areaPage": "Bea's farm",
+      "level": 17,
+      "creature": "Black Honey Buzzard",
+      "creaturePage": "Black Honey Buzzard"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-common-kebbit",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 3,
+      "creature": "Common kebbit",
+      "creaturePage": "Common kebbit"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-copper-longtail",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 9,
+      "creature": "Copper longtail",
+      "creaturePage": "Copper longtail"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-ruby-harvest",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 15,
+      "creature": "Ruby harvest",
+      "creaturePage": "Ruby harvest"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-wild-kebbit",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 23,
+      "creature": "Wild kebbit",
+      "creaturePage": "Wild kebbit"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-ferret",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 27,
+      "creature": "Ferret",
+      "creaturePage": "Ferret"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-white-rabbit",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 27,
+      "creature": "White rabbit",
+      "creaturePage": "White rabbit"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-prickly-kebbit",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 37,
+      "creature": "Prickly kebbit",
+      "creaturePage": "Prickly kebbit"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-razor-backed-kebbit",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 49,
+      "creature": "Razor-backed kebbit",
+      "creaturePage": "Razor-backed kebbit"
+    },
+    {
+      "id": "woodland-piscatoris-hunter-area-chinchompa",
+      "guide": "Woodland",
+      "area": "Piscatoris Hunter area",
+      "areaPage": "Piscatoris Hunter area",
+      "level": 53,
+      "creature": "Chinchompa",
+      "creaturePage": "Chinchompa (Hunter)"
+    },
+    {
+      "id": "woodland-falconry-spotted-kebbit",
+      "guide": "Woodland",
+      "area": "Falconry",
+      "areaPage": "Falconry",
+      "level": 43,
+      "creature": "Spotted kebbit",
+      "creaturePage": "Spotted kebbit"
+    },
+    {
+      "id": "woodland-falconry-dark-kebbit",
+      "guide": "Woodland",
+      "area": "Falconry",
+      "areaPage": "Falconry",
+      "level": 57,
+      "creature": "Dark kebbit",
+      "creaturePage": "Dark kebbit"
+    },
+    {
+      "id": "woodland-falconry-dashing-kebbit",
+      "guide": "Woodland",
+      "area": "Falconry",
+      "areaPage": "Falconry",
+      "level": 69,
+      "creature": "Dashing kebbit",
+      "creaturePage": "Dashing kebbit"
+    },
+    {
+      "id": "woodland-kourend-woodland-copper-longtail",
+      "guide": "Woodland",
+      "area": "Kourend Woodland",
+      "areaPage": "Kourend Woodland",
+      "level": 9,
+      "creature": "Copper longtail",
+      "creaturePage": "Copper longtail"
+    },
+    {
+      "id": "woodland-kourend-woodland-ruby-harvest",
+      "guide": "Woodland",
+      "area": "Kourend Woodland",
+      "areaPage": "Kourend Woodland",
+      "level": 15,
+      "creature": "Ruby harvest",
+      "creaturePage": "Ruby harvest"
+    },
+    {
+      "id": "woodland-kourend-woodland-chinchompa",
+      "guide": "Woodland",
+      "area": "Kourend Woodland",
+      "areaPage": "Kourend Woodland",
+      "level": 53,
+      "creature": "Chinchompa",
+      "creaturePage": "Chinchompa (Hunter)"
+    },
+    {
+      "id": "woodland-north-of-falador-copper-longtail",
+      "guide": "Woodland",
+      "area": "North of Falador",
+      "areaPage": "Falador",
+      "level": 9,
+      "creature": "Copper longtail",
+      "creaturePage": "Copper longtail"
+    },
+    {
+      "id": "woodland-north-of-falador-ruby-harvest",
+      "guide": "Woodland",
+      "area": "North of Falador",
+      "areaPage": "Falador",
+      "level": 15,
+      "creature": "Ruby harvest",
+      "creaturePage": "Ruby harvest"
+    },
+    {
+      "id": "other-gwenith-hunter-area-carnivorous-chinchompa",
+      "guide": "Other",
+      "area": "Gwenith Hunter area",
+      "areaPage": "Gwenith Hunter area",
+      "level": 63,
+      "creature": "Carnivorous chinchompa",
+      "creaturePage": "Carnivorous chinchompa"
+    },
+    {
+      "id": "other-fossil-island-underwater-fish-shoal",
+      "guide": "Other",
+      "area": "Fossil Island underwater",
+      "areaPage": "Underwater",
+      "level": 44,
+      "creature": "Fish shoal",
+      "creaturePage": "Fish shoal"
+    },
+    {
+      "id": "other-mushroom-forest-and-fossil-island-volcano-bird-houses",
+      "guide": "Other",
+      "area": "Mushroom Forest and Fossil Island Volcano",
+      "areaPage": "Mushroom Forest",
+      "level": 5,
+      "creature": "Bird houses",
+      "creaturePage": "Bird house"
+    },
+    {
+      "id": "other-mushroom-forest-herbiboar",
+      "guide": "Other",
+      "area": "Mushroom Forest",
+      "areaPage": "Mushroom Forest",
+      "level": 80,
+      "creature": "Herbiboar",
+      "creaturePage": "Herbiboar"
+    },
+    {
+      "id": "other-wilderness-black-chinchompa",
+      "guide": "Other",
+      "area": "Wilderness",
+      "areaPage": "Wilderness",
+      "level": 73,
+      "creature": "Black chinchompa",
+      "creaturePage": "Black chinchompa (Hunter)"
+    },
+    {
+      "id": "other-gielinor-imp",
+      "guide": "Other",
+      "area": "Gielinor",
+      "areaPage": "Gielinor",
+      "level": 71,
+      "creature": "Imp",
+      "creaturePage": "Imp"
+    },
+    {
+      "id": "other-wyrmscraig-wyrmscraig-goat",
+      "guide": "Other",
+      "area": "Wyrmscraig",
+      "areaPage": "Wyrmscraig",
+      "level": 60,
+      "creature": "Wyrmscraig goat",
+      "creaturePage": "Wyrmscraig goat"
+    }
+  ]
+}

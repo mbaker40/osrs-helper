@@ -1,0 +1,3502 @@
+{
+  "skill": "hunter",
+  "syncedAt": "2026-12-15T22:19:01.866Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Hunter').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Hunter",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Hunter?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "bitternut",
+      "name": "Bitternut",
+      "category": "Bitternut Tree",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Blue monkey",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Red monkey",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [
+        "Bitternut Tree"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bitternut"
+    },
+    {
+      "id": "chompy-bird",
+      "name": "Chompy bird",
+      "category": "No",
+      "level": 1,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "No"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chompy bird"
+    },
+    {
+      "id": "crimson-swift",
+      "name": "Crimson swift",
+      "category": "Bird snare",
+      "level": 1,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crimson swift"
+    },
+    {
+      "id": "experience-per-disarmed-fox-trap",
+      "name": "Experience per disarmed fox trap",
+      "category": "Other",
+      "level": 1,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 1,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Poachers (Forestry event)"
+    },
+    {
+      "id": "fox-trap-disarm",
+      "name": "Fox trap disarm",
+      "category": "Other",
+      "level": 1,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 1,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fox trap"
+    },
+    {
+      "id": "grubby-sapling",
+      "name": "Grubby sapling",
+      "category": "No",
+      "level": 1,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "No"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Grubby sapling"
+    },
+    {
+      "id": "honey-buzzard",
+      "name": "Honey Buzzard",
+      "category": "Bird snare",
+      "level": 1,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Honey Buzzard"
+    },
+    {
+      "id": "polar-kebbit",
+      "name": "Polar kebbit",
+      "category": "Tracking",
+      "level": 1,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Noose wand"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Polar kebbit"
+    },
+    {
+      "id": "raw-guanic-bat-0",
+      "name": "Raw guanic bat (0)",
+      "category": "Insect net",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Guanic bat"
+    },
+    {
+      "id": "raw-guanic-bat-0--2",
+      "name": "Raw guanic bat (0)",
+      "category": "Insect net",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw guanic bat (0)"
+    },
+    {
+      "id": "swarm-of-wasps",
+      "name": "Swarm of wasps",
+      "category": "Insect net",
+      "level": 1,
+      "xp": 1.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swarm of wasps"
+    },
+    {
+      "id": "sweetgrubs",
+      "name": "Sweetgrubs",
+      "category": "Sweetgrub Mound",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw rat meat",
+          "itemId": 2134,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [
+        "Sweetgrub Mound"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sweetgrubs"
+    },
+    {
+      "id": "common-kebbit",
+      "name": "Common kebbit",
+      "category": "Tracking",
+      "level": 3,
+      "xp": 36,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Noose wand"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Common kebbit"
+    },
+    {
+      "id": "bird-house",
+      "name": "Bird house",
+      "category": "Bird house",
+      "level": 5,
+      "xp": 112,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bird house",
+          "itemId": 21512,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Bird house"
+    },
+    {
+      "id": "birdhouse",
+      "name": "Birdhouse",
+      "category": "Bird house",
+      "level": 5,
+      "xp": 112,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Birdhouse (scenery)"
+    },
+    {
+      "id": "golden-warbler",
+      "name": "Golden warbler",
+      "category": "Bird snare",
+      "level": 5,
+      "xp": 47,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Golden warbler"
+    },
+    {
+      "id": "feldip-weasel",
+      "name": "Feldip Weasel",
+      "category": "Tracking",
+      "level": 7,
+      "xp": 48,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Noose wand"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Feldip weasel"
+    },
+    {
+      "id": "copper-longtail",
+      "name": "Copper longtail",
+      "category": "Bird snare",
+      "level": 9,
+      "xp": 61,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Copper longtail"
+    },
+    {
+      "id": "copper-longtail--2",
+      "name": "Copper longtail",
+      "category": "Bird snare",
+      "level": 9,
+      "xp": 61.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Copper longtail"
+    },
+    {
+      "id": "cerulean-twitch",
+      "name": "Cerulean Twitch",
+      "category": "Bird snare",
+      "level": 11,
+      "xp": 64.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Cerulean twitch"
+    },
+    {
+      "id": "cerulean-twitch--2",
+      "name": "Cerulean twitch",
+      "category": "Bird snare",
+      "level": 11,
+      "xp": 64.6,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Cerulean twitch"
+    },
+    {
+      "id": "swarm-of-wasps--2",
+      "name": "Swarm of wasps",
+      "category": "Insect net",
+      "level": 12,
+      "xp": 2.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swarm of killer wasps"
+    },
+    {
+      "id": "desert-devil",
+      "name": "Desert devil",
+      "category": "Tracking",
+      "level": 13,
+      "xp": 66,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Noose wand"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Desert devil"
+    },
+    {
+      "id": "oak-bird-house",
+      "name": "Oak bird house",
+      "category": "Bird house",
+      "level": 14,
+      "xp": 168,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Oak bird house",
+          "itemId": 21515,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Oak bird house"
+    },
+    {
+      "id": "oak-birdhouse",
+      "name": "Oak birdhouse",
+      "category": "Oak bird house",
+      "level": 14,
+      "xp": 168,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Oak bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak birdhouse"
+    },
+    {
+      "id": "raw-prael-bat-1",
+      "name": "Raw prael bat (1)",
+      "category": "Insect net",
+      "level": 15,
+      "xp": 9,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Prael bat"
+    },
+    {
+      "id": "raw-prael-bat-1--2",
+      "name": "Raw prael bat (1)",
+      "category": "Insect net",
+      "level": 15,
+      "xp": 9,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw prael bat (1)"
+    },
+    {
+      "id": "ruby-harvest",
+      "name": "Ruby harvest",
+      "category": "Insect net",
+      "level": 15,
+      "xp": 24,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ruby harvest"
+    },
+    {
+      "id": "sandworm-castings",
+      "name": "Sandworm castings",
+      "category": "Spade",
+      "level": 15,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Spade"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sandworm castings"
+    },
+    {
+      "id": "sandworms",
+      "name": "Sandworms",
+      "category": "Sandworm castings",
+      "level": 15,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Bucket",
+          "itemId": 1925,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Spade"
+      ],
+      "facilities": [
+        "Sandworm castings"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bucket of sandworms"
+    },
+    {
+      "id": "baby-impling",
+      "name": "Baby impling",
+      "category": "Insect net",
+      "level": 17,
+      "xp": 18,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Baby impling"
+    },
+    {
+      "id": "baby-impling-br-gielinor",
+      "name": "Baby impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 17,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Baby impling jar",
+          "itemId": 11238,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Baby impling"
+    },
+    {
+      "id": "honey-buzzard--2",
+      "name": "Honey Buzzard",
+      "category": "Bird snare",
+      "level": 17,
+      "xp": 87.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Black Honey Buzzard"
+    },
+    {
+      "id": "magical-wheat",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 17,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "magical-wheat--2",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 17,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "magical-wheat--3",
+      "name": "Magical wheat",
+      "category": "Other",
+      "level": 17,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magical wheat"
+    },
+    {
+      "id": "tropical-wagtail",
+      "name": "Tropical wagtail",
+      "category": "Other",
+      "level": 19,
+      "xp": 95,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Tropical wagtail"
+    },
+    {
+      "id": "tropical-wagtail--2",
+      "name": "Tropical wagtail",
+      "category": "Other",
+      "level": 19,
+      "xp": 95.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bird snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Tropical wagtail"
+    },
+    {
+      "id": "moss-lizard",
+      "name": "Moss Lizard",
+      "category": "Rope",
+      "level": 20,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Rope"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bush (Neypotzli, scenery)"
+    },
+    {
+      "id": "moss-lizard--2",
+      "name": "Moss Lizard",
+      "category": "Rope",
+      "level": 20,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Rope"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Moss Lizard"
+    },
+    {
+      "id": "red-crab",
+      "name": "Red crab",
+      "category": "Crab trapping",
+      "level": 21,
+      "xp": 64,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crab trap (empty)"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Red crab (Hunter)"
+    },
+    {
+      "id": "young-impling",
+      "name": "Young impling",
+      "category": "Insect net",
+      "level": 22,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Young impling"
+    },
+    {
+      "id": "young-impling-br-gielinor",
+      "name": "Young impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 22,
+      "xp": 22,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Young impling jar",
+          "itemId": 11240,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Young impling"
+    },
+    {
+      "id": "wild-kebbit",
+      "name": "Wild kebbit",
+      "category": "Deadfall",
+      "level": 23,
+      "xp": 102.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw meat",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wild kebbit"
+    },
+    {
+      "id": "willow-bird-house",
+      "name": "Willow bird house",
+      "category": "Bird house",
+      "level": 24,
+      "xp": 224,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow bird house",
+          "itemId": 21518,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Willow bird house"
+    },
+    {
+      "id": "willow-birdhouse",
+      "name": "Willow birdhouse",
+      "category": "Willow bird house",
+      "level": 24,
+      "xp": 224,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Willow bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow birdhouse"
+    },
+    {
+      "id": "sapphire-glacialis",
+      "name": "Sapphire glacialis",
+      "category": "Insect net",
+      "level": 25,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sapphire glacialis"
+    },
+    {
+      "id": "baby-impling--2",
+      "name": "Baby impling",
+      "category": "Insect net",
+      "level": 27,
+      "xp": 18,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Baby impling"
+    },
+    {
+      "id": "ferret",
+      "name": "Ferret",
+      "category": "Box trap",
+      "level": 27,
+      "xp": 115,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Ferret (Hunter)"
+    },
+    {
+      "id": "ferret--2",
+      "name": "Ferret",
+      "category": "Box trap",
+      "level": 27,
+      "xp": 115.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ferret (Hunter)"
+    },
+    {
+      "id": "white-rabbit",
+      "name": "White rabbit",
+      "category": "Other",
+      "level": 27,
+      "xp": 144,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ferret",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Rabbit snare"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White rabbit"
+    },
+    {
+      "id": "gourmet-impling",
+      "name": "Gourmet impling",
+      "category": "Insect net",
+      "level": 28,
+      "xp": 22,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gourmet impling"
+    },
+    {
+      "id": "gourmet-impling-br-gielinor",
+      "name": "Gourmet impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 28,
+      "xp": 24,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Gourmet impling jar",
+          "itemId": 11242,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Gourmet impling"
+    },
+    {
+      "id": "net-trap-item",
+      "name": "Net trap (item)",
+      "category": "Other",
+      "level": 29,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rope",
+          "itemId": 954,
+          "quantity": 1
+        },
+        {
+          "item": "Small fishing net",
+          "itemId": 303,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Net trap (item)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Net trap (item)"
+    },
+    {
+      "id": "swamp-lizard",
+      "name": "Swamp lizard",
+      "category": "Net trapping",
+      "level": 29,
+      "xp": 152,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Net trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Swamp lizard (Hunter)"
+    },
+    {
+      "id": "raw-giral-bat-2",
+      "name": "Raw giral bat (2)",
+      "category": "Insect net",
+      "level": 30,
+      "xp": 13,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Giral bat"
+    },
+    {
+      "id": "raw-giral-bat-2--2",
+      "name": "Raw giral bat (2)",
+      "category": "Insect net",
+      "level": 30,
+      "xp": 13,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw giral bat (2)"
+    },
+    {
+      "id": "spined-larupia",
+      "name": "Spined larupia",
+      "category": "Pitfall",
+      "level": 31,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spiked pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spined larupia"
+    },
+    {
+      "id": "young-impling--2",
+      "name": "Young impling",
+      "category": "Insect net",
+      "level": 32,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Young impling"
+    },
+    {
+      "id": "barb-tailed-kebbit",
+      "name": "Barb-tailed kebbit",
+      "category": "Deadfall",
+      "level": 33,
+      "xp": 134.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw rainbow fish",
+          "itemId": 10138,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Barb-tailed kebbit"
+    },
+    {
+      "id": "teak-bird-house",
+      "name": "Teak bird house",
+      "category": "Bird house",
+      "level": 34,
+      "xp": 280,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak bird house",
+          "itemId": 21521,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Teak bird house"
+    },
+    {
+      "id": "teak-birdhouse",
+      "name": "Teak birdhouse",
+      "category": "Teak bird house",
+      "level": 34,
+      "xp": 280,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Teak bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak birdhouse"
+    },
+    {
+      "id": "bluegill",
+      "name": "Bluegill",
+      "category": "Falconry",
+      "level": 35,
+      "xp": 16.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bluegill",
+          "itemId": 22826,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 43,
+          "xp": 11.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Bluegill"
+    },
+    {
+      "id": "snowy-knight",
+      "name": "Snowy knight",
+      "category": "Insect net",
+      "level": 35,
+      "xp": 44,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Snowy knight"
+    },
+    {
+      "id": "earth-impling",
+      "name": "Earth impling",
+      "category": "Insect net",
+      "level": 36,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth impling"
+    },
+    {
+      "id": "earth-impling-br-gielinor",
+      "name": "Earth impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 36,
+      "xp": 27,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Earth impling jar",
+          "itemId": 11244,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Earth impling"
+    },
+    {
+      "id": "prickly-kebbit",
+      "name": "Prickly Kebbit",
+      "category": "Deadfall",
+      "level": 37,
+      "xp": 147.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Barley",
+          "itemId": 6006,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Prickly kebbit"
+    },
+    {
+      "id": "prickly-kebbit--2",
+      "name": "Prickly kebbit",
+      "category": "Deadfall",
+      "level": 37,
+      "xp": 204,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Kebbit spike",
+          "itemId": 10105,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Prickly kebbit"
+    },
+    {
+      "id": "gourmet-impling--2",
+      "name": "Gourmet impling",
+      "category": "Insect net",
+      "level": 38,
+      "xp": 22,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Gourmet impling"
+    },
+    {
+      "id": "embertailed-jerboa",
+      "name": "Embertailed jerboa",
+      "category": "Box trap",
+      "level": 39,
+      "xp": 137,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Embertailed jerboa"
+    },
+    {
+      "id": "horned-graahk",
+      "name": "Horned graahk",
+      "category": "Pitfall",
+      "level": 41,
+      "xp": 240,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spiked pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Horned graahk"
+    },
+    {
+      "id": "essence-impling",
+      "name": "Essence impling",
+      "category": "Insect net",
+      "level": 42,
+      "xp": 27,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Essence impling"
+    },
+    {
+      "id": "essence-impling-br-gielinor",
+      "name": "Essence impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 42,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Essence impling jar",
+          "itemId": 11246,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Essence impling"
+    },
+    {
+      "id": "spotted-kebbit",
+      "name": "Spotted Kebbit",
+      "category": "Falconry",
+      "level": 43,
+      "xp": 104,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Falconer's glove"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Spotted kebbit"
+    },
+    {
+      "id": "drift-net-fishing",
+      "name": "Drift net fishing",
+      "category": "Other",
+      "level": 44,
+      "xp": 72,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 47,
+          "xp": 50
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Drift net fishing"
+    },
+    {
+      "id": "fish-shoal",
+      "name": "Fish shoal",
+      "category": "Drift net",
+      "level": 44,
+      "xp": 101.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Drift net",
+        "Trident"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 47,
+          "xp": 77
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fish shoal"
+    },
+    {
+      "id": "maple-bird-house",
+      "name": "Maple bird house",
+      "category": "Bird house",
+      "level": 44,
+      "xp": 369,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple bird house",
+          "itemId": 22192,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Maple bird house"
+    },
+    {
+      "id": "maple-birdhouse",
+      "name": "Maple birdhouse",
+      "category": "Maple bird house",
+      "level": 44,
+      "xp": 369,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Maple bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple birdhouse"
+    },
+    {
+      "id": "black-warlock",
+      "name": "Black warlock",
+      "category": "Insect net",
+      "level": 45,
+      "xp": 54,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Black warlock"
+    },
+    {
+      "id": "raw-phluxia-bat-3",
+      "name": "Raw phluxia bat (3)",
+      "category": "Insect net",
+      "level": 45,
+      "xp": 17,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Phluxia bat"
+    },
+    {
+      "id": "raw-phluxia-bat-3--2",
+      "name": "Raw phluxia bat (3)",
+      "category": "Insect net",
+      "level": 45,
+      "xp": 17,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw phluxia bat (3)"
+    },
+    {
+      "id": "earth-impling--2",
+      "name": "Earth impling",
+      "category": "Insect net",
+      "level": 46,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Earth impling"
+    },
+    {
+      "id": "mixed-hide-boots-pellem",
+      "name": "Mixed hide boots (Pellem)",
+      "category": "Pellem",
+      "level": 46,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Sunlight antelope fur",
+          "itemId": 29177,
+          "quantity": 1
+        },
+        {
+          "item": "Coins",
+          "itemId": null,
+          "quantity": 17500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mixed hide boots",
+          "itemId": 29286,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Pellem"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mixed hide boots"
+    },
+    {
+      "id": "mixed-hide-cape-pellem",
+      "name": "Mixed hide cape (Pellem)",
+      "category": "Pellem",
+      "level": 46,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Jaguar fur",
+          "itemId": 29218,
+          "quantity": 1
+        },
+        {
+          "item": "Coins",
+          "itemId": null,
+          "quantity": 20000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mixed hide cape",
+          "itemId": 29289,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Pellem"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mixed hide cape"
+    },
+    {
+      "id": "mixed-hide-legs-pellem",
+      "name": "Mixed hide legs (Pellem)",
+      "category": "Pellem",
+      "level": 46,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Fox fur",
+          "itemId": 29163,
+          "quantity": 3
+        },
+        {
+          "item": "Coins",
+          "itemId": null,
+          "quantity": 20000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mixed hide legs",
+          "itemId": 29283,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Pellem"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mixed hide legs"
+    },
+    {
+      "id": "mixed-hide-top-pellem",
+      "name": "Mixed hide top (Pellem)",
+      "category": "Pellem",
+      "level": 46,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Sunlight antelope fur",
+          "itemId": 29177,
+          "quantity": 2
+        },
+        {
+          "item": "Coins",
+          "itemId": null,
+          "quantity": 20000
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mixed hide top",
+          "itemId": 29280,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Pellem"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mixed hide top"
+    },
+    {
+      "id": "orange-salamander",
+      "name": "Orange salamander",
+      "category": "Net trapping",
+      "level": 47,
+      "xp": 224,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Marrentil tar",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Net trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Orange salamander (Hunter)"
+    },
+    {
+      "id": "blue-crab",
+      "name": "Blue crab",
+      "category": "Crab trapping",
+      "level": 48,
+      "xp": 136,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crab trap (empty)"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blue crab (Hunter)"
+    },
+    {
+      "id": "mahogany-bird-house",
+      "name": "Mahogany bird house",
+      "category": "Bird house",
+      "level": 49,
+      "xp": 480,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany bird house",
+          "itemId": 22195,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Mahogany bird house"
+    },
+    {
+      "id": "mahogany-birdhouse",
+      "name": "Mahogany birdhouse",
+      "category": "Mahogany bird house",
+      "level": 49,
+      "xp": 480,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Mahogany bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany birdhouse"
+    },
+    {
+      "id": "razor-backed-kebbit",
+      "name": "Razor-backed kebbit",
+      "category": "Tracking",
+      "level": 49,
+      "xp": 348,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Razor-backed kebbit"
+    },
+    {
+      "id": "razor-backed-kebbit--2",
+      "name": "Razor-backed kebbit",
+      "category": "Tracking",
+      "level": 49,
+      "xp": 348.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Noose wand"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Razor-backed kebbit"
+    },
+    {
+      "id": "eclectic-impling",
+      "name": "Eclectic impling",
+      "category": "Insect net",
+      "level": 50,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Eclectic impling"
+    },
+    {
+      "id": "eclectic-impling-br-gielinor",
+      "name": "Eclectic impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 50,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Eclectic impling jar",
+          "itemId": 11248,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Eclectic impling"
+    },
+    {
+      "id": "eclectic-impling-br-puro-puro",
+      "name": "Eclectic impling<br>(Puro-Puro)",
+      "category": "Insect net",
+      "level": 50,
+      "xp": 32,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Eclectic impling jar",
+          "itemId": 11248,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Eclectic impling"
+    },
+    {
+      "id": "common-tench",
+      "name": "Common tench",
+      "category": "Falconry",
+      "level": 51,
+      "xp": 45,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Common tench",
+          "itemId": 22829,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 56,
+          "xp": 40
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Common tench"
+    },
+    {
+      "id": "sabre-toothed-kebbit",
+      "name": "Sabre-toothed kebbit",
+      "category": "Deadfall",
+      "level": 51,
+      "xp": 160,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Raw meat",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sabre-toothed kebbit"
+    },
+    {
+      "id": "essence-impling--2",
+      "name": "Essence impling",
+      "category": "Insect net",
+      "level": 52,
+      "xp": 27,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Essence impling"
+    },
+    {
+      "id": "chinchompa",
+      "name": "Chinchompa",
+      "category": "Box trap",
+      "level": 53,
+      "xp": 198.25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Chinchompa",
+          "itemId": 10033,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Chinchompa"
+    },
+    {
+      "id": "chinchompa--2",
+      "name": "Chinchompa",
+      "category": "Box trap",
+      "level": 53,
+      "xp": 198.4,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Chinchompa (Hunter)"
+    },
+    {
+      "id": "sabre-toothed-kyatt",
+      "name": "Sabre-toothed kyatt",
+      "category": "Pitfall",
+      "level": 55,
+      "xp": 300,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spiked pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sabre-toothed kyatt"
+    },
+    {
+      "id": "dark-kebbit",
+      "name": "Dark kebbit",
+      "category": "Falconry",
+      "level": 57,
+      "xp": 132,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Falconer's glove"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dark kebbit"
+    },
+    {
+      "id": "pyre-fox",
+      "name": "Pyre Fox",
+      "category": "Deadfall",
+      "level": 57,
+      "xp": 177.6,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pyre fox"
+    },
+    {
+      "id": "nature-impling",
+      "name": "Nature impling",
+      "category": "Insect net",
+      "level": 58,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature impling"
+    },
+    {
+      "id": "nature-impling-br-gielinor",
+      "name": "Nature impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 58,
+      "xp": 36,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Nature impling jar",
+          "itemId": 11250,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Nature impling"
+    },
+    {
+      "id": "red-salamander",
+      "name": "Red salamander",
+      "category": "Net trapping",
+      "level": 59,
+      "xp": 272,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Tarromin tar",
+          "itemId": 10144,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Net trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Red salamander (Hunter)"
+    },
+    {
+      "id": "yew-bird-house",
+      "name": "Yew bird house",
+      "category": "Bird house",
+      "level": 59,
+      "xp": 612,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew bird house",
+          "itemId": 22198,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Yew bird house"
+    },
+    {
+      "id": "yew-birdhouse",
+      "name": "Yew birdhouse",
+      "category": "Yew bird house",
+      "level": 59,
+      "xp": 612,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Yew bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew birdhouse"
+    },
+    {
+      "id": "eclectic-impling--2",
+      "name": "Eclectic impling",
+      "category": "Insect net",
+      "level": 60,
+      "xp": 30,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Eclectic impling"
+    },
+    {
+      "id": "maniacal-monkey",
+      "name": "Maniacal monkey",
+      "category": "Deadfall",
+      "level": 60,
+      "xp": 1000,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Banana",
+          "itemId": 1963,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Deadfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maniacal monkey (Hunter)"
+    },
+    {
+      "id": "raw-kryket-bat-4",
+      "name": "Raw kryket bat (4)",
+      "category": "Insect net",
+      "level": 60,
+      "xp": 21,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Kryket bat"
+    },
+    {
+      "id": "raw-kryket-bat-4--2",
+      "name": "Raw kryket bat (4)",
+      "category": "Insect net",
+      "level": 60,
+      "xp": 21,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw kryket bat (4)"
+    },
+    {
+      "id": "wyrmscraig-goat",
+      "name": "Wyrmscraig Goat",
+      "category": "Goat Pit",
+      "level": 60,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Goat Pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wyrmscraig Goat"
+    },
+    {
+      "id": "wild-broav",
+      "name": "Wild broav",
+      "category": "Pitfall",
+      "level": 62,
+      "xp": 19.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mort myre fungus",
+          "itemId": 2970,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Pitfall"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Wild broav"
+    },
+    {
+      "id": "carnivorous-chinchompa",
+      "name": "Carnivorous chinchompa",
+      "category": "Box trap",
+      "level": 63,
+      "xp": 265,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Carnivorous chinchompa"
+    },
+    {
+      "id": "magpie-impling",
+      "name": "Magpie impling",
+      "category": "Insect net",
+      "level": 65,
+      "xp": 44,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magpie impling"
+    },
+    {
+      "id": "magpie-impling-br-gielinor",
+      "name": "Magpie impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 65,
+      "xp": 216,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magpie impling jar",
+          "itemId": 11252,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Magpie impling"
+    },
+    {
+      "id": "sunlight-moth",
+      "name": "Sunlight Moth",
+      "category": "Insect net",
+      "level": 65,
+      "xp": 74,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunlight Moth"
+    },
+    {
+      "id": "black-salamander",
+      "name": "Black salamander",
+      "category": "Net trapping",
+      "level": 67,
+      "xp": 319.2,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Harralander tar",
+          "itemId": 10145,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Net trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Black salamander (Hunter)"
+    },
+    {
+      "id": "mottled-eel",
+      "name": "Mottled eel",
+      "category": "Falconry",
+      "level": 68,
+      "xp": 90,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mottled eel",
+          "itemId": 22832,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 73,
+          "xp": 65
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mottled eel"
+    },
+    {
+      "id": "nature-impling--2",
+      "name": "Nature impling",
+      "category": "Insect net",
+      "level": 68,
+      "xp": 34,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Nature impling"
+    },
+    {
+      "id": "dashing-kebbit",
+      "name": "Dashing kebbit",
+      "category": "Falconry",
+      "level": 69,
+      "xp": 156,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Falconer's glove"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dashing kebbit"
+    },
+    {
+      "id": "imp",
+      "name": "Imp",
+      "category": "Other",
+      "level": 71,
+      "xp": 450,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic box",
+          "itemId": 10025,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "See container"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Imp"
+    },
+    {
+      "id": "sunlight-antelope",
+      "name": "Sunlight antelope",
+      "category": "Pitfall",
+      "level": 72,
+      "xp": 380,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spiked pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sunlight antelope"
+    },
+    {
+      "id": "black-chinchompa",
+      "name": "Black chinchompa",
+      "category": "Box trap",
+      "level": 73,
+      "xp": 315,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Black chinchompa (Hunter)"
+    },
+    {
+      "id": "magic-bird-house",
+      "name": "Magic bird house",
+      "category": "Bird house",
+      "level": 74,
+      "xp": 969,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic bird house",
+          "itemId": 22201,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Magic bird house"
+    },
+    {
+      "id": "magic-birdhouse",
+      "name": "Magic birdhouse",
+      "category": "Magic bird house",
+      "level": 74,
+      "xp": 969,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Magic bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic birdhouse"
+    },
+    {
+      "id": "ninja-impling",
+      "name": "Ninja impling",
+      "category": "Insect net",
+      "level": 74,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ninja impling"
+    },
+    {
+      "id": "ninja-impling-br-gielinor",
+      "name": "Ninja impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 74,
+      "xp": 240,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ninja impling jar",
+          "itemId": 11254,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Ninja impling"
+    },
+    {
+      "id": "ninja-impling-br-puro-puro",
+      "name": "Ninja impling<br>(Puro-Puro)",
+      "category": "Insect net",
+      "level": 74,
+      "xp": 52,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ninja impling jar",
+          "itemId": 11254,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Ninja impling"
+    },
+    {
+      "id": "magpie-impling--2",
+      "name": "Magpie impling",
+      "category": "Insect net",
+      "level": 75,
+      "xp": 44,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magpie impling"
+    },
+    {
+      "id": "moonlight-moth",
+      "name": "Moonlight moth",
+      "category": "Insect net",
+      "level": 75,
+      "xp": 84,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Butterfly jar",
+          "itemId": 10012,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Moonlight moth"
+    },
+    {
+      "id": "raw-murng-bat-5",
+      "name": "Raw murng bat (5)",
+      "category": "Insect net",
+      "level": 75,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Murng bat"
+    },
+    {
+      "id": "raw-murng-bat-5--2",
+      "name": "Raw murng bat (5)",
+      "category": "Insect net",
+      "level": 75,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw murng bat (5)"
+    },
+    {
+      "id": "letvek",
+      "name": "Letvek",
+      "category": "Box trap",
+      "level": 76,
+      "xp": 208.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Box trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Letvek (Hunter)"
+    },
+    {
+      "id": "rainbow-crab",
+      "name": "Rainbow crab",
+      "category": "Crab trapping",
+      "level": 77,
+      "xp": 216,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Crab trap (empty)"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rainbow crab (Hunter)"
+    },
+    {
+      "id": "tecu-salamander",
+      "name": "Tecu salamander",
+      "category": "Net trapping",
+      "level": 79,
+      "xp": 344,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Irit tar",
+          "itemId": 28837,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Net trap"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Tecu salamander (Hunter)"
+    },
+    {
+      "id": "crystal-impling",
+      "name": "Crystal impling",
+      "category": "Insect net",
+      "level": 80,
+      "xp": 280,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal impling"
+    },
+    {
+      "id": "stymphike",
+      "name": "Stymphike",
+      "category": "Other",
+      "level": 82,
+      "xp": 1725,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Stymphike tree"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Stymphike"
+    },
+    {
+      "id": "dragon-impling",
+      "name": "Dragon impling",
+      "category": "Insect net",
+      "level": 83,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dragon impling"
+    },
+    {
+      "id": "dragon-impling-br-gielinor",
+      "name": "Dragon impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 83,
+      "xp": 300,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dragon impling jar",
+          "itemId": 11256,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Dragon impling"
+    },
+    {
+      "id": "ninja-impling--2",
+      "name": "Ninja impling",
+      "category": "Insect net",
+      "level": 84,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ninja impling"
+    },
+    {
+      "id": "greater-siren",
+      "name": "Greater siren",
+      "category": "Falconry",
+      "level": 87,
+      "xp": 130,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fish offcuts",
+          "itemId": 11334,
+          "quantity": 1
+        },
+        {
+          "item": "King worm",
+          "itemId": 2162,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Greater siren",
+          "itemId": 22835,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Cormorant's glove"
+      ],
+      "facilities": [
+        "Fishing spot (aerial fishing)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "fishing",
+          "level": 91,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Greater siren"
+    },
+    {
+      "id": "lucky-impling",
+      "name": "Lucky impling",
+      "category": "Insect net",
+      "level": 89,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lucky impling"
+    },
+    {
+      "id": "lucky-impling-br-gielinor",
+      "name": "Lucky impling<br>(Gielinor)",
+      "category": "Insect net",
+      "level": 89,
+      "xp": 380,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Lucky impling"
+    },
+    {
+      "id": "redwood-bird-house",
+      "name": "Redwood bird house",
+      "category": "Bird house",
+      "level": 89,
+      "xp": 1200,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood bird house",
+          "itemId": 22204,
+          "quantity": 1
+        },
+        {
+          "item": "Hammerstone seed",
+          "itemId": 5307,
+          "quantity": 10
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Redwood bird house"
+    },
+    {
+      "id": "redwood-birdhouse",
+      "name": "Redwood birdhouse",
+      "category": "Redwood bird house",
+      "level": 89,
+      "xp": 1200,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Redwood bird house"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood birdhouse"
+    },
+    {
+      "id": "crystal-impling--2",
+      "name": "Crystal impling",
+      "category": "Insect net",
+      "level": 90,
+      "xp": 280,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Crystal impling"
+    },
+    {
+      "id": "raw-psykk-bat-6",
+      "name": "Raw psykk bat (6)",
+      "category": "Insect net",
+      "level": 90,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Psykk bat"
+    },
+    {
+      "id": "raw-psykk-bat-6--2",
+      "name": "Raw psykk bat (6)",
+      "category": "Insect net",
+      "level": 90,
+      "xp": 29,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Raw psykk bat (6)"
+    },
+    {
+      "id": "moonlight-antelope",
+      "name": "Moonlight antelope",
+      "category": "Pitfall",
+      "level": 91,
+      "xp": 450,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Spiked pit"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Moonlight antelope"
+    },
+    {
+      "id": "dragon-impling--2",
+      "name": "Dragon impling",
+      "category": "Insect net",
+      "level": 93,
+      "xp": 65,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dragon impling"
+    },
+    {
+      "id": "lucky-impling--2",
+      "name": "Lucky impling",
+      "category": "Insect net",
+      "level": 99,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Impling jar",
+          "itemId": 11260,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Insect net",
+        "Magic insect net"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Lucky impling"
+    }
+  ]
+}

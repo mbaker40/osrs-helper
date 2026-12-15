@@ -1,0 +1,855 @@
+{
+  "skill": "hunter",
+  "syncedAt": "2026-12-15T22:29:17.816Z",
+  "sources": [
+    {
+      "label": "Hunters' Rumours",
+      "url": "https://oldschool.runescape.wiki/w/Hunters'_Rumours?action=raw"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "novice",
+      "name": "Novice",
+      "level": 46,
+      "quest": null
+    },
+    {
+      "id": "adept",
+      "name": "Adept",
+      "level": 57,
+      "quest": null
+    },
+    {
+      "id": "expert",
+      "name": "Expert",
+      "level": 72,
+      "quest": null
+    },
+    {
+      "id": "master",
+      "name": "Master",
+      "level": 91,
+      "quest": "At First Light"
+    }
+  ],
+  "hunters": [
+    {
+      "id": "huntmaster-gilman",
+      "name": "Huntmaster Gilman",
+      "tier": "novice",
+      "wikiPage": "Huntmaster Gilman (Novice)"
+    },
+    {
+      "id": "guild-hunter-cervus",
+      "name": "Guild Hunter Cervus",
+      "tier": "adept",
+      "wikiPage": "Guild Hunter Cervus (Adept)"
+    },
+    {
+      "id": "guild-hunter-ornus",
+      "name": "Guild Hunter Ornus",
+      "tier": "adept",
+      "wikiPage": "Guild Hunter Ornus (Adept)"
+    },
+    {
+      "id": "guild-hunter-aco",
+      "name": "Guild Hunter Aco",
+      "tier": "expert",
+      "wikiPage": "Guild Hunter Aco (Expert)"
+    },
+    {
+      "id": "guild-hunter-teco",
+      "name": "Guild Hunter Teco",
+      "tier": "expert",
+      "wikiPage": "Guild Hunter Teco (Expert)"
+    },
+    {
+      "id": "guild-hunter-wolf",
+      "name": "Guild Hunter Wolf",
+      "tier": "master",
+      "wikiPage": "Guild Hunter Wolf (Master)"
+    }
+  ],
+  "creatures": [
+    {
+      "id": "tropical-wagtail",
+      "name": "Tropical wagtail",
+      "level": 19,
+      "note": "",
+      "locations": [
+        {
+          "name": "Feldip Hunter area",
+          "note": ""
+        },
+        {
+          "name": "The Great Conch",
+          "note": ""
+        },
+        {
+          "name": "Tlati Rainforest",
+          "note": ""
+        }
+      ],
+      "method": "Bird snare",
+      "dropRateId": "bird-snare",
+      "assignedBy": [
+        "huntmaster-gilman"
+      ],
+      "wikiPage": "Tropical wagtail"
+    },
+    {
+      "id": "wild-kebbit",
+      "name": "Wild kebbit",
+      "level": 23,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Auburnvale",
+          "note": ""
+        }
+      ],
+      "method": "Deadfall",
+      "dropRateId": "deadfall",
+      "assignedBy": [
+        "huntmaster-gilman"
+      ],
+      "wikiPage": "Wild kebbit"
+    },
+    {
+      "id": "sapphire-glacialis",
+      "name": "Sapphire glacialis",
+      "level": 25,
+      "note": "",
+      "locations": [
+        {
+          "name": "Rellekka Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Farming Guild",
+          "note": ""
+        },
+        {
+          "name": "Mons Gratia",
+          "note": ""
+        }
+      ],
+      "method": "Insect net",
+      "dropRateId": "insect-net",
+      "assignedBy": [
+        "huntmaster-gilman"
+      ],
+      "wikiPage": "Sapphire glacialis"
+    },
+    {
+      "id": "swamp-lizard",
+      "name": "Swamp lizard",
+      "level": 29,
+      "note": "Also requires completion of Priest in Peril.",
+      "locations": [
+        {
+          "name": "Canifis Hunter area",
+          "note": ""
+        },
+        {
+          "name": "North-west of Slepe",
+          "note": ""
+        }
+      ],
+      "method": "Net trap",
+      "dropRateId": "net-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus"
+      ],
+      "wikiPage": "Swamp lizard (Hunter)"
+    },
+    {
+      "id": "spined-larupia",
+      "name": "Spined larupia",
+      "level": 31,
+      "note": "",
+      "locations": [
+        {
+          "name": "Feldip Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Spiked pit",
+      "dropRateId": "spiked-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-ornus"
+      ],
+      "wikiPage": "Spined larupia"
+    },
+    {
+      "id": "barb-tailed-kebbit",
+      "name": "Barb-tailed kebbit",
+      "level": 33,
+      "note": "",
+      "locations": [
+        {
+          "name": "Feldip Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Deadfall",
+      "dropRateId": "deadfall",
+      "assignedBy": [
+        "huntmaster-gilman"
+      ],
+      "wikiPage": "Barb-tailed kebbit"
+    },
+    {
+      "id": "snowy-knight",
+      "name": "Snowy knight",
+      "level": 35,
+      "note": "",
+      "locations": [
+        {
+          "name": "Rellekka Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Weiss",
+          "note": ""
+        },
+        {
+          "name": "Farming Guild",
+          "note": ""
+        },
+        {
+          "name": "Mons Gratia",
+          "note": ""
+        }
+      ],
+      "method": "Insect net",
+      "dropRateId": "insect-net",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-ornus"
+      ],
+      "wikiPage": "Snowy knight"
+    },
+    {
+      "id": "prickly-kebbit",
+      "name": "Prickly kebbit",
+      "level": 37,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Deadfall",
+      "dropRateId": "deadfall",
+      "assignedBy": [
+        "huntmaster-gilman"
+      ],
+      "wikiPage": "Prickly kebbit"
+    },
+    {
+      "id": "embertailed-jerboa",
+      "name": "Embertailed jerboa",
+      "level": 39,
+      "note": "Also requires completion of Eagles' Peak.",
+      "locations": [
+        {
+          "name": "West of Hunter Guild",
+          "note": ""
+        },
+        {
+          "name": "North-west of the Locus Oasis",
+          "note": ""
+        }
+      ],
+      "method": "Box trap",
+      "dropRateId": "box-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-ornus"
+      ],
+      "wikiPage": "Embertailed jerboa"
+    },
+    {
+      "id": "horned-graahk",
+      "name": "Horned graahk",
+      "level": 41,
+      "note": "",
+      "locations": [
+        {
+          "name": "Karamja Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Spiked pit",
+      "dropRateId": "spiked-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus"
+      ],
+      "wikiPage": "Horned graahk"
+    },
+    {
+      "id": "spotted-kebbit",
+      "name": "Spotted kebbit",
+      "level": 43,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris falconry area",
+          "note": ""
+        }
+      ],
+      "method": "Falconry",
+      "dropRateId": "falconry",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-ornus"
+      ],
+      "wikiPage": "Spotted kebbit"
+    },
+    {
+      "id": "black-warlock",
+      "name": "Black warlock",
+      "level": 45,
+      "note": "",
+      "locations": [
+        {
+          "name": "Feldip Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Farming Guild",
+          "note": ""
+        },
+        {
+          "name": "Crypt of Tonali hunter area",
+          "note": ""
+        },
+        {
+          "name": "Tlati Rainforest",
+          "note": ""
+        },
+        {
+          "name": "Shimmering Atoll",
+          "note": ""
+        }
+      ],
+      "method": "Insect net",
+      "dropRateId": "insect-net",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus"
+      ],
+      "wikiPage": "Black warlock"
+    },
+    {
+      "id": "orange-salamander",
+      "name": "Orange salamander",
+      "level": 47,
+      "note": "",
+      "locations": [
+        {
+          "name": "The Great Conch",
+          "note": ""
+        },
+        {
+          "name": "Uzer Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Necropolis Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Net trap",
+      "dropRateId": "net-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-ornus",
+        "guild-hunter-aco"
+      ],
+      "wikiPage": "Orange salamander (Hunter)"
+    },
+    {
+      "id": "razor-backed-kebbit",
+      "name": "Razor-backed kebbit",
+      "level": 49,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Tracking",
+      "dropRateId": "tracking-kebbit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus"
+      ],
+      "wikiPage": "Razor-backed kebbit"
+    },
+    {
+      "id": "sabre-toothed-kebbit",
+      "name": "Sabre-toothed kebbit",
+      "level": 51,
+      "note": "",
+      "locations": [
+        {
+          "name": "Rellekka Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Deadfall",
+      "dropRateId": "deadfall",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-ornus",
+        "guild-hunter-aco",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Sabre-toothed kebbit"
+    },
+    {
+      "id": "grey-chinchompa",
+      "name": "Grey chinchompa",
+      "level": 53,
+      "note": "Also requires completion of Eagles' Peak.",
+      "locations": [
+        {
+          "name": "Piscatoris Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Kourend Woodland",
+          "note": ""
+        },
+        {
+          "name": "Isle of Souls",
+          "note": ""
+        }
+      ],
+      "method": "Box trap",
+      "dropRateId": "box-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-aco",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Chinchompa (Hunter)"
+    },
+    {
+      "id": "sabre-toothed-kyatt",
+      "name": "Sabre-toothed kyatt",
+      "level": 55,
+      "note": "",
+      "locations": [
+        {
+          "name": "Rellekka Hunter area",
+          "note": ""
+        }
+      ],
+      "method": "Spiked pit",
+      "dropRateId": "spiked-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-ornus",
+        "guild-hunter-aco",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Sabre-toothed kyatt"
+    },
+    {
+      "id": "dark-kebbit",
+      "name": "Dark kebbit",
+      "level": 57,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris falconry area",
+          "note": ""
+        }
+      ],
+      "method": "Falconry",
+      "dropRateId": "falconry",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-aco",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Dark kebbit"
+    },
+    {
+      "id": "pyre-fox",
+      "name": "Pyre fox",
+      "level": 57,
+      "note": "",
+      "locations": [
+        {
+          "name": "Avium Savannah",
+          "note": ""
+        }
+      ],
+      "method": "Deadfall",
+      "dropRateId": "deadfall",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-ornus"
+      ],
+      "wikiPage": "Pyre fox"
+    },
+    {
+      "id": "red-salamander",
+      "name": "Red salamander",
+      "level": 59,
+      "note": "",
+      "locations": [
+        {
+          "name": "Ourania Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Charred Island",
+          "note": ""
+        }
+      ],
+      "method": "Net trap",
+      "dropRateId": "net-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-ornus",
+        "guild-hunter-aco",
+        "guild-hunter-teco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Red salamander (Hunter)"
+    },
+    {
+      "id": "wyrmscraig-goat",
+      "name": "Wyrmscraig goat",
+      "level": 60,
+      "note": "Also requires completion of Sheep Herder and Sailing 62.",
+      "locations": [
+        {
+          "name": "Wyrmscraig",
+          "note": ""
+        }
+      ],
+      "method": "Goat pit",
+      "dropRateId": "goat-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Wyrmscraig Goat"
+    },
+    {
+      "id": "red-chinchompa",
+      "name": "Red chinchompa",
+      "level": 63,
+      "note": "Also requires completion of Eagles' Peak.",
+      "locations": [
+        {
+          "name": "Chinchompa Island",
+          "note": ""
+        },
+        {
+          "name": "Feldip Hunter area",
+          "note": ""
+        },
+        {
+          "name": "The Great Conch",
+          "note": ""
+        },
+        {
+          "name": "Gwenith Hunter area",
+          "note": ""
+        },
+        {
+          "name": "Red chinchompa hunting ground",
+          "note": "Requires completion of Hard Western Provinces Diary."
+        },
+        {
+          "name": "Tlati Rainforest",
+          "note": ""
+        }
+      ],
+      "method": "Box trap",
+      "dropRateId": "box-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-ornus",
+        "guild-hunter-aco",
+        "guild-hunter-teco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Carnivorous chinchompa"
+    },
+    {
+      "id": "dashing-kebbit",
+      "name": "Dashing kebbit",
+      "level": 69,
+      "note": "",
+      "locations": [
+        {
+          "name": "Piscatoris falconry area",
+          "note": ""
+        }
+      ],
+      "method": "Falconry",
+      "dropRateId": "falconry",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-aco",
+        "guild-hunter-teco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Dashing kebbit"
+    },
+    {
+      "id": "sunlight-antelope",
+      "name": "Sunlight antelope",
+      "level": 72,
+      "note": "",
+      "locations": [
+        {
+          "name": "Avium Savannah",
+          "note": ""
+        }
+      ],
+      "method": "Spiked pit",
+      "dropRateId": "spiked-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-aco",
+        "guild-hunter-teco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Sunlight antelope"
+    },
+    {
+      "id": "sunlight-moth",
+      "name": "Sunlight Moth",
+      "level": 75,
+      "note": "Moths are not assigned until they can be caught barehanded.",
+      "locations": [
+        {
+          "name": "Avium Savannah",
+          "note": ""
+        },
+        {
+          "name": "Neypotzli",
+          "note": ""
+        }
+      ],
+      "method": "Insect net",
+      "dropRateId": "insect-net",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-cervus",
+        "guild-hunter-teco"
+      ],
+      "wikiPage": "Sunlight Moth"
+    },
+    {
+      "id": "tecu-salamander",
+      "name": "Tecu salamander",
+      "level": 79,
+      "note": "",
+      "locations": [
+        {
+          "name": "Ralos' Rise",
+          "note": ""
+        }
+      ],
+      "method": "Net trap",
+      "dropRateId": "net-trap",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-aco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Tecu salamander (Hunter)"
+    },
+    {
+      "id": "herbiboar",
+      "name": "Herbiboar",
+      "level": 80,
+      "note": "Also requires completion of Bone Voyage and Herblore 31.",
+      "locations": [
+        {
+          "name": "Mushroom Forest on Fossil Island",
+          "note": ""
+        }
+      ],
+      "method": "Tracking",
+      "dropRateId": "tracking-herbiboar",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-teco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Herbiboar"
+    },
+    {
+      "id": "moonlight-moth",
+      "name": "Moonlight moth",
+      "level": 85,
+      "note": "Moths are not assigned until they can be caught barehanded.",
+      "locations": [
+        {
+          "name": "The Burrow",
+          "note": ""
+        },
+        {
+          "name": "Neypotzli",
+          "note": ""
+        },
+        {
+          "name": "Ruins of Tapoyauik",
+          "note": ""
+        },
+        {
+          "name": "Tonali Cavern",
+          "note": ""
+        }
+      ],
+      "method": "Insect net",
+      "dropRateId": "insect-net",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-aco",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Moonlight moth"
+    },
+    {
+      "id": "moonlight-antelope",
+      "name": "Moonlight antelope",
+      "level": 91,
+      "note": "",
+      "locations": [
+        {
+          "name": "The Burrow",
+          "note": ""
+        }
+      ],
+      "method": "Spiked pit",
+      "dropRateId": "spiked-pit",
+      "assignedBy": [
+        "huntmaster-gilman",
+        "guild-hunter-wolf"
+      ],
+      "wikiPage": "Moonlight antelope"
+    }
+  ],
+  "dropRates": [
+    {
+      "id": "bird-snare",
+      "method": "Bird snare",
+      "oneIn": 20,
+      "pity": 40,
+      "pityWithOutfit": 38,
+      "adjustedOneIn": 17.42,
+      "adjustedOneInWithOutfit": 17.15
+    },
+    {
+      "id": "box-trap",
+      "method": "Box trap",
+      "oneIn": 50,
+      "pity": 100,
+      "pityWithOutfit": 94,
+      "adjustedOneIn": 43.36,
+      "adjustedOneInWithOutfit": 42.51
+    },
+    {
+      "id": "insect-net",
+      "method": "Insect net",
+      "oneIn": 40,
+      "pity": 80,
+      "pityWithOutfit": 76,
+      "adjustedOneIn": 34.72,
+      "adjustedOneInWithOutfit": 34.16
+    },
+    {
+      "id": "deadfall",
+      "method": "Deadfall",
+      "oneIn": 15,
+      "pity": 30,
+      "pityWithOutfit": 28,
+      "adjustedOneIn": 13.1,
+      "adjustedOneInWithOutfit": 12.82
+    },
+    {
+      "id": "falconry",
+      "method": "Falconry",
+      "oneIn": 10,
+      "pity": 20,
+      "pityWithOutfit": 18,
+      "adjustedOneIn": 8.78,
+      "adjustedOneInWithOutfit": 8.49
+    },
+    {
+      "id": "net-trap",
+      "method": "Net trap",
+      "oneIn": 25,
+      "pity": 50,
+      "pityWithOutfit": 46,
+      "adjustedOneIn": 21.75,
+      "adjustedOneInWithOutfit": 21.17
+    },
+    {
+      "id": "spiked-pit",
+      "method": "Spiked pit",
+      "oneIn": 15,
+      "pity": 30,
+      "pityWithOutfit": 28,
+      "adjustedOneIn": 13.1,
+      "adjustedOneInWithOutfit": 12.82
+    },
+    {
+      "id": "goat-pit",
+      "method": "Goat pit",
+      "oneIn": 48,
+      "pity": 96,
+      "pityWithOutfit": 90,
+      "adjustedOneIn": 41.64,
+      "adjustedOneInWithOutfit": 40.78
+    },
+    {
+      "id": "tracking-kebbit",
+      "method": "Tracking (kebbit)",
+      "oneIn": 15,
+      "pity": 30,
+      "pityWithOutfit": 28,
+      "adjustedOneIn": 13.1,
+      "adjustedOneInWithOutfit": 12.82
+    },
+    {
+      "id": "tracking-herbiboar",
+      "method": "Tracking (herbiboar)",
+      "oneIn": 7,
+      "pity": 14,
+      "pityWithOutfit": 12,
+      "adjustedOneIn": 6.19,
+      "adjustedOneInWithOutfit": 5.89
+    }
+  ]
+}

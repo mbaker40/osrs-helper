@@ -434,4 +434,64 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('serves the Hunter hub and prices a run of logs live', async () => {
+    const tier = {
+      id: 'oak',
+      name: 'Oak',
+      craftingLevel: 15,
+      craftingXp: 20,
+      hunterLevel: 14,
+      hunterXp: 168,
+      craftingXpPerRun: 80,
+      hunterXpPerRun: 672,
+      craftingXpPerHour: 3600,
+      hunterXpPerHour: 30240,
+      housesToGoal: 32,
+      runsToGoal: 8,
+      wikiPage: 'Oak bird house',
+    };
+    const r = await run(
+      `{ hunterHub {
+        rumours { syncedAt tiers { id } }
+        birdhouses { housesPerRun fillMinutes tiers { id log logPrice { high } logCostPerRun } }
+        areas { rows { id } }
+      } }`,
+      fixtureLoaders({
+        loadHunterBirdhouses: () => ({
+          skill: 'hunter',
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          housesPerRun: 4,
+          fillMinutes: 50,
+          runSeconds: 80,
+          notes: {
+            craftingLevel: '',
+            hunterLevel: '',
+            xpPerRun: '',
+            effectiveXpPerHour: '',
+            toGoal: '',
+          },
+          tiers: [
+            // Item id 231 is priced in the fixture price book; the second log is not in it.
+            { ...tier, log: 'Snape grass', logItemId: 231 },
+            { ...tier, id: 'unpriced', log: 'Unpriced logs', logItemId: null },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.hunterHub).toEqual({
+      rumours: { syncedAt: null, tiers: [] },
+      birdhouses: {
+        housesPerRun: 4,
+        fillMinutes: 50,
+        tiers: [
+          { id: 'oak', log: 'Snape grass', logPrice: { high: 300 }, logCostPerRun: 1200 },
+          { id: 'unpriced', log: 'Unpriced logs', logPrice: null, logCostPerRun: null },
+        ],
+      },
+      areas: { rows: [] },
+    });
+  });
 });

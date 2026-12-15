@@ -1,0 +1,19 @@
+{
+  "skill": "hunter",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "rumours",
+      "label": "Rumours"
+    },
+    {
+      "id": "birdhouses",
+      "label": "Bird houses"
+    },
+    {
+      "id": "areas",
+      "label": "Hunter areas"
+    }
+  ],
+  "wikiTrainingPage": "Hunter training"
+}

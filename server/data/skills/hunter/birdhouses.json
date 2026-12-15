@@ -1,0 +1,219 @@
+{
+  "skill": "hunter",
+  "syncedAt": "2026-12-15T22:29:17.816Z",
+  "sources": [
+    {
+      "label": "Bird house trapping/Table",
+      "url": "https://oldschool.runescape.wiki/w/Bird_house_trapping/Table?action=raw"
+    },
+    {
+      "label": "Bird house trapping",
+      "url": "https://oldschool.runescape.wiki/w/Bird_house_trapping?action=raw"
+    },
+    {
+      "label": "Bird house (item)",
+      "url": "https://oldschool.runescape.wiki/w/Bird_house_(item)?action=raw"
+    },
+    {
+      "label": "Oak bird house",
+      "url": "https://oldschool.runescape.wiki/w/Oak_bird_house?action=raw"
+    },
+    {
+      "label": "Willow bird house",
+      "url": "https://oldschool.runescape.wiki/w/Willow_bird_house?action=raw"
+    },
+    {
+      "label": "Teak bird house",
+      "url": "https://oldschool.runescape.wiki/w/Teak_bird_house?action=raw"
+    },
+    {
+      "label": "Maple bird house",
+      "url": "https://oldschool.runescape.wiki/w/Maple_bird_house?action=raw"
+    },
+    {
+      "label": "Mahogany bird house",
+      "url": "https://oldschool.runescape.wiki/w/Mahogany_bird_house?action=raw"
+    },
+    {
+      "label": "Yew bird house",
+      "url": "https://oldschool.runescape.wiki/w/Yew_bird_house?action=raw"
+    },
+    {
+      "label": "Magic bird house",
+      "url": "https://oldschool.runescape.wiki/w/Magic_bird_house?action=raw"
+    },
+    {
+      "label": "Redwood bird house",
+      "url": "https://oldschool.runescape.wiki/w/Redwood_bird_house?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "housesPerRun": 4,
+  "fillMinutes": 50,
+  "runSeconds": 80,
+  "notes": {
+    "craftingLevel": "The Crafting level required to craft bird houses.",
+    "hunterLevel": "The Hunter level required to place bird houses. This level can be boosted.",
+    "xpPerRun": "Total experience from four bird houses, equivalent to one run.",
+    "effectiveXpPerHour": "Effective XP/hour is not real time XP/hour. Effective rates show the expected XP/hour for the time spent doing the method. If a birdhouse run takes 80 seconds, then an hour of doing birdhouse runs would be 45 laps or 180 birdhouses. The effective XP/hour rate is therefore 4 * 45 * BirdhouseXP. The time taken per birdhouse run factors in the time taken to swap from doing something else into doing birdhouses and back again. The birdhouse run portion (banking for the items needed for the run, harvesting and replacing the birdhouses, and then banking the harvest) takes around 70 seconds.",
+    "toGoal": "Number of birdhouses before getting to the next tier of birdhouse (or level 99 for Redwood birdhouses)."
+  },
+  "tiers": [
+    {
+      "id": "regular",
+      "name": "Regular",
+      "craftingLevel": 5,
+      "craftingXp": 15,
+      "hunterLevel": 5,
+      "hunterXp": 112,
+      "craftingXpPerRun": 60,
+      "hunterXpPerRun": 448,
+      "craftingXpPerHour": 2700,
+      "hunterXpPerHour": 20160,
+      "housesToGoal": 19,
+      "runsToGoal": 4.75,
+      "log": "Logs",
+      "logItemId": 1511,
+      "wikiPage": "Bird house (item)"
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "craftingLevel": 15,
+      "craftingXp": 20,
+      "hunterLevel": 14,
+      "hunterXp": 168,
+      "craftingXpPerRun": 80,
+      "hunterXpPerRun": 672,
+      "craftingXpPerHour": 3600,
+      "hunterXpPerHour": 30240,
+      "housesToGoal": 32,
+      "runsToGoal": 8,
+      "log": "Oak logs",
+      "logItemId": 1521,
+      "wikiPage": "Oak bird house"
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "craftingLevel": 25,
+      "craftingXp": 25,
+      "hunterLevel": 24,
+      "hunterXp": 224,
+      "craftingXpPerRun": 100,
+      "hunterXpPerRun": 896,
+      "craftingXpPerHour": 4500,
+      "hunterXpPerHour": 40320,
+      "housesToGoal": 65,
+      "runsToGoal": 16.25,
+      "log": "Willow logs",
+      "logItemId": 1519,
+      "wikiPage": "Willow bird house"
+    },
+    {
+      "id": "teak",
+      "name": "Teak",
+      "craftingLevel": 35,
+      "craftingXp": 30,
+      "hunterLevel": 34,
+      "hunterXp": 280,
+      "craftingXpPerRun": 120,
+      "hunterXpPerRun": 1120,
+      "craftingXpPerHour": 5400,
+      "hunterXpPerHour": 50400,
+      "housesToGoal": 140,
+      "runsToGoal": 35,
+      "log": "Teak logs",
+      "logItemId": 6333,
+      "wikiPage": "Teak bird house"
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "craftingLevel": 45,
+      "craftingXp": 35,
+      "hunterLevel": 44,
+      "hunterXp": 369,
+      "craftingXpPerRun": 140,
+      "hunterXpPerRun": 1476,
+      "craftingXpPerHour": 6300,
+      "hunterXpPerHour": 66420,
+      "housesToGoal": 108,
+      "runsToGoal": 27,
+      "log": "Maple logs",
+      "logItemId": 1517,
+      "wikiPage": "Maple bird house"
+    },
+    {
+      "id": "mahogany",
+      "name": "Mahogany",
+      "craftingLevel": 50,
+      "craftingXp": 40,
+      "hunterLevel": 49,
+      "hunterXp": 480,
+      "craftingXpPerRun": 160,
+      "hunterXpPerRun": 1920,
+      "craftingXpPerHour": 7200,
+      "hunterXpPerHour": 86400,
+      "housesToGoal": 359,
+      "runsToGoal": 89.75,
+      "log": "Mahogany logs",
+      "logItemId": 6332,
+      "wikiPage": "Mahogany bird house"
+    },
+    {
+      "id": "yew",
+      "name": "Yew",
+      "craftingLevel": 60,
+      "craftingXp": 45,
+      "hunterLevel": 59,
+      "hunterXp": 612,
+      "craftingXpPerRun": 180,
+      "hunterXpPerRun": 2448,
+      "craftingXpPerHour": 8100,
+      "hunterXpPerHour": 110160,
+      "housesToGoal": 1531,
+      "runsToGoal": 382.75,
+      "log": "Yew logs",
+      "logItemId": 1515,
+      "wikiPage": "Yew bird house"
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "craftingLevel": 75,
+      "craftingXp": 50,
+      "hunterLevel": 74,
+      "hunterXp": 969,
+      "craftingXpPerRun": 200,
+      "hunterXpPerRun": 3876,
+      "craftingXpPerHour": 9000,
+      "hunterXpPerHour": 174420,
+      "housesToGoal": 4268,
+      "runsToGoal": 1067,
+      "log": "Magic logs",
+      "logItemId": 1513,
+      "wikiPage": "Magic bird house"
+    },
+    {
+      "id": "redwood",
+      "name": "Redwood",
+      "craftingLevel": 90,
+      "craftingXp": 55,
+      "hunterLevel": 89,
+      "hunterXp": 1200,
+      "craftingXpPerRun": 220,
+      "hunterXpPerRun": 4800,
+      "craftingXpPerHour": 9900,
+      "hunterXpPerHour": 216000,
+      "housesToGoal": 6407,
+      "runsToGoal": 1601.75,
+      "log": "Redwood logs",
+      "logItemId": 19669,
+      "wikiPage": "Redwood bird house"
+    }
+  ]
+}

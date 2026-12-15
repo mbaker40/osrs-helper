@@ -43,6 +43,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadWoodcuttingAxes: () => null,
   loadWoodcuttingForestry: () => null,
   loadWoodcuttingTrees: () => null,
+  loadHunterRumours: () => null,
+  loadHunterBirdhouses: () => null,
+  loadHunterAreas: () => null,
   listSnapshots: () => [],
   ...over,
 });

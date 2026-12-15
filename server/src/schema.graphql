@@ -38,6 +38,8 @@ type Query {
   runecraftHub: RunecraftHub!
   "Woodcutting unique tabs: axes, the Forestry shop and trees."
   woodcuttingHub: WoodcuttingHub!
+  "Hunter unique tabs: rumours, bird houses and Hunter areas."
+  hunterHub: HunterHub!
 }
 
 enum AccountType {
@@ -794,4 +796,134 @@ type WoodcuttingTree {
   price: ItemPrice
   "GP earned per XP: the item's instant-sell price divided by the XP. Null without a price."
   gpPerXp: Float
+}
+
+type HunterHub {
+  rumours: HunterRumours!
+  birdhouses: HunterBirdhouses!
+  areas: HunterAreas!
+}
+
+type HunterRumours {
+  "When the rumour snapshot was synced. Null until `pnpm sync:hunter` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Lowest level first."
+  tiers: [RumourTier!]!
+  "In the Wiki's order, lowest tier first."
+  hunters: [GuildHunter!]!
+  "Every creature a rumour can be about, lowest level first."
+  creatures: [RumourCreature!]!
+  "Rare creature part rates per hunting method."
+  dropRates: [RumourDropRate!]!
+}
+
+type RumourTier {
+  "novice, adept, expert or master."
+  id: ID!
+  name: String!
+  "Hunter level. It cannot be boosted."
+  level: Int!
+  "Quest the tier also needs."
+  quest: String
+}
+
+type GuildHunter {
+  id: ID!
+  name: String!
+  "Id of the hunter's RumourTier."
+  tier: ID!
+  wikiUrl: String!
+}
+
+type RumourCreature {
+  id: ID!
+  name: String!
+  "Hunter level to catch it, as the rumour table gives it."
+  level: Int!
+  "The Wiki's footnote on the creature (other requirements). Empty when none."
+  note: String!
+  locations: [RumourLocation!]!
+  method: String!
+  "Id of the method's RumourDropRate."
+  dropRateId: ID!
+  "Ids of the guild hunters who assign it."
+  assignedBy: [ID!]!
+  wikiUrl: String!
+}
+
+type RumourLocation {
+  name: String!
+  "The Wiki's footnote on the location. Empty when none."
+  note: String!
+}
+
+"Rates are 1 in N. Adjusted rates include the pity threshold; the outfit is the guild hunter outfit."
+type RumourDropRate {
+  id: ID!
+  method: String!
+  oneIn: Float!
+  "Catches after which the part is guaranteed."
+  pity: Int!
+  pityWithOutfit: Int!
+  adjustedOneIn: Float!
+  adjustedOneInWithOutfit: Float!
+}
+
+type HunterBirdhouses {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Bird houses in one run. Null before the first sync."
+  housesPerRun: Int
+  "Minutes a bird house takes to fill, so the shortest time between runs."
+  fillMinutes: Int
+  "Seconds of play per run that the effective XP/hour assumes. Null when the Wiki gives none."
+  runSeconds: Int
+  "Lowest level first."
+  tiers: [BirdhouseTier!]!
+}
+
+type BirdhouseTier {
+  id: ID!
+  name: String!
+  "Crafting level to make the bird house."
+  craftingLevel: Int!
+  craftingXp: Float!
+  "Hunter level to place it. It can be boosted."
+  hunterLevel: Int!
+  hunterXp: Float!
+  craftingXpPerRun: Float!
+  hunterXpPerRun: Float!
+  "Effective XP/hour: counts only the time spent doing runs, not the wait between them."
+  craftingXpPerHour: Float!
+  hunterXpPerHour: Float!
+  "The Wiki's \"# to goal\": houses until the next tier, or 99 for the last. It counts between the tiers' Crafting levels, not their Hunter levels, so it is not a plan for a player."
+  housesToGoal: Float!
+  runsToGoal: Float!
+  "The log one bird house is made from."
+  log: String!
+  logItemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price of one log."
+  logPrice: ItemPrice
+  "Instant-buy price of one run's logs. Null without a price."
+  logCostPerRun: Float
+}
+
+type HunterAreas {
+  syncedAt: String
+  sources: [DataSource!]!
+  "One row per creature per area, in the Wiki's order."
+  rows: [HunterArea!]!
+}
+
+type HunterArea {
+  id: ID!
+  "The in-game Hunter guide's name for the kind of area, e.g. Jungle."
+  guide: String!
+  area: String!
+  areaUrl: String!
+  level: Int!
+  creature: String!
+  creatureUrl: String!
 }

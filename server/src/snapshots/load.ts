@@ -15,6 +15,9 @@ import {
   type HubConfig,
   type MethodsSnapshot,
   type MoneyMakersSnapshot,
+  type HunterAreasSnapshot,
+  type HunterBirdhousesSnapshot,
+  type HunterRumoursSnapshot,
   type QuestsSnapshot,
   type RunecraftPouchesSnapshot,
   type RunecraftRiftSnapshot,
@@ -107,6 +110,18 @@ export function loadWoodcuttingTrees(): WoodcuttingTreesSnapshot | null {
   return read<WoodcuttingTreesSnapshot>('skills/woodcutting/trees.json');
 }
 
+export function loadHunterRumours(): HunterRumoursSnapshot | null {
+  return read<HunterRumoursSnapshot>('skills/hunter/rumours.json');
+}
+
+export function loadHunterBirdhouses(): HunterBirdhousesSnapshot | null {
+  return read<HunterBirdhousesSnapshot>('skills/hunter/birdhouses.json');
+}
+
+export function loadHunterAreas(): HunterAreasSnapshot | null {
+  return read<HunterAreasSnapshot>('skills/hunter/areas.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -172,6 +187,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/woodcutting/trees',
       syncedAt: trees.syncedAt,
       rows: trees.trees.length,
+    });
+  const rumours = loadHunterRumours();
+  if (rumours)
+    out.push({
+      name: 'skills/hunter/rumours',
+      syncedAt: rumours.syncedAt,
+      rows: rumours.creatures.length,
+    });
+  const birdhouses = loadHunterBirdhouses();
+  if (birdhouses)
+    out.push({
+      name: 'skills/hunter/birdhouses',
+      syncedAt: birdhouses.syncedAt,
+      rows: birdhouses.tiers.length,
+    });
+  const hunterAreas = loadHunterAreas();
+  if (hunterAreas)
+    out.push({
+      name: 'skills/hunter/areas',
+      syncedAt: hunterAreas.syncedAt,
+      rows: hunterAreas.rows.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

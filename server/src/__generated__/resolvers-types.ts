@@ -1,5 +1,6 @@
 import type { GraphQLResolveInfo } from 'graphql';
 import type { MoneyMakerModel, SkillActionModel } from '../hub/hub.js';
+import type { BirdhouseTierModel } from '../skills/hunter/index.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
@@ -118,6 +119,34 @@ export type AxeGroup =
   | 'FELLING'
   | 'OTHER'
   | 'STANDARD';
+
+export type BirdhouseTier = {
+  __typename?: 'BirdhouseTier';
+  /** Crafting level to make the bird house. */
+  craftingLevel: Scalars['Int']['output'];
+  craftingXp: Scalars['Float']['output'];
+  /** Effective XP/hour: counts only the time spent doing runs, not the wait between them. */
+  craftingXpPerHour: Scalars['Float']['output'];
+  craftingXpPerRun: Scalars['Float']['output'];
+  /** The Wiki's "# to goal": houses until the next tier, or 99 for the last. It counts between the tiers' Crafting levels, not their Hunter levels, so it is not a plan for a player. */
+  housesToGoal: Scalars['Float']['output'];
+  /** Hunter level to place it. It can be boosted. */
+  hunterLevel: Scalars['Int']['output'];
+  hunterXp: Scalars['Float']['output'];
+  hunterXpPerHour: Scalars['Float']['output'];
+  hunterXpPerRun: Scalars['Float']['output'];
+  id: Scalars['ID']['output'];
+  /** The log one bird house is made from. */
+  log: Scalars['String']['output'];
+  /** Instant-buy price of one run's logs. Null without a price. */
+  logCostPerRun?: Maybe<Scalars['Float']['output']>;
+  logItemId?: Maybe<Scalars['Int']['output']>;
+  /** Latest Grand Exchange price of one log. */
+  logPrice?: Maybe<ItemPrice>;
+  name: Scalars['String']['output'];
+  runsToGoal: Scalars['Float']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
 
 export type Boat = {
   __typename?: 'Boat';
@@ -341,6 +370,15 @@ export type GuideStep = {
   xpPerHourLow?: Maybe<Scalars['Int']['output']>;
 };
 
+export type GuildHunter = {
+  __typename?: 'GuildHunter';
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  /** Id of the hunter's RumourTier. */
+  tier: Scalars['ID']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type Hiscores = {
   __typename?: 'Hiscores';
   accountType: AccountType;
@@ -366,6 +404,62 @@ export type HubTab = {
 export type HubVariant =
   | 'COMBAT'
   | 'STANDARD';
+
+export type HunterArea = {
+  __typename?: 'HunterArea';
+  area: Scalars['String']['output'];
+  areaUrl: Scalars['String']['output'];
+  creature: Scalars['String']['output'];
+  creatureUrl: Scalars['String']['output'];
+  /** The in-game Hunter guide's name for the kind of area, e.g. Jungle. */
+  guide: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+};
+
+export type HunterAreas = {
+  __typename?: 'HunterAreas';
+  /** One row per creature per area, in the Wiki's order. */
+  rows: Array<HunterArea>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type HunterBirdhouses = {
+  __typename?: 'HunterBirdhouses';
+  /** Minutes a bird house takes to fill, so the shortest time between runs. */
+  fillMinutes?: Maybe<Scalars['Int']['output']>;
+  /** Bird houses in one run. Null before the first sync. */
+  housesPerRun?: Maybe<Scalars['Int']['output']>;
+  /** Seconds of play per run that the effective XP/hour assumes. Null when the Wiki gives none. */
+  runSeconds?: Maybe<Scalars['Int']['output']>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Lowest level first. */
+  tiers: Array<BirdhouseTier>;
+};
+
+export type HunterHub = {
+  __typename?: 'HunterHub';
+  areas: HunterAreas;
+  birdhouses: HunterBirdhouses;
+  rumours: HunterRumours;
+};
+
+export type HunterRumours = {
+  __typename?: 'HunterRumours';
+  /** Every creature a rumour can be about, lowest level first. */
+  creatures: Array<RumourCreature>;
+  /** Rare creature part rates per hunting method. */
+  dropRates: Array<RumourDropRate>;
+  /** In the Wiki's order, lowest tier first. */
+  hunters: Array<GuildHunter>;
+  sources: Array<DataSource>;
+  /** When the rumour snapshot was synced. Null until `pnpm sync:hunter` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Lowest level first. */
+  tiers: Array<RumourTier>;
+};
 
 export type Item = {
   __typename?: 'Item';
@@ -484,6 +578,8 @@ export type Query = {
   efficiencyRates: Array<SkillRates>;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
   hiscores: Hiscores;
+  /** Hunter unique tabs: rumours, bird houses and Hunter areas. */
+  hunterHub: HunterHub;
   /** One Grand Exchange item with latest and averaged prices. */
   item?: Maybe<Item>;
   /** Grand Exchange items whose name contains the query. */
@@ -681,6 +777,54 @@ export type RiftSection = {
   note: Scalars['String']['output'];
   /** True for the headings whose rewards are uniques (rare reward table, tertiary). */
   unique: Scalars['Boolean']['output'];
+};
+
+export type RumourCreature = {
+  __typename?: 'RumourCreature';
+  /** Ids of the guild hunters who assign it. */
+  assignedBy: Array<Scalars['ID']['output']>;
+  /** Id of the method's RumourDropRate. */
+  dropRateId: Scalars['ID']['output'];
+  id: Scalars['ID']['output'];
+  /** Hunter level to catch it, as the rumour table gives it. */
+  level: Scalars['Int']['output'];
+  locations: Array<RumourLocation>;
+  method: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  /** The Wiki's footnote on the creature (other requirements). Empty when none. */
+  note: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** Rates are 1 in N. Adjusted rates include the pity threshold; the outfit is the guild hunter outfit. */
+export type RumourDropRate = {
+  __typename?: 'RumourDropRate';
+  adjustedOneIn: Scalars['Float']['output'];
+  adjustedOneInWithOutfit: Scalars['Float']['output'];
+  id: Scalars['ID']['output'];
+  method: Scalars['String']['output'];
+  oneIn: Scalars['Float']['output'];
+  /** Catches after which the part is guaranteed. */
+  pity: Scalars['Int']['output'];
+  pityWithOutfit: Scalars['Int']['output'];
+};
+
+export type RumourLocation = {
+  __typename?: 'RumourLocation';
+  name: Scalars['String']['output'];
+  /** The Wiki's footnote on the location. Empty when none. */
+  note: Scalars['String']['output'];
+};
+
+export type RumourTier = {
+  __typename?: 'RumourTier';
+  /** novice, adept, expert or master. */
+  id: Scalars['ID']['output'];
+  /** Hunter level. It cannot be boosted. */
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Quest the tier also needs. */
+  quest?: Maybe<Scalars['String']['output']>;
 };
 
 /** One row of the Wiki's rune table. */
@@ -1061,6 +1205,7 @@ export type ResolversTypes = ResolversObject<{
   Attention: Attention;
   Axe: ResolverTypeWrapper<Axe>;
   AxeGroup: AxeGroup;
+  BirdhouseTier: ResolverTypeWrapper<BirdhouseTierModel>;
   Boat: ResolverTypeWrapper<Boat>;
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
@@ -1081,10 +1226,16 @@ export type ResolversTypes = ResolversObject<{
   ForestryReward: ResolverTypeWrapper<ForestryReward>;
   Guide: ResolverTypeWrapper<Guide>;
   GuideStep: ResolverTypeWrapper<GuideStep>;
+  GuildHunter: ResolverTypeWrapper<GuildHunter>;
   Hiscores: ResolverTypeWrapper<Hiscores>;
   HistoryPeriod: HistoryPeriod;
   HubTab: ResolverTypeWrapper<HubTab>;
   HubVariant: HubVariant;
+  HunterArea: ResolverTypeWrapper<HunterArea>;
+  HunterAreas: ResolverTypeWrapper<HunterAreas>;
+  HunterBirdhouses: ResolverTypeWrapper<Omit<HunterBirdhouses, 'tiers'> & { tiers: Array<ResolversTypes['BirdhouseTier']> }>;
+  HunterHub: ResolverTypeWrapper<Omit<HunterHub, 'birdhouses'> & { birdhouses: ResolversTypes['HunterBirdhouses'] }>;
+  HunterRumours: ResolverTypeWrapper<HunterRumours>;
   ID: ResolverTypeWrapper<Scalars['ID']['output']>;
   Int: ResolverTypeWrapper<Scalars['Int']['output']>;
   Item: ResolverTypeWrapper<Item>;
@@ -1103,6 +1254,10 @@ export type ResolversTypes = ResolversObject<{
   RateMethod: ResolverTypeWrapper<RateMethod>;
   RiftReward: ResolverTypeWrapper<RiftReward>;
   RiftSection: ResolverTypeWrapper<RiftSection>;
+  RumourCreature: ResolverTypeWrapper<RumourCreature>;
+  RumourDropRate: ResolverTypeWrapper<RumourDropRate>;
+  RumourLocation: ResolverTypeWrapper<RumourLocation>;
+  RumourTier: ResolverTypeWrapper<RumourTier>;
   Rune: ResolverTypeWrapper<Rune>;
   RuneEssence: ResolverTypeWrapper<RuneEssence>;
   RunecraftHub: ResolverTypeWrapper<RunecraftHub>;
@@ -1140,6 +1295,7 @@ export type ResolversParentTypes = ResolversObject<{
   Activity: Activity;
   ArmourPiece: ArmourPiece;
   Axe: Axe;
+  BirdhouseTier: BirdhouseTierModel;
   Boat: Boat;
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
@@ -1159,8 +1315,14 @@ export type ResolversParentTypes = ResolversObject<{
   ForestryReward: ForestryReward;
   Guide: Guide;
   GuideStep: GuideStep;
+  GuildHunter: GuildHunter;
   Hiscores: Hiscores;
   HubTab: HubTab;
+  HunterArea: HunterArea;
+  HunterAreas: HunterAreas;
+  HunterBirdhouses: Omit<HunterBirdhouses, 'tiers'> & { tiers: Array<ResolversParentTypes['BirdhouseTier']> };
+  HunterHub: Omit<HunterHub, 'birdhouses'> & { birdhouses: ResolversParentTypes['HunterBirdhouses'] };
+  HunterRumours: HunterRumours;
   ID: Scalars['ID']['output'];
   Int: Scalars['Int']['output'];
   Item: Item;
@@ -1178,6 +1340,10 @@ export type ResolversParentTypes = ResolversObject<{
   RateMethod: RateMethod;
   RiftReward: RiftReward;
   RiftSection: RiftSection;
+  RumourCreature: RumourCreature;
+  RumourDropRate: RumourDropRate;
+  RumourLocation: RumourLocation;
+  RumourTier: RumourTier;
   Rune: Rune;
   RuneEssence: RuneEssence;
   RunecraftHub: RunecraftHub;
@@ -1249,6 +1415,26 @@ export type AxeResolvers<ContextType = Context, ParentType extends ResolversPare
   shopPrice?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   woodcuttingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type BirdhouseTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BirdhouseTier'] = ResolversParentTypes['BirdhouseTier']> = ResolversObject<{
+  craftingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  craftingXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  craftingXpPerHour?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  craftingXpPerRun?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  housesToGoal?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  hunterLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  hunterXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  hunterXpPerHour?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  hunterXpPerRun?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  log?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  logCostPerRun?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  logItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  logPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  runsToGoal?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type BoatResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Boat'] = ResolversParentTypes['Boat']> = ResolversObject<{
@@ -1412,6 +1598,13 @@ export type GuideStepResolvers<ContextType = Context, ParentType extends Resolve
   xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
 }>;
 
+export type GuildHunterResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GuildHunter'] = ResolversParentTypes['GuildHunter']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tier?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type HiscoresResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Hiscores'] = ResolversParentTypes['Hiscores']> = ResolversObject<{
   accountType?: Resolver<ResolversTypes['AccountType'], ParentType, ContextType>;
   activities?: Resolver<Array<ResolversTypes['Activity']>, ParentType, ContextType>;
@@ -1423,6 +1616,46 @@ export type HiscoresResolvers<ContextType = Context, ParentType extends Resolver
 export type HubTabResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HubTab'] = ResolversParentTypes['HubTab']> = ResolversObject<{
   id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type HunterAreaResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HunterArea'] = ResolversParentTypes['HunterArea']> = ResolversObject<{
+  area?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  areaUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  creature?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  creatureUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  guide?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type HunterAreasResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HunterAreas'] = ResolversParentTypes['HunterAreas']> = ResolversObject<{
+  rows?: Resolver<Array<ResolversTypes['HunterArea']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type HunterBirdhousesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HunterBirdhouses'] = ResolversParentTypes['HunterBirdhouses']> = ResolversObject<{
+  fillMinutes?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  housesPerRun?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  runSeconds?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tiers?: Resolver<Array<ResolversTypes['BirdhouseTier']>, ParentType, ContextType>;
+}>;
+
+export type HunterHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HunterHub'] = ResolversParentTypes['HunterHub']> = ResolversObject<{
+  areas?: Resolver<ResolversTypes['HunterAreas'], ParentType, ContextType>;
+  birdhouses?: Resolver<ResolversTypes['HunterBirdhouses'], ParentType, ContextType>;
+  rumours?: Resolver<ResolversTypes['HunterRumours'], ParentType, ContextType>;
+}>;
+
+export type HunterRumoursResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HunterRumours'] = ResolversParentTypes['HunterRumours']> = ResolversObject<{
+  creatures?: Resolver<Array<ResolversTypes['RumourCreature']>, ParentType, ContextType>;
+  dropRates?: Resolver<Array<ResolversTypes['RumourDropRate']>, ParentType, ContextType>;
+  hunters?: Resolver<Array<ResolversTypes['GuildHunter']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tiers?: Resolver<Array<ResolversTypes['RumourTier']>, ParentType, ContextType>;
 }>;
 
 export type ItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Item'] = ResolversParentTypes['Item']> = ResolversObject<{
@@ -1504,6 +1737,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
+  hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
@@ -1564,6 +1798,40 @@ export type RiftSectionResolvers<ContextType = Context, ParentType extends Resol
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   unique?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type RumourCreatureResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RumourCreature'] = ResolversParentTypes['RumourCreature']> = ResolversObject<{
+  assignedBy?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
+  dropRateId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  locations?: Resolver<Array<ResolversTypes['RumourLocation']>, ParentType, ContextType>;
+  method?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RumourDropRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RumourDropRate'] = ResolversParentTypes['RumourDropRate']> = ResolversObject<{
+  adjustedOneIn?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  adjustedOneInWithOutfit?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  method?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  oneIn?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  pity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  pityWithOutfit?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type RumourLocationResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RumourLocation'] = ResolversParentTypes['RumourLocation']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RumourTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RumourTier'] = ResolversParentTypes['RumourTier']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
 export type RuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Rune'] = ResolversParentTypes['Rune']> = ResolversObject<{
@@ -1777,6 +2045,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Activity?: ActivityResolvers<ContextType>;
   ArmourPiece?: ArmourPieceResolvers<ContextType>;
   Axe?: AxeResolvers<ContextType>;
+  BirdhouseTier?: BirdhouseTierResolvers<ContextType>;
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
@@ -1794,8 +2063,14 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   ForestryReward?: ForestryRewardResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
+  GuildHunter?: GuildHunterResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;
   HubTab?: HubTabResolvers<ContextType>;
+  HunterArea?: HunterAreaResolvers<ContextType>;
+  HunterAreas?: HunterAreasResolvers<ContextType>;
+  HunterBirdhouses?: HunterBirdhousesResolvers<ContextType>;
+  HunterHub?: HunterHubResolvers<ContextType>;
+  HunterRumours?: HunterRumoursResolvers<ContextType>;
   Item?: ItemResolvers<ContextType>;
   ItemPrice?: ItemPriceResolvers<ContextType>;
   ItemQty?: ItemQtyResolvers<ContextType>;
@@ -1811,6 +2086,10 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   RateMethod?: RateMethodResolvers<ContextType>;
   RiftReward?: RiftRewardResolvers<ContextType>;
   RiftSection?: RiftSectionResolvers<ContextType>;
+  RumourCreature?: RumourCreatureResolvers<ContextType>;
+  RumourDropRate?: RumourDropRateResolvers<ContextType>;
+  RumourLocation?: RumourLocationResolvers<ContextType>;
+  RumourTier?: RumourTierResolvers<ContextType>;
   Rune?: RuneResolvers<ContextType>;
   RuneEssence?: RuneEssenceResolvers<ContextType>;
   RunecraftHub?: RunecraftHubResolvers<ContextType>;

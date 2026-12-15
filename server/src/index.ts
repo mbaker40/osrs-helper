@@ -23,6 +23,9 @@ import {
   loadWoodcuttingAxes,
   loadWoodcuttingForestry,
   loadWoodcuttingTrees,
+  loadHunterRumours,
+  loadHunterBirdhouses,
+  loadHunterAreas,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -45,6 +48,9 @@ const snapshots: SnapshotLoaders = {
   loadWoodcuttingAxes,
   loadWoodcuttingForestry,
   loadWoodcuttingTrees,
+  loadHunterRumours,
+  loadHunterBirdhouses,
+  loadHunterAreas,
   listSnapshots,
 };
 

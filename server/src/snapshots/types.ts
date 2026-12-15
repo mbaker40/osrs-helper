@@ -492,3 +492,134 @@ export interface WoodcuttingTreesSnapshot {
   sources: SnapshotSource[];
   trees: TreeRow[];
 }
+
+/* ---------- Hunter unique tabs (written by `pnpm sync:hunter`, never by hand) ---------- */
+
+/** One tier of Hunters' Rumours. Its level cannot be boosted. */
+export interface RumourTierRow {
+  /** "novice", "adept", "expert" or "master". */
+  id: string;
+  name: string;
+  level: number;
+  /** Quest the tier also needs, from the table's footnote. Null when it has none. */
+  quest: string | null;
+}
+
+export interface GuildHunterRow {
+  /** Slug of the name: "guild-hunter-cervus". */
+  id: string;
+  name: string;
+  /** Id of the tier the hunter gives rumours of. */
+  tier: string;
+  wikiPage: string;
+}
+
+/** One row of the rumour creature table. */
+export interface RumourCreatureRow {
+  id: string;
+  name: string;
+  /** Hunter level to catch it, as the rumour table gives it (moths: the barehanded level). */
+  level: number;
+  /** Footnote on the level: other requirements. Empty when none. */
+  note: string;
+  /** `note` is the location's own footnote, empty when none. */
+  locations: { name: string; note: string }[];
+  method: string;
+  /** Row of `dropRates` for the method. */
+  dropRateId: string;
+  /** Ids of the guild hunters who assign it. */
+  assignedBy: string[];
+  wikiPage: string;
+}
+
+/**
+ * Rare creature part rates for one hunting method. Every rate is "1 in N". The outfit is the
+ * guild hunter outfit; adjusted rates include the pity threshold.
+ */
+export interface RumourDropRateRow {
+  id: string;
+  method: string;
+  oneIn: number;
+  pity: number;
+  pityWithOutfit: number;
+  adjustedOneIn: number;
+  adjustedOneInWithOutfit: number;
+}
+
+export interface HunterRumoursSnapshot {
+  skill: 'hunter';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  tiers: RumourTierRow[];
+  hunters: GuildHunterRow[];
+  creatures: RumourCreatureRow[];
+  dropRates: RumourDropRateRow[];
+}
+
+/** One row of the bird house table. XP per hour is the Wiki's "effective" (active time) rate. */
+export interface BirdhouseTierRow {
+  /** Slug of the tier name: "regular", "oak". */
+  id: string;
+  name: string;
+  /** Crafting level and XP to make one house. */
+  craftingLevel: number;
+  craftingXp: number;
+  /** Hunter level to place one, and XP for emptying it. */
+  hunterLevel: number;
+  hunterXp: number;
+  craftingXpPerRun: number;
+  hunterXpPerRun: number;
+  craftingXpPerHour: number;
+  hunterXpPerHour: number;
+  /**
+   * The table's "# to goal": houses and runs until the next tier (99 for the last). The figures
+   * match the Hunter XP between the tiers' Crafting levels (5 to 15), not their Hunter levels
+   * (5 to 14), so the Bird houses tab works out its own runs instead of showing these.
+   */
+  housesToGoal: number;
+  runsToGoal: number;
+  /** The log one house is made from, from the house's own recipe. */
+  log: string;
+  logItemId: number | null;
+  wikiPage: string;
+}
+
+export interface HunterBirdhousesSnapshot {
+  skill: 'hunter';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  housesPerRun: number;
+  /** Minutes a house takes to fill, so the shortest time between runs. */
+  fillMinutes: number;
+  /** Seconds of play per run the effective XP/hour assumes. Null when the footnote gives none. */
+  runSeconds: number | null;
+  /** The footnotes on the table's headers. */
+  notes: {
+    craftingLevel: string;
+    hunterLevel: string;
+    xpPerRun: string;
+    effectiveXpPerHour: string;
+    toGoal: string;
+  };
+  tiers: BirdhouseTierRow[];
+}
+
+/** One creature in one area of the Hunter page's "Hunter areas" table. */
+export interface HunterAreaRow {
+  /** Slug of guide, area and creature. */
+  id: string;
+  /** "Hunter guide's name": the in-game skill guide's section ("Jungle"). */
+  guide: string;
+  area: string;
+  areaPage: string;
+  level: number;
+  creature: string;
+  creaturePage: string;
+}
+
+export interface HunterAreasSnapshot {
+  skill: 'hunter';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  rows: HunterAreaRow[];
+}

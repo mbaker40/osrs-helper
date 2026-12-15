@@ -1,0 +1,291 @@
+{
+  "skill": "hunter",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 16,
+        "method": "Natural History Quiz and two quests",
+        "requirements": [
+          "The Birds and the Wasps",
+          "Sheep Herder"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Take the quiz with Orlando Smith in the Varrock Museum basement; the three together give 3,000 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 16,
+        "toLevel": 24,
+        "method": "Oak bird house runs",
+        "requirements": [
+          "Bone Voyage",
+          "Crafting 15"
+        ],
+        "xpPerHourLow": 30240,
+        "xpPerHourHigh": 83000,
+        "gpPerHour": null,
+        "notes": "One run takes about 80 seconds every 50 minutes, and the rate counts only that active time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Bird_house_trapping"
+      },
+      {
+        "fromLevel": 24,
+        "toLevel": 34,
+        "method": "Willow bird house runs",
+        "requirements": [
+          "Bone Voyage",
+          "Crafting 25"
+        ],
+        "xpPerHourLow": 40320,
+        "xpPerHourHigh": 110000,
+        "gpPerHour": null,
+        "notes": "One run takes about 80 seconds every 50 minutes, and the rate counts only that active time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Bird_house_trapping"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 44,
+        "method": "Teak bird house runs",
+        "requirements": [
+          "Bone Voyage",
+          "Crafting 35"
+        ],
+        "xpPerHourLow": 50400,
+        "xpPerHourHigh": 138000,
+        "gpPerHour": null,
+        "notes": "One run takes about 80 seconds every 50 minutes, and the rate counts only that active time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Bird_house_trapping"
+      },
+      {
+        "fromLevel": 44,
+        "toLevel": 60,
+        "method": "Drift net fishing",
+        "requirements": [
+          "Bone Voyage",
+          "Fishing 47"
+        ],
+        "xpPerHourLow": 60145,
+        "xpPerHourHigh": 98700,
+        "gpPerHour": null,
+        "notes": "Fossil Island underwater; wear a fishbowl helmet, diving apparatus and flippers, and you gain Fishing XP too.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 72,
+        "method": "Drift net fishing",
+        "requirements": [
+          "Bone Voyage",
+          "Fishing 60"
+        ],
+        "xpPerHourLow": 93150,
+        "xpPerHourHigh": 123000,
+        "gpPerHour": null,
+        "notes": "The top rate needs Fishing 70 as well as Hunter 70.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 72,
+        "toLevel": 91,
+        "method": "Expert Hunters' Rumours",
+        "requirements": [
+          "Guild hunter outfit",
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 160000,
+        "xpPerHourHigh": 195000,
+        "gpPerHour": null,
+        "notes": "Hunter Guild; block slow creatures by leaving them assigned with another guild hunter.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 91,
+        "toLevel": 99,
+        "method": "Master Hunters' Rumours",
+        "requirements": [
+          "Guild hunter outfit",
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 195000,
+        "xpPerHourHigh": 250000,
+        "gpPerHour": null,
+        "notes": "Hunter Guild; block slow creatures by leaving them assigned with another guild hunter.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 16,
+        "method": "Natural History Quiz and two quests",
+        "requirements": [
+          "The Birds and the Wasps",
+          "Sheep Herder"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Take the quiz with Orlando Smith in the Varrock Museum basement; the three together give 3,000 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 16,
+        "toLevel": 29,
+        "method": "Oak bird house runs",
+        "requirements": [
+          "Bone Voyage",
+          "Crafting 15"
+        ],
+        "xpPerHourLow": 30240,
+        "xpPerHourHigh": 83000,
+        "gpPerHour": null,
+        "notes": "No real AFK trap yet; one run takes about 80 seconds every 50 minutes, and the rate counts only that active time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Bird_house_trapping"
+      },
+      {
+        "fromLevel": 29,
+        "toLevel": 47,
+        "method": "Trap swamp lizards",
+        "requirements": [],
+        "xpPerHourLow": 20000,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": null,
+        "notes": "North-west of Slepe; bring a rope and small fishing net per trap, with a third trap from level 40.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 47,
+        "toLevel": 60,
+        "method": "Trap orange salamanders",
+        "requirements": [],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 50000,
+        "gpPerHour": null,
+        "notes": "Uzer hunter area; bring three ropes, three small fishing nets, waterskins and desert clothing.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 80,
+        "method": "Trap maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II",
+          "Kruk monkey greegree"
+        ],
+        "xpPerHourLow": 51000,
+        "xpPerHourHigh": 82000,
+        "gpPerHour": null,
+        "notes": "Kruk's Dungeon; bring baskets of bananas and click once every 25 to 30 seconds.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Trap maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II",
+          "Kruk monkey greegree"
+        ],
+        "xpPerHourLow": 82000,
+        "xpPerHourHigh": 110000,
+        "gpPerHour": null,
+        "notes": "Kruk's Dungeon; bring baskets of bananas and click once every 25 to 30 seconds.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 16,
+        "method": "Natural History Quiz and two quests",
+        "requirements": [
+          "The Birds and the Wasps",
+          "Sheep Herder"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Take the quiz with Orlando Smith in the Varrock Museum basement; the three together give 3,000 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 16,
+        "toLevel": 35,
+        "method": "Oak bird house runs",
+        "requirements": [
+          "Bone Voyage",
+          "Crafting 15"
+        ],
+        "xpPerHourLow": 30240,
+        "xpPerHourHigh": 83000,
+        "gpPerHour": null,
+        "notes": "No sourced profit method yet; one run takes about 80 seconds every 50 minutes, and the rate counts only that active time.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Bird_house_trapping"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 57,
+        "method": "Catch snowy knights in jars",
+        "requirements": [
+          "Fairytale II - Cure a Queen (partial)",
+          "Butterfly jars"
+        ],
+        "xpPerHourLow": 22000,
+        "xpPerHourHigh": 22000,
+        "gpPerHour": 943449,
+        "notes": "Rellekka Hunter area by fairy ring DKS; the jars sell slowly, so test the price first.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Catching_snowy_knights"
+      },
+      {
+        "fromLevel": 57,
+        "toLevel": 72,
+        "method": "Trap pyre foxes",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 77700,
+        "xpPerHourHigh": 77700,
+        "gpPerHour": 1271734,
+        "notes": "Avium Savannah; bring an axe and knife, and sell the fur, meat and tails.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Hunting_pyre_foxes"
+      },
+      {
+        "fromLevel": 72,
+        "toLevel": 99,
+        "method": "Trap sunlight antelopes",
+        "requirements": [
+          "Children of the Sun",
+          "Fletching 62",
+          "Hunter's spear or teasing stick"
+        ],
+        "xpPerHourLow": 83600,
+        "xpPerHourHigh": 83600,
+        "gpPerHour": 1455938,
+        "notes": "East Avium Savannah; fletch the antlers into sunlight antler bolts as you go.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Hunting_sunlight_antelopes"
+      }
+    ]
+  }
+}

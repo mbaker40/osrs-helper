@@ -1,0 +1,18 @@
+/* Layout for Hunter's unique tabs (Rumours, Bird houses, Hunter areas). Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+.lead strong {
+  color: var(--color-text);
+}
