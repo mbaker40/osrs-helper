@@ -1,0 +1,247 @@
+{
+  "skill": "crafting",
+  "syncedAt": "2026-12-15T23:46:52.862Z",
+  "sources": [
+    {
+      "label": "Crafting",
+      "url": "https://oldschool.runescape.wiki/w/Crafting?action=raw"
+    },
+    {
+      "label": "Crushed gem",
+      "url": "https://oldschool.runescape.wiki/w/Crushed_gem?action=raw"
+    },
+    {
+      "label": "Opal",
+      "url": "https://oldschool.runescape.wiki/w/Opal?action=raw"
+    },
+    {
+      "label": "Jade",
+      "url": "https://oldschool.runescape.wiki/w/Jade?action=raw"
+    },
+    {
+      "label": "Red topaz",
+      "url": "https://oldschool.runescape.wiki/w/Red_topaz?action=raw"
+    },
+    {
+      "label": "Sapphire",
+      "url": "https://oldschool.runescape.wiki/w/Sapphire?action=raw"
+    },
+    {
+      "label": "Emerald",
+      "url": "https://oldschool.runescape.wiki/w/Emerald?action=raw"
+    },
+    {
+      "label": "Ruby",
+      "url": "https://oldschool.runescape.wiki/w/Ruby?action=raw"
+    },
+    {
+      "label": "Diamond",
+      "url": "https://oldschool.runescape.wiki/w/Diamond?action=raw"
+    },
+    {
+      "label": "Dragonstone",
+      "url": "https://oldschool.runescape.wiki/w/Dragonstone?action=raw"
+    },
+    {
+      "label": "Onyx",
+      "url": "https://oldschool.runescape.wiki/w/Onyx?action=raw"
+    },
+    {
+      "label": "Zenyte",
+      "url": "https://oldschool.runescape.wiki/w/Zenyte?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "gems": [
+    {
+      "id": "opal",
+      "name": "Opal",
+      "itemId": 1609,
+      "uncut": "Uncut opal",
+      "uncutItemId": 1625,
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "crush": {
+        "xp": 3.8,
+        "low": 128,
+        "high": 250
+      },
+      "boltTips": {
+        "item": "Opal bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 11,
+        "itemId": 45
+      },
+      "wikiPage": "Opal"
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "itemId": 1611,
+      "uncut": "Uncut jade",
+      "uncutItemId": 1627,
+      "level": 13,
+      "xp": 20,
+      "members": true,
+      "crush": {
+        "xp": 5,
+        "low": 100,
+        "high": 245
+      },
+      "boltTips": {
+        "item": "Jade bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 26,
+        "itemId": 9187
+      },
+      "wikiPage": "Jade"
+    },
+    {
+      "id": "red-topaz",
+      "name": "Red topaz",
+      "itemId": 1613,
+      "uncut": "Uncut red topaz",
+      "uncutItemId": 1629,
+      "level": 16,
+      "xp": 25,
+      "members": true,
+      "crush": {
+        "xp": 6.3,
+        "low": 90,
+        "high": 240
+      },
+      "boltTips": {
+        "item": "Topaz bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 48,
+        "itemId": 9188
+      },
+      "wikiPage": "Red topaz"
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire",
+      "itemId": 1607,
+      "uncut": "Uncut sapphire",
+      "uncutItemId": 1623,
+      "level": 20,
+      "xp": 50,
+      "members": false,
+      "crush": null,
+      "boltTips": {
+        "item": "Sapphire bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 56,
+        "itemId": 9189
+      },
+      "wikiPage": "Sapphire"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "itemId": 1605,
+      "uncut": "Uncut emerald",
+      "uncutItemId": 1621,
+      "level": 27,
+      "xp": 67.5,
+      "members": false,
+      "crush": null,
+      "boltTips": {
+        "item": "Emerald bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 58,
+        "itemId": 9190
+      },
+      "wikiPage": "Emerald"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "itemId": 1603,
+      "uncut": "Uncut ruby",
+      "uncutItemId": 1619,
+      "level": 34,
+      "xp": 85,
+      "members": false,
+      "crush": null,
+      "boltTips": {
+        "item": "Ruby bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 63,
+        "itemId": 9191
+      },
+      "wikiPage": "Ruby"
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "itemId": 1601,
+      "uncut": "Uncut diamond",
+      "uncutItemId": 1617,
+      "level": 43,
+      "xp": 107.5,
+      "members": false,
+      "crush": null,
+      "boltTips": {
+        "item": "Diamond bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 65,
+        "itemId": 9192
+      },
+      "wikiPage": "Diamond"
+    },
+    {
+      "id": "dragonstone",
+      "name": "Dragonstone",
+      "itemId": 1615,
+      "uncut": "Uncut dragonstone",
+      "uncutItemId": 1631,
+      "level": 55,
+      "xp": 137.5,
+      "members": true,
+      "crush": null,
+      "boltTips": {
+        "item": "Dragonstone bolt tips",
+        "quantity": 12,
+        "fletchingLevel": 71,
+        "itemId": 9193
+      },
+      "wikiPage": "Dragonstone"
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "itemId": 6573,
+      "uncut": "Uncut onyx",
+      "uncutItemId": 6571,
+      "level": 67,
+      "xp": 167.5,
+      "members": true,
+      "crush": null,
+      "boltTips": {
+        "item": "Onyx bolt tips",
+        "quantity": 24,
+        "fletchingLevel": 73,
+        "itemId": 9194
+      },
+      "wikiPage": "Onyx"
+    },
+    {
+      "id": "zenyte",
+      "name": "Zenyte",
+      "itemId": 19493,
+      "uncut": "Uncut zenyte",
+      "uncutItemId": 19496,
+      "level": 89,
+      "xp": 50,
+      "members": true,
+      "crush": null,
+      "boltTips": null,
+      "wikiPage": "Zenyte"
+    }
+  ]
+}

@@ -28,6 +28,7 @@
     "sync:magic": "tsx scripts/sync-magic.ts",
     "sync:hitpoints": "tsx scripts/sync-hitpoints.ts",
     "sync:slayer": "tsx scripts/sync-slayer.ts",
+    "sync:crafting": "tsx scripts/sync-crafting.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

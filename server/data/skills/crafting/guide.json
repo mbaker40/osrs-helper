@@ -1,0 +1,263 @@
+{
+  "skill": "crafting",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "method": "Complete four quests with Crafting XP",
+        "requirements": [
+          "Observatory Quest",
+          "Murder Mystery",
+          "Dwarf Cannon",
+          "Misthalin Mystery"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 5,006 XP, which is enough for level 20.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 27,
+        "method": "Cut sapphires",
+        "requirements": [],
+        "xpPerHourLow": 139000,
+        "xpPerHourHigh": 139000,
+        "gpPerHour": 11120,
+        "notes": "Cut each inventory with a chisel next to a bank.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 34,
+        "method": "Cut emeralds",
+        "requirements": [],
+        "xpPerHourLow": 187650,
+        "xpPerHourHigh": 187650,
+        "gpPerHour": -180144,
+        "notes": "Cut each inventory with a chisel next to a bank.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 43,
+        "method": "Cut rubies",
+        "requirements": [],
+        "xpPerHourLow": 236300,
+        "xpPerHourHigh": 236300,
+        "gpPerHour": -552942,
+        "notes": "Cut each inventory with a chisel next to a bank.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 43,
+        "toLevel": 63,
+        "method": "Cut diamonds",
+        "requirements": [],
+        "xpPerHourLow": 298850,
+        "xpPerHourHigh": 298850,
+        "gpPerHour": -1733330,
+        "notes": "Cut each inventory with a chisel next to a bank.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 63,
+        "toLevel": 71,
+        "method": "Make green d'hide bodies",
+        "requirements": [],
+        "xpPerHourLow": 313410,
+        "xpPerHourHigh": 317130,
+        "gpPerHour": -1629732,
+        "notes": "The higher rate uses the costume needle, which needs Death on the Isle.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 71,
+        "toLevel": 77,
+        "method": "Make blue d'hide bodies",
+        "requirements": [],
+        "xpPerHourLow": 353850,
+        "xpPerHourHigh": 358050,
+        "gpPerHour": -2997110,
+        "notes": "The higher rate uses the costume needle, which needs Death on the Isle.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 84,
+        "method": "Make red d'hide bodies",
+        "requirements": [],
+        "xpPerHourLow": 394290,
+        "xpPerHourHigh": 398970,
+        "gpPerHour": -3726040,
+        "notes": "The higher rate uses the costume needle, which needs Death on the Isle.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 99,
+        "method": "Make black d'hide bodies",
+        "requirements": [],
+        "xpPerHourLow": 434730,
+        "xpPerHourHigh": 439890,
+        "gpPerHour": -7886002,
+        "notes": "The higher rate uses the costume needle, which needs Death on the Isle.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "method": "Complete four quests with Crafting XP",
+        "requirements": [
+          "Observatory Quest",
+          "Murder Mystery",
+          "Dwarf Cannon",
+          "Misthalin Mystery"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 5,006 XP, which is enough for level 20.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 33,
+        "method": "Blow empty oil lamps",
+        "requirements": [],
+        "xpPerHourLow": 43750,
+        "xpPerHourHigh": 43750,
+        "gpPerHour": -190750,
+        "notes": "Blow molten glass with a glassblowing pipe; the rate assumes 1,750 items an hour.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 33,
+        "toLevel": 42,
+        "method": "Blow vials",
+        "requirements": [],
+        "xpPerHourLow": 61250,
+        "xpPerHourHigh": 61250,
+        "gpPerHour": -189262,
+        "notes": "Blow molten glass with a glassblowing pipe; the rate assumes 1,750 items an hour.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 42,
+        "toLevel": 46,
+        "method": "Blow empty fishbowls",
+        "requirements": [],
+        "xpPerHourLow": 74375,
+        "xpPerHourHigh": 74375,
+        "gpPerHour": -183706,
+        "notes": "Blow molten glass with a glassblowing pipe; the rate assumes 1,750 items an hour.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 46,
+        "toLevel": 85,
+        "method": "Blow unpowered orbs",
+        "requirements": [],
+        "xpPerHourLow": 91875,
+        "xpPerHourHigh": 91875,
+        "gpPerHour": -108412,
+        "notes": "Blow molten glass with a glassblowing pipe; the rate assumes 1,750 items an hour.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Cut amethyst arrowtips",
+        "requirements": [],
+        "xpPerHourLow": 165000,
+        "xpPerHourHigh": 165000,
+        "gpPerHour": -189750,
+        "notes": "An inventory of amethyst takes just over 30 seconds to cut.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_amethyst_arrowtips"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "method": "Complete four quests with Crafting XP",
+        "requirements": [
+          "Observatory Quest",
+          "Murder Mystery",
+          "Dwarf Cannon",
+          "Misthalin Mystery"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 5,006 XP, which is enough for level 20.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Crafting_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 26,
+        "method": "Make opal necklaces",
+        "requirements": [
+          "Necklace mould"
+        ],
+        "xpPerHourLow": 42000,
+        "xpPerHourHigh": 42000,
+        "gpPerHour": 590400,
+        "notes": "Use the Edgeville furnace; the rate assumes 1,200 necklaces an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Crafting_opal_jewellery"
+      },
+      {
+        "fromLevel": 26,
+        "toLevel": 61,
+        "method": "Weave drift nets",
+        "requirements": [
+          "Bone Voyage",
+          "Construction 29"
+        ],
+        "xpPerHourLow": 60500,
+        "xpPerHourHigh": 60500,
+        "gpPerHour": 737000,
+        "notes": "Build the loom and bank at the Museum Camp on Fossil Island, then weave two jute fibre into each net.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Crafting_drift_nets"
+      },
+      {
+        "fromLevel": 61,
+        "toLevel": 99,
+        "method": "Cast Superglass Make with giant seaweed",
+        "requirements": [
+          "Lunar Diplomacy",
+          "Magic 77"
+        ],
+        "xpPerHourLow": 108000,
+        "xpPerHourHigh": 153000,
+        "gpPerHour": 1202280,
+        "notes": "Use 18 buckets of sand and 3 giant seaweed a cast; the profit assumes 600 casts an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Casting_Superglass_Make"
+      }
+    ]
+  }
+}

@@ -32,6 +32,7 @@ pnpm sync:prayer               # refresh Prayer's Bones and altars, Prayers and 
 pnpm sync:magic                # refresh Magic's Spells and High alchemy tabs
 pnpm sync:hitpoints            # refresh Hitpoints's Combat XP planner and Healing and regeneration tabs
 pnpm sync:slayer               # refresh Slayer's Masters and tasks, Rewards and Points planner tabs
+pnpm sync:crafting             # refresh Crafting's Jewellery, Hides and leather and Gems tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

@@ -56,6 +56,9 @@ import type {
   SlayerMastersSnapshot,
   SlayerRewardsSnapshot,
   SlayerPointsSnapshot,
+  CraftingJewellerySnapshot,
+  CraftingHidesSnapshot,
+  CraftingGemsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -123,6 +126,9 @@ export interface SnapshotLoaders {
   loadSlayerMasters(): MaybePromise<SlayerMastersSnapshot | null>;
   loadSlayerRewards(): MaybePromise<SlayerRewardsSnapshot | null>;
   loadSlayerPoints(): MaybePromise<SlayerPointsSnapshot | null>;
+  loadCraftingJewellery(): MaybePromise<CraftingJewellerySnapshot | null>;
+  loadCraftingHides(): MaybePromise<CraftingHidesSnapshot | null>;
+  loadCraftingGems(): MaybePromise<CraftingGemsSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

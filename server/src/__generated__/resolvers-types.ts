@@ -534,6 +534,199 @@ export type CookingMethod =
   | 'PREPARATION_BUFF'
   | 'RANGE';
 
+export type CraftingBoltTips = {
+  __typename?: 'CraftingBoltTips';
+  fletchingLevel: Scalars['Int']['output'];
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  /** Tips from one cut gem. */
+  quantity: Scalars['Int']['output'];
+};
+
+/** What the matching enchanting spell makes. */
+export type CraftingEnchant = {
+  __typename?: 'CraftingEnchant';
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  magicLevel: Scalars['Int']['output'];
+  magicXp: Scalars['Float']['output'];
+  /** What else the enchanted item needs, from the Wiki's footnote. */
+  note?: Maybe<Scalars['String']['output']>;
+  price?: Maybe<ItemPrice>;
+  /** Runes at the instant-buy price. Null when any has no price. */
+  runeCost?: Maybe<Scalars['Float']['output']>;
+  /** Runes for one cast, which enchants one item. */
+  runes: Array<ItemQty>;
+  spell: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type CraftingGem = {
+  __typename?: 'CraftingGem';
+  /** Null when the gem makes no bolt tips. */
+  boltTips?: Maybe<CraftingBoltTips>;
+  /** Only gems that can be crushed. */
+  crush?: Maybe<CraftingGemCrush>;
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  uncut: Scalars['String']['output'];
+  uncutItemId?: Maybe<Scalars['Int']['output']>;
+  uncutPrice?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
+};
+
+/** Success-chart values at levels 1 and 99, out of 256. */
+export type CraftingGemCrush = {
+  __typename?: 'CraftingGemCrush';
+  high: Scalars['Int']['output'];
+  low: Scalars['Int']['output'];
+  /** XP for a gem that is crushed. */
+  xp: Scalars['Float']['output'];
+};
+
+export type CraftingGems = {
+  __typename?: 'CraftingGems';
+  /** Lowest level first. */
+  gems: Array<CraftingGem>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type CraftingHideItem = {
+  __typename?: 'CraftingHideItem';
+  category: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  leatherId: Scalars['ID']['output'];
+  leatherQuantity: Scalars['Int']['output'];
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Other inputs at the instant-buy price. Null when any has no price. */
+  otherCost?: Maybe<Scalars['Float']['output']>;
+  /** Thread, or a wooden shield and nails. */
+  otherInputs: Array<ItemQty>;
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
+};
+
+export type CraftingHideSource = {
+  __typename?: 'CraftingHideSource';
+  fees: Array<CraftingTanFee>;
+  hide: Scalars['String']['output'];
+  hideItemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  /** Whether Tan Leather works on it. */
+  spell: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type CraftingHides = {
+  __typename?: 'CraftingHides';
+  items: Array<CraftingHideItem>;
+  leathers: Array<CraftingLeather>;
+  sources: Array<DataSource>;
+  /** The Tan Leather spell. Null until synced. */
+  spell?: Maybe<CraftingTanSpell>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  tannerGroups: Array<CraftingTannerGroup>;
+};
+
+export type CraftingHub = {
+  __typename?: 'CraftingHub';
+  gems: CraftingGems;
+  hides: CraftingHides;
+  jewellery: CraftingJewellery;
+};
+
+export type CraftingJewellery = {
+  __typename?: 'CraftingJewellery';
+  /** Grouped by gem, plain gold first, in the Wiki's order. */
+  items: Array<CraftingJewelleryItem>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:crafting` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type CraftingJewelleryItem = {
+  __typename?: 'CraftingJewelleryItem';
+  enchant?: Maybe<CraftingEnchant>;
+  gem?: Maybe<Scalars['String']['output']>;
+  id: Scalars['ID']['output'];
+  /** Bar, gem and string for one item. */
+  inputs: Array<ItemQty>;
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  /** Inputs at the instant-buy price. Null when any has no price. */
+  materialCost?: Maybe<Scalars['Float']['output']>;
+  members: Scalars['Boolean']['output'];
+  /** Gold or Silver. */
+  metal: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  /** ring, necklace, bracelet, amulet, symbol or tiara. */
+  type: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+  /** Crafting XP for every step, stringing included. */
+  xp: Scalars['Float']['output'];
+};
+
+export type CraftingLeather = {
+  __typename?: 'CraftingLeather';
+  /** Hides that become this leather. Empty for a hide used as it is. */
+  hides: Array<CraftingHideSource>;
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** Coins per hide. A range is the price with every diary tier done, and with none. */
+export type CraftingTanFee = {
+  __typename?: 'CraftingTanFee';
+  coinsHigh: Scalars['Int']['output'];
+  coinsLow: Scalars['Int']['output'];
+  groupId: Scalars['ID']['output'];
+};
+
+export type CraftingTanSpell = {
+  __typename?: 'CraftingTanSpell';
+  hidesPerCast: Scalars['Int']['output'];
+  magicLevel: Scalars['Int']['output'];
+  magicXp: Scalars['Float']['output'];
+  name: Scalars['String']['output'];
+  requirement: Scalars['String']['output'];
+  /** Runes for one cast at the instant-buy price. Null when any has no price. */
+  runeCost?: Maybe<Scalars['Float']['output']>;
+  runes: Array<ItemQty>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type CraftingTanner = {
+  __typename?: 'CraftingTanner';
+  location: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  /** What it takes to use this tanner. Null when anyone can. */
+  requirement?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** Tanners who charge the same. */
+export type CraftingTannerGroup = {
+  __typename?: 'CraftingTannerGroup';
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  tanners: Array<CraftingTanner>;
+};
+
 export type CrewAssignment = {
   __typename?: 'CrewAssignment';
   activity: Scalars['String']['output'];
@@ -1594,6 +1787,8 @@ export type Query = {
   constructionHub: ConstructionHub;
   /** Cooking unique tabs: stop-burn levels and healing food. */
   cookingHub: CookingHub;
+  /** Crafting unique tabs: jewellery, hides and leather, and gems. */
+  craftingHub: CraftingHub;
   /** When each snapshot was synced, and where the data comes from. */
   dataInfo: DataInfo;
   /** Defence unique tabs: armour gated by Defence level, and level milestones. */
@@ -2897,6 +3092,22 @@ export type ResolversTypes = ResolversObject<{
   CookingHealingFood: ResolverTypeWrapper<CookingHealingFood>;
   CookingHub: ResolverTypeWrapper<CookingHub>;
   CookingMethod: CookingMethod;
+  CraftingBoltTips: ResolverTypeWrapper<CraftingBoltTips>;
+  CraftingEnchant: ResolverTypeWrapper<CraftingEnchant>;
+  CraftingGem: ResolverTypeWrapper<CraftingGem>;
+  CraftingGemCrush: ResolverTypeWrapper<CraftingGemCrush>;
+  CraftingGems: ResolverTypeWrapper<CraftingGems>;
+  CraftingHideItem: ResolverTypeWrapper<CraftingHideItem>;
+  CraftingHideSource: ResolverTypeWrapper<CraftingHideSource>;
+  CraftingHides: ResolverTypeWrapper<CraftingHides>;
+  CraftingHub: ResolverTypeWrapper<CraftingHub>;
+  CraftingJewellery: ResolverTypeWrapper<CraftingJewellery>;
+  CraftingJewelleryItem: ResolverTypeWrapper<CraftingJewelleryItem>;
+  CraftingLeather: ResolverTypeWrapper<CraftingLeather>;
+  CraftingTanFee: ResolverTypeWrapper<CraftingTanFee>;
+  CraftingTanSpell: ResolverTypeWrapper<CraftingTanSpell>;
+  CraftingTanner: ResolverTypeWrapper<CraftingTanner>;
+  CraftingTannerGroup: ResolverTypeWrapper<CraftingTannerGroup>;
   CrewAssignment: ResolverTypeWrapper<CrewAssignment>;
   CrewPlan: ResolverTypeWrapper<CrewPlan>;
   Crewmate: ResolverTypeWrapper<Crewmate>;
@@ -3119,6 +3330,22 @@ export type ResolversParentTypes = ResolversObject<{
   CookingFood: CookingFood;
   CookingHealingFood: CookingHealingFood;
   CookingHub: CookingHub;
+  CraftingBoltTips: CraftingBoltTips;
+  CraftingEnchant: CraftingEnchant;
+  CraftingGem: CraftingGem;
+  CraftingGemCrush: CraftingGemCrush;
+  CraftingGems: CraftingGems;
+  CraftingHideItem: CraftingHideItem;
+  CraftingHideSource: CraftingHideSource;
+  CraftingHides: CraftingHides;
+  CraftingHub: CraftingHub;
+  CraftingJewellery: CraftingJewellery;
+  CraftingJewelleryItem: CraftingJewelleryItem;
+  CraftingLeather: CraftingLeather;
+  CraftingTanFee: CraftingTanFee;
+  CraftingTanSpell: CraftingTanSpell;
+  CraftingTanner: CraftingTanner;
+  CraftingTannerGroup: CraftingTannerGroup;
   CrewAssignment: CrewAssignment;
   CrewPlan: CrewPlan;
   Crewmate: Crewmate;
@@ -3611,6 +3838,157 @@ export type CookingHealingFoodResolvers<ContextType = Context, ParentType extend
 export type CookingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingHub'] = ResolversParentTypes['CookingHub']> = ResolversObject<{
   burnLevels?: Resolver<ResolversTypes['CookingBurnLevels'], ParentType, ContextType>;
   food?: Resolver<ResolversTypes['CookingFood'], ParentType, ContextType>;
+}>;
+
+export type CraftingBoltTipsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingBoltTips'] = ResolversParentTypes['CraftingBoltTips']> = ResolversObject<{
+  fletchingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type CraftingEnchantResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingEnchant'] = ResolversParentTypes['CraftingEnchant']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  magicXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  note?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  runeCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  spell?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CraftingGemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingGem'] = ResolversParentTypes['CraftingGem']> = ResolversObject<{
+  boltTips?: Resolver<Maybe<ResolversTypes['CraftingBoltTips']>, ParentType, ContextType>;
+  crush?: Resolver<Maybe<ResolversTypes['CraftingGemCrush']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  uncut?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  uncutItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  uncutPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type CraftingGemCrushResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingGemCrush'] = ResolversParentTypes['CraftingGemCrush']> = ResolversObject<{
+  high?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  low?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type CraftingGemsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingGems'] = ResolversParentTypes['CraftingGems']> = ResolversObject<{
+  gems?: Resolver<Array<ResolversTypes['CraftingGem']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type CraftingHideItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingHideItem'] = ResolversParentTypes['CraftingHideItem']> = ResolversObject<{
+  category?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  leatherId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  leatherQuantity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  otherCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  otherInputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type CraftingHideSourceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingHideSource'] = ResolversParentTypes['CraftingHideSource']> = ResolversObject<{
+  fees?: Resolver<Array<ResolversTypes['CraftingTanFee']>, ParentType, ContextType>;
+  hide?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  hideItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  spell?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CraftingHidesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingHides'] = ResolversParentTypes['CraftingHides']> = ResolversObject<{
+  items?: Resolver<Array<ResolversTypes['CraftingHideItem']>, ParentType, ContextType>;
+  leathers?: Resolver<Array<ResolversTypes['CraftingLeather']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  spell?: Resolver<Maybe<ResolversTypes['CraftingTanSpell']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tannerGroups?: Resolver<Array<ResolversTypes['CraftingTannerGroup']>, ParentType, ContextType>;
+}>;
+
+export type CraftingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingHub'] = ResolversParentTypes['CraftingHub']> = ResolversObject<{
+  gems?: Resolver<ResolversTypes['CraftingGems'], ParentType, ContextType>;
+  hides?: Resolver<ResolversTypes['CraftingHides'], ParentType, ContextType>;
+  jewellery?: Resolver<ResolversTypes['CraftingJewellery'], ParentType, ContextType>;
+}>;
+
+export type CraftingJewelleryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingJewellery'] = ResolversParentTypes['CraftingJewellery']> = ResolversObject<{
+  items?: Resolver<Array<ResolversTypes['CraftingJewelleryItem']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type CraftingJewelleryItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingJewelleryItem'] = ResolversParentTypes['CraftingJewelleryItem']> = ResolversObject<{
+  enchant?: Resolver<Maybe<ResolversTypes['CraftingEnchant']>, ParentType, ContextType>;
+  gem?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  inputs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  materialCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  metal?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  type?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type CraftingLeatherResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingLeather'] = ResolversParentTypes['CraftingLeather']> = ResolversObject<{
+  hides?: Resolver<Array<ResolversTypes['CraftingHideSource']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CraftingTanFeeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingTanFee'] = ResolversParentTypes['CraftingTanFee']> = ResolversObject<{
+  coinsHigh?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  coinsLow?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  groupId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type CraftingTanSpellResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingTanSpell'] = ResolversParentTypes['CraftingTanSpell']> = ResolversObject<{
+  hidesPerCast?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  magicXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirement?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  runeCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CraftingTannerResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingTanner'] = ResolversParentTypes['CraftingTanner']> = ResolversObject<{
+  location?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirement?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CraftingTannerGroupResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CraftingTannerGroup'] = ResolversParentTypes['CraftingTannerGroup']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tanners?: Resolver<Array<ResolversTypes['CraftingTanner']>, ParentType, ContextType>;
 }>;
 
 export type CrewAssignmentResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CrewAssignment'] = ResolversParentTypes['CrewAssignment']> = ResolversObject<{
@@ -4353,6 +4731,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   agilityHub?: Resolver<ResolversTypes['AgilityHub'], ParentType, ContextType>;
   constructionHub?: Resolver<ResolversTypes['ConstructionHub'], ParentType, ContextType>;
   cookingHub?: Resolver<ResolversTypes['CookingHub'], ParentType, ContextType>;
+  craftingHub?: Resolver<ResolversTypes['CraftingHub'], ParentType, ContextType>;
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
@@ -5112,6 +5491,22 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   CookingFood?: CookingFoodResolvers<ContextType>;
   CookingHealingFood?: CookingHealingFoodResolvers<ContextType>;
   CookingHub?: CookingHubResolvers<ContextType>;
+  CraftingBoltTips?: CraftingBoltTipsResolvers<ContextType>;
+  CraftingEnchant?: CraftingEnchantResolvers<ContextType>;
+  CraftingGem?: CraftingGemResolvers<ContextType>;
+  CraftingGemCrush?: CraftingGemCrushResolvers<ContextType>;
+  CraftingGems?: CraftingGemsResolvers<ContextType>;
+  CraftingHideItem?: CraftingHideItemResolvers<ContextType>;
+  CraftingHideSource?: CraftingHideSourceResolvers<ContextType>;
+  CraftingHides?: CraftingHidesResolvers<ContextType>;
+  CraftingHub?: CraftingHubResolvers<ContextType>;
+  CraftingJewellery?: CraftingJewelleryResolvers<ContextType>;
+  CraftingJewelleryItem?: CraftingJewelleryItemResolvers<ContextType>;
+  CraftingLeather?: CraftingLeatherResolvers<ContextType>;
+  CraftingTanFee?: CraftingTanFeeResolvers<ContextType>;
+  CraftingTanSpell?: CraftingTanSpellResolvers<ContextType>;
+  CraftingTanner?: CraftingTannerResolvers<ContextType>;
+  CraftingTannerGroup?: CraftingTannerGroupResolvers<ContextType>;
   CrewAssignment?: CrewAssignmentResolvers<ContextType>;
   CrewPlan?: CrewPlanResolvers<ContextType>;
   Crewmate?: CrewmateResolvers<ContextType>;

@@ -110,5 +110,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'rewards', label: 'Rewards', load: () => import('./slayer/RewardsTab') },
     { id: 'points', label: 'Points planner', load: () => import('./slayer/PointsTab') },
   ],
+  crafting: [
+    { id: 'jewellery', label: 'Jewellery', load: () => import('./crafting/JewelleryTab') },
+    { id: 'hides', label: 'Hides and leather', load: () => import('./crafting/HidesTab') },
+    { id: 'gems', label: 'Gems', load: () => import('./crafting/GemsTab') },
+  ],
   // hub-registry:insert
 };

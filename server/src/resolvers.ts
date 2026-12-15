@@ -21,6 +21,7 @@ import {
 import { MAGIC_DATA_INFO, alchemyItems, magicHub } from './skills/magic/index.js';
 import { HITPOINTS_DATA_INFO, healingCost, hitpointsHub } from './skills/hitpoints/index.js';
 import { SLAYER_DATA_INFO, slayerHub } from './skills/slayer/index.js';
+import { CRAFTING_DATA_INFO, craftingHub } from './skills/crafting/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -88,6 +89,7 @@ export const resolvers: Resolvers = {
         ...MAGIC_DATA_INFO.notes,
         ...HITPOINTS_DATA_INFO.notes,
         ...SLAYER_DATA_INFO.notes,
+        ...CRAFTING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -108,6 +110,7 @@ export const resolvers: Resolvers = {
     magicHub: (_p, _a, ctx) => magicHub(ctx.snapshots),
     hitpointsHub: (_p, _a, ctx) => hitpointsHub(ctx.snapshots),
     slayerHub: (_p, _a, ctx) => slayerHub(ctx.snapshots),
+    craftingHub: (_p, _a, ctx) => craftingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -283,6 +286,43 @@ export const resolvers: Resolvers = {
   HitpointsHealingSource: {
     // By id only: a thing without a GE id is untradeable.
     cost: async (h, _a, ctx) => healingCost(h.items, await ctx.sources.prices.book()),
+  },
+  // By id only, here and below: an item without a GE id is not sold there.
+  CraftingJewelleryItem: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+    materialCost: async (r, _a, ctx) => materialCost(r.inputs, await ctx.sources.prices.book()),
+  },
+  CraftingEnchant: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+    runeCost: async (r, _a, ctx) => materialCost(r.runes, await ctx.sources.prices.book()),
+  },
+  CraftingTanSpell: {
+    runeCost: async (r, _a, ctx) => materialCost(r.runes, await ctx.sources.prices.book()),
+  },
+  CraftingLeather: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+  },
+  CraftingHideSource: {
+    price: async (r, _a, ctx) =>
+      r.hideItemId == null ? null : (await ctx.sources.prices.book()).byId(r.hideItemId),
+  },
+  CraftingHideItem: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+    otherCost: async (r, _a, ctx) => materialCost(r.otherInputs, await ctx.sources.prices.book()),
+  },
+  CraftingGem: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
+    uncutPrice: async (r, _a, ctx) =>
+      r.uncutItemId == null ? null : (await ctx.sources.prices.book()).byId(r.uncutItemId),
+  },
+  CraftingBoltTips: {
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

@@ -1,6 +1,19 @@
 {
   "skill": "crafting",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "jewellery",
+      "label": "Jewellery"
+    },
+    {
+      "id": "hides",
+      "label": "Hides and leather"
+    },
+    {
+      "id": "gems",
+      "label": "Gems"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Crafting training"
 }

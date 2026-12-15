@@ -1,0 +1,2493 @@
+{
+  "skill": "crafting",
+  "syncedAt": "2026-12-15T23:46:52.862Z",
+  "sources": [
+    {
+      "label": "Jewellery",
+      "url": "https://oldschool.runescape.wiki/w/Jewellery?action=raw"
+    },
+    {
+      "label": "Crafting",
+      "url": "https://oldschool.runescape.wiki/w/Crafting?action=raw"
+    },
+    {
+      "label": "Lvl-1 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-1_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-2 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-2_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-3 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-3_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-4 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-4_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-5 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-5_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-6 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-6_Enchant?action=raw"
+    },
+    {
+      "label": "Lvl-7 Enchant",
+      "url": "https://oldschool.runescape.wiki/w/Lvl-7_Enchant?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "items": [
+    {
+      "id": "gold-ring",
+      "name": "Gold ring",
+      "metal": "Gold",
+      "gem": null,
+      "type": "ring",
+      "level": 5,
+      "xp": 15,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1635,
+      "enchant": null,
+      "wikiPage": "Gold ring"
+    },
+    {
+      "id": "gold-necklace",
+      "name": "Gold necklace",
+      "metal": "Gold",
+      "gem": null,
+      "type": "necklace",
+      "level": 6,
+      "xp": 20,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1654,
+      "enchant": null,
+      "wikiPage": "Gold necklace"
+    },
+    {
+      "id": "gold-bracelet",
+      "name": "Gold bracelet",
+      "metal": "Gold",
+      "gem": null,
+      "type": "bracelet",
+      "level": 7,
+      "xp": 25,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11069,
+      "enchant": null,
+      "wikiPage": "Gold bracelet"
+    },
+    {
+      "id": "gold-amulet-u",
+      "name": "Gold amulet (u)",
+      "metal": "Gold",
+      "gem": null,
+      "type": "amulet",
+      "level": 8,
+      "xp": 30,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1673,
+      "enchant": null,
+      "wikiPage": "Gold amulet (u)"
+    },
+    {
+      "id": "gold-amulet",
+      "name": "Gold amulet",
+      "metal": "Gold",
+      "gem": null,
+      "type": "amulet",
+      "level": 8,
+      "xp": 34,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1692,
+      "enchant": null,
+      "wikiPage": "Gold amulet"
+    },
+    {
+      "id": "opal-ring",
+      "name": "Opal ring",
+      "metal": "Silver",
+      "gem": "Opal",
+      "type": "ring",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Opal",
+          "itemId": 1609,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21081,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of pursuit",
+        "itemId": 21126,
+        "note": null,
+        "wikiPage": "Ring of pursuit"
+      },
+      "wikiPage": "Opal ring"
+    },
+    {
+      "id": "opal-necklace",
+      "name": "Opal necklace",
+      "metal": "Silver",
+      "gem": "Opal",
+      "type": "necklace",
+      "level": 16,
+      "xp": 35,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Opal",
+          "itemId": 1609,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21090,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Dodgy necklace",
+        "itemId": 21143,
+        "note": null,
+        "wikiPage": "Dodgy necklace"
+      },
+      "wikiPage": "Opal necklace"
+    },
+    {
+      "id": "opal-bracelet",
+      "name": "Opal bracelet",
+      "metal": "Silver",
+      "gem": "Opal",
+      "type": "bracelet",
+      "level": 22,
+      "xp": 45,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Opal",
+          "itemId": 1609,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21117,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Expeditious bracelet",
+        "itemId": 21177,
+        "note": null,
+        "wikiPage": "Expeditious bracelet"
+      },
+      "wikiPage": "Opal bracelet"
+    },
+    {
+      "id": "opal-amulet-u",
+      "name": "Opal amulet (u)",
+      "metal": "Silver",
+      "gem": "Opal",
+      "type": "amulet",
+      "level": 27,
+      "xp": 55,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Opal",
+          "itemId": 1609,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21099,
+      "enchant": null,
+      "wikiPage": "Opal amulet (u)"
+    },
+    {
+      "id": "opal-amulet",
+      "name": "Opal amulet",
+      "metal": "Silver",
+      "gem": "Opal",
+      "type": "amulet",
+      "level": 27,
+      "xp": 59,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Opal",
+          "itemId": 1609,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21108,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of bounty",
+        "itemId": 21160,
+        "note": null,
+        "wikiPage": "Amulet of bounty"
+      },
+      "wikiPage": "Opal amulet"
+    },
+    {
+      "id": "jade-ring",
+      "name": "Jade ring",
+      "metal": "Silver",
+      "gem": "Jade",
+      "type": "ring",
+      "level": 13,
+      "xp": 32,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Jade",
+          "itemId": 1611,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21084,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of returning(5)",
+        "itemId": 21129,
+        "note": null,
+        "wikiPage": "Ring of returning"
+      },
+      "wikiPage": "Jade ring"
+    },
+    {
+      "id": "jade-necklace",
+      "name": "Jade necklace",
+      "metal": "Silver",
+      "gem": "Jade",
+      "type": "necklace",
+      "level": 25,
+      "xp": 54,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Jade",
+          "itemId": 1611,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21093,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Necklace of passage(5)",
+        "itemId": 21146,
+        "note": null,
+        "wikiPage": "Necklace of passage"
+      },
+      "wikiPage": "Jade necklace"
+    },
+    {
+      "id": "jade-bracelet",
+      "name": "Jade bracelet",
+      "metal": "Silver",
+      "gem": "Jade",
+      "type": "bracelet",
+      "level": 29,
+      "xp": 60,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Jade",
+          "itemId": 1611,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21120,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Flamtaer bracelet",
+        "itemId": 21180,
+        "note": null,
+        "wikiPage": "Flamtaer bracelet"
+      },
+      "wikiPage": "Jade bracelet"
+    },
+    {
+      "id": "jade-amulet-u",
+      "name": "Jade amulet (u)",
+      "metal": "Silver",
+      "gem": "Jade",
+      "type": "amulet",
+      "level": 34,
+      "xp": 70,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Jade",
+          "itemId": 1611,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21102,
+      "enchant": null,
+      "wikiPage": "Jade amulet (u)"
+    },
+    {
+      "id": "jade-amulet",
+      "name": "Jade amulet",
+      "metal": "Silver",
+      "gem": "Jade",
+      "type": "amulet",
+      "level": 34,
+      "xp": 74,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Jade",
+          "itemId": 1611,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21111,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of chemistry",
+        "itemId": 21163,
+        "note": null,
+        "wikiPage": "Amulet of chemistry"
+      },
+      "wikiPage": "Jade amulet"
+    },
+    {
+      "id": "topaz-ring",
+      "name": "Topaz ring",
+      "metal": "Silver",
+      "gem": "Red topaz",
+      "type": "ring",
+      "level": 16,
+      "xp": 35,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Red topaz",
+          "itemId": 1613,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21087,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Efaritay's aid",
+        "itemId": 21140,
+        "note": null,
+        "wikiPage": "Efaritay's aid"
+      },
+      "wikiPage": "Topaz ring"
+    },
+    {
+      "id": "topaz-necklace",
+      "name": "Topaz necklace",
+      "metal": "Silver",
+      "gem": "Red topaz",
+      "type": "necklace",
+      "level": 32,
+      "xp": 70,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Red topaz",
+          "itemId": 1613,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21096,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Necklace of faith",
+        "itemId": 21157,
+        "note": null,
+        "wikiPage": "Necklace of faith"
+      },
+      "wikiPage": "Topaz necklace"
+    },
+    {
+      "id": "topaz-bracelet",
+      "name": "Topaz bracelet",
+      "metal": "Silver",
+      "gem": "Red topaz",
+      "type": "bracelet",
+      "level": 38,
+      "xp": 75,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Red topaz",
+          "itemId": 1613,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21123,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Bracelet of slaughter",
+        "itemId": 21183,
+        "note": null,
+        "wikiPage": "Bracelet of slaughter"
+      },
+      "wikiPage": "Topaz bracelet"
+    },
+    {
+      "id": "topaz-amulet-u",
+      "name": "Topaz amulet (u)",
+      "metal": "Silver",
+      "gem": "Red topaz",
+      "type": "amulet",
+      "level": 45,
+      "xp": 80,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Red topaz",
+          "itemId": 1613,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21105,
+      "enchant": null,
+      "wikiPage": "Topaz amulet (u)"
+    },
+    {
+      "id": "topaz-amulet",
+      "name": "Topaz amulet",
+      "metal": "Silver",
+      "gem": "Red topaz",
+      "type": "amulet",
+      "level": 45,
+      "xp": 84,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Red topaz",
+          "itemId": 1613,
+          "quantity": 1
+        },
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 21114,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Burning amulet(5)",
+        "itemId": 21166,
+        "note": null,
+        "wikiPage": "Burning amulet"
+      },
+      "wikiPage": "Topaz amulet"
+    },
+    {
+      "id": "sapphire-ring",
+      "name": "Sapphire ring",
+      "metal": "Gold",
+      "gem": "Sapphire",
+      "type": "ring",
+      "level": 20,
+      "xp": 40,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1637,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of recoil",
+        "itemId": 2550,
+        "note": null,
+        "wikiPage": "Ring of recoil"
+      },
+      "wikiPage": "Sapphire ring"
+    },
+    {
+      "id": "sapphire-necklace",
+      "name": "Sapphire necklace",
+      "metal": "Gold",
+      "gem": "Sapphire",
+      "type": "necklace",
+      "level": 22,
+      "xp": 55,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1656,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Games necklace(8)",
+        "itemId": 3853,
+        "note": null,
+        "wikiPage": "Games necklace"
+      },
+      "wikiPage": "Sapphire necklace"
+    },
+    {
+      "id": "sapphire-bracelet",
+      "name": "Sapphire bracelet",
+      "metal": "Gold",
+      "gem": "Sapphire",
+      "type": "bracelet",
+      "level": 23,
+      "xp": 60,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11072,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Bracelet of clay",
+        "itemId": 11074,
+        "note": null,
+        "wikiPage": "Bracelet of clay"
+      },
+      "wikiPage": "Sapphire bracelet"
+    },
+    {
+      "id": "sapphire-amulet-u",
+      "name": "Sapphire amulet (u)",
+      "metal": "Gold",
+      "gem": "Sapphire",
+      "type": "amulet",
+      "level": 24,
+      "xp": 65,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1675,
+      "enchant": null,
+      "wikiPage": "Sapphire amulet (u)"
+    },
+    {
+      "id": "sapphire-amulet",
+      "name": "Sapphire amulet",
+      "metal": "Gold",
+      "gem": "Sapphire",
+      "type": "amulet",
+      "level": 24,
+      "xp": 69,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Sapphire",
+          "itemId": 1607,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1694,
+      "enchant": {
+        "spell": "Lvl-1 Enchant",
+        "magicLevel": 7,
+        "magicXp": 17.5,
+        "runes": [
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of magic",
+        "itemId": 1727,
+        "note": null,
+        "wikiPage": "Amulet of magic"
+      },
+      "wikiPage": "Sapphire amulet"
+    },
+    {
+      "id": "emerald-ring",
+      "name": "Emerald ring",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "ring",
+      "level": 27,
+      "xp": 55,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1639,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of dueling(8)",
+        "itemId": 2552,
+        "note": null,
+        "wikiPage": "Ring of dueling"
+      },
+      "wikiPage": "Emerald ring"
+    },
+    {
+      "id": "emerald-necklace",
+      "name": "Emerald necklace",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "necklace",
+      "level": 29,
+      "xp": 60,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1658,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Binding necklace",
+        "itemId": 5521,
+        "note": null,
+        "wikiPage": "Binding necklace"
+      },
+      "wikiPage": "Emerald necklace"
+    },
+    {
+      "id": "emerald-bracelet",
+      "name": "Emerald bracelet",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "bracelet",
+      "level": 30,
+      "xp": 65,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11076,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Castle wars bracelet(3)",
+        "itemId": 11079,
+        "note": null,
+        "wikiPage": "Castle wars bracelet"
+      },
+      "wikiPage": "Emerald bracelet"
+    },
+    {
+      "id": "emerald-amulet-u",
+      "name": "Emerald amulet (u)",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "amulet",
+      "level": 31,
+      "xp": 70,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1677,
+      "enchant": null,
+      "wikiPage": "Emerald amulet (u)"
+    },
+    {
+      "id": "emerald-amulet",
+      "name": "Emerald amulet",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "amulet",
+      "level": 31,
+      "xp": 74,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1696,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of defence",
+        "itemId": 1729,
+        "note": null,
+        "wikiPage": "Amulet of defence"
+      },
+      "wikiPage": "Emerald amulet"
+    },
+    {
+      "id": "pre-nature-amulet",
+      "name": "Pre-nature amulet",
+      "metal": "Gold",
+      "gem": "Emerald",
+      "type": "amulet",
+      "level": 31,
+      "xp": 74,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Emerald",
+          "itemId": 1605,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Magic string",
+          "itemId": 6038,
+          "quantity": 1
+        }
+      ],
+      "itemId": null,
+      "enchant": {
+        "spell": "Lvl-2 Enchant",
+        "magicLevel": 27,
+        "magicXp": 37,
+        "runes": [
+          {
+            "item": "Air rune",
+            "itemId": 556,
+            "quantity": 3
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of Nature",
+        "itemId": null,
+        "note": null,
+        "wikiPage": "Amulet of Nature"
+      },
+      "wikiPage": "Pre-nature amulet"
+    },
+    {
+      "id": "ruby-ring",
+      "name": "Ruby ring",
+      "metal": "Gold",
+      "gem": "Ruby",
+      "type": "ring",
+      "level": 34,
+      "xp": 70,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1641,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of forging",
+        "itemId": 2568,
+        "note": null,
+        "wikiPage": "Ring of forging"
+      },
+      "wikiPage": "Ruby ring"
+    },
+    {
+      "id": "ruby-necklace",
+      "name": "Ruby necklace",
+      "metal": "Gold",
+      "gem": "Ruby",
+      "type": "necklace",
+      "level": 40,
+      "xp": 75,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1660,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Digsite pendant",
+        "itemId": null,
+        "note": "Requires completion of The Dig Site quest and the finding of a clean necklace at the Varrock Museum.",
+        "wikiPage": "Digsite pendant"
+      },
+      "wikiPage": "Ruby necklace"
+    },
+    {
+      "id": "ruby-bracelet",
+      "name": "Ruby bracelet",
+      "metal": "Gold",
+      "gem": "Ruby",
+      "type": "bracelet",
+      "level": 42,
+      "xp": 80,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11085,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Inoculation bracelet",
+        "itemId": 11088,
+        "note": null,
+        "wikiPage": "Inoculation bracelet"
+      },
+      "wikiPage": "Ruby bracelet"
+    },
+    {
+      "id": "ruby-amulet-u",
+      "name": "Ruby amulet (u)",
+      "metal": "Gold",
+      "gem": "Ruby",
+      "type": "amulet",
+      "level": 50,
+      "xp": 85,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1679,
+      "enchant": null,
+      "wikiPage": "Ruby amulet (u)"
+    },
+    {
+      "id": "ruby-amulet",
+      "name": "Ruby amulet",
+      "metal": "Gold",
+      "gem": "Ruby",
+      "type": "amulet",
+      "level": 50,
+      "xp": 89,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Ruby",
+          "itemId": 1603,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1698,
+      "enchant": {
+        "spell": "Lvl-3 Enchant",
+        "magicLevel": 49,
+        "magicXp": 59,
+        "runes": [
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 5
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of strength",
+        "itemId": 1725,
+        "note": null,
+        "wikiPage": "Amulet of strength"
+      },
+      "wikiPage": "Ruby amulet"
+    },
+    {
+      "id": "diamond-ring",
+      "name": "Diamond ring",
+      "metal": "Gold",
+      "gem": "Diamond",
+      "type": "ring",
+      "level": 43,
+      "xp": 85,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1643,
+      "enchant": {
+        "spell": "Lvl-4 Enchant",
+        "magicLevel": 57,
+        "magicXp": 67,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 10
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of life",
+        "itemId": 2570,
+        "note": null,
+        "wikiPage": "Ring of life"
+      },
+      "wikiPage": "Diamond ring"
+    },
+    {
+      "id": "diamond-necklace",
+      "name": "Diamond necklace",
+      "metal": "Gold",
+      "gem": "Diamond",
+      "type": "necklace",
+      "level": 56,
+      "xp": 90,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1662,
+      "enchant": {
+        "spell": "Lvl-4 Enchant",
+        "magicLevel": 57,
+        "magicXp": 67,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 10
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Phoenix necklace",
+        "itemId": 11090,
+        "note": null,
+        "wikiPage": "Phoenix necklace"
+      },
+      "wikiPage": "Diamond necklace"
+    },
+    {
+      "id": "diamond-bracelet",
+      "name": "Diamond bracelet",
+      "metal": "Gold",
+      "gem": "Diamond",
+      "type": "bracelet",
+      "level": 58,
+      "xp": 95,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11092,
+      "enchant": {
+        "spell": "Lvl-4 Enchant",
+        "magicLevel": 57,
+        "magicXp": 67,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 10
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Abyssal bracelet(5)",
+        "itemId": 11095,
+        "note": null,
+        "wikiPage": "Abyssal bracelet"
+      },
+      "wikiPage": "Diamond bracelet"
+    },
+    {
+      "id": "diamond-amulet-u",
+      "name": "Diamond amulet (u)",
+      "metal": "Gold",
+      "gem": "Diamond",
+      "type": "amulet",
+      "level": 70,
+      "xp": 100,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1681,
+      "enchant": null,
+      "wikiPage": "Diamond amulet (u)"
+    },
+    {
+      "id": "diamond-amulet",
+      "name": "Diamond amulet",
+      "metal": "Gold",
+      "gem": "Diamond",
+      "type": "amulet",
+      "level": 70,
+      "xp": 104,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Diamond",
+          "itemId": 1601,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1700,
+      "enchant": {
+        "spell": "Lvl-4 Enchant",
+        "magicLevel": 57,
+        "magicXp": 67,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 10
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of power",
+        "itemId": 1731,
+        "note": null,
+        "wikiPage": "Amulet of power"
+      },
+      "wikiPage": "Diamond amulet"
+    },
+    {
+      "id": "dragonstone-ring",
+      "name": "Dragonstone ring",
+      "metal": "Gold",
+      "gem": "Dragonstone",
+      "type": "ring",
+      "level": 55,
+      "xp": 100,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1645,
+      "enchant": {
+        "spell": "Lvl-5 Enchant",
+        "magicLevel": 68,
+        "magicXp": 78,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 15
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 15
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of wealth",
+        "itemId": 2572,
+        "note": null,
+        "wikiPage": "Ring of wealth"
+      },
+      "wikiPage": "Dragonstone ring"
+    },
+    {
+      "id": "dragon-necklace",
+      "name": "Dragon necklace",
+      "metal": "Gold",
+      "gem": "Dragonstone",
+      "type": "necklace",
+      "level": 72,
+      "xp": 105,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1664,
+      "enchant": {
+        "spell": "Lvl-5 Enchant",
+        "magicLevel": 68,
+        "magicXp": 78,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 15
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 15
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Skills necklace",
+        "itemId": 11113,
+        "note": null,
+        "wikiPage": "Skills necklace"
+      },
+      "wikiPage": "Dragon necklace"
+    },
+    {
+      "id": "dragonstone-bracelet",
+      "name": "Dragonstone bracelet",
+      "metal": "Gold",
+      "gem": "Dragonstone",
+      "type": "bracelet",
+      "level": 74,
+      "xp": 110,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11115,
+      "enchant": {
+        "spell": "Lvl-5 Enchant",
+        "magicLevel": 68,
+        "magicXp": 78,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 15
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 15
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Combat bracelet",
+        "itemId": 11126,
+        "note": null,
+        "wikiPage": "Combat bracelet"
+      },
+      "wikiPage": "Dragonstone bracelet"
+    },
+    {
+      "id": "dragonstone-amulet-u",
+      "name": "Dragonstone amulet (u)",
+      "metal": "Gold",
+      "gem": "Dragonstone",
+      "type": "amulet",
+      "level": 80,
+      "xp": 150,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1683,
+      "enchant": null,
+      "wikiPage": "Dragonstone amulet (u)"
+    },
+    {
+      "id": "dragonstone-amulet",
+      "name": "Dragonstone amulet",
+      "metal": "Gold",
+      "gem": "Dragonstone",
+      "type": "amulet",
+      "level": 80,
+      "xp": 154,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Dragonstone",
+          "itemId": 1615,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1702,
+      "enchant": {
+        "spell": "Lvl-5 Enchant",
+        "magicLevel": 68,
+        "magicXp": 78,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 15
+          },
+          {
+            "item": "Water rune",
+            "itemId": 555,
+            "quantity": 15
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of glory",
+        "itemId": 1704,
+        "note": null,
+        "wikiPage": "Amulet of glory"
+      },
+      "wikiPage": "Dragonstone amulet"
+    },
+    {
+      "id": "onyx-ring",
+      "name": "Onyx ring",
+      "metal": "Gold",
+      "gem": "Onyx",
+      "type": "ring",
+      "level": 67,
+      "xp": 115,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 6575,
+      "enchant": {
+        "spell": "Lvl-6 Enchant",
+        "magicLevel": 87,
+        "magicXp": 97,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 20
+          },
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of stone",
+        "itemId": 6583,
+        "note": null,
+        "wikiPage": "Ring of stone"
+      },
+      "wikiPage": "Onyx ring"
+    },
+    {
+      "id": "onyx-necklace",
+      "name": "Onyx necklace",
+      "metal": "Gold",
+      "gem": "Onyx",
+      "type": "necklace",
+      "level": 82,
+      "xp": 120,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "itemId": 6577,
+      "enchant": {
+        "spell": "Lvl-6 Enchant",
+        "magicLevel": 87,
+        "magicXp": 97,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 20
+          },
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Berserker necklace",
+        "itemId": 11128,
+        "note": null,
+        "wikiPage": "Berserker necklace"
+      },
+      "wikiPage": "Onyx necklace"
+    },
+    {
+      "id": "onyx-bracelet",
+      "name": "Onyx bracelet",
+      "metal": "Gold",
+      "gem": "Onyx",
+      "type": "bracelet",
+      "level": 84,
+      "xp": 125,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        },
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 11130,
+      "enchant": {
+        "spell": "Lvl-6 Enchant",
+        "magicLevel": 87,
+        "magicXp": 97,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 20
+          },
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Regen bracelet",
+        "itemId": 11133,
+        "note": null,
+        "wikiPage": "Regen bracelet"
+      },
+      "wikiPage": "Onyx bracelet"
+    },
+    {
+      "id": "onyx-amulet-u",
+      "name": "Onyx amulet (u)",
+      "metal": "Gold",
+      "gem": "Onyx",
+      "type": "amulet",
+      "level": 90,
+      "xp": 165,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        }
+      ],
+      "itemId": 6579,
+      "enchant": null,
+      "wikiPage": "Onyx amulet (u)"
+    },
+    {
+      "id": "onyx-amulet",
+      "name": "Onyx amulet",
+      "metal": "Gold",
+      "gem": "Onyx",
+      "type": "amulet",
+      "level": 90,
+      "xp": 169,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Onyx",
+          "itemId": 6573,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 6581,
+      "enchant": {
+        "spell": "Lvl-6 Enchant",
+        "magicLevel": 87,
+        "magicXp": 97,
+        "runes": [
+          {
+            "item": "Earth rune",
+            "itemId": 557,
+            "quantity": 20
+          },
+          {
+            "item": "Fire rune",
+            "itemId": 554,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of fury",
+        "itemId": 6585,
+        "note": null,
+        "wikiPage": "Amulet of fury"
+      },
+      "wikiPage": "Onyx amulet"
+    },
+    {
+      "id": "zenyte-ring",
+      "name": "Zenyte ring",
+      "metal": "Gold",
+      "gem": "Zenyte",
+      "type": "ring",
+      "level": 89,
+      "xp": 150,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "itemId": 19538,
+      "enchant": {
+        "spell": "Lvl-7 Enchant",
+        "magicLevel": 93,
+        "magicXp": 110,
+        "runes": [
+          {
+            "item": "Blood rune",
+            "itemId": 565,
+            "quantity": 20
+          },
+          {
+            "item": "Soul rune",
+            "itemId": 566,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Ring of suffering",
+        "itemId": 19550,
+        "note": null,
+        "wikiPage": "Ring of suffering"
+      },
+      "wikiPage": "Zenyte ring"
+    },
+    {
+      "id": "zenyte-necklace",
+      "name": "Zenyte necklace",
+      "metal": "Gold",
+      "gem": "Zenyte",
+      "type": "necklace",
+      "level": 92,
+      "xp": 165,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "itemId": 19535,
+      "enchant": {
+        "spell": "Lvl-7 Enchant",
+        "magicLevel": 93,
+        "magicXp": 110,
+        "runes": [
+          {
+            "item": "Blood rune",
+            "itemId": 565,
+            "quantity": 20
+          },
+          {
+            "item": "Soul rune",
+            "itemId": 566,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Necklace of anguish",
+        "itemId": 19547,
+        "note": null,
+        "wikiPage": "Necklace of anguish"
+      },
+      "wikiPage": "Zenyte necklace"
+    },
+    {
+      "id": "zenyte-bracelet",
+      "name": "Zenyte bracelet",
+      "metal": "Gold",
+      "gem": "Zenyte",
+      "type": "bracelet",
+      "level": 95,
+      "xp": 180,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "itemId": 19532,
+      "enchant": {
+        "spell": "Lvl-7 Enchant",
+        "magicLevel": 93,
+        "magicXp": 110,
+        "runes": [
+          {
+            "item": "Blood rune",
+            "itemId": 565,
+            "quantity": 20
+          },
+          {
+            "item": "Soul rune",
+            "itemId": 566,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Tormented bracelet",
+        "itemId": 19544,
+        "note": null,
+        "wikiPage": "Tormented bracelet"
+      },
+      "wikiPage": "Zenyte bracelet"
+    },
+    {
+      "id": "zenyte-amulet-u",
+      "name": "Zenyte amulet (u)",
+      "metal": "Gold",
+      "gem": "Zenyte",
+      "type": "amulet",
+      "level": 98,
+      "xp": 200,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        }
+      ],
+      "itemId": 19501,
+      "enchant": null,
+      "wikiPage": "Zenyte amulet (u)"
+    },
+    {
+      "id": "zenyte-amulet",
+      "name": "Zenyte amulet",
+      "metal": "Gold",
+      "gem": "Zenyte",
+      "type": "amulet",
+      "level": 98,
+      "xp": 204,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        },
+        {
+          "item": "Zenyte",
+          "itemId": 19493,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 19541,
+      "enchant": {
+        "spell": "Lvl-7 Enchant",
+        "magicLevel": 93,
+        "magicXp": 110,
+        "runes": [
+          {
+            "item": "Blood rune",
+            "itemId": 565,
+            "quantity": 20
+          },
+          {
+            "item": "Soul rune",
+            "itemId": 566,
+            "quantity": 20
+          },
+          {
+            "item": "Cosmic rune",
+            "itemId": 564,
+            "quantity": 1
+          }
+        ],
+        "item": "Amulet of torture",
+        "itemId": 19553,
+        "note": null,
+        "wikiPage": "Amulet of torture"
+      },
+      "wikiPage": "Zenyte amulet"
+    },
+    {
+      "id": "unstrung-symbol",
+      "name": "Unstrung symbol",
+      "metal": "Silver",
+      "gem": null,
+      "type": "symbol",
+      "level": 16,
+      "xp": 50,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1714,
+      "enchant": null,
+      "wikiPage": "Unstrung symbol"
+    },
+    {
+      "id": "unblessed-symbol",
+      "name": "Unblessed symbol",
+      "metal": "Silver",
+      "gem": null,
+      "type": "symbol",
+      "level": 16,
+      "xp": 54,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1716,
+      "enchant": null,
+      "wikiPage": "Unblessed symbol"
+    },
+    {
+      "id": "unstrung-emblem",
+      "name": "Unstrung emblem",
+      "metal": "Silver",
+      "gem": null,
+      "type": "symbol",
+      "level": 17,
+      "xp": 50,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1720,
+      "enchant": null,
+      "wikiPage": "Unstrung emblem"
+    },
+    {
+      "id": "unpowered-symbol",
+      "name": "Unpowered symbol",
+      "metal": "Silver",
+      "gem": null,
+      "type": "symbol",
+      "level": 17,
+      "xp": 54,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        },
+        {
+          "item": "Ball of wool",
+          "itemId": 1759,
+          "quantity": 1
+        }
+      ],
+      "itemId": 1722,
+      "enchant": null,
+      "wikiPage": "Unpowered symbol"
+    },
+    {
+      "id": "tiara",
+      "name": "Tiara",
+      "metal": "Silver",
+      "gem": null,
+      "type": "tiara",
+      "level": 23,
+      "xp": 52.5,
+      "members": false,
+      "inputs": [
+        {
+          "item": "Silver bar",
+          "itemId": 2355,
+          "quantity": 1
+        }
+      ],
+      "itemId": 5525,
+      "enchant": null,
+      "wikiPage": "Tiara"
+    },
+    {
+      "id": "gold-tiara",
+      "name": "Gold tiara",
+      "metal": "Gold",
+      "gem": null,
+      "type": "tiara",
+      "level": 42,
+      "xp": 35,
+      "members": true,
+      "inputs": [
+        {
+          "item": "Gold bar",
+          "itemId": 2357,
+          "quantity": 1
+        }
+      ],
+      "itemId": 26788,
+      "enchant": null,
+      "wikiPage": "Gold tiara"
+    }
+  ]
+}

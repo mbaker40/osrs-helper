@@ -1,0 +1,1206 @@
+{
+  "skill": "crafting",
+  "syncedAt": "2026-12-15T23:46:52.862Z",
+  "sources": [
+    {
+      "label": "Crafting",
+      "url": "https://oldschool.runescape.wiki/w/Crafting?action=raw"
+    },
+    {
+      "label": "Tanner",
+      "url": "https://oldschool.runescape.wiki/w/Tanner?action=raw"
+    },
+    {
+      "label": "Tan Leather",
+      "url": "https://oldschool.runescape.wiki/w/Tan_Leather?action=raw"
+    },
+    {
+      "label": "Cured yak-hide",
+      "url": "https://oldschool.runescape.wiki/w/Cured_yak-hide?action=raw"
+    },
+    {
+      "label": "Thread",
+      "url": "https://oldschool.runescape.wiki/w/Thread?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "tannerGroups": [
+    {
+      "id": "standard",
+      "name": "Standard tanners",
+      "tanners": [
+        {
+          "name": "Ellis",
+          "location": "Al Kharid",
+          "requirement": null,
+          "wikiPage": "Ellis"
+        },
+        {
+          "name": "Tanner",
+          "location": "Crafting Guild",
+          "requirement": "Crafting 40",
+          "wikiPage": "Tanner (Crafting Guild)"
+        },
+        {
+          "name": "Leatherworker",
+          "location": "Ranging Guild",
+          "requirement": "Ranged 40",
+          "wikiPage": "Leatherworker"
+        },
+        {
+          "name": "Mary",
+          "location": "Kebos Lowlands",
+          "requirement": "Getting Ahead",
+          "wikiPage": "Mary (Kebos Lowlands)"
+        }
+      ]
+    },
+    {
+      "id": "higher",
+      "name": "Sbott and Chouani",
+      "tanners": [
+        {
+          "name": "Sbott",
+          "location": "Canifis",
+          "requirement": null,
+          "wikiPage": "Sbott"
+        },
+        {
+          "name": "Chouani",
+          "location": "Auburnvale",
+          "requirement": "Children of the Sun",
+          "wikiPage": "Chouani"
+        }
+      ]
+    },
+    {
+      "id": "eodan",
+      "name": "Eodan",
+      "tanners": [
+        {
+          "name": "Eodan",
+          "location": "Crypt of the Moon (Forthos Dungeon)",
+          "requirement": null,
+          "wikiPage": "Eodan"
+        }
+      ]
+    },
+    {
+      "id": "thakkrad-sigmundson",
+      "name": "Thakkrad Sigmundson",
+      "tanners": [
+        {
+          "name": "Thakkrad Sigmundson",
+          "location": "Neitiznot",
+          "requirement": "The Fremennik Isles (partial)",
+          "wikiPage": "Thakkrad Sigmundson"
+        }
+      ]
+    }
+  ],
+  "spell": {
+    "name": "Tan Leather",
+    "magicLevel": 78,
+    "magicXp": 81,
+    "hidesPerCast": 5,
+    "requirement": "Hard Fremennik Diary",
+    "runes": [
+      {
+        "item": "Astral rune",
+        "itemId": 9075,
+        "quantity": 2
+      },
+      {
+        "item": "Nature rune",
+        "itemId": 561,
+        "quantity": 1
+      },
+      {
+        "item": "Fire rune",
+        "itemId": 554,
+        "quantity": 5
+      }
+    ],
+    "wikiPage": "Tan Leather"
+  },
+  "leathers": [
+    {
+      "id": "leather",
+      "name": "Leather",
+      "itemId": 1741,
+      "hides": [
+        {
+          "hide": "Cowhide",
+          "hideItemId": 1739,
+          "wikiPage": "Cowhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 1,
+              "coinsHigh": 1
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 2,
+              "coinsHigh": 2
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 2,
+              "coinsHigh": 10
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Leather"
+    },
+    {
+      "id": "hard-leather",
+      "name": "Hard leather",
+      "itemId": 1743,
+      "hides": [
+        {
+          "hide": "Cowhide",
+          "hideItemId": 1739,
+          "wikiPage": "Cowhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 3,
+              "coinsHigh": 3
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 5,
+              "coinsHigh": 5
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 6,
+              "coinsHigh": 30
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Hard leather"
+    },
+    {
+      "id": "snakeskin",
+      "name": "Snakeskin",
+      "itemId": 6289,
+      "hides": [
+        {
+          "hide": "Snake hide",
+          "hideItemId": 6287,
+          "wikiPage": "Snake hide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 15,
+              "coinsHigh": 15
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 25,
+              "coinsHigh": 25
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 30,
+              "coinsHigh": 150
+            }
+          ],
+          "spell": true
+        },
+        {
+          "hide": "Snake hide (swamp)",
+          "hideItemId": 7801,
+          "wikiPage": "Snake hide (swamp)",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 20,
+              "coinsHigh": 20
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 45,
+              "coinsHigh": 45
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 40,
+              "coinsHigh": 200
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Snakeskin"
+    },
+    {
+      "id": "green-dragon-leather",
+      "name": "Green dragon leather",
+      "itemId": 1745,
+      "hides": [
+        {
+          "hide": "Green dragonhide",
+          "hideItemId": 1753,
+          "wikiPage": "Green dragonhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 20,
+              "coinsHigh": 20
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 45,
+              "coinsHigh": 45
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 40,
+              "coinsHigh": 200
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Green dragon leather"
+    },
+    {
+      "id": "blue-dragon-leather",
+      "name": "Blue dragon leather",
+      "itemId": 2505,
+      "hides": [
+        {
+          "hide": "Blue dragonhide",
+          "hideItemId": 1751,
+          "wikiPage": "Blue dragonhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 20,
+              "coinsHigh": 20
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 45,
+              "coinsHigh": 45
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 40,
+              "coinsHigh": 200
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Blue dragon leather"
+    },
+    {
+      "id": "red-dragon-leather",
+      "name": "Red dragon leather",
+      "itemId": 2507,
+      "hides": [
+        {
+          "hide": "Red dragonhide",
+          "hideItemId": 1749,
+          "wikiPage": "Red dragonhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 20,
+              "coinsHigh": 20
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 45,
+              "coinsHigh": 45
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 40,
+              "coinsHigh": 200
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Red dragon leather"
+    },
+    {
+      "id": "black-dragon-leather",
+      "name": "Black dragon leather",
+      "itemId": 2509,
+      "hides": [
+        {
+          "hide": "Black dragonhide",
+          "hideItemId": 1747,
+          "wikiPage": "Black dragonhide",
+          "fees": [
+            {
+              "groupId": "standard",
+              "coinsLow": 20,
+              "coinsHigh": 20
+            },
+            {
+              "groupId": "higher",
+              "coinsLow": 45,
+              "coinsHigh": 45
+            },
+            {
+              "groupId": "eodan",
+              "coinsLow": 40,
+              "coinsHigh": 200
+            }
+          ],
+          "spell": true
+        }
+      ],
+      "wikiPage": "Black dragon leather"
+    },
+    {
+      "id": "cured-yak-hide",
+      "name": "Cured yak-hide",
+      "itemId": 10820,
+      "hides": [
+        {
+          "hide": "Yak-hide",
+          "hideItemId": 10818,
+          "wikiPage": "Yak-hide",
+          "fees": [
+            {
+              "groupId": "thakkrad-sigmundson",
+              "coinsLow": 5,
+              "coinsHigh": 5
+            }
+          ],
+          "spell": false
+        }
+      ],
+      "wikiPage": "Cured yak-hide"
+    },
+    {
+      "id": "hueycoatl-hide",
+      "name": "Hueycoatl hide",
+      "itemId": 30085,
+      "hides": [],
+      "wikiPage": "Hueycoatl hide"
+    }
+  ],
+  "items": [
+    {
+      "id": "leather-gloves",
+      "name": "Leather gloves",
+      "category": "Leather",
+      "level": 1,
+      "xp": 13.8,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1059,
+      "wikiPage": "Leather gloves"
+    },
+    {
+      "id": "leather-boots",
+      "name": "Leather boots",
+      "category": "Leather",
+      "level": 7,
+      "xp": 16.3,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1061,
+      "wikiPage": "Leather boots"
+    },
+    {
+      "id": "leather-cowl",
+      "name": "Leather cowl",
+      "category": "Leather",
+      "level": 9,
+      "xp": 18.5,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1167,
+      "wikiPage": "Leather cowl"
+    },
+    {
+      "id": "leather-vambraces",
+      "name": "Leather vambraces",
+      "category": "Leather",
+      "level": 11,
+      "xp": 22,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1063,
+      "wikiPage": "Leather vambraces"
+    },
+    {
+      "id": "leather-body",
+      "name": "Leather body",
+      "category": "Leather",
+      "level": 14,
+      "xp": 25,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1129,
+      "wikiPage": "Leather body"
+    },
+    {
+      "id": "leather-chaps",
+      "name": "Leather chaps",
+      "category": "Leather",
+      "level": 18,
+      "xp": 27,
+      "members": false,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1095,
+      "wikiPage": "Leather chaps"
+    },
+    {
+      "id": "hardleather-body",
+      "name": "Hardleather body",
+      "category": "Leather",
+      "level": 28,
+      "xp": 35,
+      "members": false,
+      "leatherId": "hard-leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1131,
+      "wikiPage": "Hardleather body"
+    },
+    {
+      "id": "coif",
+      "name": "Coif",
+      "category": "Leather",
+      "level": 38,
+      "xp": 37,
+      "members": true,
+      "leatherId": "leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1169,
+      "wikiPage": "Coif"
+    },
+    {
+      "id": "hard-leather-shield",
+      "name": "Hard leather shield",
+      "category": "Leather",
+      "level": 41,
+      "xp": 70,
+      "members": true,
+      "leatherId": "hard-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Oak shield",
+          "itemId": 22251,
+          "quantity": 1
+        },
+        {
+          "item": "Bronze nails",
+          "itemId": 4819,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22269,
+      "wikiPage": "Hard leather shield"
+    },
+    {
+      "id": "green-dhide-vambraces",
+      "name": "Green d'hide vambraces",
+      "category": "Dragonhide",
+      "level": 57,
+      "xp": 62,
+      "members": true,
+      "leatherId": "green-dragon-leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1065,
+      "wikiPage": "Green d'hide vambraces"
+    },
+    {
+      "id": "green-dhide-chaps",
+      "name": "Green d'hide chaps",
+      "category": "Dragonhide",
+      "level": 60,
+      "xp": 124,
+      "members": true,
+      "leatherId": "green-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1099,
+      "wikiPage": "Green d'hide chaps"
+    },
+    {
+      "id": "green-dhide-shield",
+      "name": "Green d'hide shield",
+      "category": "Dragonhide",
+      "level": 62,
+      "xp": 124,
+      "members": true,
+      "leatherId": "green-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Maple shield",
+          "itemId": 22257,
+          "quantity": 1
+        },
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22275,
+      "wikiPage": "Green d'hide shield"
+    },
+    {
+      "id": "green-dhide-body",
+      "name": "Green d'hide body",
+      "category": "Dragonhide",
+      "level": 63,
+      "xp": 186,
+      "members": true,
+      "leatherId": "green-dragon-leather",
+      "leatherQuantity": 3,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 1135,
+      "wikiPage": "Green d'hide body"
+    },
+    {
+      "id": "blue-dhide-vambraces",
+      "name": "Blue d'hide vambraces",
+      "category": "Dragonhide",
+      "level": 66,
+      "xp": 70,
+      "members": true,
+      "leatherId": "blue-dragon-leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2487,
+      "wikiPage": "Blue d'hide vambraces"
+    },
+    {
+      "id": "blue-dhide-chaps",
+      "name": "Blue d'hide chaps",
+      "category": "Dragonhide",
+      "level": 68,
+      "xp": 140,
+      "members": true,
+      "leatherId": "blue-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2493,
+      "wikiPage": "Blue d'hide chaps"
+    },
+    {
+      "id": "blue-dhide-shield",
+      "name": "Blue d'hide shield",
+      "category": "Dragonhide",
+      "level": 69,
+      "xp": 140,
+      "members": true,
+      "leatherId": "blue-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Yew shield",
+          "itemId": 22260,
+          "quantity": 1
+        },
+        {
+          "item": "Mithril nails",
+          "itemId": 4822,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22278,
+      "wikiPage": "Blue d'hide shield"
+    },
+    {
+      "id": "blue-dhide-body",
+      "name": "Blue d'hide body",
+      "category": "Dragonhide",
+      "level": 71,
+      "xp": 210,
+      "members": true,
+      "leatherId": "blue-dragon-leather",
+      "leatherQuantity": 3,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2499,
+      "wikiPage": "Blue d'hide body"
+    },
+    {
+      "id": "red-dhide-vambraces",
+      "name": "Red d'hide vambraces",
+      "category": "Dragonhide",
+      "level": 73,
+      "xp": 78,
+      "members": true,
+      "leatherId": "red-dragon-leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2489,
+      "wikiPage": "Red d'hide vambraces"
+    },
+    {
+      "id": "red-dhide-chaps",
+      "name": "Red d'hide chaps",
+      "category": "Dragonhide",
+      "level": 75,
+      "xp": 156,
+      "members": true,
+      "leatherId": "red-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2495,
+      "wikiPage": "Red d'hide chaps"
+    },
+    {
+      "id": "red-dhide-shield",
+      "name": "Red d'hide shield",
+      "category": "Dragonhide",
+      "level": 76,
+      "xp": 156,
+      "members": true,
+      "leatherId": "red-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Magic shield",
+          "itemId": 22263,
+          "quantity": 1
+        },
+        {
+          "item": "Adamantite nails",
+          "itemId": 4823,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22281,
+      "wikiPage": "Red d'hide shield"
+    },
+    {
+      "id": "red-dhide-body",
+      "name": "Red d'hide body",
+      "category": "Dragonhide",
+      "level": 77,
+      "xp": 234,
+      "members": true,
+      "leatherId": "red-dragon-leather",
+      "leatherQuantity": 3,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2501,
+      "wikiPage": "Red d'hide body"
+    },
+    {
+      "id": "black-dhide-vambraces",
+      "name": "Black d'hide vambraces",
+      "category": "Dragonhide",
+      "level": 79,
+      "xp": 86,
+      "members": true,
+      "leatherId": "black-dragon-leather",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2491,
+      "wikiPage": "Black d'hide vambraces"
+    },
+    {
+      "id": "black-dhide-chaps",
+      "name": "Black d'hide chaps",
+      "category": "Dragonhide",
+      "level": 82,
+      "xp": 172,
+      "members": true,
+      "leatherId": "black-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2497,
+      "wikiPage": "Black d'hide chaps"
+    },
+    {
+      "id": "black-dhide-shield",
+      "name": "Black d'hide shield",
+      "category": "Dragonhide",
+      "level": 83,
+      "xp": 172,
+      "members": true,
+      "leatherId": "black-dragon-leather",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Redwood shield",
+          "itemId": 22266,
+          "quantity": 1
+        },
+        {
+          "item": "Rune nails",
+          "itemId": 4824,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22284,
+      "wikiPage": "Black d'hide shield"
+    },
+    {
+      "id": "black-dhide-body",
+      "name": "Black d'hide body",
+      "category": "Dragonhide",
+      "level": 84,
+      "xp": 258,
+      "members": true,
+      "leatherId": "black-dragon-leather",
+      "leatherQuantity": 3,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 2503,
+      "wikiPage": "Black d'hide body"
+    },
+    {
+      "id": "broodoo-shield-combat",
+      "name": "Broodoo shield (combat)",
+      "category": "Snakeskin",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Tribal mask (combat)",
+          "itemId": 6339,
+          "quantity": 1
+        },
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 8
+        }
+      ],
+      "itemId": 6279,
+      "wikiPage": "Broodoo shield (combat)"
+    },
+    {
+      "id": "broodoo-shield-disease",
+      "name": "Broodoo shield (disease)",
+      "category": "Snakeskin",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Tribal mask (disease)",
+          "itemId": 6337,
+          "quantity": 1
+        },
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 8
+        }
+      ],
+      "itemId": 6257,
+      "wikiPage": "Broodoo shield (disease)"
+    },
+    {
+      "id": "broodoo-shield-poison",
+      "name": "Broodoo shield (poison)",
+      "category": "Snakeskin",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Tribal mask (poison)",
+          "itemId": 6335,
+          "quantity": 1
+        },
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 8
+        }
+      ],
+      "itemId": 6235,
+      "wikiPage": "Broodoo shield (poison)"
+    },
+    {
+      "id": "snakeskin-boots",
+      "name": "Snakeskin boots",
+      "category": "Snakeskin",
+      "level": 45,
+      "xp": 30,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 6,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 6328,
+      "wikiPage": "Snakeskin boots"
+    },
+    {
+      "id": "snakeskin-vambraces",
+      "name": "Snakeskin vambraces",
+      "category": "Snakeskin",
+      "level": 47,
+      "xp": 35,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 8,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 6330,
+      "wikiPage": "Snakeskin vambraces"
+    },
+    {
+      "id": "snakeskin-bandana",
+      "name": "Snakeskin bandana",
+      "category": "Snakeskin",
+      "level": 48,
+      "xp": 45,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 5,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 6326,
+      "wikiPage": "Snakeskin bandana"
+    },
+    {
+      "id": "snakeskin-chaps",
+      "name": "Snakeskin chaps",
+      "category": "Snakeskin",
+      "level": 51,
+      "xp": 50,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 12,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 6324,
+      "wikiPage": "Snakeskin chaps"
+    },
+    {
+      "id": "snakeskin-body",
+      "name": "Snakeskin body",
+      "category": "Snakeskin",
+      "level": 53,
+      "xp": 55,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 15,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 6322,
+      "wikiPage": "Snakeskin body"
+    },
+    {
+      "id": "snakeskin-shield",
+      "name": "Snakeskin shield",
+      "category": "Snakeskin",
+      "level": 56,
+      "xp": 100,
+      "members": true,
+      "leatherId": "snakeskin",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Willow shield",
+          "itemId": 22254,
+          "quantity": 1
+        },
+        {
+          "item": "Iron nails",
+          "itemId": 4820,
+          "quantity": 15
+        }
+      ],
+      "itemId": 22272,
+      "wikiPage": "Snakeskin shield"
+    },
+    {
+      "id": "yak-hide-armour-legs",
+      "name": "Yak-hide armour (legs)",
+      "category": "Yak-hide",
+      "level": 43,
+      "xp": 32,
+      "members": true,
+      "leatherId": "cured-yak-hide",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 10824,
+      "wikiPage": "Yak-hide armour (legs)"
+    },
+    {
+      "id": "yak-hide-armour-top",
+      "name": "Yak-hide armour (top)",
+      "category": "Yak-hide",
+      "level": 46,
+      "xp": 32,
+      "members": true,
+      "leatherId": "cured-yak-hide",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 10822,
+      "wikiPage": "Yak-hide armour (top)"
+    },
+    {
+      "id": "hueycoatl-hide-vambraces",
+      "name": "Hueycoatl hide vambraces",
+      "category": "Hueycoatl hide",
+      "level": 76,
+      "xp": 95,
+      "members": true,
+      "leatherId": "hueycoatl-hide",
+      "leatherQuantity": 1,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 30082,
+      "wikiPage": "Hueycoatl hide vambraces"
+    },
+    {
+      "id": "hueycoatl-hide-coif",
+      "name": "Hueycoatl hide coif",
+      "category": "Hueycoatl hide",
+      "level": 76,
+      "xp": 190,
+      "members": true,
+      "leatherId": "hueycoatl-hide",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 30073,
+      "wikiPage": "Hueycoatl hide coif"
+    },
+    {
+      "id": "hueycoatl-hide-chaps",
+      "name": "Hueycoatl hide chaps",
+      "category": "Hueycoatl hide",
+      "level": 77,
+      "xp": 190,
+      "members": true,
+      "leatherId": "hueycoatl-hide",
+      "leatherQuantity": 2,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 30079,
+      "wikiPage": "Hueycoatl hide chaps"
+    },
+    {
+      "id": "hueycoatl-hide-body",
+      "name": "Hueycoatl hide body",
+      "category": "Hueycoatl hide",
+      "level": 78,
+      "xp": 285,
+      "members": true,
+      "leatherId": "hueycoatl-hide",
+      "leatherQuantity": 3,
+      "otherInputs": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 0.2
+        }
+      ],
+      "itemId": 30076,
+      "wikiPage": "Hueycoatl hide body"
+    }
+  ]
+}

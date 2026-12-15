@@ -35,6 +35,7 @@
     "sync:magic": "pnpm --filter server sync:magic",
     "sync:hitpoints": "pnpm --filter server sync:hitpoints",
     "sync:slayer": "pnpm --filter server sync:slayer",
+    "sync:crafting": "pnpm --filter server sync:crafting",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

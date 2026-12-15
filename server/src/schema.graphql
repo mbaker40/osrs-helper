@@ -66,6 +66,8 @@ type Query {
   hitpointsHub: HitpointsHub!
   "Slayer unique tabs: masters and their task lists, the reward shop, and reward points."
   slayerHub: SlayerHub!
+  "Crafting unique tabs: jewellery, hides and leather, and gems."
+  craftingHub: CraftingHub!
 }
 
 enum AccountType {
@@ -2460,4 +2462,181 @@ type SlayerPointDiary {
   "Diary tier id, as in SkillHub.diaries."
   id: ID!
   name: String!
+}
+
+type CraftingHub {
+  jewellery: CraftingJewellery!
+  hides: CraftingHides!
+  gems: CraftingGems!
+}
+
+type CraftingJewellery {
+  "When the snapshot was synced. Null until `pnpm sync:crafting` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Grouped by gem, plain gold first, in the Wiki's order."
+  items: [CraftingJewelleryItem!]!
+}
+
+type CraftingJewelleryItem {
+  id: ID!
+  name: String!
+  "Gold or Silver."
+  metal: String!
+  gem: String
+  "ring, necklace, bracelet, amulet, symbol or tiara."
+  type: String!
+  level: Int!
+  "Crafting XP for every step, stringing included."
+  xp: Float!
+  members: Boolean!
+  "Bar, gem and string for one item."
+  inputs: [ItemQty!]!
+  "Inputs at the instant-buy price. Null when any has no price."
+  materialCost: Float
+  itemId: Int
+  price: ItemPrice
+  enchant: CraftingEnchant
+  wikiUrl: String!
+}
+
+"What the matching enchanting spell makes."
+type CraftingEnchant {
+  spell: String!
+  magicLevel: Int!
+  magicXp: Float!
+  "Runes for one cast, which enchants one item."
+  runes: [ItemQty!]!
+  "Runes at the instant-buy price. Null when any has no price."
+  runeCost: Float
+  item: String!
+  itemId: Int
+  price: ItemPrice
+  "What else the enchanted item needs, from the Wiki's footnote."
+  note: String
+  wikiUrl: String!
+}
+
+type CraftingHides {
+  syncedAt: String
+  sources: [DataSource!]!
+  tannerGroups: [CraftingTannerGroup!]!
+  "The Tan Leather spell. Null until synced."
+  spell: CraftingTanSpell
+  leathers: [CraftingLeather!]!
+  items: [CraftingHideItem!]!
+}
+
+"Tanners who charge the same."
+type CraftingTannerGroup {
+  id: ID!
+  name: String!
+  tanners: [CraftingTanner!]!
+}
+
+type CraftingTanner {
+  name: String!
+  location: String!
+  "What it takes to use this tanner. Null when anyone can."
+  requirement: String
+  wikiUrl: String!
+}
+
+type CraftingTanSpell {
+  name: String!
+  magicLevel: Int!
+  magicXp: Float!
+  hidesPerCast: Int!
+  requirement: String!
+  runes: [ItemQty!]!
+  "Runes for one cast at the instant-buy price. Null when any has no price."
+  runeCost: Float
+  wikiUrl: String!
+}
+
+type CraftingLeather {
+  id: ID!
+  name: String!
+  itemId: Int
+  price: ItemPrice
+  "Hides that become this leather. Empty for a hide used as it is."
+  hides: [CraftingHideSource!]!
+  wikiUrl: String!
+}
+
+type CraftingHideSource {
+  hide: String!
+  hideItemId: Int
+  price: ItemPrice
+  fees: [CraftingTanFee!]!
+  "Whether Tan Leather works on it."
+  spell: Boolean!
+  wikiUrl: String!
+}
+
+"Coins per hide. A range is the price with every diary tier done, and with none."
+type CraftingTanFee {
+  groupId: ID!
+  coinsLow: Int!
+  coinsHigh: Int!
+}
+
+type CraftingHideItem {
+  id: ID!
+  name: String!
+  category: String!
+  level: Int!
+  xp: Float!
+  members: Boolean!
+  leatherId: ID!
+  leatherQuantity: Int!
+  "Thread, or a wooden shield and nails."
+  otherInputs: [ItemQty!]!
+  "Other inputs at the instant-buy price. Null when any has no price."
+  otherCost: Float
+  itemId: Int
+  price: ItemPrice
+  wikiUrl: String!
+}
+
+type CraftingGems {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Lowest level first."
+  gems: [CraftingGem!]!
+}
+
+type CraftingGem {
+  id: ID!
+  name: String!
+  itemId: Int
+  price: ItemPrice
+  uncut: String!
+  uncutItemId: Int
+  uncutPrice: ItemPrice
+  level: Int!
+  xp: Float!
+  members: Boolean!
+  "Only gems that can be crushed."
+  crush: CraftingGemCrush
+  "Null when the gem makes no bolt tips."
+  boltTips: CraftingBoltTips
+  wikiUrl: String!
+}
+
+"Success-chart values at levels 1 and 99, out of 256."
+type CraftingGemCrush {
+  "XP for a gem that is crushed."
+  xp: Float!
+  low: Int!
+  high: Int!
+}
+
+type CraftingBoltTips {
+  item: String!
+  itemId: Int
+  "Tips from one cut gem."
+  quantity: Int!
+  fletchingLevel: Int!
+  price: ItemPrice
 }

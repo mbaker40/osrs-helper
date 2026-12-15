@@ -34,6 +34,9 @@ import {
   type SlayerMastersSnapshot,
   type SlayerRewardsSnapshot,
   type SlayerPointsSnapshot,
+  type CraftingJewellerySnapshot,
+  type CraftingHidesSnapshot,
+  type CraftingGemsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -271,6 +274,18 @@ export function loadSlayerRewards(): SlayerRewardsSnapshot | null {
 
 export function loadSlayerPoints(): SlayerPointsSnapshot | null {
   return read<SlayerPointsSnapshot>('skills/slayer/points.json');
+}
+
+export function loadCraftingJewellery(): CraftingJewellerySnapshot | null {
+  return read<CraftingJewellerySnapshot>('skills/crafting/jewellery.json');
+}
+
+export function loadCraftingHides(): CraftingHidesSnapshot | null {
+  return read<CraftingHidesSnapshot>('skills/crafting/hides.json');
+}
+
+export function loadCraftingGems(): CraftingGemsSnapshot | null {
+  return read<CraftingGemsSnapshot>('skills/crafting/gems.json');
 }
 
 export interface SnapshotInfo {
@@ -558,6 +573,23 @@ export function listSnapshots(): SnapshotInfo[] {
       syncedAt: slayerPoints.syncedAt,
       rows: slayerPoints.masters.length,
     });
+  const jewellery = loadCraftingJewellery();
+  if (jewellery)
+    out.push({
+      name: 'skills/crafting/jewellery',
+      syncedAt: jewellery.syncedAt,
+      rows: jewellery.items.length,
+    });
+  const hides = loadCraftingHides();
+  if (hides)
+    out.push({
+      name: 'skills/crafting/hides',
+      syncedAt: hides.syncedAt,
+      rows: hides.leathers.length + hides.items.length,
+    });
+  const gems = loadCraftingGems();
+  if (gems)
+    out.push({ name: 'skills/crafting/gems', syncedAt: gems.syncedAt, rows: gems.gems.length });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

@@ -1968,3 +1968,146 @@ export interface SlayerPointsSnapshot {
   milestones: SlayerPointMilestone[];
   masters: SlayerPointMasterRow[];
 }
+
+/* ---------- Crafting unique tabs (pnpm sync:crafting) ---------- */
+
+export type CraftingJewelleryType =
+  'ring' | 'necklace' | 'bracelet' | 'amulet' | 'symbol' | 'tiara';
+
+/** What one enchanting spell does to a piece of jewellery. */
+export interface CraftingEnchant {
+  spell: string;
+  magicLevel: number;
+  magicXp: number;
+  /** Runes for one cast, which enchants one item. */
+  runes: ItemQty[];
+  /** The enchanted item, in the Grand Exchange's spelling when it is sold there. */
+  item: string;
+  itemId: number | null;
+  /** The Wiki's footnote, e.g. a quest the enchanted item needs. */
+  note: string | null;
+  wikiPage: string;
+}
+
+export interface CraftingJewelleryRow {
+  id: string;
+  name: string;
+  metal: 'Gold' | 'Silver';
+  gem: string | null;
+  type: CraftingJewelleryType;
+  level: number;
+  /** Every Crafting step: a strung amulet includes the XP for stringing it. */
+  xp: number;
+  members: boolean;
+  /** Bars, gem and string for one item. */
+  inputs: ItemQty[];
+  itemId: number | null;
+  enchant: CraftingEnchant | null;
+  wikiPage: string;
+}
+
+export interface CraftingJewellerySnapshot {
+  skill: 'crafting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  items: CraftingJewelleryRow[];
+}
+
+/** Tanners who charge the same. */
+export interface CraftingTannerGroup {
+  id: string;
+  name: string;
+  tanners: {
+    name: string;
+    location: string;
+    /** What it takes to use this tanner, e.g. "Crafting 40". Null when anyone can. */
+    requirement: string | null;
+    wikiPage: string;
+  }[];
+}
+
+/** One hide that can be turned into a leather. */
+export interface CraftingHideSource {
+  hide: string;
+  hideItemId: number | null;
+  wikiPage: string;
+  /** Coins per hide. The range is Eodan's price with every diary tier done, and with none. */
+  fees: { groupId: string; coinsLow: number; coinsHigh: number }[];
+  /** Tan Leather works on it. */
+  spell: boolean;
+}
+
+export interface CraftingLeatherRow {
+  id: string;
+  name: string;
+  itemId: number | null;
+  /** Empty for a hide that is used as it is. */
+  hides: CraftingHideSource[];
+  wikiPage: string;
+}
+
+export interface CraftingTanSpell {
+  name: string;
+  magicLevel: number;
+  magicXp: number;
+  hidesPerCast: number;
+  requirement: string;
+  runes: ItemQty[];
+  wikiPage: string;
+}
+
+export interface CraftingHideItemRow {
+  id: string;
+  name: string;
+  category: string;
+  level: number;
+  xp: number;
+  members: boolean;
+  leatherId: string;
+  leatherQuantity: number;
+  /** Everything else: thread, or a wooden shield and nails. */
+  otherInputs: ItemQty[];
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface CraftingHidesSnapshot {
+  skill: 'crafting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  tannerGroups: CraftingTannerGroup[];
+  spell: CraftingTanSpell;
+  leathers: CraftingLeatherRow[];
+  items: CraftingHideItemRow[];
+}
+
+export interface CraftingGemRow {
+  id: string;
+  name: string;
+  itemId: number | null;
+  uncut: string;
+  uncutItemId: number | null;
+  level: number;
+  xp: number;
+  members: boolean;
+  /**
+   * Only gems that can be crushed. `low` and `high` are the Wiki's success-chart values at levels
+   * 1 and 99, out of 256.
+   */
+  crush: { xp: number; low: number; high: number } | null;
+  /** Bolt tips from one cut gem. Null when the gem makes none. */
+  boltTips: {
+    item: string;
+    itemId: number | null;
+    quantity: number;
+    fletchingLevel: number;
+  } | null;
+  wikiPage: string;
+}
+
+export interface CraftingGemsSnapshot {
+  skill: 'crafting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  gems: CraftingGemRow[];
+}

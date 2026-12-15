@@ -1825,4 +1825,147 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('prices the Crafting hub by Grand Exchange id, never by name alone', async () => {
+    const stamp = { skill: 'crafting' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    // Item ids 231 (300/280 gp) and 451 (11,000 gp) are priced in the fixture price book.
+    const grass = { item: 'Snape grass', itemId: 231, quantity: 2 };
+    const ring = {
+      id: 'ring',
+      name: 'Snape grass',
+      metal: 'Gold' as const,
+      gem: null,
+      type: 'ring' as const,
+      level: 5,
+      xp: 15,
+      members: false,
+      inputs: [grass],
+      itemId: 231,
+      enchant: {
+        spell: 'Lvl-1 Enchant',
+        magicLevel: 7,
+        magicXp: 17.5,
+        runes: [grass, { item: 'Runite ore', itemId: 451, quantity: 1 }],
+        item: 'Snape grass',
+        itemId: null,
+        note: null,
+        wikiPage: 'Ring of recoil',
+      },
+      wikiPage: 'Gold ring',
+    };
+    const r = await run(
+      `{ craftingHub {
+        jewellery { syncedAt items {
+          id materialCost price { low } wikiUrl
+          enchant { runeCost price { low } wikiUrl }
+        } }
+        hides {
+          spell { runeCost }
+          leathers { id price { high } hides { hide price { high } } }
+          items { id otherCost }
+        }
+        gems { gems { id price { low } uncutPrice { high } boltTips { price { low } } } }
+      } }`,
+      fixtureLoaders({
+        loadCraftingJewellery: () => ({ ...stamp, items: [ring] }),
+        loadCraftingHides: () => ({
+          ...stamp,
+          tannerGroups: [],
+          spell: {
+            name: 'Tan Leather',
+            magicLevel: 78,
+            magicXp: 81,
+            hidesPerCast: 5,
+            requirement: 'Hard Fremennik Diary',
+            runes: [grass],
+            wikiPage: 'Tan Leather',
+          },
+          leathers: [
+            {
+              id: 'leather',
+              name: 'Leather',
+              itemId: 451,
+              hides: [
+                { hide: 'Cowhide', hideItemId: 231, wikiPage: 'Cowhide', fees: [], spell: true },
+              ],
+              wikiPage: 'Leather',
+            },
+          ],
+          items: [
+            {
+              id: 'gloves',
+              name: 'Leather gloves',
+              category: 'Leather',
+              level: 1,
+              xp: 13.8,
+              members: false,
+              leatherId: 'leather',
+              leatherQuantity: 1,
+              otherInputs: [grass, { item: 'Unpriced', itemId: null, quantity: 1 }],
+              itemId: null,
+              wikiPage: 'Leather gloves',
+            },
+          ],
+        }),
+        loadCraftingGems: () => ({
+          ...stamp,
+          gems: [
+            {
+              id: 'opal',
+              name: 'Opal',
+              itemId: 231,
+              uncut: 'Uncut opal',
+              uncutItemId: 451,
+              level: 1,
+              xp: 15,
+              members: true,
+              crush: { xp: 3.8, low: 128, high: 250 },
+              boltTips: { item: 'Snape grass', itemId: null, quantity: 12, fletchingLevel: 11 },
+              wikiPage: 'Opal',
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.craftingHub).toEqual({
+      jewellery: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        items: [
+          {
+            id: 'ring',
+            materialCost: 600,
+            price: { low: 280 },
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Gold_ring',
+            enchant: {
+              runeCost: 11600,
+              price: null,
+              wikiUrl: 'https://oldschool.runescape.wiki/w/Ring_of_recoil',
+            },
+          },
+        ],
+      },
+      hides: {
+        spell: { runeCost: 600 },
+        leathers: [
+          {
+            id: 'leather',
+            price: { high: 11000 },
+            hides: [{ hide: 'Cowhide', price: { high: 300 } }],
+          },
+        ],
+        items: [{ id: 'gloves', otherCost: null }],
+      },
+      gems: {
+        gems: [
+          {
+            id: 'opal',
+            price: { low: 280 },
+            uncutPrice: { high: 11000 },
+            boltTips: { price: null },
+          },
+        ],
+      },
+    });
+  });
 });

@@ -56,6 +56,9 @@ import {
   loadSlayerMasters,
   loadSlayerRewards,
   loadSlayerPoints,
+  loadCraftingJewellery,
+  loadCraftingHides,
+  loadCraftingGems,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -111,6 +114,9 @@ const snapshots: SnapshotLoaders = {
   loadSlayerMasters,
   loadSlayerRewards,
   loadSlayerPoints,
+  loadCraftingJewellery,
+  loadCraftingHides,
+  loadCraftingGems,
   listSnapshots,
 };
 
