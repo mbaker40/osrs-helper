@@ -38,5 +38,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'birdhouses', label: 'Bird houses', load: () => import('./hunter/BirdHousesTab') },
     { id: 'areas', label: 'Hunter areas', load: () => import('./hunter/AreasTab') },
   ],
+  agility: [
+    { id: 'courses', label: 'Courses', load: () => import('./agility/CoursesTab') },
+    { id: 'shortcuts', label: 'Shortcuts', load: () => import('./agility/ShortcutsTab') },
+    { id: 'sepulchre', label: 'Sepulchre shop', load: () => import('./agility/SepulchreTab') },
+  ],
   // hub-registry:insert
 };

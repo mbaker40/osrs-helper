@@ -1,0 +1,19 @@
+{
+  "skill": "agility",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "courses",
+      "label": "Courses"
+    },
+    {
+      "id": "shortcuts",
+      "label": "Shortcuts"
+    },
+    {
+      "id": "sepulchre",
+      "label": "Sepulchre shop"
+    }
+  ],
+  "wikiTrainingPage": "Agility training"
+}

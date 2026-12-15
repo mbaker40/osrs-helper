@@ -1,0 +1,618 @@
+{
+  "skill": "agility",
+  "syncedAt": "2026-12-15T22:31:56.963Z",
+  "sources": [
+    {
+      "label": "Agility",
+      "url": "https://oldschool.runescape.wiki/w/Agility?action=raw"
+    },
+    {
+      "label": "Mark of Grace",
+      "url": "https://oldschool.runescape.wiki/w/Mark_of_Grace?action=raw"
+    }
+  ],
+  "courses": [
+    {
+      "id": "gnome-stronghold-agility-course",
+      "name": "Gnome Stronghold Agility Course",
+      "level": 1,
+      "category": "Regular Course",
+      "xpPerHourLow": 10000,
+      "xpPerHourHigh": 10000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "It is impossible to fail any of the obstacles on this course.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 12,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Gnome Stronghold Agility Course"
+    },
+    {
+      "id": "brimhaven-agility-arena",
+      "name": "Brimhaven Agility Arena",
+      "level": 1,
+      "category": "Special Course",
+      "xpPerHourLow": 70000,
+      "xpPerHourHigh": 70000,
+      "rewards": [
+        "Agility arena ticket",
+        "Brimhaven voucher"
+      ],
+      "rewardNote": "This course gives one ticket and one voucher together.",
+      "note": "Some obstacles in the arena require level 20 or 40 Agility to pass.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 8,
+          "high": 8,
+          "approximate": false,
+          "constant": true,
+          "note": "By purchasing Amylase packs from Pirate Jackie the Fruit and selling them to Grace."
+        }
+      ],
+      "wikiPage": "Brimhaven Agility Arena"
+    },
+    {
+      "id": "shayzien-basic-course",
+      "name": "Shayzien Basic Course",
+      "level": 1,
+      "category": "Regular Course",
+      "xpPerHourLow": 10000,
+      "xpPerHourHigh": 10000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "",
+      "marks": [
+        {
+          "variant": null,
+          "low": 7,
+          "high": 9,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Shayzien Basic Course"
+    },
+    {
+      "id": "draynor-village-rooftop-course",
+      "name": "Draynor Village Rooftop Course",
+      "level": 1,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 10000,
+      "xpPerHourHigh": 10000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 13.8,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Draynor Village Rooftop Course"
+    },
+    {
+      "id": "al-kharid-rooftop-course",
+      "name": "Al Kharid Rooftop Course",
+      "level": 20,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 12000,
+      "xpPerHourHigh": 12000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "",
+      "marks": [
+        {
+          "variant": null,
+          "low": 8,
+          "high": 11.5,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Al Kharid Rooftop Course"
+    },
+    {
+      "id": "agility-pyramid",
+      "name": "Agility Pyramid",
+      "level": 30,
+      "category": "Special Course",
+      "xpPerHourLow": 44750,
+      "xpPerHourHigh": 44750,
+      "rewards": [
+        "Pyramid top"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing all obstacles at 75 Agility.",
+      "marks": [],
+      "wikiPage": "Agility Pyramid"
+    },
+    {
+      "id": "varrock-rooftop-course",
+      "name": "Varrock Rooftop Course",
+      "level": 30,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 14000,
+      "xpPerHourHigh": 14000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing all obstacles at 46 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 8,
+          "high": 11.3,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Varrock Rooftop Course"
+    },
+    {
+      "id": "penguin-agility-course",
+      "name": "Penguin Agility Course",
+      "level": 30,
+      "category": "Regular Course",
+      "xpPerHourLow": 30000,
+      "xpPerHourHigh": 30000,
+      "rewards": [],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Cold War. Even at level 99 Agility it is still possible to fail an obstacle. Highest base chance to receieve the giant squirrel.",
+      "marks": [],
+      "wikiPage": "Penguin Agility Course"
+    },
+    {
+      "id": "barbarian-outpost-agility-course",
+      "name": "Barbarian Outpost Agility Course",
+      "level": 35,
+      "category": "Regular Course",
+      "xpPerHourLow": 18200,
+      "xpPerHourHigh": 18200,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Alfred Grimhand's Barcrawl. Players stop failing this course at 93 Agility. Players will also receive 5,000 Strength experience per hour.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 13.5,
+          "high": 15,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Barbarian Outpost Agility Course"
+    },
+    {
+      "id": "canifis-rooftop-course",
+      "name": "Canifis Rooftop Course",
+      "level": 40,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 19200,
+      "xpPerHourHigh": 19200,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Priest in Peril. Players stop failing this course at 64 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 16,
+          "high": 18,
+          "approximate": false,
+          "constant": true,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Canifis Rooftop Course"
+    },
+    {
+      "id": "shayzien-advanced-course",
+      "name": "Shayzien Advanced Course",
+      "level": 45,
+      "category": "Advanced Course",
+      "xpPerHourLow": 30000,
+      "xpPerHourHigh": 30000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "A Crossbow and a Mith Grapple is required to complete this course.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 10,
+          "approximate": true,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Shayzien Advanced Course"
+    },
+    {
+      "id": "ape-atoll-agility-course",
+      "name": "Ape Atoll Agility Course",
+      "level": 48,
+      "category": "Regular Course",
+      "xpPerHourLow": 53300,
+      "xpPerHourHigh": 53300,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Chapter 2 of Monkey Madness I. Players stop failing this course at 75 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 5,
+          "high": 6,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Ape Atoll Agility Course"
+    },
+    {
+      "id": "falador-rooftop-course",
+      "name": "Falador Rooftop Course",
+      "level": 50,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 35000,
+      "xpPerHourHigh": 35000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing this course at 66 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 12.1,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Falador Rooftop Course"
+    },
+    {
+      "id": "colossal-wyrm-agility-course-50",
+      "name": "Colossal Wyrm Agility Course",
+      "level": 50,
+      "category": "Regular Course",
+      "xpPerHourLow": 31000,
+      "xpPerHourHigh": 31000,
+      "rewards": [
+        "Termites"
+      ],
+      "rewardNote": "This course occasionally gives bone shards when receiving termites.",
+      "note": "Completion of Children of the Sun is required to access this course.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 11,
+          "high": 13,
+          "approximate": false,
+          "constant": true,
+          "note": "By purchasing Amylase packs from Worm Tongue and selling them to Grace."
+        }
+      ],
+      "wikiPage": "Colossal Wyrm Agility Course"
+    },
+    {
+      "id": "wilderness-agility-course",
+      "name": "Wilderness Agility Course",
+      "level": 52,
+      "category": "Regular Course",
+      "xpPerHourLow": 66600,
+      "xpPerHourHigh": 66600,
+      "rewards": [
+        "Wilderness agility ticket"
+      ],
+      "rewardNote": "This course gives additional rewards when receiving tickets if a 150,000 coins fee is paid.",
+      "note": "~47,500 XP from the course plus ~19,100 from tickets (when redeeming 101 or more). Level 52 is required to access the course. However, only level 49 is required to pass all obstacles. Even at level 99 Agility it is still possible to fail an obstacle.",
+      "marks": [],
+      "wikiPage": "Wilderness Agility Course"
+    },
+    {
+      "id": "hallowed-sepulchre",
+      "name": "Hallowed Sepulchre",
+      "level": 52,
+      "category": "Special Course",
+      "xpPerHourLow": 81000,
+      "xpPerHourHigh": 81000,
+      "rewards": [
+        "Hallowed mark"
+      ],
+      "rewardNote": "This course gives additional rewards when receiving marks.",
+      "note": "Access to this course requires completion of Sins of the Father. Level 52 is required to access the course. However, level 87 is required to access the deepest floor.",
+      "marks": [],
+      "wikiPage": "Hallowed Sepulchre"
+    },
+    {
+      "id": "werewolf-agility-course",
+      "name": "Werewolf Agility Course",
+      "level": 60,
+      "category": "Regular Course",
+      "xpPerHourLow": 69500,
+      "xpPerHourHigh": 69500,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Creature of Fenkenstrain. With level 80 in Agility and Strength and a weight of 2 kg or lower, this course will never be failed.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 15,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Werewolf Agility Course"
+    },
+    {
+      "id": "seers-village-rooftop-course",
+      "name": "Seers' Village Rooftop Course",
+      "level": 60,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 45600,
+      "xpPerHourHigh": 45600,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Experience rates increase up to 58,900 with the hard tier of Kandarin Diary completed. Players stop failing this course at 79 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 11,
+          "high": 13.8,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "easy diary",
+          "low": 12,
+          "high": 14.4,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "medium diary",
+          "low": 13,
+          "high": 15,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "hard diary",
+          "low": 14,
+          "high": 16.6,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Seers' Village Rooftop Course"
+    },
+    {
+      "id": "colossal-wyrm-agility-course-62",
+      "name": "Colossal Wyrm Agility Course",
+      "level": 62,
+      "category": "Advanced Course",
+      "xpPerHourLow": 44000,
+      "xpPerHourHigh": 44000,
+      "rewards": [
+        "Termites"
+      ],
+      "rewardNote": "This course occasionally gives bone shards when receiving termites.",
+      "note": "Completion of Children of the Sun is required to access this course.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 17,
+          "high": 18,
+          "approximate": false,
+          "constant": true,
+          "note": "By purchasing Amylase packs from Worm Tongue and selling them to Grace."
+        }
+      ],
+      "wikiPage": "Colossal Wyrm Agility Course"
+    },
+    {
+      "id": "prison-of-r-un",
+      "name": "Prison of Ræun",
+      "level": 65,
+      "category": "Special Course",
+      "xpPerHourLow": 84000,
+      "xpPerHourHigh": 84000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "This course gives additional rewards when looting rewards chest and secret chest.",
+      "note": "Access to this course requires completion of The Graveyard.",
+      "marks": [
+        {
+          "variant": "high-intensity",
+          "low": 30,
+          "high": 30,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Prison of Ræun"
+    },
+    {
+      "id": "dorgesh-kaan-agility-course",
+      "name": "Dorgesh-Kaan Agility Course",
+      "level": 70,
+      "category": "Special Course",
+      "xpPerHourLow": 63000,
+      "xpPerHourHigh": 63000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Death to the Dorgeshuun. Even at level 99 Agility it is still possible to fail an obstacle.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 10,
+          "high": 14,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Dorgesh-Kaan Agility Course"
+    },
+    {
+      "id": "pollnivneach-rooftop-course",
+      "name": "Pollnivneach Rooftop Course",
+      "level": 70,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 60000,
+      "xpPerHourHigh": 60000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing this course at 85 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 13,
+          "high": 14,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "hard diary",
+          "low": 16,
+          "high": 18,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Pollnivneach Rooftop Course"
+    },
+    {
+      "id": "prifddinas-agility-course",
+      "name": "Prifddinas Agility Course",
+      "level": 75,
+      "category": "Regular Course",
+      "xpPerHourLow": 66000,
+      "xpPerHourHigh": 66000,
+      "rewards": [
+        "Crystal shard"
+      ],
+      "rewardNote": "",
+      "note": "Access to this course requires completion of Song of the Elves. Players stop failing this course at 91 Agility.",
+      "marks": [],
+      "wikiPage": "Prifddinas Agility Course"
+    },
+    {
+      "id": "rellekka-rooftop-course",
+      "name": "Rellekka Rooftop Course",
+      "level": 80,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 65000,
+      "xpPerHourHigh": 65000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing this course at 85 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 13,
+          "high": 15.5,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "hard diary",
+          "low": 16,
+          "high": 19.5,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Rellekka Rooftop Course"
+    },
+    {
+      "id": "ardougne-rooftop-course",
+      "name": "Ardougne Rooftop Course",
+      "level": 90,
+      "category": "Rooftop Agility Course",
+      "xpPerHourLow": 70000,
+      "xpPerHourHigh": 70000,
+      "rewards": [
+        "Mark of Grace"
+      ],
+      "rewardNote": "",
+      "note": "Players stop failing this course at 95 Agility.",
+      "marks": [
+        {
+          "variant": null,
+          "low": 16,
+          "high": 18.1,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        },
+        {
+          "variant": "elite diary",
+          "low": 22,
+          "high": 22,
+          "approximate": false,
+          "constant": false,
+          "note": ""
+        }
+      ],
+      "wikiPage": "Ardougne Rooftop Course"
+    }
+  ]
+}

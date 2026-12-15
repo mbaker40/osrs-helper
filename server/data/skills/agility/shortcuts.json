@@ -1,0 +1,3528 @@
+{
+  "skill": "agility",
+  "syncedAt": "2026-12-15T22:28:06.437Z",
+  "sources": [
+    {
+      "label": "Shortcuts",
+      "url": "https://oldschool.runescape.wiki/w/Shortcuts?action=raw"
+    }
+  ],
+  "shortcuts": [
+    {
+      "id": "stepping-stone-lumbridge-swamp-caves-1",
+      "name": "Stepping stones",
+      "location": "Lumbridge Swamp Caves stepping stones",
+      "note": "Stepping stones in the central Lumbridge Swamp Caves. This shortcut provides varying experience for success and failure.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 1
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": 1,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Lumbridge Swamp Caves)"
+    },
+    {
+      "id": "crumbling-wall-falador-5",
+      "name": "Crumbling wall",
+      "location": "Falador Agility Shortcut",
+      "note": "Right next to the Falador west bank. Provides easy access to the areas south of Taverley.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "xp": 0.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crumbling wall (Falador)"
+    },
+    {
+      "id": "climbing-rocks-yanille-5",
+      "name": "Climbing rocks",
+      "location": "Yanille",
+      "note": "Not labelled on the map. North-west of Frenita's Cookery Shop in Yanille. One-way out of Yanille.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 5
+            }
+          ]
+        }
+      ],
+      "xp": 25,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Climbing rocks (Yanille)"
+    },
+    {
+      "id": "broken-raft-8",
+      "name": "Broken Raft",
+      "location": "(Mith grapple) Over the River Lum to Al Kharid. Can alternatively be crossed without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "South of Lumbridge. Provides slightly quicker route between Lumbridge Swamp and Al Kharid. Goes both ways.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 8
+            },
+            {
+              "skill": "strength",
+              "level": 19
+            },
+            {
+              "skill": "ranged",
+              "level": 37
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 48
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Broken Raft"
+    },
+    {
+      "id": "rocks-corsair-cove-10",
+      "name": "Rocks",
+      "location": "Corsair Cove shortcut",
+      "note": "Allows access to the rest of Feldip Hills.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 10
+            }
+          ]
+        }
+      ],
+      "xp": 1,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Corsair Cove)"
+    },
+    {
+      "id": "rough-wall-falador-11",
+      "name": "Rough wall",
+      "location": "(Mith grapple) Scale Falador wall. Can alternatively be crossed without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "Allows you to climb the wall north-east of Falador Park. Faster access from Falador east bank to the north entrance of the Dwarven Mine and Barbarian Village.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 11
+            },
+            {
+              "skill": "strength",
+              "level": 37
+            },
+            {
+              "skill": "ranged",
+              "level": 19
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rough wall (Falador)"
+    },
+    {
+      "id": "stepping-stones-western-brimhaven-dungeon-12",
+      "name": "Stepping stones",
+      "location": "Stepping stones in Brimhaven Dungeon",
+      "note": "A quick shortcut deeper into the dungeon. Just west of the entrance. Taking this shortcut toward the entrance does not have an Agility requirement.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 12
+            }
+          ]
+        }
+      ],
+      "xp": 7.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stones (Western Brimhaven Dungeon)"
+    },
+    {
+      "id": "fence-varrock-13",
+      "name": "Fence",
+      "location": "Varrock south fence jump",
+      "note": "Provides a shortcut to and from South Varrock.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 13
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Fence (Varrock)"
+    },
+    {
+      "id": "tight-gap-goblin-village-14",
+      "name": "Tight-gap",
+      "location": "Squeeze through Chaos Temple gap",
+      "note": "Provides a shortcut to and from Burthorpe and the Chaos Temple: located north of Falador, north-west of Goblin Village. (Requires completion of Easy Falador Diary to use).",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 14
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tight-gap (Goblin Village)"
+    },
+    {
+      "id": "pillar-corsair-cove-dungeon-15",
+      "name": "Pillar jump",
+      "location": "Corsair Cove Dungeon shortcut",
+      "note": "Provides access to the Corsair Cove Resource Area. Requires completion of Dragon Slayer I to climb.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 15
+            }
+          ]
+        }
+      ],
+      "xp": 2,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Corsair Cove Dungeon)"
+    },
+    {
+      "id": "rock-slide-cairn-isle-15",
+      "name": "Rock slide",
+      "location": "Cairn Isle rock slide climb",
+      "note": "Allows access to Cairn Isle from Karamja Island and completion of an easy task in the Karamja Achievement Diary.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 15
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rock slide (Cairn Isle)"
+    },
+    {
+      "id": "underwall-tunnel-yanille-16",
+      "name": "Underwall tunnel",
+      "location": "Yanille Agility shortcut",
+      "note": "Near the Watchtower. Gives easy access to the west parts of Yanille from the teleport point.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 16
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Underwall tunnel (Yanille)"
+    },
+    {
+      "id": "crack-southern-catacombs-of-kourend-17",
+      "name": "Crack",
+      "location": "Catacombs of Kourend southern crack",
+      "note": "Allows quicker access between the cyclops and ankou areas of Catacombs of Kourend.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 17
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crack (Southern Catacombs of Kourend)"
+    },
+    {
+      "id": "broken-window-slayer-tower-18",
+      "name": "Broken window",
+      "location": "Slayer Tower Banshee shortcut",
+      "note": "Allows quicker access between Slayer Tower's entrance and banshee room.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 18
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Broken window (Slayer Tower)"
+    },
+    {
+      "id": "log-balance-coal-trucks-20",
+      "name": "Log balance",
+      "location": "Coal Trucks log balance",
+      "note": "Near the Coal Trucks west of Seers' Village. Provides easier access between the mining spot and the pickup location near Seers' Village.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 20
+            }
+          ]
+        }
+      ],
+      "xp": 8.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Log balance (Coal Trucks)"
+    },
+    {
+      "id": "underwall-tunnel-grand-exchange-21",
+      "name": "Underwall tunnel",
+      "location": "Grand Exchange Agility shortcut",
+      "note": "North-west corner of the Grand Exchange. Gives easier access to the Grand Exchange, Edgeville, a Fairy ring, and the Canoe transport system.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 21
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Underwall tunnel (Grand Exchange)"
+    },
+    {
+      "id": "pipe-brimhaven-dungeon-entrance-22",
+      "name": "Pipe",
+      "location": "Pipe contortion in Brimhaven Dungeon",
+      "note": "Provides easier access to the Moss giants. Just west of the entrance. Taking this shortcut away from the Moss giants does not have an Agility requirement.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 22
+            }
+          ]
+        }
+      ],
+      "xp": 8.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pipe (Brimhaven Dungeon Entrance)"
+    },
+    {
+      "id": "rocks-observatory-23",
+      "name": "Rocks",
+      "location": "(Mith grapple) Scale the Observatory cliff",
+      "note": "Outside the Observatory, requiring completion of the Observatory Quest. Provides far quicker route to the inside of the Observatory. Unlike most grapple shortcuts, players need only bring a crossbow and grapple for the first trip.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 23
+            },
+            {
+              "skill": "strength",
+              "level": 28
+            },
+            {
+              "skill": "ranged",
+              "level": 24
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Observatory)"
+    },
+    {
+      "id": "broken-wall-nemus-retreat-24",
+      "name": "Broken wall",
+      "location": "South of Nemus Retreat bank",
+      "note": "Allows quicker access to the Vale Totems from the bank.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 24
+            }
+          ]
+        }
+      ],
+      "xp": 6,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Broken wall (Nemus Retreat)"
+    },
+    {
+      "id": "rocks-eagles-peak-25",
+      "name": "Rocks",
+      "location": "Eagles' Peak Agility shortcut",
+      "note": "Shortcut from Eagles' Peak to the area west of it.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 25
+            }
+          ]
+        }
+      ],
+      "xp": 1,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Eagles' Peak)"
+    },
+    {
+      "id": "fence-burgh-de-rott-25",
+      "name": "Fence",
+      "location": "Between Burgh de Rott and the Abandoned Mine",
+      "note": "Requires partial completion of In Aid of the Myreque",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 25
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Fence (Burgh de Rott)"
+    },
+    {
+      "id": "underwall-tunnel-falador-26",
+      "name": "Underwall tunnel",
+      "location": "Falador Agility shortcut",
+      "note": "South-west corner of Falador. Provides easier travel between the Falador west bank and Rimmington, as well as the Crafting Guild.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 26
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Underwall tunnel (Falador)"
+    },
+    {
+      "id": "stones-catacombs-of-kourend-28",
+      "name": "Stones",
+      "location": "North-west corner of the Catacombs of Kourend",
+      "note": "Allows quicker access between brutal red dragons and steel dragons. Each pillar has to be individually clicked to jump across.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 28
+            }
+          ]
+        }
+      ],
+      "xp": 2,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stones (Catacombs of Kourend)"
+    },
+    {
+      "id": "rocks-mount-karuulm-29",
+      "name": "Rocks",
+      "location": "Lower Mount Karuulm cliffside climb",
+      "note": "Allows slightly quicker access to the volcano's summit.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 29
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Mount Karuulm)"
+    },
+    {
+      "id": "rocks-corsair-cove-resource-area-30",
+      "name": "Rocks",
+      "location": "Rocks in the Corsair Cove Resource Area",
+      "note": "Allows access to the rest of Feldip Hills. Requires completion of Dragon Slayer I to climb.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 30
+            }
+          ]
+        }
+      ],
+      "xp": 2,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Corsair Cove Resource Area)"
+    },
+    {
+      "id": "stepping-stones-karamja-30",
+      "name": "Stepping stones",
+      "location": "Stepping stones near the waterfall east of Shilo Village",
+      "note": "Allows alternative access to the eastern island of Karamja, including the Karamja Shipyard, without requiring the log crossing further north.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 30
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": 1,
+      "xpText": "",
+      "wikiPage": "Stepping stones (Karamja)"
+    },
+    {
+      "id": "stepping-stone-champions-guild-31",
+      "name": "Stepping stone",
+      "location": "Draynor Manor stones to Champions' Guild",
+      "note": "Near Draynor Manor. Allows you to cross the River Lum between the Manor and Varrock. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 31
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": 1,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Champions' Guild)"
+    },
+    {
+      "id": "rocks-catherby-32",
+      "name": "Rocks",
+      "location": "(Mith grapple) Scale Catherby cliffside. Can alternatively be crossed in both directions without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "Useful for crossing from East Catherby to Taverley, particularly during Farming runs. One-way when using a grapple.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 32
+            },
+            {
+              "skill": "strength",
+              "level": 35
+            },
+            {
+              "skill": "ranged",
+              "level": 35
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 68
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Catherby)"
+    },
+    {
+      "id": "stepping-stone-shilo-village-32",
+      "name": "Stepping stone",
+      "location": "Shilo Village stepping stones over the river",
+      "note": "Shortcut allows you to cross the river in Shilo Village, making it useful for fly fishing.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 32
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Shilo Village)"
+    },
+    {
+      "id": "log-balance-east-ardougne-33",
+      "name": "Log balance",
+      "location": "Ardougne log balance shortcut",
+      "note": "Allows easy passage across the river. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 33
+            }
+          ]
+        }
+      ],
+      "xp": 4,
+      "xpOnFailure": 2,
+      "xpText": "",
+      "wikiPage": "Log balance (East Ardougne)"
+    },
+    {
+      "id": "tunnel-nemus-retreat-33",
+      "name": "Tunnel",
+      "location": "Northern wall of Nemus Retreat next to the Tree Patch",
+      "note": "Skips the walkaround from Nemus Retreat to Auburnvale.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 33
+            }
+          ]
+        }
+      ],
+      "xp": 7.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tunnel (Nemus Retreat)"
+    },
+    {
+      "id": "crack-northern-catacombs-of-kourend-34",
+      "name": "Crack",
+      "location": "Catacombs of Kourend northern crack",
+      "note": "Allows quicker access between the greater nechryael and warped jelly areas.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 34
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crack (Northern Catacombs of Kourend)"
+    },
+    {
+      "id": "trellis-varrock-35",
+      "name": "Trellis",
+      "location": "Varrock Palace garden",
+      "note": "Allows quicker access to Queen Ellamaria's garden, destination for a master clue scroll. Requires completion of Garden of Tranquillity.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 35
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Trellis (Varrock)"
+    },
+    {
+      "id": "rocky-handholds-rellekka-hunter-area-35",
+      "name": "Rocky handholds",
+      "location": "North east in the Rellekka Hunter area.",
+      "note": "Allows access to the Polar eagle cave.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 35
+            }
+          ]
+        }
+      ],
+      "xp": 1,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocky handholds (Rellekka Hunter area)"
+    },
+    {
+      "id": "crossbow-tree-36",
+      "name": "Crossbow Tree",
+      "location": "(Mith grapple) Escape from the Water Obelisk Island. Can alternatively be crossed without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "Allows escape from the Taverley Dungeon by crossing the water to Catherby from the Water Obelisk Island. One-way.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 36
+            },
+            {
+              "skill": "strength",
+              "level": 22
+            },
+            {
+              "skill": "ranged",
+              "level": 39
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 72
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crossbow Tree"
+    },
+    {
+      "id": "stepping-stone-nemus-retreat-36",
+      "name": "Stepping stone",
+      "location": "East of Nemus Retreat bank",
+      "note": "Allows quick acces from Nemus Retreat to the Auburn Valley.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 36
+            }
+          ]
+        }
+      ],
+      "xp": 14,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Nemus Retreat)"
+    },
+    {
+      "id": "rocks-tree-gnome-stronghold-37",
+      "name": "Rocks",
+      "location": "Gnome Stronghold shortcut",
+      "note": "The Grand Tree and Tree Gnome Village quests needed. North-east of the Grand Tree. Allows easy access to Barbarian Outpost and the Lighthouse.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 37
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Tree Gnome Stronghold)"
+    },
+    {
+      "id": "rocks-al-kharid-38",
+      "name": "Rocks",
+      "location": "Al Kharid mining pit cliffside scramble",
+      "note": "This shortcut is at the north end of the mine, and is useful for exiting to go north instead of going all the way around from the southern end.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 38
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Al Kharid)"
+    },
+    {
+      "id": "wall-yanille-39",
+      "name": "Wall",
+      "location": "(Mith grapple) Scale Yanille wall. Can alternatively be crossed without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "South-west Yanille. Provides easier access to Gu'Tanoth and southern areas.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 39
+            },
+            {
+              "skill": "strength",
+              "level": 38
+            },
+            {
+              "skill": "ranged",
+              "level": 21
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 69
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Wall (Yanille)"
+    },
+    {
+      "id": "stepping-stones-river-hos-40",
+      "name": "Stepping stones",
+      "location": "Hosidius lake isle jump",
+      "note": "Located south-east of the Infirmary and west of Watson's house. Allows easier travel to Shayzien and Hosidius.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 40
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stones (River Hos)"
+    },
+    {
+      "id": "log-balance-tlati-rainforest-40",
+      "name": "Log balance",
+      "location": "Tlati Rainforest log balance",
+      "note": "Gives quicker access to the Dragon Nest when running from Tal Teklan.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 40
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Log balance (Tlati Rainforest)"
+    },
+    {
+      "id": "rocks-trollheim-easy-41",
+      "name": "Rocks",
+      "location": "Trollheim easy cliffside scramble",
+      "note": "Allows easier travel up and down the lower path of the west side of the hill near the Troll Stronghold.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 41
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Trollheim easy)"
+    },
+    {
+      "id": "rocks-nemus-retreat-41",
+      "name": "Rocks (Nemus Retreat)",
+      "location": "North of Nemus Retreat bank",
+      "note": "Passage from Nemus Retreat into Auburnvale.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 41
+            }
+          ]
+        }
+      ],
+      "xp": 9.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Nemus Retreat)"
+    },
+    {
+      "id": "narrow-crevice-dwarven-mine-42",
+      "name": "Narrow crevice",
+      "location": "Dwarven Mine narrow crevice",
+      "note": "Provides a shortcut between the two arms of the mine.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 42
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Narrow crevice (Dwarven Mine)"
+    },
+    {
+      "id": "underwall-tunnel-draynor-village-42",
+      "name": "Underwall tunnel",
+      "location": "Draynor narrow tunnel",
+      "note": "Allows easier travel among Draynor Village and Port Sarim.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 42
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Underwall tunnel (Draynor Village)"
+    },
+    {
+      "id": "rocks-trollheim-medium-43",
+      "name": "Rocks",
+      "location": "Trollheim medium cliffside scramble",
+      "note": "Allows easier travel up and down the higher paths of the west side of the hill near the Troll Stronghold.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 43
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Trollheim medium)"
+    },
+    {
+      "id": "strange-floor-fremennik-slayer-dungeon-43",
+      "name": "Strange floor",
+      "location": "Fremennik Slayer Dungeon near pyrefiends",
+      "note": "Shortcut between the cave crawler area and the Pyrefiend area. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 43
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "5 × 2",
+      "wikiPage": "Strange floor (Fremennik Slayer Dungeon)"
+    },
+    {
+      "id": "rocks-trollheim-advanced-44",
+      "name": "Rocks",
+      "location": "Trollheim advanced cliffside scramble",
+      "note": "Allows easier travel up and down the east side of the hill near the Troll Stronghold. This is useful to avoid the Troll Throwers on the north side of the hill.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 44
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Trollheim advanced)"
+    },
+    {
+      "id": "stepping-stones-hosidius-45",
+      "name": "Stepping stones",
+      "location": "Hosidius river jump",
+      "note": "Located west of the Kourend Player-owned house portal, this allows easier travel over the Great Kourend river in Hosidius.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 45
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stones (Hosidius)"
+    },
+    {
+      "id": "log-balance-auburn-valley-45",
+      "name": "Log balance",
+      "location": "Auburn Valley log balance",
+      "note": "Allows quicker passage between several totem sites.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 45
+            }
+          ]
+        }
+      ],
+      "xp": 19.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Log balance (Auburn Valley)"
+    },
+    {
+      "id": "rocks-the-proudspire-lower-45",
+      "name": "Rocks",
+      "location": "The Proudspire lower scramble",
+      "note": "Shortcut between the Proudspire slope and its base.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 45
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Proudspire, lower)"
+    },
+    {
+      "id": "jutting-wall-zanaris-46",
+      "name": "Jutting wall",
+      "location": "Cosmic Temple - medium narrow walkway",
+      "note": "Provides faster travel between the bank and the Cosmic Altar at Zanaris. If you fail, you take a small amount of damage but you still pass through.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 46
+            }
+          ]
+        }
+      ],
+      "xp": 9.9,
+      "xpOnFailure": 6,
+      "xpText": "",
+      "wikiPage": "Jutting wall (Zanaris)"
+    },
+    {
+      "id": "narrow-crevice-deep-wilderness-dungeon-46",
+      "name": "Narrow crevice",
+      "location": "Deep Wilderness Dungeon narrow shortcut",
+      "note": "Requires completion of Medium Wilderness Diary. Next to the stairs and at the end by the Fire giants in the dungeon.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 46
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Narrow crevice (Deep Wilderness Dungeon)"
+    },
+    {
+      "id": "log-balance-tonali-cavern-46",
+      "name": "Log balance and stepping stone",
+      "location": "Tonali Cavern shortcuts",
+      "note": "",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 46
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Log balance (Tonali Cavern)"
+    },
+    {
+      "id": "rocks-trollheim-hard-47",
+      "name": "Rocks",
+      "location": "Trollheim hard cliffside scramble",
+      "note": "Allows easier travel up and down the higher paths of the west side of the hill near the Troll Stronghold.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 47
+            }
+          ]
+        }
+      ],
+      "xp": 8,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Trollheim hard)"
+    },
+    {
+      "id": "rocks-ralos-rise-47",
+      "name": "Rocks",
+      "location": "Ralos' Rise rock climb",
+      "note": "Allows faster travel up to the top of Ralos' Rise.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 47
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Ralos' Rise)"
+    },
+    {
+      "id": "log-balance-fremennik-province-48",
+      "name": "Log balance",
+      "location": "Log balance to Fremennik Province",
+      "note": "North of Camelot. Provides slightly faster travel to Eastern Fremennik Province. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 48
+            }
+          ]
+        }
+      ],
+      "xp": 4,
+      "xpOnFailure": 2,
+      "xpText": "",
+      "wikiPage": "Log balance (Fremennik Province)"
+    },
+    {
+      "id": "boulder-dense-essence-mine-49",
+      "name": "Boulder",
+      "location": "Dense essence mine boulder leap",
+      "note": "Provides a one-way shortcut to quickly return to the mine via the Soul Altar.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 49
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Boulder (dense essence mine)"
+    },
+    {
+      "id": "broken-fence-draynor-manor-49",
+      "name": "Fence",
+      "location": "Broken fence into Draynor Manor",
+      "note": "Provides slightly quicker access to the Belladonna Farming patch.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 49
+            }
+          ]
+        }
+      ],
+      "xp": 1.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Broken fence (Draynor Manor)"
+    },
+    {
+      "id": "stepping-stone-mort-myre-swamp-50",
+      "name": "Stepping stone",
+      "location": "Stepping stone into Morytania west of the Nature Grotto",
+      "note": "Allows quick access to the Nature Grotto and nearby coordinates from Treasure Trails.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Mort Myre Swamp)"
+    },
+    {
+      "id": "rocks-the-great-conch-50",
+      "name": "Rocks",
+      "location": "Summer Shore",
+      "note": "Allows quick access to The Summer Shore centre from the fairy ring CJQ",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 50
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Great Conch)"
+    },
+    {
+      "id": "obstacle-pipe-edgeville-dungeon-51",
+      "name": "Obstacle pipe",
+      "location": "Pipe from Edgeville Dungeon to Varrock Sewers",
+      "note": "Allows passage between the eastern part of the Edgeville Dungeon and the Moss giants in the Varrock Sewers. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 51
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Obstacle pipe (Edgeville Dungeon)"
+    },
+    {
+      "id": "railing-arceuus-library-52",
+      "name": "Railing",
+      "location": "Railing from the middle floor of Arceuus Library to its ground floor",
+      "note": "Useful shortcut when doing the minigame.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Railing (Arceuus Library)"
+    },
+    {
+      "id": "stepping-stone-champions-guild-south-52",
+      "name": "Stepping stone",
+      "location": "Between the Champions' Guild and the cow field",
+      "note": "Allows easy access to a beginner hot cold clue step in the cow field north of Lumbridge.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ]
+        }
+      ],
+      "xp": 2.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Champions' Guild south)"
+    },
+    {
+      "id": "rocks-dense-essence-mine-east-52",
+      "name": "Rocks",
+      "location": "Dense essence mine eastern scramble",
+      "note": "Shortcut on the eastern side of the dense essence mine.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (dense essence mine, east)"
+    },
+    {
+      "id": "rocks-the-great-conch-52",
+      "name": "Rocks",
+      "location": "The Great Conch eastern plateau",
+      "note": "Shortcut between carnivorous chinchompas/camphor trees and the Great Conch's south-eastern mine",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 52
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Great Conch)"
+    },
+    {
+      "id": "strong-tree-karamja-volcano-53",
+      "name": "Strong Tree",
+      "location": "(Mith grapple) Karamja Volcano. Can alternatively be crossed without the grapple, having no Strength and Ranged requirements, but with a higher Agility level requirement.",
+      "note": "Provides easier travel between the Karamja Volcano area and lower Karamja.",
+      "requirements": [
+        {
+          "label": "grapple",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 53
+            },
+            {
+              "skill": "strength",
+              "level": 21
+            },
+            {
+              "skill": "ranged",
+              "level": 42
+            }
+          ]
+        },
+        {
+          "label": "barehanded",
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 78
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Strong Tree (Karamja volcano)"
+    },
+    {
+      "id": "dark-tunnel-motherlode-mine-54",
+      "name": "Dark tunnel",
+      "location": "Motherlode Mine eastern wall shortcut",
+      "note": "Requires completion of Medium Falador Diary.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 54
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Dark tunnel (Motherlode Mine)"
+    },
+    {
+      "id": "dark-tunnel-motherlode-mine-54-2",
+      "name": "Dark tunnel",
+      "location": "Motherlode Mine southern wall shortcut",
+      "note": "Provides quick access to the south portion of the mine.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 54
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Dark tunnel (Motherlode Mine)"
+    },
+    {
+      "id": "rocks-aldarin-54",
+      "name": "Rocks",
+      "location": "West of Aldarin",
+      "note": "Provides faster travel between Darkmoon Ravine and Aldarin",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 54
+            }
+          ]
+        }
+      ],
+      "xp": null,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Aldarin)"
+    },
+    {
+      "id": "rocks-giants-plateau-54",
+      "name": "Rocks",
+      "location": "Giants' Plateau",
+      "note": "Connects the Giants' Foundry to the Eagle transport system",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 54
+            }
+          ]
+        }
+      ],
+      "xp": 7.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Giants' Plateau)"
+    },
+    {
+      "id": "rocks-wyrmscraig-54",
+      "name": "Rocks",
+      "location": "Wyrmscraig Cathedral",
+      "note": "Shortcut at the bottom of the Wyrmscraig Cathedral that can be unlocked during Fallen From Grace",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 54
+            }
+          ]
+        }
+      ],
+      "xp": 5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Wyrmscraig)"
+    },
+    {
+      "id": "stepping-stone-miscellania-55",
+      "name": "Stepping stone",
+      "location": "Stepping stone by Miscellania docks",
+      "note": "Shortcut jump from Miscellania dock to Etceteria.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 55
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Miscellania)"
+    },
+    {
+      "id": "rocks-the-great-conch-55",
+      "name": "Rocks",
+      "location": "Cape Conch",
+      "note": "Provides faster access to hermit crabs.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 55
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Great Conch)"
+    },
+    {
+      "id": "stepping-stones-eastern-brimhaven-dungeon-56",
+      "name": "Stepping stones",
+      "location": "Brimhaven Dungeon eastern stepping stones",
+      "note": "Provides easier access to the red dragons. Taking this shortcut only has an Agility requirement in one direction.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 56
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stones (Eastern Brimhaven Dungeon)"
+    },
+    {
+      "id": "broken-fence-rellekka-57",
+      "name": "Broken fence",
+      "location": "Rellekka east fence shortcut",
+      "note": "Provides faster travel to Rellekka from the fairy ring DKS",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 57
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Broken fence (Rellekka)"
+    },
+    {
+      "id": "rocks-the-great-conch-57",
+      "name": "Rocks",
+      "location": "The Great Conch eastern plateau (north-east side)",
+      "note": "Provides faster access to carnivorous chinchompas/camphor trees from the rowboat on the east side of the island.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 57
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Great Conch)"
+    },
+    {
+      "id": "weathered-wall-58",
+      "name": "Weathered wall",
+      "location": "Port Phasmatys Ectopool shortcut",
+      "note": "Provides faster travel down to the pool of slime.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 58
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Weathered wall"
+    },
+    {
+      "id": "basalt-stepping-stone-58",
+      "name": "Stepping Stone",
+      "location": "Wyrmscraig port shortcut",
+      "note": "Provides faster travel to Auchrie.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 58
+            }
+          ]
+        }
+      ],
+      "xp": 5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Basalt stepping stone"
+    },
+    {
+      "id": "rocks-tirannwn-59",
+      "name": "Rocks",
+      "location": "Elven Overpass (Arandar) easy cliffside scramble",
+      "note": "Helps when using the elven shortcut to Tirannwn.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 59
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Tirannwn)"
+    },
+    {
+      "id": "cave-stalker-den-59",
+      "name": "Cave",
+      "location": "Cave to the Stalker Den (after Shadows of Custodia)",
+      "note": "Allows faster access to the Stalker Den.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 59
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Cave (Stalker Den)"
+    },
+    {
+      "id": "rocky-handholds-god-wars-dungeon-wilderness-60",
+      "name": "Rocky handholds",
+      "location": "Wilderness from God Wars Dungeon area climb",
+      "note": "Requires partial completion of the Troll Stronghold quest. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocky handholds (God Wars Dungeon, Wilderness)"
+    },
+    {
+      "id": "stepping-stone-mos-leharmless-60",
+      "name": "Stepping stone",
+      "location": "Estuary crossing on Mos Le'Harmless",
+      "note": "Provides quicker access to the Mos Le'Harmless Cave.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Mos Le'Harmless)"
+    },
+    {
+      "id": "gap-wintertodt-60",
+      "name": "Gap",
+      "location": "Pillars in the Wintertodt's Prison",
+      "note": "Requires level 50 Firemaking.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 18,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Gap (Wintertodt)"
+    },
+    {
+      "id": "obstacle-pipe-edgeville-dungeon-south-60",
+      "name": "Obstacle pipe",
+      "location": "Pipe from Edgeville Dungeon to Obor's lair",
+      "note": "Allows passage between the middle part of the Edgeville Dungeon and the Moss giants and Hobgoblins, as well as the Obor boss.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Obstacle pipe (Edgeville Dungeon south)"
+    },
+    {
+      "id": "platform-tombs-of-amascut-60",
+      "name": "Platform/Stepping stone",
+      "location": "Tombs of Amascut",
+      "note": "",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Platform (Tombs of Amascut)"
+    },
+    {
+      "id": "tunnel-asgarnian-ice-dungeon-level-60-60",
+      "name": "Tunnel",
+      "location": "Asgarnian Ice Dungeon tunnel",
+      "note": "Shortcut between the dungeon entrance area and frozen throne cavern.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 60
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tunnel (Asgarnian Ice Dungeon, level 60)"
+    },
+    {
+      "id": "spikey-chain-slayer-tower-medium-61",
+      "name": "Spikey chain",
+      "location": "Slayer Tower medium spiked chain climb",
+      "note": "Shortcut between Crawling Hand area and Aberrant spectre area on the 1st floor (UK). Nose peg or Slayer helmet required due to Aberrant spectres. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 61
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Spikey chain (Slayer Tower medium)"
+    },
+    {
+      "id": "crevice-fremennik-slayer-dungeon-61",
+      "name": "Crevice",
+      "location": "Fremennik Slayer Dungeon near basilisks",
+      "note": "Shortcut between Basilisk area and Turoth area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 61
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Fremennik Slayer Dungeon)"
+    },
+    {
+      "id": "stepping-stone-the-great-conch-61",
+      "name": "Stepping stone",
+      "location": "The Great Conch",
+      "note": "Provides a faster route between the Summer Shore and skilling locations on the south-east portion of the island",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 61
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (The Great Conch)"
+    },
+    {
+      "id": "rocks-vampyrium-61",
+      "name": "Rocks",
+      "location": "Vampyrium",
+      "note": "Provides faster access from letvek hill to venators",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 61
+            }
+          ]
+        }
+      ],
+      "xp": 27.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Vampyrium)"
+    },
+    {
+      "id": "railing-arceuus-library-62",
+      "name": "Railing",
+      "location": "Railing from the top floor of Arceuus Library to its ground floor",
+      "note": "Useful shortcut when doing the minigame.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 62
+            }
+          ]
+        }
+      ],
+      "xp": 4,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Railing (Arceuus Library)"
+    },
+    {
+      "id": "rocks-mount-karuulm-62",
+      "name": "Rocks",
+      "location": "Upper Mount Karuulm cliffside climb",
+      "note": "Allows quicker access to the volcano's summit.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 62
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Mount Karuulm)"
+    },
+    {
+      "id": "stepping-stone-necropolis-62",
+      "name": "Stepping stone",
+      "location": "Stepping stones in Necropolis",
+      "note": "Allows quicker access to the necropolis and Sophanem.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 62
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Necropolis)"
+    },
+    {
+      "id": "slippery-basalt-stepping-stone-62",
+      "name": "Stepping Stone",
+      "location": "Wyrmscraig shortcut",
+      "note": "Provides faster travel from Auchrie to Ardeaglais.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 62
+            }
+          ]
+        }
+      ],
+      "xp": 5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Slippery basalt stepping stone"
+    },
+    {
+      "id": "loose-railing-taverley-dungeon-63",
+      "name": "Loose railing",
+      "location": "Taverley Dungeon lesser demon fence",
+      "note": "Shortcut that leads to the lesser demons area, and subsequently the blue dragons area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 63
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Loose railing (Taverley Dungeon)"
+    },
+    {
+      "id": "wall-darkmeyer-63",
+      "name": "Wall",
+      "location": "Darkmeyer north-eastern wall",
+      "note": "Shortcut to and from Darkmeyer from Slepe. Must be built, requiring 2 long ropes and completion of Sins of the Father.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 63
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Wall (Darkmeyer)"
+    },
+    {
+      "id": "strange-floor-forthos-dungeon-63",
+      "name": "Strange floor",
+      "location": "Forthos Dungeon jump",
+      "note": "Leads to the red dragons. Failing this jump will cause 1-5 damage.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 63
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": 5,
+      "xpText": "",
+      "wikiPage": "Strange floor (Forthos Dungeon)"
+    },
+    {
+      "id": "rocks-wilderness-trollheim-64",
+      "name": "Rocks",
+      "location": "Trollheim Wilderness Route",
+      "note": "Shortcut from Trollheim to level 20 Wilderness. One way.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 64
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Wilderness, Trollheim)"
+    },
+    {
+      "id": "rope-fossil-island-64",
+      "name": "Rope",
+      "location": "Rope to the Fossil Island Volcano",
+      "note": "Quick passage between the Museum Camp and Fossil Island Volcano.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 64
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rope (Fossil Island)"
+    },
+    {
+      "id": "stepping-stone-stalker-den-64",
+      "name": "Stepping stone",
+      "location": "Stalker Den stepping stone",
+      "note": "Quick passage between the den entrance and northern caverns.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 64
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Stalker Den)"
+    },
+    {
+      "id": "bush-vampyrium-64",
+      "name": "Bush",
+      "location": "Vampyrium",
+      "note": "Provides a faster route to Maggot King and leechfin fishing spots",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 64
+            }
+          ]
+        }
+      ],
+      "xp": 2,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Bush (Vampyrium)"
+    },
+    {
+      "id": "ornate-railing-65",
+      "name": "Ornate railing",
+      "location": "Temple on the Salve to Morytania shortcut",
+      "note": "Slightly faster way to get from east Varrock to Canifis, bypassing the underground route at Paterdomus.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 65
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Ornate railing"
+    },
+    {
+      "id": "pillar-revenant-caves-easy-65",
+      "name": "Pillar Jump (Easy)",
+      "location": "Revenant Caves",
+      "note": "Allows easier navigation around the caves.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 65
+            }
+          ]
+        }
+      ],
+      "xp": 6.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Revenant Caves, easy)"
+    },
+    {
+      "id": "climbing-rocks-taverley-66",
+      "name": "Climbing rocks",
+      "location": "Taverley tree patch",
+      "note": "Allows players to more easily access the Taverley tree patch from the eastern side.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 66
+            }
+          ]
+        }
+      ],
+      "xp": 25,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Climbing rocks (Taverley)"
+    },
+    {
+      "id": "jutting-wall-zanaris-66",
+      "name": "Jutting wall",
+      "location": "Cosmic Altar advanced narrow walkway",
+      "note": "Much faster travel between the bank and the Cosmic Altar at Zanaris. If you fail, you take a small amount of damage but you still pass through.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 66
+            }
+          ]
+        }
+      ],
+      "xp": 9.9,
+      "xpOnFailure": 6,
+      "xpText": "",
+      "wikiPage": "Jutting wall (Zanaris)"
+    },
+    {
+      "id": "stepping-stone-lumbridge-swamp-66",
+      "name": "Stepping stone",
+      "location": "Lumbridge Swamp to Kharidian Desert",
+      "note": "Provides quicker access to the Kalphite Lair.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 66
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Lumbridge Swamp)"
+    },
+    {
+      "id": "crevice-heroes-guild-67",
+      "name": "Crevice",
+      "location": "Heroes' Guild tunnel",
+      "note": "Requires completion of Hard Falador Diary. Provides quicker access to the Fountain of Heroes.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 67
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Heroes' Guild)"
+    },
+    {
+      "id": "rocks-tirannwn-68",
+      "name": "Rocks",
+      "location": "Elven Overpass (Arandar) medium cliffside scramble",
+      "note": "Helps when using the elven shortcut to Tirannwn.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 68
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Tirannwn)"
+    },
+    {
+      "id": "rocks-ice-mountain-68",
+      "name": "Rocks",
+      "location": "Ice Mountain western scramble",
+      "note": "Helps when accessing the Ruins of Camdozaal and the Lassar Undercity.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 68
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Ice Mountain)"
+    },
+    {
+      "id": "rocks-dense-essence-mine-north-69",
+      "name": "Rocks",
+      "location": "Dense essence mine northern scramble",
+      "note": "Shortcut on the north side of the dense essence mine.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 69
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (dense essence mine, north)"
+    },
+    {
+      "id": "bridge-mausoleum-69",
+      "name": "Bridge (Mausoleum)",
+      "location": "Mausoleum bridge jump",
+      "note": "Shortcut to jump over the bridge between mainland Morytania and the Mausoleum. (Shortcut requires 59 Construction, a hammer, 12 teak planks, and 56 nails to build.)",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 69
+            },
+            {
+              "skill": "construction",
+              "level": 59
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Bridge (Mausoleum)"
+    },
+    {
+      "id": "obstacle-pipe-taverley-dungeon-70",
+      "name": "Obstacle pipe",
+      "location": "Taverley Dungeon pipe squeeze to Blue dragon lair",
+      "note": "Quick passage between the entrance and the Blue dragon area. Bypasses need for the Dusty key. There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 70
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Obstacle pipe (Taverley Dungeon)"
+    },
+    {
+      "id": "hole-fossil-island-70",
+      "name": "Hole",
+      "location": "Fossil Island hardwood shortcut",
+      "note": "Quick passage between the Museum Camp and the hardwood tree patches.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 70
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Hole (Fossil Island)"
+    },
+    {
+      "id": "big-window-al-kharid-70",
+      "name": "Big window/Broken wall",
+      "location": "Al Kharid Palace southern window",
+      "note": "Requires completion of Prince Ali Rescue. Quick passage between the Al Kharid Palace and Shantay Pass.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 70
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Big window (Al Kharid)"
+    },
+    {
+      "id": "spikey-chain-slayer-tower-advanced-71",
+      "name": "Spikey chain",
+      "location": "Slayer Tower advanced spiked chain climb",
+      "note": "Shortcut between the Infernal Mage area on the 1st floor (UK) and Nechryael area on the 2nd floor (UK). There's a chance of taking a few points of damage when using this shortcut.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 71
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Spikey chain (Slayer Tower advanced)"
+    },
+    {
+      "id": "crumbling-wall-gutanoth-71",
+      "name": "Crumbling wall",
+      "location": "Eastern Gu'Tanoth",
+      "note": "Requires completion of Watchtower.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 71
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crumbling wall (Gu'Tanoth)"
+    },
+    {
+      "id": "stepping-stone-pollnivneach-71",
+      "name": "Stepping stone",
+      "location": "Pollnivneach",
+      "note": "Shortcut between Pollnivneach and Nardah.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 71
+            }
+          ]
+        }
+      ],
+      "xp": 25,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Pollnivneach)"
+    },
+    {
+      "id": "rocks-the-proudspire-upper-71",
+      "name": "Rocks",
+      "location": "The Proudspire upper scramble",
+      "note": "Shortcut between the Proudspire peak and its slope.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 71
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Proudspire, upper)"
+    },
+    {
+      "id": "dry-stone-wall-barrows-72",
+      "name": "Dry stone wall",
+      "location": "Barrows",
+      "note": "Shortcut between Mort'ton and the Barrows.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 72
+            }
+          ]
+        }
+      ],
+      "xp": 25,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Dry stone wall (Barrows)"
+    },
+    {
+      "id": "stepping-stone-wilderness-chaos-temple-72",
+      "name": "Stepping stone",
+      "location": "Wilderness Chaos Temple",
+      "note": "Shortcut between the Chaos Temple lava river and the Wilderness Slayer Cave.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 72
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Wilderness Chaos Temple)"
+    },
+    {
+      "id": "tunnel-stronghold-slayer-cave-72",
+      "name": "Tunnel",
+      "location": "Stronghold Slayer Cave narrow tunnel",
+      "note": "Shortcut between the hellhound area and aberrant spectre area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 72
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tunnel (Stronghold Slayer Cave)"
+    },
+    {
+      "id": "tunnel-asgarnian-ice-dungeon-level-72-72",
+      "name": "Tunnel",
+      "location": "Asgarnian Ice Dungeon tunnel",
+      "note": "Shortcut between the hobgoblin area and skeletal wyvern area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 72
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tunnel (Asgarnian Ice Dungeon, level 72)"
+    },
+    {
+      "id": "rocks-troll-stronghold-73",
+      "name": "Rocks",
+      "location": "Troll Stronghold wall-climb",
+      "note": "Requires My Arm's Big Adventure. Shortcut to get to the Trollheim farming patch above Troll Stronghold.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 73
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Troll Stronghold)"
+    },
+    {
+      "id": "rocks-dense-essence-mine-west-73",
+      "name": "Rocks",
+      "location": "Dense essence mine western descent",
+      "note": "Provides a one-way shortcut to quickly return to the mine via Kourend's Blood Altar.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 73
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (dense essence mine, west)"
+    },
+    {
+      "id": "gap-chasm-of-fire-73",
+      "name": "Gap",
+      "location": "Chasm of Fire platforms",
+      "note": "Provides a one-way shortcut to the lift to the bottom floor.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 73
+            }
+          ]
+        }
+      ],
+      "xp": 2.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Gap (Chasm of Fire)"
+    },
+    {
+      "id": "pillar-vampyrium-73",
+      "name": "Pillar",
+      "location": "Vampyrium",
+      "note": "Provides faster access to Apsul Hunting Ground from Sangvesti",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 73
+            }
+          ]
+        }
+      ],
+      "xp": 1.9,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Vampyrium)"
+    },
+    {
+      "id": "zip-line-fossil-island-74",
+      "name": "Zip line",
+      "location": "Fossil Island zipline",
+      "note": "Provides faster access to Fossil Island smaller northern island.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 74
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Zip line (Fossil Island)"
+    },
+    {
+      "id": "stepping-stone-lava-dragon-isle-74",
+      "name": "Stepping stone",
+      "location": "Lava Dragon Isle jump",
+      "note": "Provides easier access to lava dragons at a lower level of the Wilderness.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 74
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Lava Dragon Isle)"
+    },
+    {
+      "id": "cave-meiyerditch-laboratories-medium-74",
+      "name": "Cave",
+      "location": "Meiyerditch Laboratories tunnels",
+      "note": "Requires partial completion of the Sins of the Father.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 74
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Cave (Meiyerditch Laboratories medium)"
+    },
+    {
+      "id": "pillar-revenant-caves-medium-75",
+      "name": "Pillar Jump (Medium)",
+      "location": "Revenant Caves",
+      "note": "Allows easier navigation around the caves.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 75
+            }
+          ]
+        }
+      ],
+      "xp": 7.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Revenant Caves, medium)"
+    },
+    {
+      "id": "pillar-ruins-of-mokhaiotl-75",
+      "name": "Pillar",
+      "location": "Ruins of Mokhaiotl pit jump",
+      "note": "Allows faster access to Doom of Mokhaiotl.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 75
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Ruins of Mokhaiotl)"
+    },
+    {
+      "id": "stepping-stone-zul-andra-76",
+      "name": "Stepping stone",
+      "location": "Island crossing near Zul-Andra",
+      "note": "Requires completion of Regicide.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 76
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Zul-Andra)"
+    },
+    {
+      "id": "rocks-the-darkfrost-76",
+      "name": "Rocks",
+      "location": "The Darkfrost cliff scramble",
+      "note": "Allows faster access across Auburn Valley.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 76
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (The Darkfrost)"
+    },
+    {
+      "id": "crevice-wilderness-slayer-cave-77",
+      "name": "Crevice",
+      "location": "Wilderness Slayer Cave",
+      "note": "Allows easier navigation around the caves.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 77
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Wilderness Slayer Cave)"
+    },
+    {
+      "id": "tight-gap-north-iorwerth-dungeon-78",
+      "name": "Tight gap",
+      "location": "Iorwerth Dungeon northern shortcut",
+      "note": "Allows quicker access to Waterfiends, Nechryaels, Elves and Dark Beasts.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 78
+            }
+          ]
+        }
+      ],
+      "xp": 1,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tight gap (North Iorwerth Dungeon)"
+    },
+    {
+      "id": "rockslide-vampyrium-78",
+      "name": "Rockslide",
+      "location": "Vampyrium",
+      "note": "Provides faster access to aranei scout from Drakan's medallion teleport",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 78
+            }
+          ]
+        }
+      ],
+      "xp": 27.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rockslide (Vampyrium)"
+    },
+    {
+      "id": "rocks-shilo-village-79",
+      "name": "Rocks",
+      "location": "Shilo Village",
+      "note": "Requires completion of Shilo Village. Allows quicker access to the Nature Altar.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 79
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Shilo Village)"
+    },
+    {
+      "id": "vine-kharazi-jungle-79",
+      "name": "Vine",
+      "location": "Kharazi Jungle vine climb",
+      "note": "Requires completion of Legends' Quest. Found east of the entrance to Shilo Village. Bypasses the need for a machete and axe to access the Kharazi Jungle.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 79
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Vine (Kharazi Jungle)"
+    },
+    {
+      "id": "stepping-stone-north-of-sophanem-79",
+      "name": "Stepping stone",
+      "location": "Just north of Sophanem, in the River Elid",
+      "note": "Provides fast access from Sophanem to an elite coordinate clue step and to Tempoross.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 79
+            }
+          ]
+        }
+      ],
+      "xp": 5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (north of Sophanem)"
+    },
+    {
+      "id": "strange-floor-taverley-dungeon-80",
+      "name": "Strange floor",
+      "location": "Taverley Dungeon",
+      "note": "Shortcut between the entrance and the Poison spider area. Bypasses need for the Dusty key.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 80
+            }
+          ]
+        }
+      ],
+      "xp": 12.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Strange floor (Taverley Dungeon)"
+    },
+    {
+      "id": "crevice-waterbirth-island-dungeon-81",
+      "name": "Crevice",
+      "location": "Waterbirth Island Dungeon crevice",
+      "note": "Entering the shortcut puts the player in the second to last room before the Dagannoth Kings lair.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 81
+            }
+          ]
+        }
+      ],
+      "xp": 10,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Waterbirth Island Dungeon)"
+    },
+    {
+      "id": "ivy-81",
+      "name": "Ivy",
+      "location": "Slayer Tower ivy climb",
+      "note": "Allows quicker access between Slayer Tower's top floor and its entrance.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 81
+            }
+          ]
+        }
+      ],
+      "xp": 3,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Ivy"
+    },
+    {
+      "id": "stepping-stone-lava-maze-82",
+      "name": "Stepping stone",
+      "location": "Lava Maze northern jump",
+      "note": "Allows quick access to the muddy chest and Lava Maze Dungeon.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping stone (Lava Maze)"
+    },
+    {
+      "id": "stepping-stone-mos-leharmless-level-82-82",
+      "name": "Stepping stone",
+      "location": "Mos Le'Harmless stepping stone",
+      "note": "Provides much faster access to the island where players may be required to dig for an elite coordinate clue step. The shortcut is located just north of Trouble Brewing.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Stepping Stone (Mos Le'Harmless, level 82)"
+    },
+    {
+      "id": "tunnel-asgarnian-ice-dungeon-level-82-82",
+      "name": "Tunnel",
+      "location": "Asgarnian Ice Dungeon tunnel",
+      "note": "Shortcut from the entrance of the dungeon directly to the skeletal wyvern cave.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 82
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tunnel (Asgarnian Ice Dungeon, level 82)"
+    },
+    {
+      "id": "chain-chasm-of-fire-83",
+      "name": "Chain",
+      "location": "Chasm of Fire Chain",
+      "note": "Provides a one-way shortcut right from the exit to the Voice of Yama.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 83
+            }
+          ]
+        }
+      ],
+      "xp": 4,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Chain (Chasm of Fire)"
+    },
+    {
+      "id": "slope-pollnivneach-83",
+      "name": "Slope",
+      "location": "Pollnivneach slope",
+      "note": "Provides a shortcut from Ali the Hag's hut to the nearby plateau, where players may be required to dig for an Elite coordinate clue step.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 83
+            }
+          ]
+        }
+      ],
+      "xp": 4,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Slope (Pollnivneach)"
+    },
+    {
+      "id": "uneven-stone-ledges-83",
+      "name": "Uneven stone ledges",
+      "location": "Grimstone uneven ledges",
+      "note": "Provides a more direct route between frost dragons and the fairy ring DLP",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 83
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Uneven stone ledges"
+    },
+    {
+      "id": "tight-gap-south-iorwerth-dungeon-84",
+      "name": "Tight gap",
+      "location": "Iorwerth Dungeon southern shortcut",
+      "note": "Shortcut between the Mutated Bloodveld area and the Nechryael area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 84
+            }
+          ]
+        }
+      ],
+      "xp": 1.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Tight gap (South Iorwerth Dungeon)"
+    },
+    {
+      "id": "rocks-crandor-84",
+      "name": "Rocks",
+      "location": "Crandor rock-climb",
+      "note": "Shortcut provides an easier route to the south-west portion of Crandor.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 84
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Crandor)"
+    },
+    {
+      "id": "crevice-deepfin-mine-84",
+      "name": "Crevice",
+      "location": "Deepfin Mine dungeon crevice",
+      "note": "Connects aberrant spectres and Nickel rocks on the west side with a bank chest on the east.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 84
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Deepfin Mine)"
+    },
+    {
+      "id": "rocks-tirannwn-85",
+      "name": "Rocks",
+      "location": "Elven Overpass (Arandar) advanced cliffside scramble",
+      "note": "Helps when using the elven shortcut to Tirannwn.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 85
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Tirannwn)"
+    },
+    {
+      "id": "rocks-waterbirth-island-85",
+      "name": "Rocks",
+      "location": "Waterbirth Island",
+      "note": "Shortcut provides an easier route to the entrance of the Waterbirth Island Dungeon.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 85
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Waterbirth Island)"
+    },
+    {
+      "id": "crevice-kalphite-lair-86",
+      "name": "Crevice",
+      "location": "Kalphite Lair wall shortcut",
+      "note": "Requires completion of the Elite Desert Diary.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 86
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Kalphite Lair)"
+    },
+    {
+      "id": "rocks-darkmeyer-86",
+      "name": "Rocks",
+      "location": "Darkmeyer wall jump",
+      "note": "Shortcut to master clue. Right-click the stash unit to jump, left-click to jump the rocks.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 86
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Darkmeyer)"
+    },
+    {
+      "id": "vine-brimhaven-dungeon-87",
+      "name": "Vine",
+      "location": "Brimhaven Dungeon vine to baby green dragons",
+      "note": "Allows players to reach the baby green dragons quicker.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 87
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Vine (Brimhaven Dungeon)"
+    },
+    {
+      "id": "mysterious-pipe-88",
+      "name": "Mysterious pipe",
+      "location": "Karuulm Slayer Dungeon",
+      "note": "Allows players to reach the Alchemical Hydra lair safely.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 88
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Mysterious pipe"
+    },
+    {
+      "id": "pillar-revenant-caves-hard-89",
+      "name": "Pillar Jump (Hard)",
+      "location": "Revenant Caves",
+      "note": "Allows players to quickly reach the southern part of the revenant area.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 89
+            }
+          ]
+        }
+      ],
+      "xp": 9,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Pillar (Revenant Caves, hard)"
+    },
+    {
+      "id": "rocks-viyeldi-caves-91",
+      "name": "Rocks (Viyeldi caves)",
+      "location": "Viyeldi Caves cliff climb",
+      "note": "Allows players to quickly reach the bottom of the cliff in the Viyeldi Caves. Players require completion of Legends' Quest, as well as one long rope to attach to the rock. The rope is permanent and consumed on use.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 91
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Rocks (Viyeldi caves)"
+    },
+    {
+      "id": "cave-meiyerditch-laboratories-advanced-93",
+      "name": "Cave",
+      "location": "Meiyerditch Laboratories tunnels",
+      "note": "Requires partial completion of the Sins of the Father, as well as 78 Mining to mine the strange wall (one-off requirement).",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 93
+            }
+          ]
+        }
+      ],
+      "xp": 0,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Cave (Meiyerditch Laboratories advanced)"
+    },
+    {
+      "id": "crevice-shaman-caves-96",
+      "name": "Crevice",
+      "location": "Shaman Caves",
+      "note": "Requires completion of Legends' Quest. It allows players to skip the route containing skill checks to immediately reach the winch that takes the player to the Viyeldi caves.",
+      "requirements": [
+        {
+          "label": null,
+          "reqs": [
+            {
+              "skill": "agility",
+              "level": 96
+            }
+          ]
+        }
+      ],
+      "xp": 7.5,
+      "xpOnFailure": null,
+      "xpText": "",
+      "wikiPage": "Crevice (Shaman Caves)"
+    }
+  ]
+}

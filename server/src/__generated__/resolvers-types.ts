@@ -40,6 +40,76 @@ export type Activity = {
   score?: Maybe<Scalars['Int']['output']>;
 };
 
+/** One row of the Wiki's full list of Agility courses. */
+export type AgilityCourse = {
+  __typename?: 'AgilityCourse';
+  /** The Wiki's category, e.g. Rooftop Agility Course. */
+  category: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  /** Marks of grace per hour. Empty when the Wiki lists no rate for the course. */
+  marks: Array<MarksRate>;
+  /** Two rows can share a name (the Colossal Wyrm's basic and advanced routes). */
+  name: Scalars['String']['output'];
+  note: Scalars['String']['output'];
+  rewardNote: Scalars['String']['output'];
+  /** Items the course gives. */
+  rewards: Array<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  xpPerHourHigh?: Maybe<Scalars['Float']['output']>;
+  /** Highest possible XP per hour, assuming perfect laps. Low and high are equal for a single figure. */
+  xpPerHourLow?: Maybe<Scalars['Float']['output']>;
+};
+
+export type AgilityCourses = {
+  __typename?: 'AgilityCourses';
+  /** In the Wiki's order, lowest level first. */
+  courses: Array<AgilityCourse>;
+  sources: Array<DataSource>;
+  /** When the course snapshot was synced. Null until `pnpm sync:agility` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type AgilityHub = {
+  __typename?: 'AgilityHub';
+  courses: AgilityCourses;
+  sepulchre: AgilitySepulchre;
+  shortcuts: AgilityShortcuts;
+};
+
+export type AgilitySepulchre = {
+  __typename?: 'AgilitySepulchre';
+  /** The reward shop's stock, in the Wiki's order. */
+  rewards: Array<SepulchreReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type AgilityShortcut = {
+  __typename?: 'AgilityShortcut';
+  id: Scalars['ID']['output'];
+  location: Scalars['String']['output'];
+  name: Scalars['String']['output'];
+  note: Scalars['String']['output'];
+  /** Ways to use the shortcut. Any one is enough. */
+  requirements: Array<ShortcutRequirement>;
+  wikiUrl: Scalars['String']['output'];
+  /** XP for one success. */
+  xp?: Maybe<Scalars['Float']['output']>;
+  /** XP on a failure, when the Wiki gives it. */
+  xpOnFailure?: Maybe<Scalars['Float']['output']>;
+  /** The Wiki's own wording when the XP is worked out from it, e.g. 5 × 2. Empty otherwise. */
+  xpText: Scalars['String']['output'];
+};
+
+export type AgilityShortcuts = {
+  __typename?: 'AgilityShortcuts';
+  /** In the Wiki's order, lowest level first. */
+  shortcuts: Array<AgilityShortcut>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
 export type ArmourClass =
   | 'MAGIC'
   | 'MELEE'
@@ -512,6 +582,18 @@ export type Lookback =
   | 'WEEK'
   | 'YEAR';
 
+export type MarksRate = {
+  __typename?: 'MarksRate';
+  approximate: Scalars['Boolean']['output'];
+  /** True when the Wiki says the rate stays the same at every Agility level. */
+  constant: Scalars['Boolean']['output'];
+  high: Scalars['Float']['output'];
+  low: Scalars['Float']['output'];
+  note: Scalars['String']['output'];
+  /** What the rate needs, e.g. hard diary. Null for the course's ordinary rate. */
+  variant?: Maybe<Scalars['String']['output']>;
+};
+
 export type Material = {
   __typename?: 'Material';
   item: Scalars['String']['output'];
@@ -568,6 +650,8 @@ export type PricePoint = {
  */
 export type Query = {
   __typename?: 'Query';
+  /** Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop. */
+  agilityHub: AgilityHub;
   /** When each snapshot was synced, and where the data comes from. */
   dataInfo: DataInfo;
   /** Defence unique tabs: armour gated by Defence level, and level milestones. */
@@ -917,6 +1001,20 @@ export type SailingPlanInput = {
   sailing: Scalars['Int']['input'];
 };
 
+export type SepulchreReward = {
+  __typename?: 'SepulchreReward';
+  /** Hallowed marks for one. */
+  cost: Scalars['Int']['output'];
+  description: Scalars['String']['output'];
+  /** Stable id from the Wiki item name, e.g. hallowed-ring. The owned tick is sepulchre-<id>. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type ShoppingLine = {
   __typename?: 'ShoppingLine';
   forUpgrades: Array<Scalars['String']['output']>;
@@ -941,6 +1039,14 @@ export type ShoppingUpgrade = {
   id: Scalars['String']['output'];
   label: Scalars['String']['output'];
   sailing: Scalars['Int']['output'];
+};
+
+export type ShortcutRequirement = {
+  __typename?: 'ShortcutRequirement';
+  /** grapple or barehanded. Null when there is only one way. */
+  label?: Maybe<Scalars['String']['output']>;
+  /** Every level here is needed. */
+  reqs: Array<LevelReq>;
 };
 
 export type Skill = {
@@ -1199,6 +1305,12 @@ export type ResolversTypes = ResolversObject<{
   AccountInput: AccountInput;
   AccountType: AccountType;
   Activity: ResolverTypeWrapper<Activity>;
+  AgilityCourse: ResolverTypeWrapper<AgilityCourse>;
+  AgilityCourses: ResolverTypeWrapper<AgilityCourses>;
+  AgilityHub: ResolverTypeWrapper<AgilityHub>;
+  AgilitySepulchre: ResolverTypeWrapper<AgilitySepulchre>;
+  AgilityShortcut: ResolverTypeWrapper<AgilityShortcut>;
+  AgilityShortcuts: ResolverTypeWrapper<AgilityShortcuts>;
   ArmourClass: ArmourClass;
   ArmourPiece: ResolverTypeWrapper<ArmourPiece>;
   ArmourSlot: ArmourSlot;
@@ -1243,6 +1355,7 @@ export type ResolversTypes = ResolversObject<{
   ItemQty: ResolverTypeWrapper<ItemQty>;
   LevelReq: ResolverTypeWrapper<LevelReq>;
   Lookback: Lookback;
+  MarksRate: ResolverTypeWrapper<MarksRate>;
   Material: ResolverTypeWrapper<Material>;
   MoneyMaker: ResolverTypeWrapper<MoneyMakerModel>;
   PouchCapacityStep: ResolverTypeWrapper<PouchCapacityStep>;
@@ -1266,9 +1379,11 @@ export type ResolversTypes = ResolversObject<{
   RunecraftRunes: ResolverTypeWrapper<RunecraftRunes>;
   SailingPlan: ResolverTypeWrapper<SailingPlan>;
   SailingPlanInput: SailingPlanInput;
+  SepulchreReward: ResolverTypeWrapper<SepulchreReward>;
   ShoppingLine: ResolverTypeWrapper<ShoppingLine>;
   ShoppingList: ResolverTypeWrapper<ShoppingList>;
   ShoppingUpgrade: ResolverTypeWrapper<ShoppingUpgrade>;
+  ShortcutRequirement: ResolverTypeWrapper<ShortcutRequirement>;
   Skill: ResolverTypeWrapper<Skill>;
   SkillAction: ResolverTypeWrapper<SkillActionModel>;
   SkillCategory: SkillCategory;
@@ -1293,6 +1408,12 @@ export type ResolversTypes = ResolversObject<{
 export type ResolversParentTypes = ResolversObject<{
   AccountInput: AccountInput;
   Activity: Activity;
+  AgilityCourse: AgilityCourse;
+  AgilityCourses: AgilityCourses;
+  AgilityHub: AgilityHub;
+  AgilitySepulchre: AgilitySepulchre;
+  AgilityShortcut: AgilityShortcut;
+  AgilityShortcuts: AgilityShortcuts;
   ArmourPiece: ArmourPiece;
   Axe: Axe;
   BirdhouseTier: BirdhouseTierModel;
@@ -1329,6 +1450,7 @@ export type ResolversParentTypes = ResolversObject<{
   ItemPrice: ItemPrice;
   ItemQty: ItemQty;
   LevelReq: LevelReq;
+  MarksRate: MarksRate;
   Material: Material;
   MoneyMaker: MoneyMakerModel;
   PouchCapacityStep: PouchCapacityStep;
@@ -1352,9 +1474,11 @@ export type ResolversParentTypes = ResolversObject<{
   RunecraftRunes: RunecraftRunes;
   SailingPlan: SailingPlan;
   SailingPlanInput: SailingPlanInput;
+  SepulchreReward: SepulchreReward;
   ShoppingLine: ShoppingLine;
   ShoppingList: ShoppingList;
   ShoppingUpgrade: ShoppingUpgrade;
+  ShortcutRequirement: ShortcutRequirement;
   Skill: Skill;
   SkillAction: SkillActionModel;
   SkillHub: Omit<SkillHub, 'actions' | 'moneyMakers'> & { actions: Array<ResolversParentTypes['SkillAction']>, moneyMakers: Array<ResolversParentTypes['MoneyMaker']> };
@@ -1378,6 +1502,56 @@ export type ActivityResolvers<ContextType = Context, ParentType extends Resolver
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   rank?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   score?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type AgilityCourseResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilityCourse'] = ResolversParentTypes['AgilityCourse']> = ResolversObject<{
+  category?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  marks?: Resolver<Array<ResolversTypes['MarksRate']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rewardNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rewards?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  xpPerHourLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type AgilityCoursesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilityCourses'] = ResolversParentTypes['AgilityCourses']> = ResolversObject<{
+  courses?: Resolver<Array<ResolversTypes['AgilityCourse']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type AgilityHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilityHub'] = ResolversParentTypes['AgilityHub']> = ResolversObject<{
+  courses?: Resolver<ResolversTypes['AgilityCourses'], ParentType, ContextType>;
+  sepulchre?: Resolver<ResolversTypes['AgilitySepulchre'], ParentType, ContextType>;
+  shortcuts?: Resolver<ResolversTypes['AgilityShortcuts'], ParentType, ContextType>;
+}>;
+
+export type AgilitySepulchreResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilitySepulchre'] = ResolversParentTypes['AgilitySepulchre']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['SepulchreReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type AgilityShortcutResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilityShortcut'] = ResolversParentTypes['AgilityShortcut']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  location?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<Array<ResolversTypes['ShortcutRequirement']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  xpOnFailure?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  xpText?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type AgilityShortcutsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['AgilityShortcuts'] = ResolversParentTypes['AgilityShortcuts']> = ResolversObject<{
+  shortcuts?: Resolver<Array<ResolversTypes['AgilityShortcut']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
 export type ArmourPieceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ArmourPiece'] = ResolversParentTypes['ArmourPiece']> = ResolversObject<{
@@ -1692,6 +1866,15 @@ export type LevelReqResolvers<ContextType = Context, ParentType extends Resolver
   skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
 }>;
 
+export type MarksRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['MarksRate'] = ResolversParentTypes['MarksRate']> = ResolversObject<{
+  approximate?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  constant?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  high?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  low?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  variant?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
 export type MaterialResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Material'] = ResolversParentTypes['Material']> = ResolversObject<{
   item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
@@ -1732,6 +1915,7 @@ export type PricePointResolvers<ContextType = Context, ParentType extends Resolv
 }>;
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
+  agilityHub?: Resolver<ResolversTypes['AgilityHub'], ParentType, ContextType>;
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
@@ -1892,6 +2076,16 @@ export type SailingPlanResolvers<ContextType = Context, ParentType extends Resol
   shopping?: Resolver<ResolversTypes['ShoppingList'], ParentType, ContextType>;
 }>;
 
+export type SepulchreRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SepulchreReward'] = ResolversParentTypes['SepulchreReward']> = ResolversObject<{
+  cost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type ShoppingLineResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ShoppingLine'] = ResolversParentTypes['ShoppingLine']> = ResolversObject<{
   forUpgrades?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
   item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
@@ -1911,6 +2105,11 @@ export type ShoppingUpgradeResolvers<ContextType = Context, ParentType extends R
   id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   sailing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type ShortcutRequirementResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ShortcutRequirement'] = ResolversParentTypes['ShortcutRequirement']> = ResolversObject<{
+  label?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  reqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
 }>;
 
 export type SkillResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Skill'] = ResolversParentTypes['Skill']> = ResolversObject<{
@@ -2043,6 +2242,12 @@ export type XpRewardResolvers<ContextType = Context, ParentType extends Resolver
 
 export type Resolvers<ContextType = Context> = ResolversObject<{
   Activity?: ActivityResolvers<ContextType>;
+  AgilityCourse?: AgilityCourseResolvers<ContextType>;
+  AgilityCourses?: AgilityCoursesResolvers<ContextType>;
+  AgilityHub?: AgilityHubResolvers<ContextType>;
+  AgilitySepulchre?: AgilitySepulchreResolvers<ContextType>;
+  AgilityShortcut?: AgilityShortcutResolvers<ContextType>;
+  AgilityShortcuts?: AgilityShortcutsResolvers<ContextType>;
   ArmourPiece?: ArmourPieceResolvers<ContextType>;
   Axe?: AxeResolvers<ContextType>;
   BirdhouseTier?: BirdhouseTierResolvers<ContextType>;
@@ -2075,6 +2280,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   ItemPrice?: ItemPriceResolvers<ContextType>;
   ItemQty?: ItemQtyResolvers<ContextType>;
   LevelReq?: LevelReqResolvers<ContextType>;
+  MarksRate?: MarksRateResolvers<ContextType>;
   Material?: MaterialResolvers<ContextType>;
   MoneyMaker?: MoneyMakerResolvers<ContextType>;
   PouchCapacityStep?: PouchCapacityStepResolvers<ContextType>;
@@ -2097,9 +2303,11 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   RunecraftRift?: RunecraftRiftResolvers<ContextType>;
   RunecraftRunes?: RunecraftRunesResolvers<ContextType>;
   SailingPlan?: SailingPlanResolvers<ContextType>;
+  SepulchreReward?: SepulchreRewardResolvers<ContextType>;
   ShoppingLine?: ShoppingLineResolvers<ContextType>;
   ShoppingList?: ShoppingListResolvers<ContextType>;
   ShoppingUpgrade?: ShoppingUpgradeResolvers<ContextType>;
+  ShortcutRequirement?: ShortcutRequirementResolvers<ContextType>;
   Skill?: SkillResolvers<ContextType>;
   SkillAction?: SkillActionResolvers<ContextType>;
   SkillHub?: SkillHubResolvers<ContextType>;

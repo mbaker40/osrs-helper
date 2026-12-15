@@ -494,4 +494,95 @@ describe('schema and resolvers', () => {
       areas: { rows: [] },
     });
   });
+  it('serves the Agility hub and prices only rewards with a GE id', async () => {
+    const stamp = { skill: 'agility' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const reward = (name: string, itemId: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      cost: 100,
+      description: 'Text.',
+      itemId,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ agilityHub {
+        courses { syncedAt courses { id xpPerHourHigh marks { variant low high constant } wikiUrl } }
+        shortcuts { shortcuts { id requirements { label reqs { skill level } } xp xpOnFailure } }
+        sepulchre { rewards { id cost price { high } } }
+      } }`,
+      fixtureLoaders({
+        loadAgilityCourses: () => ({
+          ...stamp,
+          courses: [
+            {
+              id: 'canifis-rooftop-course',
+              name: 'Canifis Rooftop Course',
+              level: 40,
+              category: 'Rooftop Agility Course',
+              xpPerHourLow: 19200,
+              xpPerHourHigh: 19200,
+              rewards: ['Mark of Grace'],
+              rewardNote: '',
+              note: '',
+              marks: [
+                { variant: null, low: 16, high: 18, approximate: false, constant: true, note: '' },
+              ],
+              wikiPage: 'Canifis Rooftop Course',
+            },
+          ],
+        }),
+        loadAgilityShortcuts: () => ({
+          ...stamp,
+          shortcuts: [
+            {
+              id: 'ivy-81',
+              name: 'Ivy',
+              location: 'Slayer Tower ivy climb',
+              note: '',
+              requirements: [{ label: null, reqs: [{ skill: 'agility', level: 81 }] }],
+              xp: 3,
+              xpOnFailure: null,
+              xpText: '',
+              wikiPage: 'Ivy',
+            },
+          ],
+        }),
+        loadAgilitySepulchre: () => ({
+          ...stamp,
+          // Item id 451 is priced in the fixture price book, and so is the name "Snape grass".
+          rewards: [reward('Hallowed ring', 451), reward('Snape grass', null)],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.agilityHub).toEqual({
+      courses: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        courses: [
+          {
+            id: 'canifis-rooftop-course',
+            xpPerHourHigh: 19200,
+            marks: [{ variant: null, low: 16, high: 18, constant: true }],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Canifis_Rooftop_Course',
+          },
+        ],
+      },
+      shortcuts: {
+        shortcuts: [
+          {
+            id: 'ivy-81',
+            requirements: [{ label: null, reqs: [{ skill: 'agility', level: 81 }] }],
+            xp: 3,
+            xpOnFailure: null,
+          },
+        ],
+      },
+      sepulchre: {
+        rewards: [
+          { id: 'hallowed-ring', cost: 100, price: { high: 11000 } },
+          { id: 'snape-grass', cost: 100, price: null },
+        ],
+      },
+    });
+  });
 });

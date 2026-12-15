@@ -1,0 +1,96 @@
+{
+  "skill": "agility",
+  "syncedAt": "2026-12-15T22:28:06.437Z",
+  "sources": [
+    {
+      "label": "Hallowed Sepulchre",
+      "url": "https://oldschool.runescape.wiki/w/Hallowed_Sepulchre?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "hallowed-crystal-shard",
+      "name": "Hallowed crystal shard",
+      "cost": 1,
+      "description": "Used to teleport to the Hallowed Sepulchre lobby. They can be purchased from the Mysterious Hallowed Goods shop.",
+      "itemId": null,
+      "wikiPage": "Hallowed crystal shard"
+    },
+    {
+      "id": "hallowed-token",
+      "name": "Hallowed token",
+      "cost": 10,
+      "description": "This token, when consumed within the Hallowed Sepulchre, will add an extra minute to the remaining time. You may use more than one token per attempt.",
+      "itemId": null,
+      "wikiPage": "Hallowed token"
+    },
+    {
+      "id": "hallowed-grapple",
+      "name": "Hallowed grapple",
+      "cost": 100,
+      "description": "This grapple, when equipped in the ammo slot, will always succeed grappling a Pillar. This grapple cannot be used anywhere outside of the crypt.",
+      "itemId": null,
+      "wikiPage": "Hallowed grapple"
+    },
+    {
+      "id": "hallowed-focus",
+      "name": "Hallowed focus",
+      "cost": 100,
+      "description": "This focus, when equipped in the off-hand slot, will guarantee the success of conjuring Portal Frames (regardless of the spell used and the player's Magic level) as well as speed up the process.",
+      "itemId": null,
+      "wikiPage": "Hallowed focus"
+    },
+    {
+      "id": "hallowed-symbol",
+      "name": "Hallowed symbol",
+      "cost": 100,
+      "description": "This symbol, when equipped in the necklace slot, will halve the number of sacrifices required to light a Saradomin Brazier and speed up walking through prayer barriers.",
+      "itemId": null,
+      "wikiPage": "Hallowed symbol"
+    },
+    {
+      "id": "hallowed-hammer",
+      "name": "Hallowed hammer",
+      "cost": 100,
+      "description": "This hammer will never break nails when repairing Broken Bridges. This hammer is wieldable and cannot be used anywhere outside of the crypt.",
+      "itemId": null,
+      "wikiPage": "Hallowed hammer"
+    },
+    {
+      "id": "hallowed-ring",
+      "name": "Hallowed ring",
+      "cost": 250,
+      "description": "This ring, when equipped in the ring slot, will prevent the user from taking damage and save a bit of time when failing an obstacle. It will \"teleport them in the nick of time\" and send them back to the start of the obstacle reducing the time penalty, and eliminating the need to bring food.",
+      "itemId": null,
+      "wikiPage": "Hallowed ring"
+    },
+    {
+      "id": "dark-dye",
+      "name": "Dark dye",
+      "cost": 300,
+      "description": "This dye can be used on any piece of the Graceful outfit to recolour it into the Hallowed Graceful variant. A total of 6 dark dyes are needed to recolour the full set.",
+      "itemId": null,
+      "wikiPage": "Dark dye"
+    },
+    {
+      "id": "dark-acorn",
+      "name": "Dark acorn",
+      "cost": 3000,
+      "description": "This acorn, when used on the Giant Squirrel pet, will turn it into a black and red version to match the dark graceful set. It is a permanent unlock and can be toggled back to its original colour at any time.",
+      "itemId": null,
+      "wikiPage": "Dark acorn"
+    },
+    {
+      "id": "hallowed-sack",
+      "name": "Hallowed sack",
+      "cost": 100,
+      "description": "When opened, hallowed sacks give loot found in coffins within the Hallowed Sepulchre. Each sack gives five rolls from the low-tier loot table, one roll from the mid-tier loot table, and two rolls from the high-tier loot table.",
+      "itemId": null,
+      "wikiPage": "Hallowed sack"
+    }
+  ]
+}

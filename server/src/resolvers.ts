@@ -9,6 +9,7 @@ import {
   requireSkill,
 } from './hub/hub.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
+import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
@@ -49,6 +50,7 @@ export const resolvers: Resolvers = {
         ...RUNECRAFT_DATA_INFO.notes,
         ...WOODCUTTING_DATA_INFO.notes,
         ...HUNTER_DATA_INFO.notes,
+        ...AGILITY_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -56,6 +58,7 @@ export const resolvers: Resolvers = {
     runecraftHub: (_p, _a, ctx) => runecraftHub(ctx.snapshots),
     woodcuttingHub: (_p, _a, ctx) => woodcuttingHub(ctx.snapshots),
     hunterHub: (_p, _a, ctx) => hunterHub(ctx.snapshots),
+    agilityHub: (_p, _a, ctx) => agilityHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -104,6 +107,11 @@ export const resolvers: Resolvers = {
     logPrice: async (t, _a, ctx) => (await ctx.sources.prices.book()).find(t.logItemId, t.log),
     logCostPerRun: async (t, _a, ctx) =>
       logCostPerRun(t, (await ctx.sources.prices.book()).find(t.logItemId, t.log)),
+  },
+  SepulchreReward: {
+    // By id only: a reward without a GE id is untradeable, so a name match would be wrong.
+    price: async (r, _a, ctx) =>
+      r.itemId == null ? null : (await ctx.sources.prices.book()).byId(r.itemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

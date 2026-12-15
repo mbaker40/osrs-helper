@@ -623,3 +623,104 @@ export interface HunterAreasSnapshot {
   sources: SnapshotSource[];
   rows: HunterAreaRow[];
 }
+
+/* ---------- Agility unique tabs (written by `pnpm sync:agility`, never by hand) ---------- */
+
+/** One row of the "Marks of grace per hour" table for a course. */
+export interface MarksRate {
+  /** What the rate needs: "hard diary", "high-intensity". Null for the course's ordinary rate. */
+  variant: string | null;
+  low: number;
+  high: number;
+  /** True when the Wiki marks the figure "(approx.)". */
+  approximate: boolean;
+  /**
+   * True when the row's footnote says the rate stays the same at every Agility level. The table
+   * assumes every other rate is for a player less than 20 levels above the course's requirement.
+   */
+  constant: boolean;
+  /** The row's other footnotes as plain text. Empty when none. */
+  note: string;
+}
+
+/** One row of the "Full list" table on the Wiki's Agility page. */
+export interface CourseRow {
+  /** Slug of the course name, with the level added when two rows share a name. Not a saved tick. */
+  id: string;
+  name: string;
+  level: number;
+  /** "Rooftop Agility Course", "Regular Course", "Advanced Course" or "Special Course". */
+  category: string;
+  /** Highest possible XP per hour, assuming perfect laps. Equal when the Wiki gives one figure. */
+  xpPerHourLow: number | null;
+  xpPerHourHigh: number | null;
+  /** Items the course gives ("Mark of Grace"). Empty for "None". */
+  rewards: string[];
+  rewardNote: string;
+  note: string;
+  /** Empty when the marks table has no row for the course. */
+  marks: MarksRate[];
+  wikiPage: string;
+}
+
+export interface AgilityCoursesSnapshot {
+  skill: 'agility';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  courses: CourseRow[];
+}
+
+/** One way to use a shortcut: every skill level in `reqs` is needed. */
+export interface ShortcutRequirement {
+  /** "grapple" or "barehanded". Null when the shortcut has only one way. */
+  label: string | null;
+  reqs: { skill: SkillId; level: number }[];
+}
+
+/** One row of the Wiki's "List of shortcuts" table. */
+export interface ShortcutRow {
+  /** Slug of the page and lowest Agility level, numbered when both repeat. Not a saved tick. */
+  id: string;
+  name: string;
+  location: string;
+  note: string;
+  /** Any one of these is enough. Never empty. */
+  requirements: ShortcutRequirement[];
+  /** XP for one success. Null when the Wiki gives none. */
+  xp: number | null;
+  /** XP on a failure, when the Wiki gives it. */
+  xpOnFailure: number | null;
+  /** The cell itself when `xp` is worked out from it ("5 × 2"). Empty otherwise. */
+  xpText: string;
+  wikiPage: string;
+}
+
+export interface AgilityShortcutsSnapshot {
+  skill: 'agility';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  shortcuts: ShortcutRow[];
+}
+
+/** One row of the "Reward shop" table on the Wiki's Hallowed Sepulchre page. */
+export interface SepulchreRewardRow {
+  /**
+   * Stable slug of the Wiki item name. The owned tick saved in players' browsers is
+   * `sepulchre-<id>`.
+   */
+  id: string;
+  name: string;
+  /** Hallowed marks for one. */
+  cost: number;
+  description: string;
+  /** Grand Exchange item id, null when untradeable or unmatched. Prices are never stored. */
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface AgilitySepulchreSnapshot {
+  skill: 'agility';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  rewards: SepulchreRewardRow[];
+}

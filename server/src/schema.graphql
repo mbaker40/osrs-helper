@@ -40,6 +40,8 @@ type Query {
   woodcuttingHub: WoodcuttingHub!
   "Hunter unique tabs: rumours, bird houses and Hunter areas."
   hunterHub: HunterHub!
+  "Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop."
+  agilityHub: AgilityHub!
 }
 
 enum AccountType {
@@ -926,4 +928,99 @@ type HunterArea {
   level: Int!
   creature: String!
   creatureUrl: String!
+}
+
+type AgilityHub {
+  courses: AgilityCourses!
+  shortcuts: AgilityShortcuts!
+  sepulchre: AgilitySepulchre!
+}
+
+type AgilityCourses {
+  "When the course snapshot was synced. Null until `pnpm sync:agility` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order, lowest level first."
+  courses: [AgilityCourse!]!
+}
+
+"One row of the Wiki's full list of Agility courses."
+type AgilityCourse {
+  id: ID!
+  "Two rows can share a name (the Colossal Wyrm's basic and advanced routes)."
+  name: String!
+  level: Int!
+  "The Wiki's category, e.g. Rooftop Agility Course."
+  category: String!
+  "Highest possible XP per hour, assuming perfect laps. Low and high are equal for a single figure."
+  xpPerHourLow: Float
+  xpPerHourHigh: Float
+  "Items the course gives."
+  rewards: [String!]!
+  rewardNote: String!
+  note: String!
+  "Marks of grace per hour. Empty when the Wiki lists no rate for the course."
+  marks: [MarksRate!]!
+  wikiUrl: String!
+}
+
+type MarksRate {
+  "What the rate needs, e.g. hard diary. Null for the course's ordinary rate."
+  variant: String
+  low: Float!
+  high: Float!
+  approximate: Boolean!
+  "True when the Wiki says the rate stays the same at every Agility level."
+  constant: Boolean!
+  note: String!
+}
+
+type AgilityShortcuts {
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order, lowest level first."
+  shortcuts: [AgilityShortcut!]!
+}
+
+type AgilityShortcut {
+  id: ID!
+  name: String!
+  location: String!
+  note: String!
+  "Ways to use the shortcut. Any one is enough."
+  requirements: [ShortcutRequirement!]!
+  "XP for one success."
+  xp: Float
+  "XP on a failure, when the Wiki gives it."
+  xpOnFailure: Float
+  "The Wiki's own wording when the XP is worked out from it, e.g. 5 × 2. Empty otherwise."
+  xpText: String!
+  wikiUrl: String!
+}
+
+type ShortcutRequirement {
+  "grapple or barehanded. Null when there is only one way."
+  label: String
+  "Every level here is needed."
+  reqs: [LevelReq!]!
+}
+
+type AgilitySepulchre {
+  syncedAt: String
+  sources: [DataSource!]!
+  "The reward shop's stock, in the Wiki's order."
+  rewards: [SepulchreReward!]!
+}
+
+type SepulchreReward {
+  "Stable id from the Wiki item name, e.g. hallowed-ring. The owned tick is sepulchre-<id>."
+  id: ID!
+  name: String!
+  "Hallowed marks for one."
+  cost: Int!
+  description: String!
+  itemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
 }

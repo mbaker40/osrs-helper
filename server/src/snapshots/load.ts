@@ -6,6 +6,9 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
+  type AgilityCoursesSnapshot,
+  type AgilitySepulchreSnapshot,
+  type AgilityShortcutsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type DefenceArmourSnapshot,
@@ -122,6 +125,18 @@ export function loadHunterAreas(): HunterAreasSnapshot | null {
   return read<HunterAreasSnapshot>('skills/hunter/areas.json');
 }
 
+export function loadAgilityCourses(): AgilityCoursesSnapshot | null {
+  return read<AgilityCoursesSnapshot>('skills/agility/courses.json');
+}
+
+export function loadAgilityShortcuts(): AgilityShortcutsSnapshot | null {
+  return read<AgilityShortcutsSnapshot>('skills/agility/shortcuts.json');
+}
+
+export function loadAgilitySepulchre(): AgilitySepulchreSnapshot | null {
+  return read<AgilitySepulchreSnapshot>('skills/agility/sepulchre.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -208,6 +223,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/hunter/areas',
       syncedAt: hunterAreas.syncedAt,
       rows: hunterAreas.rows.length,
+    });
+  const courses = loadAgilityCourses();
+  if (courses)
+    out.push({
+      name: 'skills/agility/courses',
+      syncedAt: courses.syncedAt,
+      rows: courses.courses.length,
+    });
+  const shortcuts = loadAgilityShortcuts();
+  if (shortcuts)
+    out.push({
+      name: 'skills/agility/shortcuts',
+      syncedAt: shortcuts.syncedAt,
+      rows: shortcuts.shortcuts.length,
+    });
+  const sepulchre = loadAgilitySepulchre();
+  if (sepulchre)
+    out.push({
+      name: 'skills/agility/sepulchre',
+      syncedAt: sepulchre.syncedAt,
+      rows: sepulchre.rewards.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

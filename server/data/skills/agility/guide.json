@@ -1,0 +1,239 @@
+{
+  "skill": "agility",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 33,
+        "method": "Do the four Agility XP quests",
+        "requirements": [
+          "The Tourist Trap",
+          "Recruitment Drive",
+          "The Depths of Despair",
+          "The Grand Tree"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Put both Tourist Trap rewards into Agility; together they give 19,700 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 33,
+        "toLevel": 40,
+        "method": "Brimhaven Agility Arena floor spikes",
+        "requirements": [
+          "200 coins entry fee"
+        ],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 36000,
+        "gpPerHour": null,
+        "notes": "Cross the spikes back and forth, and bring food for the occasional fail.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 52,
+        "method": "Brimhaven Agility Arena, tagging every pillar",
+        "requirements": [
+          "200 coins entry fee"
+        ],
+        "xpPerHourLow": 28000,
+        "xpPerHourHigh": 50000,
+        "gpPerHour": null,
+        "notes": "Tag the marked pillar each minute and cross the floor spikes in between.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 52,
+        "toLevel": 62,
+        "method": "Hallowed Sepulchre floor 1",
+        "requirements": [
+          "Sins of the Father"
+        ],
+        "xpPerHourLow": 45000,
+        "xpPerHourHigh": 45000,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the rate assumes practice and a private instance.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 62,
+        "toLevel": 72,
+        "method": "Hallowed Sepulchre floors 1-2",
+        "requirements": [
+          "Sins of the Father"
+        ],
+        "xpPerHourLow": 56300,
+        "xpPerHourHigh": 56300,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the rate assumes practice and a private instance.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 72,
+        "toLevel": 77,
+        "method": "Hallowed Sepulchre floors 1-3",
+        "requirements": [
+          "Sins of the Father"
+        ],
+        "xpPerHourLow": 68900,
+        "xpPerHourHigh": 68900,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the rate assumes practice and a private instance.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 87,
+        "method": "Hallowed Sepulchre floors 1-4",
+        "requirements": [
+          "Sins of the Father"
+        ],
+        "xpPerHourLow": 68900,
+        "xpPerHourHigh": 79700,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the rate assumes practice and a private instance.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 87,
+        "toLevel": 99,
+        "method": "Hallowed Sepulchre floors 1-5",
+        "requirements": [
+          "Sins of the Father"
+        ],
+        "xpPerHourLow": 79700,
+        "xpPerHourHigh": 102000,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the top rate is at level 92 with Agility-boosting brews.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 20,
+        "method": "Draynor Village rooftop course",
+        "requirements": [],
+        "xpPerHourLow": 9000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "No real AFK option this early, so this is the simplest course.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 20,
+        "toLevel": 62,
+        "method": "Brimhaven Agility Arena floor spikes",
+        "requirements": [
+          "200 coins entry fee"
+        ],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 36000,
+        "gpPerHour": null,
+        "notes": "Zoom out facing north and click beyond the east wall to cross the spikes repeatedly.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 62,
+        "toLevel": 65,
+        "method": "Colossal Wyrm advanced course",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 42000,
+        "xpPerHourHigh": 43950,
+        "gpPerHour": 39300,
+        "notes": "Avium Savannah; a 60-second lap takes six clicks, with two 20-second AFK stretches.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Running_the_Colossal_Wyrm_Agility_Course"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 99,
+        "method": "Prison of Ræun, low intensity path",
+        "requirements": [
+          "The Graveyard"
+        ],
+        "xpPerHourLow": 47000,
+        "xpPerHourHigh": 47000,
+        "gpPerHour": null,
+        "notes": "Your character crosses long stretches by itself, at about 3:45 a lap.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Draynor Village rooftop course",
+        "requirements": [],
+        "xpPerHourLow": 9000,
+        "xpPerHourHigh": 10000,
+        "gpPerHour": null,
+        "notes": "No profitable method this early; save the marks of grace for graceful or amylase.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 52,
+        "method": "Agility Pyramid",
+        "requirements": [
+          "Waterskins"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": 130000,
+        "notes": "North-east of Sophanem; sell each pyramid top to Simon Templeton for 10,000 coins.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Agility_training"
+      },
+      {
+        "fromLevel": 52,
+        "toLevel": 87,
+        "method": "Wilderness Agility Course",
+        "requirements": [
+          "150,000 coins dispenser fee"
+        ],
+        "xpPerHourLow": 47426,
+        "xpPerHourHigh": 60000,
+        "gpPerHour": 2085713,
+        "notes": "Deep Wilderness, so risk nothing; the profit assumes an unbroken streak of 61 laps or more.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Wilderness_Agility_Course"
+      },
+      {
+        "fromLevel": 87,
+        "toLevel": 99,
+        "method": "Loot Hallowed Sepulchre floor 5",
+        "requirements": [
+          "Sins of the Father",
+          "Thieving 84",
+          "Ranged 62",
+          "Construction 56",
+          "Prayer 54"
+        ],
+        "xpPerHourLow": 88060,
+        "xpPerHourHigh": 88060,
+        "gpPerHour": 1430661,
+        "notes": "Darkmeyer; loot the coffins on each floor and the Grand Hallowed Coffin.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Hallowed_Sepulchre_(Floor_5)"
+      }
+    ]
+  }
+}

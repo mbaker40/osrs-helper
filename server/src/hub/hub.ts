@@ -26,6 +26,9 @@ import type {
   HunterAreasSnapshot,
   HunterBirdhousesSnapshot,
   HunterRumoursSnapshot,
+  AgilityCoursesSnapshot,
+  AgilitySepulchreSnapshot,
+  AgilityShortcutsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -63,6 +66,9 @@ export interface SnapshotLoaders {
   loadHunterRumours(): MaybePromise<HunterRumoursSnapshot | null>;
   loadHunterBirdhouses(): MaybePromise<HunterBirdhousesSnapshot | null>;
   loadHunterAreas(): MaybePromise<HunterAreasSnapshot | null>;
+  loadAgilityCourses(): MaybePromise<AgilityCoursesSnapshot | null>;
+  loadAgilityShortcuts(): MaybePromise<AgilityShortcutsSnapshot | null>;
+  loadAgilitySepulchre(): MaybePromise<AgilitySepulchreSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

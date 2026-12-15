@@ -22,6 +22,7 @@
     "sync:runecraft": "pnpm --filter server sync:runecraft",
     "sync:woodcutting": "pnpm --filter server sync:woodcutting",
     "sync:hunter": "pnpm --filter server sync:hunter",
+    "sync:agility": "pnpm --filter server sync:agility",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {
