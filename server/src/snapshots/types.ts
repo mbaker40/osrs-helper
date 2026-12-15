@@ -1062,3 +1062,143 @@ export interface FishingFishSnapshot {
   sources: SnapshotSource[];
   fish: FishRow[];
 }
+
+/* ---------- Firemaking unique tabs (written by `pnpm sync:firemaking`, never by hand) ---------- */
+
+export type WintertodtActionId =
+  | 'light-brazier'
+  | 'cut-root'
+  | 'feed-root'
+  | 'fletch-root'
+  | 'feed-kindling'
+  | 'fix-brazier'
+  | 'make-potion'
+  | 'heal-pyromancer'
+  | 'win';
+
+/** One thing a player does at the Wintertodt, joined from the page's points and XP tables. */
+export interface WintertodtActionRow {
+  id: WintertodtActionId;
+  name: string;
+  /** Skill that gains XP. Null when the XP table has no row for the action. */
+  skill: SkillId | null;
+  /** XP is this times the player's level in `skill`. */
+  multiplier: number | null;
+  /** Null when the points table has no row for the action. */
+  points: number | null;
+}
+
+/** A unique item from the reward cart that a player keeps. */
+export interface WintertodtUniqueRow {
+  /** Stable slug of the Wiki item name. The owned tick in players' browsers is `wintertodt-<id>`. */
+  id: string;
+  name: string;
+  /** Chance per search is 1 in this, counting the earlier rolls that must fail first. */
+  oneIn: number;
+  /** The roll's name when several items share it ("Pyromancer outfit"). */
+  sharedRoll: string | null;
+  wikiPage: string;
+}
+
+export interface FiremakingWintertodtSnapshot {
+  skill: 'firemaking';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Firemaking level needed to take part. */
+  level: number;
+  /** Points that give certain reward rolls, lowest first. The first is the least for any reward. */
+  thresholds: { points: number; rolls: number }[];
+  actions: WintertodtActionRow[];
+  uniques: WintertodtUniqueRow[];
+}
+
+/** One row of the "Creating pyre logs" table. */
+export interface PyreLogRow {
+  /** Slug of the Wiki item name, e.g. "oak-pyre-logs". Not a saved tick. */
+  id: string;
+  name: string;
+  /** Firemaking level to burn it. */
+  level: number;
+  /** Firemaking XP for one cremation. */
+  xp: number;
+  /** The page's own figure with the Elite Morytania Diary. Not always exactly 1.5 times `xp`. */
+  xpWithDiary: number;
+  oilDoses: number;
+  itemId: number | null;
+  /** The plain log and the sacred oil vial it is made from. */
+  log: string;
+  logItemId: number | null;
+  oil: string;
+  oilItemId: number | null;
+  wikiPage: string;
+}
+
+export interface ShadeKeyRow {
+  /** "Bronze". */
+  metal: string;
+  /** Trim colours, worst loot first: "Red", "Brown". */
+  colours: string[];
+  /** Percent chance of a key of this metal from one cremation. */
+  chance: number;
+}
+
+export interface ShadeRemainsRow {
+  /** Slug of the Wiki item name, e.g. "loar-remains". Not a saved tick. */
+  id: string;
+  name: string;
+  itemId: number | null;
+  shade: string;
+  combatLevel: number;
+  /** Key that opens the shade's part of the catacombs. Null when none is needed. */
+  keyNeeded: string | null;
+  coinsLow: number;
+  coinsHigh: number;
+  keys: ShadeKeyRow[];
+  wikiPage: string;
+}
+
+/** Prayer XP for one allowed pair of pyre log and remains. */
+export interface CremationRow {
+  logId: string;
+  remainsId: string;
+  prayerXp: number;
+  /** With the Hard Morytania Diary. */
+  prayerXpWithDiary: number;
+}
+
+export interface FiremakingShadesSnapshot {
+  skill: 'firemaking';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  quest: string;
+  /** Percent chance of coins instead of a key. */
+  coinChance: number;
+  logs: PyreLogRow[];
+  /** Lowest tier first. */
+  remains: ShadeRemainsRow[];
+  cremations: CremationRow[];
+}
+
+/** One row of the Firemaking page's "List of combustible logs". */
+export interface BurnableLogRow {
+  /** Slug of the Wiki item name. Not a saved tick. */
+  id: string;
+  name: string;
+  level: number;
+  xp: number;
+  itemId: number | null;
+  /** XP/hr on a Forester's Campfire. Null when its table has no row for the log. */
+  campfireXpPerHourLow: number | null;
+  campfireXpPerHourHigh: number | null;
+  wikiPage: string;
+}
+
+export interface FiremakingLogsSnapshot {
+  skill: 'firemaking';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Logs an hour on a campfire: with little effort, and tended at once each time. */
+  campfireLogsPerHourLow: number;
+  campfireLogsPerHourHigh: number;
+  logs: BurnableLogRow[];
+}

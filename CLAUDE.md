@@ -23,6 +23,7 @@ pnpm sync:agility              # refresh Agility's Courses, Shortcuts and Sepulc
 pnpm sync:smithing             # refresh Smithing's Blast Furnace, Giants' Foundry and Smithing table tabs
 pnpm sync:cooking              # refresh Cooking's Burn levels and Healing food tabs
 pnpm sync:fishing              # refresh Fishing's Fishing spots, Tempoross and Fish tabs
+pnpm sync:firemaking           # refresh Firemaking's Wintertodt, Shades of Mort'ton and Log burning costs tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

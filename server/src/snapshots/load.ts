@@ -15,6 +15,9 @@ import {
   type FishingFishSnapshot,
   type FishingSpotsSnapshot,
   type FishingTemporossSnapshot,
+  type FiremakingLogsSnapshot,
+  type FiremakingShadesSnapshot,
+  type FiremakingWintertodtSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -175,6 +178,18 @@ export function loadFishingTempoross(): FishingTemporossSnapshot | null {
 
 export function loadFishingFish(): FishingFishSnapshot | null {
   return read<FishingFishSnapshot>('skills/fishing/fish.json');
+}
+
+export function loadFiremakingWintertodt(): FiremakingWintertodtSnapshot | null {
+  return read<FiremakingWintertodtSnapshot>('skills/firemaking/wintertodt.json');
+}
+
+export function loadFiremakingShades(): FiremakingShadesSnapshot | null {
+  return read<FiremakingShadesSnapshot>('skills/firemaking/shades.json');
+}
+
+export function loadFiremakingLogs(): FiremakingLogsSnapshot | null {
+  return read<FiremakingLogsSnapshot>('skills/firemaking/logs.json');
 }
 
 export interface SnapshotInfo {
@@ -340,6 +355,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/fishing/fish',
       syncedAt: fish.syncedAt,
       rows: fish.fish.length,
+    });
+  const wintertodt = loadFiremakingWintertodt();
+  if (wintertodt)
+    out.push({
+      name: 'skills/firemaking/wintertodt',
+      syncedAt: wintertodt.syncedAt,
+      rows: wintertodt.actions.length + wintertodt.uniques.length,
+    });
+  const shades = loadFiremakingShades();
+  if (shades)
+    out.push({
+      name: 'skills/firemaking/shades',
+      syncedAt: shades.syncedAt,
+      rows: shades.cremations.length,
+    });
+  const burnable = loadFiremakingLogs();
+  if (burnable)
+    out.push({
+      name: 'skills/firemaking/logs',
+      syncedAt: burnable.syncedAt,
+      rows: burnable.logs.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

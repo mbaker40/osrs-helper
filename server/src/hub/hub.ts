@@ -37,6 +37,9 @@ import type {
   FishingFishSnapshot,
   FishingSpotsSnapshot,
   FishingTemporossSnapshot,
+  FiremakingLogsSnapshot,
+  FiremakingShadesSnapshot,
+  FiremakingWintertodtSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -85,6 +88,9 @@ export interface SnapshotLoaders {
   loadFishingSpots(): MaybePromise<FishingSpotsSnapshot | null>;
   loadFishingTempoross(): MaybePromise<FishingTemporossSnapshot | null>;
   loadFishingFish(): MaybePromise<FishingFishSnapshot | null>;
+  loadFiremakingWintertodt(): MaybePromise<FiremakingWintertodtSnapshot | null>;
+  loadFiremakingShades(): MaybePromise<FiremakingShadesSnapshot | null>;
+  loadFiremakingLogs(): MaybePromise<FiremakingLogsSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

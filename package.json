@@ -26,6 +26,7 @@
     "sync:smithing": "pnpm --filter server sync:smithing",
     "sync:cooking": "pnpm --filter server sync:cooking",
     "sync:fishing": "pnpm --filter server sync:fishing",
+    "sync:firemaking": "pnpm --filter server sync:firemaking",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

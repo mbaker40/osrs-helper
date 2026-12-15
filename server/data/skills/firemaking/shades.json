@@ -1,0 +1,664 @@
+{
+  "skill": "firemaking",
+  "syncedAt": "2026-12-15T22:50:30.879Z",
+  "sources": [
+    {
+      "label": "Shades of Mort'ton (minigame)",
+      "url": "https://oldschool.runescape.wiki/w/Shades_of_Mort'ton_(minigame)?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "quest": "Shades of Mort'ton",
+  "coinChance": 21,
+  "logs": [
+    {
+      "id": "pyre-logs",
+      "name": "Pyre logs",
+      "level": 5,
+      "xp": 50,
+      "xpWithDiary": 75,
+      "oilDoses": 2,
+      "itemId": 3438,
+      "log": "Logs",
+      "logItemId": 1511,
+      "oil": "Sacred oil(2)",
+      "oilItemId": 3434,
+      "wikiPage": "Pyre logs"
+    },
+    {
+      "id": "oak-pyre-logs",
+      "name": "Oak pyre logs",
+      "level": 20,
+      "xp": 70,
+      "xpWithDiary": 105,
+      "oilDoses": 2,
+      "itemId": 3440,
+      "log": "Oak logs",
+      "logItemId": 1521,
+      "oil": "Sacred oil(2)",
+      "oilItemId": 3434,
+      "wikiPage": "Oak pyre logs"
+    },
+    {
+      "id": "willow-pyre-logs",
+      "name": "Willow pyre logs",
+      "level": 35,
+      "xp": 100,
+      "xpWithDiary": 150,
+      "oilDoses": 3,
+      "itemId": 3442,
+      "log": "Willow logs",
+      "logItemId": 1519,
+      "oil": "Sacred oil(3)",
+      "oilItemId": 3432,
+      "wikiPage": "Willow pyre logs"
+    },
+    {
+      "id": "teak-pyre-logs",
+      "name": "Teak pyre logs",
+      "level": 40,
+      "xp": 120,
+      "xpWithDiary": 180,
+      "oilDoses": 3,
+      "itemId": 6211,
+      "log": "Teak logs",
+      "logItemId": 6333,
+      "oil": "Sacred oil(3)",
+      "oilItemId": 3432,
+      "wikiPage": "Teak pyre logs"
+    },
+    {
+      "id": "arctic-pyre-logs",
+      "name": "Arctic pyre logs",
+      "level": 47,
+      "xp": 158.5,
+      "xpWithDiary": 237,
+      "oilDoses": 2,
+      "itemId": 10808,
+      "log": "Arctic pine logs",
+      "logItemId": 10810,
+      "oil": "Sacred oil(2)",
+      "oilItemId": 3434,
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "maple-pyre-logs",
+      "name": "Maple pyre logs",
+      "level": 50,
+      "xp": 175,
+      "xpWithDiary": 262.5,
+      "oilDoses": 3,
+      "itemId": 3444,
+      "log": "Maple logs",
+      "logItemId": 1517,
+      "oil": "Sacred oil(3)",
+      "oilItemId": 3432,
+      "wikiPage": "Maple pyre logs"
+    },
+    {
+      "id": "mahogany-pyre-logs",
+      "name": "Mahogany pyre logs",
+      "level": 55,
+      "xp": 210,
+      "xpWithDiary": 315,
+      "oilDoses": 3,
+      "itemId": 6213,
+      "log": "Mahogany logs",
+      "logItemId": 6332,
+      "oil": "Sacred oil(3)",
+      "oilItemId": 3432,
+      "wikiPage": "Mahogany pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs",
+      "name": "Yew pyre logs",
+      "level": 65,
+      "xp": 255,
+      "xpWithDiary": 377.5,
+      "oilDoses": 4,
+      "itemId": 3446,
+      "log": "Yew logs",
+      "logItemId": 1515,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "camphor-pyre-logs",
+      "name": "Camphor pyre logs",
+      "level": 71,
+      "xp": 320,
+      "xpWithDiary": 480,
+      "oilDoses": 4,
+      "itemId": 31383,
+      "log": "Camphor logs",
+      "logItemId": 32904,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "magic-pyre-logs",
+      "name": "Magic pyre logs",
+      "level": 80,
+      "xp": 404.5,
+      "xpWithDiary": 606.7,
+      "oilDoses": 4,
+      "itemId": 3448,
+      "log": "Magic logs",
+      "logItemId": 1513,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "ironwood-pyre-logs",
+      "name": "Ironwood pyre logs",
+      "level": 85,
+      "xp": 435,
+      "xpWithDiary": 652.5,
+      "oilDoses": 4,
+      "itemId": 31386,
+      "log": "Ironwood logs",
+      "logItemId": 32907,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs",
+      "name": "Redwood pyre logs",
+      "level": 95,
+      "xp": 500,
+      "xpWithDiary": 750,
+      "oilDoses": 4,
+      "itemId": 19672,
+      "log": "Redwood logs",
+      "logItemId": 19669,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs",
+      "name": "Rosewood pyre logs",
+      "level": 97,
+      "xp": 590,
+      "xpWithDiary": 870,
+      "oilDoses": 4,
+      "itemId": 31389,
+      "log": "Rosewood logs",
+      "logItemId": 32910,
+      "oil": "Sacred oil(4)",
+      "oilItemId": 3430,
+      "wikiPage": "Rosewood pyre logs"
+    }
+  ],
+  "remains": [
+    {
+      "id": "loar-remains",
+      "name": "Loar remains",
+      "shade": "Loar shade",
+      "combatLevel": 40,
+      "keyNeeded": null,
+      "coinsLow": 200,
+      "coinsHigh": 300,
+      "keys": [
+        {
+          "metal": "Bronze",
+          "colours": [
+            "Red",
+            "Brown",
+            "Crimson"
+          ],
+          "chance": 79
+        }
+      ],
+      "itemId": 3396,
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "phrin-remains",
+      "name": "Phrin remains",
+      "shade": "Phrin shade",
+      "combatLevel": 60,
+      "keyNeeded": "Bronze key",
+      "coinsLow": 400,
+      "coinsHigh": 500,
+      "keys": [
+        {
+          "metal": "Bronze",
+          "colours": [
+            "Black",
+            "Purple"
+          ],
+          "chance": 12.5
+        },
+        {
+          "metal": "Steel",
+          "colours": [
+            "Red",
+            "Brown",
+            "Crimson"
+          ],
+          "chance": 66.5
+        }
+      ],
+      "itemId": 3398,
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains",
+      "name": "Riyl remains",
+      "shade": "Riyl shade",
+      "combatLevel": 80,
+      "keyNeeded": "Steel key",
+      "coinsLow": 600,
+      "coinsHigh": 700,
+      "keys": [
+        {
+          "metal": "Steel",
+          "colours": [
+            "Black",
+            "Purple"
+          ],
+          "chance": 12.5
+        },
+        {
+          "metal": "Black",
+          "colours": [
+            "Red",
+            "Brown",
+            "Crimson"
+          ],
+          "chance": 66.5
+        }
+      ],
+      "itemId": 3400,
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "asyn-remains",
+      "name": "Asyn remains",
+      "shade": "Asyn shade",
+      "combatLevel": 100,
+      "keyNeeded": "Black key",
+      "coinsLow": 800,
+      "coinsHigh": 900,
+      "keys": [
+        {
+          "metal": "Black",
+          "colours": [
+            "Crimson",
+            "Black",
+            "Purple"
+          ],
+          "chance": 28.2
+        },
+        {
+          "metal": "Silver",
+          "colours": [
+            "Red",
+            "Brown"
+          ],
+          "chance": 50.8
+        }
+      ],
+      "itemId": 3402,
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "fiyr-remains",
+      "name": "Fiyr remains",
+      "shade": "Fiyr shade",
+      "combatLevel": 120,
+      "keyNeeded": "Silver key",
+      "coinsLow": 2000,
+      "coinsHigh": 4000,
+      "keys": [
+        {
+          "metal": "Silver",
+          "colours": [
+            "Brown",
+            "Crimson",
+            "Black",
+            "Purple"
+          ],
+          "chance": 63.4
+        },
+        {
+          "metal": "Gold",
+          "colours": [
+            "Red"
+          ],
+          "chance": 15.6
+        }
+      ],
+      "itemId": 3404,
+      "wikiPage": "Fiyr remains"
+    },
+    {
+      "id": "urium-remains",
+      "name": "Urium remains",
+      "shade": "Urium shade",
+      "combatLevel": 140,
+      "keyNeeded": "Gold key",
+      "coinsLow": 2000,
+      "coinsHigh": 7000,
+      "keys": [
+        {
+          "metal": "Gold",
+          "colours": [
+            "Red",
+            "Brown",
+            "Crimson",
+            "Black",
+            "Purple"
+          ],
+          "chance": 79
+        }
+      ],
+      "itemId": 25419,
+      "wikiPage": "Urium remains"
+    }
+  ],
+  "cremations": [
+    {
+      "logId": "pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 25,
+      "prayerXpWithDiary": 37.5
+    },
+    {
+      "logId": "pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 37.5,
+      "prayerXpWithDiary": 56.2
+    },
+    {
+      "logId": "oak-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 33,
+      "prayerXpWithDiary": 49.5
+    },
+    {
+      "logId": "oak-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 45.5,
+      "prayerXpWithDiary": 68.2
+    },
+    {
+      "logId": "willow-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 33.5,
+      "prayerXpWithDiary": 50.2
+    },
+    {
+      "logId": "willow-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 46,
+      "prayerXpWithDiary": 69
+    },
+    {
+      "logId": "willow-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 61,
+      "prayerXpWithDiary": 91.5
+    },
+    {
+      "logId": "teak-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 33.7,
+      "prayerXpWithDiary": 50.5
+    },
+    {
+      "logId": "teak-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 46.2,
+      "prayerXpWithDiary": 69.3
+    },
+    {
+      "logId": "teak-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 61.2,
+      "prayerXpWithDiary": 91.8
+    },
+    {
+      "logId": "arctic-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 33.9,
+      "prayerXpWithDiary": 50.8
+    },
+    {
+      "logId": "arctic-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 46.4,
+      "prayerXpWithDiary": 69.6
+    },
+    {
+      "logId": "arctic-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 61.4,
+      "prayerXpWithDiary": 92.1
+    },
+    {
+      "logId": "maple-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 34,
+      "prayerXpWithDiary": 51
+    },
+    {
+      "logId": "maple-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 46.5,
+      "prayerXpWithDiary": 69.7
+    },
+    {
+      "logId": "maple-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 61.5,
+      "prayerXpWithDiary": 92.2
+    },
+    {
+      "logId": "mahogany-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 34.3,
+      "prayerXpWithDiary": 51.4
+    },
+    {
+      "logId": "mahogany-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 46.8,
+      "prayerXpWithDiary": 70.2
+    },
+    {
+      "logId": "mahogany-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 61.8,
+      "prayerXpWithDiary": 92.7
+    },
+    {
+      "logId": "yew-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 34.5,
+      "prayerXpWithDiary": 51.7
+    },
+    {
+      "logId": "yew-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 47,
+      "prayerXpWithDiary": 70.5
+    },
+    {
+      "logId": "yew-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 62,
+      "prayerXpWithDiary": 93
+    },
+    {
+      "logId": "yew-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 79.5,
+      "prayerXpWithDiary": 119.2
+    },
+    {
+      "logId": "camphor-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 34.5,
+      "prayerXpWithDiary": 51.7
+    },
+    {
+      "logId": "camphor-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 47.5,
+      "prayerXpWithDiary": 71.2
+    },
+    {
+      "logId": "camphor-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 62,
+      "prayerXpWithDiary": 93
+    },
+    {
+      "logId": "camphor-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 79.5,
+      "prayerXpWithDiary": 119.2
+    },
+    {
+      "logId": "magic-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 35,
+      "prayerXpWithDiary": 52.5
+    },
+    {
+      "logId": "magic-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 47.5,
+      "prayerXpWithDiary": 71.2
+    },
+    {
+      "logId": "magic-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 62.5,
+      "prayerXpWithDiary": 93.7
+    },
+    {
+      "logId": "magic-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 80,
+      "prayerXpWithDiary": 120
+    },
+    {
+      "logId": "magic-pyre-logs",
+      "remainsId": "fiyr-remains",
+      "prayerXp": 100,
+      "prayerXpWithDiary": 150
+    },
+    {
+      "logId": "ironwood-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 35.5,
+      "prayerXpWithDiary": 53.2
+    },
+    {
+      "logId": "ironwood-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 47.5,
+      "prayerXpWithDiary": 71.2
+    },
+    {
+      "logId": "ironwood-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 62.5,
+      "prayerXpWithDiary": 93.7
+    },
+    {
+      "logId": "ironwood-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 80.5,
+      "prayerXpWithDiary": 120.7
+    },
+    {
+      "logId": "ironwood-pyre-logs",
+      "remainsId": "fiyr-remains",
+      "prayerXp": 100,
+      "prayerXpWithDiary": 150
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 35.5,
+      "prayerXpWithDiary": 53.2
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 48,
+      "prayerXpWithDiary": 72
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 63,
+      "prayerXpWithDiary": 94.5
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 80.5,
+      "prayerXpWithDiary": 120.7
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "fiyr-remains",
+      "prayerXp": 100.5,
+      "prayerXpWithDiary": 150.7
+    },
+    {
+      "logId": "redwood-pyre-logs",
+      "remainsId": "urium-remains",
+      "prayerXp": 120.5,
+      "prayerXpWithDiary": 180.7
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "loar-remains",
+      "prayerXp": 35.6,
+      "prayerXpWithDiary": 53.4
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "phrin-remains",
+      "prayerXp": 48,
+      "prayerXpWithDiary": 72
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "riyl-remains",
+      "prayerXp": 63,
+      "prayerXpWithDiary": 94.5
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "asyn-remains",
+      "prayerXp": 80.6,
+      "prayerXpWithDiary": 120.9
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "fiyr-remains",
+      "prayerXp": 100.5,
+      "prayerXpWithDiary": 150.7
+    },
+    {
+      "logId": "rosewood-pyre-logs",
+      "remainsId": "urium-remains",
+      "prayerXp": 120.5,
+      "prayerXpWithDiary": 180.7
+    }
+  ]
+}

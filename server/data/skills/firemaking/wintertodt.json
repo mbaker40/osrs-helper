@@ -1,0 +1,159 @@
+{
+  "skill": "firemaking",
+  "syncedAt": "2026-12-15T22:50:30.879Z",
+  "sources": [
+    {
+      "label": "Wintertodt",
+      "url": "https://oldschool.runescape.wiki/w/Wintertodt?action=raw"
+    },
+    {
+      "label": "Reward Cart",
+      "url": "https://oldschool.runescape.wiki/w/Reward_Cart?action=raw"
+    }
+  ],
+  "level": 50,
+  "thresholds": [
+    {
+      "points": 500,
+      "rolls": 2
+    },
+    {
+      "points": 1000,
+      "rolls": 3
+    },
+    {
+      "points": 1500,
+      "rolls": 4
+    }
+  ],
+  "actions": [
+    {
+      "id": "light-brazier",
+      "name": "Lighting a brazier",
+      "skill": "firemaking",
+      "multiplier": 6,
+      "points": 25
+    },
+    {
+      "id": "cut-root",
+      "name": "Cutting a bruma root",
+      "skill": "woodcutting",
+      "multiplier": 0.3,
+      "points": null
+    },
+    {
+      "id": "feed-root",
+      "name": "Feeding a bruma root",
+      "skill": "firemaking",
+      "multiplier": 3,
+      "points": 10
+    },
+    {
+      "id": "fletch-root",
+      "name": "Fletching a bruma root",
+      "skill": "fletching",
+      "multiplier": 0.6,
+      "points": null
+    },
+    {
+      "id": "feed-kindling",
+      "name": "Feeding a bruma kindling",
+      "skill": "firemaking",
+      "multiplier": 3.8,
+      "points": 25
+    },
+    {
+      "id": "fix-brazier",
+      "name": "Fixing a broken brazier",
+      "skill": "construction",
+      "multiplier": 4,
+      "points": 25
+    },
+    {
+      "id": "make-potion",
+      "name": "Creating a rejuvenation potion",
+      "skill": "herblore",
+      "multiplier": 0.1,
+      "points": null
+    },
+    {
+      "id": "heal-pyromancer",
+      "name": "Healing a pyromancer",
+      "skill": null,
+      "multiplier": null,
+      "points": 75
+    },
+    {
+      "id": "win",
+      "name": "Subduing the Wintertodt with 500+ points",
+      "skill": "firemaking",
+      "multiplier": 100,
+      "points": null
+    }
+  ],
+  "uniques": [
+    {
+      "id": "warm-gloves",
+      "name": "Warm gloves",
+      "oneIn": 150.2,
+      "sharedRoll": null,
+      "wikiPage": "Warm gloves"
+    },
+    {
+      "id": "bruma-torch",
+      "name": "Bruma torch",
+      "oneIn": 151.2,
+      "sharedRoll": null,
+      "wikiPage": "Bruma torch"
+    },
+    {
+      "id": "pyromancer-hood",
+      "name": "Pyromancer hood",
+      "oneIn": 152.2,
+      "sharedRoll": "Pyromancer outfit",
+      "wikiPage": "Pyromancer hood"
+    },
+    {
+      "id": "pyromancer-garb",
+      "name": "Pyromancer garb",
+      "oneIn": 152.2,
+      "sharedRoll": "Pyromancer outfit",
+      "wikiPage": "Pyromancer garb"
+    },
+    {
+      "id": "pyromancer-robe",
+      "name": "Pyromancer robe",
+      "oneIn": 152.2,
+      "sharedRoll": "Pyromancer outfit",
+      "wikiPage": "Pyromancer robe"
+    },
+    {
+      "id": "pyromancer-boots",
+      "name": "Pyromancer boots",
+      "oneIn": 152.2,
+      "sharedRoll": "Pyromancer outfit",
+      "wikiPage": "Pyromancer boots"
+    },
+    {
+      "id": "tome-of-fire",
+      "name": "Tome of Fire",
+      "oneIn": 1000.3,
+      "sharedRoll": null,
+      "wikiPage": "Tome of Fire"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "oneIn": 5000,
+      "sharedRoll": null,
+      "wikiPage": "Phoenix"
+    },
+    {
+      "id": "dragon-axe",
+      "name": "Dragon axe",
+      "oneIn": 10002,
+      "sharedRoll": null,
+      "wikiPage": "Dragon axe"
+    }
+  ]
+}

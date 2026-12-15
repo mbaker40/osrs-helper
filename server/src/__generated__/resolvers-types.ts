@@ -498,6 +498,158 @@ export type EssencePouch = {
   wikiUrl: Scalars['String']['output'];
 };
 
+export type FiremakingCremation = {
+  __typename?: 'FiremakingCremation';
+  logId: Scalars['ID']['output'];
+  prayerXp: Scalars['Float']['output'];
+  /** With the Hard Morytania Diary. */
+  prayerXpWithDiary: Scalars['Float']['output'];
+  remainsId: Scalars['ID']['output'];
+};
+
+export type FiremakingHub = {
+  __typename?: 'FiremakingHub';
+  logs: FiremakingLogs;
+  shades: FiremakingShades;
+  wintertodt: FiremakingWintertodt;
+};
+
+export type FiremakingLog = {
+  __typename?: 'FiremakingLog';
+  campfireXpPerHourHigh?: Maybe<Scalars['Float']['output']>;
+  /** XP per hour on a Forester's Campfire. Null when the Wiki's campfire table has no row for the log. */
+  campfireXpPerHourLow?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when it is not sold there. */
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
+};
+
+export type FiremakingLogs = {
+  __typename?: 'FiremakingLogs';
+  campfireLogsPerHourHigh?: Maybe<Scalars['Int']['output']>;
+  /** Logs an hour on a Forester's Campfire with little effort, and tended at once each time. */
+  campfireLogsPerHourLow?: Maybe<Scalars['Int']['output']>;
+  /** In the Wiki's order, lowest level first. */
+  logs: Array<FiremakingLog>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FiremakingPyreLog = {
+  __typename?: 'FiremakingPyreLog';
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Firemaking level to burn it. */
+  level: Scalars['Int']['output'];
+  /** The plain log and the oil vial it is made from. */
+  log: Scalars['String']['output'];
+  logItemId?: Maybe<Scalars['Int']['output']>;
+  /** Instant-buy price of the plain log and the oil. Null when either has no price. */
+  materialsCost?: Maybe<Scalars['Float']['output']>;
+  name: Scalars['String']['output'];
+  oil: Scalars['String']['output'];
+  /** Doses of sacred oil to make one. */
+  oilDoses: Scalars['Int']['output'];
+  oilItemId?: Maybe<Scalars['Int']['output']>;
+  /** Latest Grand Exchange price of the finished pyre log. */
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  /** Firemaking XP for one cremation. */
+  xp: Scalars['Float']['output'];
+  /** The Wiki's own figure with the Elite Morytania Diary. */
+  xpWithDiary: Scalars['Float']['output'];
+};
+
+export type FiremakingRollThreshold = {
+  __typename?: 'FiremakingRollThreshold';
+  points: Scalars['Int']['output'];
+  rolls: Scalars['Int']['output'];
+};
+
+export type FiremakingShadeKey = {
+  __typename?: 'FiremakingShadeKey';
+  /** Percent chance of a key of this metal from one cremation. */
+  chance: Scalars['Float']['output'];
+  /** Trim colours, worst loot first. */
+  colours: Array<Scalars['String']['output']>;
+  metal: Scalars['String']['output'];
+};
+
+export type FiremakingShadeRemains = {
+  __typename?: 'FiremakingShadeRemains';
+  coinsHigh: Scalars['Int']['output'];
+  coinsLow: Scalars['Int']['output'];
+  combatLevel: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Key that opens the shade's part of the catacombs. Null when none is needed. */
+  keyNeeded?: Maybe<Scalars['String']['output']>;
+  keys: Array<FiremakingShadeKey>;
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  shade: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FiremakingShades = {
+  __typename?: 'FiremakingShades';
+  /** Percent chance of coins instead of a key from one cremation. */
+  coinChance?: Maybe<Scalars['Float']['output']>;
+  /** Every pair of pyre log and remains the Wiki allows. */
+  cremations: Array<FiremakingCremation>;
+  logs: Array<FiremakingPyreLog>;
+  /** Quest needed for the minigame. */
+  quest?: Maybe<Scalars['String']['output']>;
+  /** Lowest tier first. */
+  remains: Array<FiremakingShadeRemains>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FiremakingWintertodt = {
+  __typename?: 'FiremakingWintertodt';
+  actions: Array<FiremakingWintertodtAction>;
+  /** Firemaking level needed to take part. */
+  level?: Maybe<Scalars['Int']['output']>;
+  sources: Array<DataSource>;
+  /** When the Wintertodt snapshot was synced. Null until `pnpm sync:firemaking` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Points that give certain reward rolls, lowest first. The first is the least for any reward. */
+  thresholds: Array<FiremakingRollThreshold>;
+  /** Unique rewards a player keeps, in the Wiki's order. */
+  uniques: Array<FiremakingWintertodtUnique>;
+};
+
+export type FiremakingWintertodtAction = {
+  __typename?: 'FiremakingWintertodtAction';
+  /** light-brazier, cut-root, feed-root, fletch-root, feed-kindling, fix-brazier, make-potion, heal-pyromancer or win. */
+  id: Scalars['ID']['output'];
+  /** XP is this times the player's level in the skill. */
+  multiplier?: Maybe<Scalars['Float']['output']>;
+  name: Scalars['String']['output'];
+  /** Null when the Wiki lists no points. */
+  points?: Maybe<Scalars['Int']['output']>;
+  /** Skill id that gains XP. Null when the Wiki lists no XP. */
+  skill?: Maybe<Scalars['String']['output']>;
+};
+
+export type FiremakingWintertodtUnique = {
+  __typename?: 'FiremakingWintertodtUnique';
+  /** Stable id from the Wiki item name, e.g. warm-gloves. The owned tick is wintertodt-<id>. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  /** Chance per search is 1 in this, counting the earlier rolls that must fail first. */
+  oneIn: Scalars['Float']['output'];
+  /** The roll's name when several items share it, e.g. Pyromancer outfit. */
+  sharedRoll?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
 export type FishingCatch = {
   __typename?: 'FishingCatch';
   /** False for boots, caskets and everything else that is not a fish. */
@@ -887,6 +1039,8 @@ export type Query = {
   diaries: Array<DiaryTier>;
   /** Wise Old Man efficiency rates: one meta method per XP bracket, for every skill. */
   efficiencyRates: Array<SkillRates>;
+  /** Firemaking unique tabs: the Wintertodt, Shades of Mort'ton and log burning costs. */
+  firemakingHub: FiremakingHub;
   /** Fishing unique tabs: fishing spots, Tempoross and the fish table. */
   fishingHub: FishingHub;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
@@ -1782,6 +1936,18 @@ export type ResolversTypes = ResolversObject<{
   DiaryTier: ResolverTypeWrapper<DiaryTier>;
   DropRate: ResolverTypeWrapper<DropRate>;
   EssencePouch: ResolverTypeWrapper<EssencePouch>;
+  FiremakingCremation: ResolverTypeWrapper<FiremakingCremation>;
+  FiremakingHub: ResolverTypeWrapper<FiremakingHub>;
+  FiremakingLog: ResolverTypeWrapper<FiremakingLog>;
+  FiremakingLogs: ResolverTypeWrapper<FiremakingLogs>;
+  FiremakingPyreLog: ResolverTypeWrapper<FiremakingPyreLog>;
+  FiremakingRollThreshold: ResolverTypeWrapper<FiremakingRollThreshold>;
+  FiremakingShadeKey: ResolverTypeWrapper<FiremakingShadeKey>;
+  FiremakingShadeRemains: ResolverTypeWrapper<FiremakingShadeRemains>;
+  FiremakingShades: ResolverTypeWrapper<FiremakingShades>;
+  FiremakingWintertodt: ResolverTypeWrapper<FiremakingWintertodt>;
+  FiremakingWintertodtAction: ResolverTypeWrapper<FiremakingWintertodtAction>;
+  FiremakingWintertodtUnique: ResolverTypeWrapper<FiremakingWintertodtUnique>;
   FishingCatch: ResolverTypeWrapper<FishingCatch>;
   FishingFish: ResolverTypeWrapper<FishingFish>;
   FishingFishTable: ResolverTypeWrapper<FishingFishTable>;
@@ -1913,6 +2079,18 @@ export type ResolversParentTypes = ResolversObject<{
   DiaryTier: DiaryTier;
   DropRate: DropRate;
   EssencePouch: EssencePouch;
+  FiremakingCremation: FiremakingCremation;
+  FiremakingHub: FiremakingHub;
+  FiremakingLog: FiremakingLog;
+  FiremakingLogs: FiremakingLogs;
+  FiremakingPyreLog: FiremakingPyreLog;
+  FiremakingRollThreshold: FiremakingRollThreshold;
+  FiremakingShadeKey: FiremakingShadeKey;
+  FiremakingShadeRemains: FiremakingShadeRemains;
+  FiremakingShades: FiremakingShades;
+  FiremakingWintertodt: FiremakingWintertodt;
+  FiremakingWintertodtAction: FiremakingWintertodtAction;
+  FiremakingWintertodtUnique: FiremakingWintertodtUnique;
   FishingCatch: FishingCatch;
   FishingFish: FishingFish;
   FishingFishTable: FishingFishTable;
@@ -2296,6 +2474,116 @@ export type EssencePouchResolvers<ContextType = Context, ParentType extends Reso
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type FiremakingCremationResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingCremation'] = ResolversParentTypes['FiremakingCremation']> = ResolversObject<{
+  logId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  prayerXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  prayerXpWithDiary?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  remainsId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type FiremakingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingHub'] = ResolversParentTypes['FiremakingHub']> = ResolversObject<{
+  logs?: Resolver<ResolversTypes['FiremakingLogs'], ParentType, ContextType>;
+  shades?: Resolver<ResolversTypes['FiremakingShades'], ParentType, ContextType>;
+  wintertodt?: Resolver<ResolversTypes['FiremakingWintertodt'], ParentType, ContextType>;
+}>;
+
+export type FiremakingLogResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingLog'] = ResolversParentTypes['FiremakingLog']> = ResolversObject<{
+  campfireXpPerHourHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  campfireXpPerHourLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FiremakingLogsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingLogs'] = ResolversParentTypes['FiremakingLogs']> = ResolversObject<{
+  campfireLogsPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  campfireLogsPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  logs?: Resolver<Array<ResolversTypes['FiremakingLog']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FiremakingPyreLogResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingPyreLog'] = ResolversParentTypes['FiremakingPyreLog']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  log?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  logItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  materialsCost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  oil?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  oilDoses?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  oilItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpWithDiary?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FiremakingRollThresholdResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingRollThreshold'] = ResolversParentTypes['FiremakingRollThreshold']> = ResolversObject<{
+  points?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rolls?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type FiremakingShadeKeyResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingShadeKey'] = ResolversParentTypes['FiremakingShadeKey']> = ResolversObject<{
+  chance?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  colours?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  metal?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FiremakingShadeRemainsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingShadeRemains'] = ResolversParentTypes['FiremakingShadeRemains']> = ResolversObject<{
+  coinsHigh?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  coinsLow?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  combatLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  keyNeeded?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  keys?: Resolver<Array<ResolversTypes['FiremakingShadeKey']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  shade?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FiremakingShadesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingShades'] = ResolversParentTypes['FiremakingShades']> = ResolversObject<{
+  coinChance?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  cremations?: Resolver<Array<ResolversTypes['FiremakingCremation']>, ParentType, ContextType>;
+  logs?: Resolver<Array<ResolversTypes['FiremakingPyreLog']>, ParentType, ContextType>;
+  quest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  remains?: Resolver<Array<ResolversTypes['FiremakingShadeRemains']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FiremakingWintertodtResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingWintertodt'] = ResolversParentTypes['FiremakingWintertodt']> = ResolversObject<{
+  actions?: Resolver<Array<ResolversTypes['FiremakingWintertodtAction']>, ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  thresholds?: Resolver<Array<ResolversTypes['FiremakingRollThreshold']>, ParentType, ContextType>;
+  uniques?: Resolver<Array<ResolversTypes['FiremakingWintertodtUnique']>, ParentType, ContextType>;
+}>;
+
+export type FiremakingWintertodtActionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingWintertodtAction'] = ResolversParentTypes['FiremakingWintertodtAction']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  multiplier?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  points?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FiremakingWintertodtUniqueResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingWintertodtUnique'] = ResolversParentTypes['FiremakingWintertodtUnique']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  oneIn?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  sharedRoll?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type FishingCatchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FishingCatch'] = ResolversParentTypes['FishingCatch']> = ResolversObject<{
   fish?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
@@ -2564,6 +2852,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
+  firemakingHub?: Resolver<ResolversTypes['FiremakingHub'], ParentType, ContextType>;
   fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
@@ -3072,6 +3361,18 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   DiaryTier?: DiaryTierResolvers<ContextType>;
   DropRate?: DropRateResolvers<ContextType>;
   EssencePouch?: EssencePouchResolvers<ContextType>;
+  FiremakingCremation?: FiremakingCremationResolvers<ContextType>;
+  FiremakingHub?: FiremakingHubResolvers<ContextType>;
+  FiremakingLog?: FiremakingLogResolvers<ContextType>;
+  FiremakingLogs?: FiremakingLogsResolvers<ContextType>;
+  FiremakingPyreLog?: FiremakingPyreLogResolvers<ContextType>;
+  FiremakingRollThreshold?: FiremakingRollThresholdResolvers<ContextType>;
+  FiremakingShadeKey?: FiremakingShadeKeyResolvers<ContextType>;
+  FiremakingShadeRemains?: FiremakingShadeRemainsResolvers<ContextType>;
+  FiremakingShades?: FiremakingShadesResolvers<ContextType>;
+  FiremakingWintertodt?: FiremakingWintertodtResolvers<ContextType>;
+  FiremakingWintertodtAction?: FiremakingWintertodtActionResolvers<ContextType>;
+  FiremakingWintertodtUnique?: FiremakingWintertodtUniqueResolvers<ContextType>;
   FishingCatch?: FishingCatchResolvers<ContextType>;
   FishingFish?: FishingFishResolvers<ContextType>;
   FishingFishTable?: FishingFishTableResolvers<ContextType>;

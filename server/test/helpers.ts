@@ -57,6 +57,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadFishingSpots: () => null,
   loadFishingTempoross: () => null,
   loadFishingFish: () => null,
+  loadFiremakingWintertodt: () => null,
+  loadFiremakingShades: () => null,
+  loadFiremakingLogs: () => null,
   listSnapshots: () => [],
   ...over,
 });

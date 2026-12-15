@@ -19,6 +19,7 @@
     "sync:smithing": "tsx scripts/sync-smithing.ts",
     "sync:cooking": "tsx scripts/sync-cooking.ts",
     "sync:fishing": "tsx scripts/sync-fishing.ts",
+    "sync:firemaking": "tsx scripts/sync-firemaking.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

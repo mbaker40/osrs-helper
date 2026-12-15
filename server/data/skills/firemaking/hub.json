@@ -1,0 +1,19 @@
+{
+  "skill": "firemaking",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "wintertodt",
+      "label": "Wintertodt"
+    },
+    {
+      "id": "shades",
+      "label": "Shades of Mort'ton"
+    },
+    {
+      "id": "logs",
+      "label": "Log burning costs"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Firemaking training"
+}

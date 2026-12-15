@@ -1,0 +1,7742 @@
+{
+  "skill": "firemaking",
+  "syncedAt": "2026-12-15T22:41:06.790Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Firemaking').limit(5000).run()"
+    },
+    {
+      "label": "Module:Skill calc/Firemaking",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Firemaking?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "achey-tree-logs",
+      "name": "Achey tree logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "achey-tree-logs--2",
+      "name": "Achey tree logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "arctic-pyre-logs",
+      "name": "Arctic pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(2)",
+          "itemId": 3434,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "bamboo-pipes-trouble-brewing",
+      "name": "Bamboo Pipes (Trouble Brewing)",
+      "category": "Lit torch",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Lit torch"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bamboo Pipes"
+    },
+    {
+      "id": "black-candle",
+      "name": "Black candle",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Black candle"
+    },
+    {
+      "id": "blue-logs",
+      "name": "Blue logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blue logs"
+    },
+    {
+      "id": "blue-logs--2",
+      "name": "Blue logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blue logs"
+    },
+    {
+      "id": "boil",
+      "name": "Boil",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 25,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boil"
+    },
+    {
+      "id": "boiler-trouble-brewing",
+      "name": "Boiler (Trouble Brewing)",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Boiler (Trouble Brewing)"
+    },
+    {
+      "id": "bridge-trouble-brewing",
+      "name": "Bridge (Trouble Brewing)",
+      "category": "Lit torch",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Lit torch"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bridge (Trouble Brewing)"
+    },
+    {
+      "id": "camphor-pyre-logs",
+      "name": "Camphor pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Camphor logs",
+          "itemId": 32904,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "candle",
+      "name": "Candle",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Candle",
+          "itemId": 36,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle"
+    },
+    {
+      "id": "candle-lantern-black",
+      "name": "Candle lantern (black)",
+      "category": "Other",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Empty candle lantern",
+          "itemId": 4527,
+          "quantity": 1
+        },
+        {
+          "item": "Black candle",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Candle lantern (black)",
+          "itemId": 4532,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle lantern"
+    },
+    {
+      "id": "candle-lantern-white",
+      "name": "Candle lantern (white)",
+      "category": "Other",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Empty candle lantern",
+          "itemId": 4527,
+          "quantity": 1
+        },
+        {
+          "item": "Candle",
+          "itemId": 36,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Candle lantern (white)",
+          "itemId": 4529,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle lantern"
+    },
+    {
+      "id": "clay-fireplace",
+      "name": "Clay fireplace",
+      "category": "Other",
+      "level": 1,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Clay fireplace"
+    },
+    {
+      "id": "green-logs",
+      "name": "Green logs",
+      "category": "Fire",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Green logs"
+    },
+    {
+      "id": "green-logs--2",
+      "name": "Green logs",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Green logs"
+    },
+    {
+      "id": "hopper-trouble-brewing",
+      "name": "Hopper (Trouble Brewing)",
+      "category": "Lit torch",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Lit torch"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Hopper (Trouble Brewing)"
+    },
+    {
+      "id": "ironwood-pyre-logs",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Ironwood logs",
+          "itemId": 32907,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "kindling",
+      "name": "Kindling",
+      "category": "Other",
+      "level": 1,
+      "xp": 48,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Kindling (Chambers of Xeric)"
+    },
+    {
+      "id": "logs",
+      "name": "Logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 40,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "logs--2",
+      "name": "Logs",
+      "category": "Regular",
+      "level": 1,
+      "xp": 40,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "magic-pyre-logs",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "mahogany-pyre-logs",
+      "name": "Mahogany pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(3)",
+          "itemId": 3432,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany pyre logs"
+    },
+    {
+      "id": "maple-pyre-logs",
+      "name": "Maple pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(3)",
+          "itemId": 3432,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple pyre logs"
+    },
+    {
+      "id": "marble-fireplace",
+      "name": "Marble fireplace",
+      "category": "Other",
+      "level": 1,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Marble fireplace"
+    },
+    {
+      "id": "marrentill",
+      "name": "Marrentill",
+      "category": "Burners",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Marrentill",
+          "itemId": 251,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Burners"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Marrentill"
+    },
+    {
+      "id": "oak-pyre-logs",
+      "name": "Oak pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(2)",
+          "itemId": 3434,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak pyre logs"
+    },
+    {
+      "id": "old-campfire",
+      "name": "Old campfire",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Old campfire"
+    },
+    {
+      "id": "purple-logs",
+      "name": "Purple logs",
+      "category": "Fire",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Purple logs"
+    },
+    {
+      "id": "purple-logs--2",
+      "name": "Purple logs",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Purple logs"
+    },
+    {
+      "id": "pyre-logs",
+      "name": "Pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 10,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(2)",
+          "itemId": 3434,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Pyre logs"
+    },
+    {
+      "id": "red-logs",
+      "name": "Red logs",
+      "category": "Fire",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Red logs"
+    },
+    {
+      "id": "red-logs--2",
+      "name": "Red logs",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Red logs"
+    },
+    {
+      "id": "redwood-pyre-logs",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Rosewood logs",
+          "itemId": 32910,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rum-contribution-reward",
+      "name": "Rum contribution reward",
+      "category": "Other",
+      "level": 1,
+      "xp": 150,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 1,
+          "xp": 100
+        },
+        {
+          "skill": "cooking",
+          "level": 1,
+          "xp": 250
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Trouble Brewing"
+    },
+    {
+      "id": "stone-fireplace",
+      "name": "Stone fireplace",
+      "category": "Other",
+      "level": 1,
+      "xp": 80,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Stone fireplace"
+    },
+    {
+      "id": "teak-pyre-logs",
+      "name": "Teak pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(3)",
+          "itemId": 3432,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak pyre logs"
+    },
+    {
+      "id": "torch",
+      "name": "Torch",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox",
+        "Dry sticks"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Torch"
+    },
+    {
+      "id": "water-pump-trouble-brewing",
+      "name": "Water Pump (Trouble Brewing)",
+      "category": "Lit torch",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Lit torch"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Water Pump (Trouble Brewing)"
+    },
+    {
+      "id": "white-logs",
+      "name": "White logs",
+      "category": "Fire",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White logs"
+    },
+    {
+      "id": "white-logs--2",
+      "name": "White logs",
+      "category": "Tinderbox",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White logs"
+    },
+    {
+      "id": "willow-pyre-logs",
+      "name": "Willow pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(3)",
+          "itemId": 3432,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 1,
+      "xp": 20,
+      "members": true,
+      "ticks": 4,
+      "inputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "candle-lantern",
+      "name": "Candle lantern",
+      "category": "Tinderbox",
+      "level": 4,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle lantern"
+    },
+    {
+      "id": "candle-lantern-lit-black",
+      "name": "Candle lantern (lit black)",
+      "category": "Other",
+      "level": 4,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Empty candle lantern",
+          "itemId": 4527,
+          "quantity": 1
+        },
+        {
+          "item": "Lit black candle",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Candle lantern (lit black)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle lantern"
+    },
+    {
+      "id": "candle-lantern-lit-white",
+      "name": "Candle lantern (lit white)",
+      "category": "Other",
+      "level": 4,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Empty candle lantern",
+          "itemId": 4527,
+          "quantity": 1
+        },
+        {
+          "item": "Lit candle",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Candle lantern (lit white)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Candle lantern"
+    },
+    {
+      "id": "loar-remains",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 5,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 25
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "phrin-remains",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 5,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 37.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "pyre-logs--2",
+      "name": "Pyre logs",
+      "category": "Pyre",
+      "level": 5,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 25
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pyre logs"
+    },
+    {
+      "id": "pyre-logs--3",
+      "name": "Pyre logs",
+      "category": "Pyre",
+      "level": 5,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 37.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Pyre logs"
+    },
+    {
+      "id": "pyre-logs--4",
+      "name": "Pyre logs",
+      "category": "Pyre",
+      "level": 5,
+      "xp": 50.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(2)",
+          "itemId": 3434,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pyre logs",
+          "itemId": 3438,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Pyre logs"
+    },
+    {
+      "id": "achey-tree-logs--3",
+      "name": "Achey tree logs",
+      "category": "Regular",
+      "level": 11,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 11,
+          "xp": 10
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "logs--3",
+      "name": "Logs",
+      "category": "Regular",
+      "level": 11,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral Pyre (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 11,
+          "xp": 10
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "oil-lamp",
+      "name": "Oil lamp",
+      "category": "Tinderbox",
+      "level": 12,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oil lamp",
+          "itemId": 4522,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oil lamp"
+    },
+    {
+      "id": "oak-logs",
+      "name": "Oak logs",
+      "category": "Regular",
+      "level": 15,
+      "xp": 60,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "oak-logs--2",
+      "name": "Oak logs",
+      "category": "Regular",
+      "level": 15,
+      "xp": 60,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "black-balloon",
+      "name": "Black balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "blue-balloon",
+      "name": "Blue balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "cooked-chompy-fire",
+      "name": "Cooked chompy (Fire)",
+      "category": "Fire",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Skewered chompy",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cooked chompy",
+          "itemId": 2878,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire"
+      ],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 30,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Cooked chompy"
+    },
+    {
+      "id": "green-balloon",
+      "name": "Green balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "loar-remains--2",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 20,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "oak-pyre-logs--2",
+      "name": "Oak pyre logs",
+      "category": "Pyre",
+      "level": 20,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Oak pyre logs"
+    },
+    {
+      "id": "oak-pyre-logs--3",
+      "name": "Oak pyre logs",
+      "category": "Pyre",
+      "level": 20,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 45.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Oak pyre logs"
+    },
+    {
+      "id": "orange-balloon",
+      "name": "Orange balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "origami-balloon",
+      "name": "Origami balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "phrin-remains--2",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 20,
+      "xp": 70,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Oak pyre logs",
+          "itemId": 3440,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 45.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "pink-balloon",
+      "name": "Pink balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "purple-balloon",
+      "name": "Purple balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "red-balloon",
+      "name": "Red balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "roast-bird-meat",
+      "name": "Roast bird meat",
+      "category": "Fire",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Skewered bird meat",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Roast bird meat",
+          "itemId": 9980,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Fire"
+      ],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 11,
+          "xp": 62.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Roast bird meat"
+    },
+    {
+      "id": "ruined-chompy",
+      "name": "Ruined chompy",
+      "category": "Cooking range",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Skewered chompy",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ruined chompy",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [
+        "Cooking range"
+      ],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 30,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ruined chompy"
+    },
+    {
+      "id": "skewered-beast",
+      "name": "Skewered beast",
+      "category": "Iron spit",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Raw beast meat",
+          "itemId": 9986,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Skewered beast",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Iron spit"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 21,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Skewered beast"
+    },
+    {
+      "id": "skewered-bird-meat",
+      "name": "Skewered bird meat",
+      "category": "Iron spit",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Raw bird meat",
+          "itemId": 9978,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Skewered bird meat",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Iron spit"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 11,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Skewered bird meat"
+    },
+    {
+      "id": "skewered-chompy",
+      "name": "Skewered chompy",
+      "category": "Iron spit",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Raw chompy",
+          "itemId": 2876,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Skewered chompy",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Iron spit"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 30,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Skewered chompy"
+    },
+    {
+      "id": "skewered-rabbit",
+      "name": "Skewered rabbit",
+      "category": "Iron spit",
+      "level": 20,
+      "xp": 0,
+      "members": true,
+      "ticks": 0,
+      "inputs": [
+        {
+          "item": "Raw rabbit",
+          "itemId": 3226,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Skewered rabbit",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Iron spit"
+      ],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "cooking",
+          "level": 16,
+          "xp": 0
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Skewered rabbit"
+    },
+    {
+      "id": "yellow-balloon",
+      "name": "Yellow balloon",
+      "category": "Other",
+      "level": 20,
+      "xp": 20,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Origami balloon"
+    },
+    {
+      "id": "achey-tree-logs--4",
+      "name": "Achey tree logs",
+      "category": "Regular",
+      "level": 21,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Achey tree logs",
+          "itemId": 2862,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "blue-logs--3",
+      "name": "Blue logs",
+      "category": "Regular",
+      "level": 21,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blue logs"
+    },
+    {
+      "id": "green-logs--3",
+      "name": "Green logs",
+      "category": "Bow",
+      "level": 21,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Green logs"
+    },
+    {
+      "id": "logs--4",
+      "name": "Logs",
+      "category": "Regular",
+      "level": 21,
+      "xp": 40,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Logs",
+          "itemId": 1511,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "purple-logs--3",
+      "name": "Purple logs",
+      "category": "Bow",
+      "level": 21,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Purple logs"
+    },
+    {
+      "id": "red-logs--3",
+      "name": "Red logs",
+      "category": "Bow",
+      "level": 21,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Red logs"
+    },
+    {
+      "id": "white-logs--3",
+      "name": "White logs",
+      "category": "Bow",
+      "level": 21,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "White logs"
+    },
+    {
+      "id": "oak-logs--3",
+      "name": "Oak logs",
+      "category": "Regular",
+      "level": 25,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral Pyre (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 25,
+          "xp": 15
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "oil-lantern",
+      "name": "Oil lantern",
+      "category": "Tinderbox",
+      "level": 26,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oil lantern",
+          "itemId": 4537,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oil lantern"
+    },
+    {
+      "id": "burnt-jogre-bones-tinderbox",
+      "name": "Burnt jogre bones (Tinderbox)",
+      "category": "Tinderbox",
+      "level": 30,
+      "xp": 90,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Jogre bones",
+          "itemId": 3125,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Burnt jogre bones",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Burnt jogre bones"
+    },
+    {
+      "id": "stove-blast-furnace",
+      "name": "Stove (Blast Furnace)",
+      "category": "None",
+      "level": 30,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Spadeful of coke",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [],
+      "tools": [
+        "None"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Stove (Blast Furnace)"
+    },
+    {
+      "id": "willow-logs",
+      "name": "Willow logs",
+      "category": "Regular",
+      "level": 30,
+      "xp": 90,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "willow-logs--2",
+      "name": "Willow logs",
+      "category": "Regular",
+      "level": 30,
+      "xp": 90,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "bug-lantern",
+      "name": "Bug lantern",
+      "category": "Tinderbox",
+      "level": 33,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bug lantern"
+    },
+    {
+      "id": "loar-remains--3",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "oak-logs--4",
+      "name": "Oak logs",
+      "category": "Regular",
+      "level": 35,
+      "xp": 60,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "phrin-remains--3",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "teak-logs",
+      "name": "Teak logs",
+      "category": "Regular",
+      "level": 35,
+      "xp": 105,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "teak-logs--2",
+      "name": "Teak logs",
+      "category": "Regular",
+      "level": 35,
+      "xp": 105,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "willow-pyre-logs--2",
+      "name": "Willow pyre logs",
+      "category": "Pyre",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Willow pyre logs"
+    },
+    {
+      "id": "willow-pyre-logs--3",
+      "name": "Willow pyre logs",
+      "category": "Pyre",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Willow pyre logs"
+    },
+    {
+      "id": "willow-pyre-logs--4",
+      "name": "Willow pyre logs",
+      "category": "Pyre",
+      "level": 35,
+      "xp": 100,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Willow pyre logs",
+          "itemId": 3442,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Willow pyre logs"
+    },
+    {
+      "id": "embers",
+      "name": "Embers",
+      "category": "Tinderbox",
+      "level": 40,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Embers"
+    },
+    {
+      "id": "jatoba-logs",
+      "name": "Jatoba logs",
+      "category": "Fire",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Jatoba logs"
+    },
+    {
+      "id": "jatoba-logs--2",
+      "name": "Jatoba logs",
+      "category": "N/A",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Jatoba logs"
+    },
+    {
+      "id": "loar-remains--4",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "phrin-remains--4",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--2",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "teak-pyre-logs--2",
+      "name": "Teak pyre logs",
+      "category": "Pyre",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Teak pyre logs"
+    },
+    {
+      "id": "teak-pyre-logs--3",
+      "name": "Teak pyre logs",
+      "category": "Pyre",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Teak pyre logs"
+    },
+    {
+      "id": "teak-pyre-logs--4",
+      "name": "Teak pyre logs",
+      "category": "Pyre",
+      "level": 40,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Teak pyre logs",
+          "itemId": 6211,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Teak pyre logs"
+    },
+    {
+      "id": "willow-logs--3",
+      "name": "Willow logs",
+      "category": "Regular",
+      "level": 40,
+      "xp": 90,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral Pyre (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 40,
+          "xp": 22.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "arctic-pine-logs",
+      "name": "Arctic pine logs",
+      "category": "Regular",
+      "level": 42,
+      "xp": 125,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "arctic-pine-logs--2",
+      "name": "Arctic pine logs",
+      "category": "Regular",
+      "level": 42,
+      "xp": 125,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "maple-logs",
+      "name": "Maple logs",
+      "category": "Regular",
+      "level": 45,
+      "xp": 135,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "maple-logs--2",
+      "name": "Maple logs",
+      "category": "Regular",
+      "level": 45,
+      "xp": 135,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "teak-logs--3",
+      "name": "Teak logs",
+      "category": "Regular",
+      "level": 45,
+      "xp": 105,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 45,
+          "xp": 26.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "arctic-pyre-logs--2",
+      "name": "Arctic pyre logs",
+      "category": "Pyre",
+      "level": 47,
+      "xp": 158,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(3)",
+          "itemId": 3432,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "arctic-pyre-logs--3",
+      "name": "Arctic pyre logs",
+      "category": "Pyre",
+      "level": 47,
+      "xp": 158.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.9
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "arctic-pyre-logs--4",
+      "name": "Arctic pyre logs",
+      "category": "Pyre",
+      "level": 47,
+      "xp": 158.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "arctic-pyre-logs--5",
+      "name": "Arctic pyre logs",
+      "category": "Pyre",
+      "level": 47,
+      "xp": 158.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Arctic pyre logs"
+    },
+    {
+      "id": "loar-remains--5",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 47,
+      "xp": 158,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 33.9
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "phrin-remains--5",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 47,
+      "xp": 158,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--3",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 47,
+      "xp": 158,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Arctic pyre logs",
+          "itemId": 10808,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.4
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "bullseye-lantern",
+      "name": "Bullseye lantern",
+      "category": "Tinderbox",
+      "level": 49,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Bullseye lantern",
+          "itemId": 4548,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bullseye lantern"
+    },
+    {
+      "id": "emerald-lantern",
+      "name": "Emerald lantern",
+      "category": "Tinderbox",
+      "level": 49,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Emerald lantern"
+    },
+    {
+      "id": "sapphire-lantern",
+      "name": "Sapphire lantern",
+      "category": "Tinderbox",
+      "level": 49,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Sapphire lantern"
+    },
+    {
+      "id": "bruma-root",
+      "name": "Bruma root",
+      "category": "Brazier",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox",
+        "Bruma torch"
+      ],
+      "facilities": [
+        "Brazier"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bruma kindling"
+    },
+    {
+      "id": "bruma-root--2",
+      "name": "Bruma root",
+      "category": "Brazier",
+      "level": 50,
+      "xp": null,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox",
+        "Bruma torch"
+      ],
+      "facilities": [
+        "Brazier"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Bruma root"
+    },
+    {
+      "id": "dynamite-p",
+      "name": "Dynamite(p)",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Dynamite",
+          "itemId": 13573,
+          "quantity": 1
+        },
+        {
+          "item": "Cave nightshade",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dynamite(p)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dynamite(p)"
+    },
+    {
+      "id": "dynamite-p--2",
+      "name": "Dynamite(p)",
+      "category": "Other",
+      "level": 50,
+      "xp": 0,
+      "members": true,
+      "ticks": 2,
+      "inputs": [
+        {
+          "item": "Dynamite",
+          "itemId": 13573,
+          "quantity": 1
+        },
+        {
+          "item": "Nightshade",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dynamite(p)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dynamite(p)"
+    },
+    {
+      "id": "dynamite-p--3",
+      "name": "Dynamite(p)",
+      "category": "Other",
+      "level": 50,
+      "xp": 10,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dynamite(p)"
+    },
+    {
+      "id": "loar-remains--6",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "mahogany-logs",
+      "name": "Mahogany logs",
+      "category": "Regular",
+      "level": 50,
+      "xp": 157.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "mahogany-logs--2",
+      "name": "Mahogany logs",
+      "category": "Regular",
+      "level": 50,
+      "xp": 157.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "maple-pyre-logs--2",
+      "name": "Maple pyre logs",
+      "category": "Pyre",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Maple pyre logs"
+    },
+    {
+      "id": "maple-pyre-logs--3",
+      "name": "Maple pyre logs",
+      "category": "Pyre",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Maple pyre logs"
+    },
+    {
+      "id": "maple-pyre-logs--4",
+      "name": "Maple pyre logs",
+      "category": "Pyre",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Maple pyre logs"
+    },
+    {
+      "id": "phrin-remains--6",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--4",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 50,
+      "xp": 175,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Maple pyre logs",
+          "itemId": 3444,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "willow-logs--4",
+      "name": "Willow logs",
+      "category": "Regular",
+      "level": 50,
+      "xp": 90,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "arctic-pine-logs--3",
+      "name": "Arctic pine logs",
+      "category": "Regular",
+      "level": 52,
+      "xp": 125,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 52,
+          "xp": 31.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "fixing-broken-lamp",
+      "name": "Fixing broken lamp",
+      "category": "Miscellaneous",
+      "level": 52,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Light orb",
+          "itemId": 10973,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Light orb",
+          "itemId": 10973,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "None"
+      ],
+      "facilities": [
+        "Lamp (Dorgesh-Kaan)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 52,
+          "xp": 500
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Light orb"
+    },
+    {
+      "id": "light-orb-with-50-streak",
+      "name": "Light orb (with 50 streak)",
+      "category": "Miscellaneous",
+      "level": 52,
+      "xp": 27500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Light orb",
+          "itemId": 10973,
+          "quantity": 50
+        }
+      ],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Light orb"
+    },
+    {
+      "id": "loar-remains--7",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.3
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "mahogany-pyre-logs--2",
+      "name": "Mahogany pyre logs",
+      "category": "Pyre",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mahogany pyre logs"
+    },
+    {
+      "id": "mahogany-pyre-logs--3",
+      "name": "Mahogany pyre logs",
+      "category": "Pyre",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mahogany pyre logs"
+    },
+    {
+      "id": "mahogany-pyre-logs--4",
+      "name": "Mahogany pyre logs",
+      "category": "Pyre",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mahogany pyre logs"
+    },
+    {
+      "id": "maple-logs--3",
+      "name": "Maple logs",
+      "category": "Regular",
+      "level": 55,
+      "xp": 135,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral Pyre (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 55,
+          "xp": 33.7
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "phrin-remains--7",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 46.8
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--5",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 55,
+      "xp": 210,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Mahogany pyre logs",
+          "itemId": 6213,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 61.8
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "teak-logs--4",
+      "name": "Teak logs",
+      "category": "Regular",
+      "level": 55,
+      "xp": 105,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "jatoba-logs--3",
+      "name": "Jatoba logs",
+      "category": "N/A",
+      "level": 60,
+      "xp": 120,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Jatoba logs"
+    },
+    {
+      "id": "mahogany-logs--3",
+      "name": "Mahogany logs",
+      "category": "Regular",
+      "level": 60,
+      "xp": 157.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 60,
+          "xp": 39.3
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "yew-logs",
+      "name": "Yew logs",
+      "category": "Regular",
+      "level": 60,
+      "xp": 202.5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "yew-logs--2",
+      "name": "Yew logs",
+      "category": "Regular",
+      "level": 60,
+      "xp": 202.5,
+      "members": false,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "arctic-pine-logs--4",
+      "name": "Arctic pine logs",
+      "category": "Regular",
+      "level": 62,
+      "xp": 125,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "blisterwood-logs",
+      "name": "Blisterwood logs",
+      "category": "Regular",
+      "level": 62,
+      "xp": 96,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blisterwood logs"
+    },
+    {
+      "id": "blisterwood-logs--2",
+      "name": "Blisterwood logs",
+      "category": "Regular",
+      "level": 62,
+      "xp": 96,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Blisterwood logs"
+    },
+    {
+      "id": "asyn-remains",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 79.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "loar-remains--8",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "maple-logs--4",
+      "name": "Maple logs",
+      "category": "Regular",
+      "level": 65,
+      "xp": 135,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "mining-helmet",
+      "name": "Mining helmet",
+      "category": "Tinderbox",
+      "level": 65,
+      "xp": 0,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mining helmet",
+          "itemId": 5014,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mining helmet"
+    },
+    {
+      "id": "phrin-remains--8",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--6",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "yew-pyre-logs--2",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 65,
+      "xp": 225,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        },
+        {
+          "item": "Sacred oil(4)",
+          "itemId": 3430,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "calc",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs--3",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 79.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs--4",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs--5",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "yew-pyre-logs--6",
+      "name": "Yew pyre logs",
+      "category": "Pyre",
+      "level": 65,
+      "xp": 255,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Yew pyre logs",
+          "itemId": 3446,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew pyre logs"
+    },
+    {
+      "id": "camphor-logs",
+      "name": "Camphor Logs",
+      "category": "Regular",
+      "level": 66,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Camphor logs",
+          "itemId": 32904,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "camphor-logs--2",
+      "name": "Camphor Logs",
+      "category": "Regular",
+      "level": 66,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Camphor logs",
+          "itemId": 32904,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "fire-of-dehumidification",
+      "name": "Fire of Dehumidification",
+      "category": "Old fire pit",
+      "level": 66,
+      "xp": 300,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 2
+        },
+        {
+          "item": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        },
+        {
+          "item": "Efh salt",
+          "itemId": 22595,
+          "quantity": 300
+        },
+        {
+          "item": "Te salt",
+          "itemId": 22593,
+          "quantity": 50
+        },
+        {
+          "item": "Urt salt",
+          "itemId": 22597,
+          "quantity": 100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire of Dehumidification",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "Hammer",
+        "Saw"
+      ],
+      "facilities": [
+        "Old fire pit"
+      ],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 50,
+          "xp": 500
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fire of Dehumidification"
+    },
+    {
+      "id": "fire-of-eternal-light",
+      "name": "Fire of Eternal Light",
+      "category": "Old fire pit",
+      "level": 66,
+      "xp": 300,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 2
+        },
+        {
+          "item": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        },
+        {
+          "item": "Efh salt",
+          "itemId": 22595,
+          "quantity": 100
+        },
+        {
+          "item": "Te salt",
+          "itemId": 22593,
+          "quantity": 300
+        },
+        {
+          "item": "Urt salt",
+          "itemId": 22597,
+          "quantity": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire of Eternal Light",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "Hammer",
+        "Saw"
+      ],
+      "facilities": [
+        "Old fire pit"
+      ],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 35,
+          "xp": 350
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fire of Eternal Light"
+    },
+    {
+      "id": "fire-of-nourishment",
+      "name": "Fire of Nourishment",
+      "category": "Old fire pit",
+      "level": 66,
+      "xp": 300,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 2
+        },
+        {
+          "item": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        },
+        {
+          "item": "Efh salt",
+          "itemId": 22595,
+          "quantity": 100
+        },
+        {
+          "item": "Te salt",
+          "itemId": 22593,
+          "quantity": 50
+        },
+        {
+          "item": "Urt salt",
+          "itemId": 22597,
+          "quantity": 150
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire of Nourishment",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "Hammer",
+        "Saw"
+      ],
+      "facilities": [
+        "Old fire pit"
+      ],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 35,
+          "xp": 350
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fire of Nourishment"
+    },
+    {
+      "id": "fire-of-unseasonal-warmth",
+      "name": "Fire of Unseasonal Warmth",
+      "category": "Old fire pit",
+      "level": 66,
+      "xp": 300,
+      "members": true,
+      "ticks": 1,
+      "inputs": [
+        {
+          "item": "Mahogany plank",
+          "itemId": 8782,
+          "quantity": 2
+        },
+        {
+          "item": "Steel bar",
+          "itemId": 2353,
+          "quantity": 2
+        },
+        {
+          "item": "Efh salt",
+          "itemId": 22595,
+          "quantity": 50
+        },
+        {
+          "item": "Te salt",
+          "itemId": 22593,
+          "quantity": 100
+        },
+        {
+          "item": "Urt salt",
+          "itemId": 22597,
+          "quantity": 300
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fire of Unseasonal Warmth",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "Hammer",
+        "Saw"
+      ],
+      "facilities": [
+        "Old fire pit"
+      ],
+      "otherSkills": [
+        {
+          "skill": "construction",
+          "level": 60,
+          "xp": 600
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fire of Unseasonal Warmth"
+    },
+    {
+      "id": "mahogany-logs--4",
+      "name": "Mahogany logs",
+      "category": "Regular",
+      "level": 70,
+      "xp": 157.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "yew-logs--3",
+      "name": "Yew logs",
+      "category": "Regular",
+      "level": 70,
+      "xp": 202.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral Pyre (barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 70,
+          "xp": 50.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "asyn-remains--2",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 79.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "camphor-pyre-logs--2",
+      "name": "Camphor pyre logs",
+      "category": "Pyre",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 79.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "camphor-pyre-logs--3",
+      "name": "Camphor pyre logs",
+      "category": "Pyre",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "camphor-pyre-logs--4",
+      "name": "Camphor pyre logs",
+      "category": "Pyre",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "camphor-pyre-logs--5",
+      "name": "Camphor pyre logs",
+      "category": "Pyre",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Camphor pyre logs"
+    },
+    {
+      "id": "loar-remains--9",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 34.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "phrin-remains--9",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--7",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 71,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Camphor pyre logs",
+          "itemId": 31383,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "magic-logs",
+      "name": "Magic logs",
+      "category": "Regular",
+      "level": 75,
+      "xp": 303.8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "magic-logs--2",
+      "name": "Magic logs",
+      "category": "Regular",
+      "level": 75,
+      "xp": 303.8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "camphor-logs--3",
+      "name": "Camphor Logs",
+      "category": "Regular",
+      "level": 76,
+      "xp": 245,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Camphor logs",
+          "itemId": 32904,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 76,
+          "xp": 61.2
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "asyn-remains--3",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "fiyr-remains",
+      "name": "Fiyr remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fiyr remains"
+    },
+    {
+      "id": "ironwood-logs",
+      "name": "Ironwood logs",
+      "category": "Regular",
+      "level": 80,
+      "xp": 220.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Ironwood logs",
+          "itemId": 32907,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "ironwood-logs--2",
+      "name": "Ironwood logs",
+      "category": "Regular",
+      "level": 80,
+      "xp": 220.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Ironwood logs",
+          "itemId": 32907,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "loar-remains--10",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "magic-pyre-logs--2",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "magic-pyre-logs--3",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "magic-pyre-logs--4",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "magic-pyre-logs--5",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "magic-pyre-logs--6",
+      "name": "Magic pyre logs",
+      "category": "Pyre",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic pyre logs"
+    },
+    {
+      "id": "phrin-remains--10",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--8",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 80,
+      "xp": 404.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Magic pyre logs",
+          "itemId": 3448,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "yew-logs--4",
+      "name": "Yew logs",
+      "category": "Regular",
+      "level": 80,
+      "xp": 202.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "asyn-remains--4",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "fiyr-remains--2",
+      "name": "Fiyr remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fiyr remains"
+    },
+    {
+      "id": "infernal-axe",
+      "name": "Infernal axe",
+      "category": "Other",
+      "level": 85,
+      "xp": 350,
+      "members": true,
+      "ticks": 3,
+      "inputs": [
+        {
+          "item": "Dragon axe",
+          "itemId": 6739,
+          "quantity": 1
+        },
+        {
+          "item": "Smouldering stone",
+          "itemId": 13233,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Infernal axe",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "woodcutting",
+          "level": 61,
+          "xp": 200
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Infernal axe"
+    },
+    {
+      "id": "ironwood-pyre-logs--2",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "ironwood-pyre-logs--3",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "ironwood-pyre-logs--4",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "ironwood-pyre-logs--5",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "ironwood-pyre-logs--6",
+      "name": "Ironwood pyre logs",
+      "category": "Pyre",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood pyre logs"
+    },
+    {
+      "id": "loar-remains--11",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "magic-logs--3",
+      "name": "Magic logs",
+      "category": "Regular",
+      "level": 85,
+      "xp": 303.8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 85,
+          "xp": 75.9
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "phrin-remains--11",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 47.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "riyl-remains--9",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 85,
+      "xp": 435,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Ironwood pyre logs",
+          "itemId": 31386,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 62.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "camphor-logs--4",
+      "name": "Camphor Logs",
+      "category": "Regular",
+      "level": 86,
+      "xp": 180,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Camphor logs",
+          "itemId": 32904,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "ironwood-logs--3",
+      "name": "Ironwood logs",
+      "category": "Regular",
+      "level": 90,
+      "xp": 320,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Ironwood logs",
+          "itemId": 32907,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 90,
+          "xp": 80
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "redwood-logs",
+      "name": "Redwood logs",
+      "category": "Regular",
+      "level": 90,
+      "xp": 350,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "redwood-logs--2",
+      "name": "Redwood logs",
+      "category": "Regular",
+      "level": 90,
+      "xp": 350,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "rosewood-logs",
+      "name": "Rosewood logs",
+      "category": "Regular",
+      "level": 92,
+      "xp": 268,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Rosewood logs",
+          "itemId": 32910,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "N/A"
+      ],
+      "facilities": [
+        "Fire",
+        "Forester's Campfire"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood logs"
+    },
+    {
+      "id": "rosewood-logs--2",
+      "name": "Rosewood logs",
+      "category": "Regular",
+      "level": 92,
+      "xp": 268,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Rosewood logs",
+          "itemId": 32910,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood logs"
+    },
+    {
+      "id": "asyn-remains--5",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "fiyr-remains--3",
+      "name": "Fiyr remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fiyr remains"
+    },
+    {
+      "id": "loar-remains--12",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "magic-logs--4",
+      "name": "Magic logs",
+      "category": "Regular",
+      "level": 95,
+      "xp": 303.8,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "phrin-remains--12",
+      "name": "Phrin remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 48
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Phrin remains"
+    },
+    {
+      "id": "redwood-logs--3",
+      "name": "Redwood logs",
+      "category": "Regular",
+      "level": 95,
+      "xp": 350,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral_pyre_(Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 95,
+          "xp": 87
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "redwood-pyre-logs--2",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs--3",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs--4",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs--5",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 48
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs--6",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "redwood-pyre-logs--7",
+      "name": "Redwood pyre logs",
+      "category": "Pyre",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Urium remains",
+          "itemId": 25419,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 120.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Redwood pyre logs"
+    },
+    {
+      "id": "riyl-remains--10",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "urium-remains",
+      "name": "Urium remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 95,
+      "xp": 500,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Redwood pyre logs",
+          "itemId": 19672,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Urium remains",
+          "itemId": 25419,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 120.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Urium remains"
+    },
+    {
+      "id": "asyn-remains--6",
+      "name": "Asyn remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Asyn remains"
+    },
+    {
+      "id": "fiyr-remains--4",
+      "name": "Fiyr remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 97,
+      "xp": 590,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Fiyr remains"
+    },
+    {
+      "id": "loar-remains--13",
+      "name": "Loar remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Loar remains"
+    },
+    {
+      "id": "riyl-remains--11",
+      "name": "Riyl remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Riyl remains"
+    },
+    {
+      "id": "rosewood-logs--3",
+      "name": "Rosewood logs",
+      "category": "Regular",
+      "level": 97,
+      "xp": 420,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Rosewood logs",
+          "itemId": 32910,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox",
+        "bow",
+        "axe"
+      ],
+      "facilities": [
+        "Funeral pyre (Barbarian)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "crafting",
+          "level": 97,
+          "xp": 105
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--2",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Asyn remains",
+          "itemId": 3402,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 80.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--3",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Fiyr remains",
+          "itemId": 3404,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 100.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--4",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Loar remains",
+          "itemId": 3396,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 35.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--5",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Phrin remains",
+          "itemId": 3398,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 48
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--6",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Riyl remains",
+          "itemId": 3400,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 63
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "rosewood-pyre-logs--7",
+      "name": "Rosewood pyre logs",
+      "category": "Pyre",
+      "level": 97,
+      "xp": 580,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Urium remains",
+          "itemId": 25419,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 120.6
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Rosewood pyre logs"
+    },
+    {
+      "id": "urium-remains--2",
+      "name": "Urium remains",
+      "category": "Funeral Pyre (Mort'ton)",
+      "level": 97,
+      "xp": 590,
+      "members": true,
+      "ticks": null,
+      "inputs": [
+        {
+          "item": "Rosewood pyre logs",
+          "itemId": 31389,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Urium remains",
+          "itemId": 25419,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Tinderbox"
+      ],
+      "facilities": [
+        "Funeral Pyre (Mort'ton)"
+      ],
+      "otherSkills": [
+        {
+          "skill": "prayer",
+          "level": 1,
+          "xp": 120.5
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Urium remains"
+    },
+    {
+      "id": "ironwood-logs--4",
+      "name": "Ironwood logs",
+      "category": "Regular",
+      "level": 99,
+      "xp": 220.5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Ironwood logs",
+          "itemId": 32907,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "redwood-logs--4",
+      "name": "Redwood logs",
+      "category": "Regular",
+      "level": 99,
+      "xp": 350,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "rosewood-logs--4",
+      "name": "Rosewood logs",
+      "category": "Regular",
+      "level": 99,
+      "xp": 268,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [
+        {
+          "item": "Rosewood logs",
+          "itemId": 32910,
+          "quantity": 1
+        }
+      ],
+      "tools": [
+        "Bow"
+      ],
+      "facilities": [
+        "N/A"
+      ],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Rosewood logs"
+    }
+  ]
+}

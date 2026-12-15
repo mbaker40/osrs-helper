@@ -934,4 +934,90 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('firemakingHub joins live prices to pyre logs, remains and logs by item id', async () => {
+    const stamp = {
+      skill: 'firemaking' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const pyreLog = (id: string, logItemId: number | null) => ({
+      id,
+      name: id,
+      level: 5,
+      xp: 50,
+      xpWithDiary: 75,
+      oilDoses: 2,
+      itemId: 451,
+      log: 'Logs',
+      logItemId,
+      oil: 'Sacred oil(2)',
+      oilItemId: 451,
+      wikiPage: 'Pyre logs',
+    });
+    const log = (name: string, itemId: number | null) => ({
+      id: name,
+      name,
+      level: 1,
+      xp: 40,
+      itemId,
+      campfireXpPerHourLow: null,
+      campfireXpPerHourHigh: null,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ firemakingHub {
+        wintertodt { syncedAt level }
+        shades { logs { id price { high } materialsCost } remains { id price { high } } }
+        logs { logs { id price { high } } }
+      } }`,
+      fixtureLoaders({
+        loadFiremakingShades: () => ({
+          ...stamp,
+          quest: "Shades of Mort'ton",
+          coinChance: 21,
+          logs: [pyreLog('priced', 231), pyreLog('unpriced', null)],
+          remains: [
+            {
+              id: 'loar-remains',
+              name: 'Loar remains',
+              itemId: 231,
+              shade: 'Loar shade',
+              combatLevel: 40,
+              keyNeeded: null,
+              coinsLow: 200,
+              coinsHigh: 300,
+              keys: [],
+              wikiPage: 'Loar remains',
+            },
+          ],
+          cremations: [],
+        }),
+        loadFiremakingLogs: () => ({
+          ...stamp,
+          campfireLogsPerHourLow: 665,
+          campfireLogsPerHourHigh: 975,
+          // The name "Snape grass" is priced in the fixture book, but this row has no item id.
+          logs: [log('Logs', 231), log('Snape grass', null)],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.firemakingHub).toEqual({
+      wintertodt: { syncedAt: null, level: null },
+      shades: {
+        logs: [
+          { id: 'priced', price: { high: 11000 }, materialsCost: 11300 },
+          { id: 'unpriced', price: { high: 11000 }, materialsCost: null },
+        ],
+        remains: [{ id: 'loar-remains', price: { high: 300 } }],
+      },
+      logs: {
+        logs: [
+          { id: 'Logs', price: { high: 300 } },
+          { id: 'Snape grass', price: null },
+        ],
+      },
+    });
+  });
 });

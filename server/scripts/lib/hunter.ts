@@ -152,7 +152,7 @@ export function expectHeaders(
     );
 }
 
-interface LinkedThing {
+export interface LinkedThing {
   page: string;
   name: string;
   /** `pic=`: tells the two kinds of Tracking apart. */
@@ -192,7 +192,7 @@ export interface ParsedRumours {
 }
 
 /** "1/17.42" -> 17.42. Throws on anything that is not one in a number. */
-function oneIn(cell: string, where: string): number {
+export function oneIn(cell: string, where: string): number {
   const n = parseNumber(/^1\s*\/\s*([\d,.]+)$/.exec(text(cell))?.[1]);
   if (n == null || n < 1) throw new Error(`${where}: cannot read the rate "${text(cell)}"`);
   return n;

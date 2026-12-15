@@ -1,0 +1,182 @@
+{
+  "skill": "firemaking",
+  "syncedAt": "2026-12-15T22:50:30.879Z",
+  "sources": [
+    {
+      "label": "Firemaking",
+      "url": "https://oldschool.runescape.wiki/w/Firemaking?action=raw"
+    },
+    {
+      "label": "Forester's Campfire",
+      "url": "https://oldschool.runescape.wiki/w/Forester's_Campfire?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "campfireLogsPerHourLow": 665,
+  "campfireLogsPerHourHigh": 975,
+  "logs": [
+    {
+      "id": "logs",
+      "name": "Logs",
+      "level": 1,
+      "xp": 40,
+      "itemId": 1511,
+      "campfireXpPerHourLow": 26600,
+      "campfireXpPerHourHigh": 39000,
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "achey-tree-logs",
+      "name": "Achey tree logs",
+      "level": 1,
+      "xp": 40,
+      "itemId": 2862,
+      "campfireXpPerHourLow": 26600,
+      "campfireXpPerHourHigh": 39000,
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "oak-logs",
+      "name": "Oak logs",
+      "level": 15,
+      "xp": 60,
+      "itemId": 1521,
+      "campfireXpPerHourLow": 39900,
+      "campfireXpPerHourHigh": 58500,
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "willow-logs",
+      "name": "Willow logs",
+      "level": 30,
+      "xp": 90,
+      "itemId": 1519,
+      "campfireXpPerHourLow": 59850,
+      "campfireXpPerHourHigh": 87750,
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "teak-logs",
+      "name": "Teak logs",
+      "level": 35,
+      "xp": 105,
+      "itemId": 6333,
+      "campfireXpPerHourLow": 69825,
+      "campfireXpPerHourHigh": 102375,
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "jatoba-logs",
+      "name": "Jatoba logs",
+      "level": 40,
+      "xp": 120,
+      "itemId": null,
+      "campfireXpPerHourLow": null,
+      "campfireXpPerHourHigh": null,
+      "wikiPage": "Jatoba logs"
+    },
+    {
+      "id": "arctic-pine-logs",
+      "name": "Arctic pine logs",
+      "level": 42,
+      "xp": 125,
+      "itemId": 10810,
+      "campfireXpPerHourLow": 83125,
+      "campfireXpPerHourHigh": 121875,
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "maple-logs",
+      "name": "Maple logs",
+      "level": 45,
+      "xp": 135,
+      "itemId": 1517,
+      "campfireXpPerHourLow": 89775,
+      "campfireXpPerHourHigh": 131625,
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "mahogany-logs",
+      "name": "Mahogany logs",
+      "level": 50,
+      "xp": 157.5,
+      "itemId": 6332,
+      "campfireXpPerHourLow": 104737.5,
+      "campfireXpPerHourHigh": 153562.5,
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "yew-logs",
+      "name": "Yew logs",
+      "level": 60,
+      "xp": 202.5,
+      "itemId": 1515,
+      "campfireXpPerHourLow": 134662.5,
+      "campfireXpPerHourHigh": 197437.5,
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "blisterwood-logs",
+      "name": "Blisterwood logs",
+      "level": 62,
+      "xp": 96,
+      "itemId": null,
+      "campfireXpPerHourLow": 63840,
+      "campfireXpPerHourHigh": 93600,
+      "wikiPage": "Blisterwood logs"
+    },
+    {
+      "id": "camphor-logs",
+      "name": "Camphor logs",
+      "level": 66,
+      "xp": 180,
+      "itemId": 32904,
+      "campfireXpPerHourLow": 119700,
+      "campfireXpPerHourHigh": 175500,
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "magic-logs",
+      "name": "Magic logs",
+      "level": 75,
+      "xp": 303.8,
+      "itemId": 1513,
+      "campfireXpPerHourLow": 202027,
+      "campfireXpPerHourHigh": 296205,
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "ironwood-logs",
+      "name": "Ironwood logs",
+      "level": 80,
+      "xp": 220.5,
+      "itemId": 32907,
+      "campfireXpPerHourLow": 146632.5,
+      "campfireXpPerHourHigh": 214987.5,
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "redwood-logs",
+      "name": "Redwood logs",
+      "level": 90,
+      "xp": 350,
+      "itemId": 19669,
+      "campfireXpPerHourLow": 232750,
+      "campfireXpPerHourHigh": 341250,
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "rosewood-logs",
+      "name": "Rosewood logs",
+      "level": 92,
+      "xp": 268,
+      "itemId": 32910,
+      "campfireXpPerHourLow": 178220,
+      "campfireXpPerHourHigh": 261300,
+      "wikiPage": "Rosewood logs"
+    }
+  ]
+}

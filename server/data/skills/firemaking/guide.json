@@ -1,0 +1,379 @@
+{
+  "skill": "firemaking",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 25,
+        "method": "Do the five early Firemaking XP quests",
+        "requirements": [
+          "Clock Tower",
+          "Merlin's Crystal",
+          "The Corsair Curse",
+          "The Giant Dwarf",
+          "Enlightened Journey",
+          "Magic 33",
+          "Crafting 36",
+          "Farming 30",
+          "Thieving 14",
+          "20 quest points"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 8,700 XP; do The Giant Dwarf at 16 and Enlightened Journey at 20.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Firemaking"
+      },
+      {
+        "fromLevel": 25,
+        "toLevel": 35,
+        "method": "Burn coloured logs",
+        "requirements": [
+          "Gnomish firelighters",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 74250,
+        "xpPerHourHigh": 74250,
+        "gpPerHour": null,
+        "notes": "Grand Exchange; use a firelighter on normal logs first so they always light.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 42,
+        "method": "Burn teak logs",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 138000,
+        "xpPerHourHigh": 138000,
+        "gpPerHour": null,
+        "notes": "Grand Exchange, unnoting logs at the banker; the rate assumes about 1,485 logs an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 42,
+        "toLevel": 45,
+        "method": "Burn arctic pine logs",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 185625,
+        "xpPerHourHigh": 185625,
+        "gpPerHour": null,
+        "notes": "Same method with arctic pine logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 50,
+        "method": "Burn maple logs",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 200475,
+        "xpPerHourHigh": 200475,
+        "gpPerHour": null,
+        "notes": "Same method with maple logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 60,
+        "method": "Steal artefacts while burning mahogany logs",
+        "requirements": [
+          "Thieving 49",
+          "Lockpick",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 135900,
+        "xpPerHourHigh": 135900,
+        "gpPerHour": null,
+        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 160,500 Thieving XP an hour as well.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 75,
+        "method": "Steal artefacts while burning yew logs",
+        "requirements": [
+          "Thieving 49",
+          "Lockpick",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 174700,
+        "xpPerHourHigh": 174700,
+        "gpPerHour": null,
+        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 191,000 Thieving XP an hour as well.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 90,
+        "method": "Steal artefacts while burning magic logs",
+        "requirements": [
+          "Thieving 49",
+          "Lockpick",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 262100,
+        "xpPerHourHigh": 262100,
+        "gpPerHour": null,
+        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 220,600 Thieving XP an hour as well.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Steal artefacts while burning redwood logs",
+        "requirements": [
+          "Thieving 49",
+          "Lockpick",
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 302000,
+        "xpPerHourHigh": 302000,
+        "gpPerHour": null,
+        "notes": "Port Piscarilius; light logs on the run back to Captain Khaled, and you gain about 242,200 Thieving XP an hour as well.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Burn logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 26600,
+        "xpPerHourHigh": 26600,
+        "gpPerHour": null,
+        "notes": "Grand Exchange, beside the bank; an inventory takes around 150 seconds.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 30,
+        "method": "Burn oak logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 39900,
+        "xpPerHourHigh": 39900,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 35,
+        "method": "Burn willow logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 59850,
+        "xpPerHourHigh": 59850,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 45,
+        "method": "Burn teak logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 69825,
+        "xpPerHourHigh": 69825,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 50,
+        "method": "Burn maple logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 89775,
+        "xpPerHourHigh": 89775,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 60,
+        "method": "Burn mahogany logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 104737,
+        "xpPerHourHigh": 104737,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 75,
+        "method": "Burn yew logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 134662,
+        "xpPerHourHigh": 134662,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 90,
+        "method": "Burn magic logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 202027,
+        "xpPerHourHigh": 202027,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Burn redwood logs on a Forester's Campfire",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 232750,
+        "xpPerHourHigh": 232750,
+        "gpPerHour": null,
+        "notes": "Same method with better logs, about 665 an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 25,
+        "method": "Do the five early Firemaking XP quests",
+        "requirements": [
+          "Clock Tower",
+          "Merlin's Crystal",
+          "The Corsair Curse",
+          "The Giant Dwarf",
+          "Enlightened Journey",
+          "Magic 33",
+          "Crafting 36",
+          "Farming 30",
+          "Thieving 14",
+          "20 quest points"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No profitable method this early, so this repeats the fast step.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Firemaking"
+      },
+      {
+        "fromLevel": 25,
+        "toLevel": 45,
+        "method": "Make redwood pyre logs",
+        "requirements": [
+          "Shades of Mort'ton",
+          "7,730,000 coins to start"
+        ],
+        "xpPerHourLow": 28000,
+        "xpPerHourHigh": 28000,
+        "gpPerHour": 943600,
+        "notes": "Use sacred oil(4) on redwood logs at a bank; the oil has a buy limit of 2,000 every four hours.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Making_redwood_pyre_logs"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 50,
+        "method": "Burn maple logs and collect the ashes",
+        "requirements": [
+          "Tinderbox"
+        ],
+        "xpPerHourLow": 135000,
+        "xpPerHourHigh": 135000,
+        "gpPerHour": 27000,
+        "notes": "Burn two long lines of logs near a bank, then pick up the ashes as you burn over them.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Collecting_ashes"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 70,
+        "method": "Subdue the Wintertodt, fletching the roots",
+        "requirements": [
+          "Axe, knife and tinderbox",
+          "Four pieces of warm clothing"
+        ],
+        "xpPerHourLow": 146000,
+        "xpPerHourHigh": 205000,
+        "gpPerHour": null,
+        "notes": "Use an official world such as 307, and earn at least 500 points a game for the reward cart, whose loot is the profit.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Wintertodt/Strategies"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 90,
+        "method": "Subdue the Wintertodt, fletching the roots",
+        "requirements": [
+          "Axe, knife and tinderbox",
+          "Four pieces of warm clothing"
+        ],
+        "xpPerHourLow": 205000,
+        "xpPerHourHigh": 264000,
+        "gpPerHour": null,
+        "notes": "Same method; the Wiki gives no GP figure for the loot.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Wintertodt/Strategies"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Subdue the Wintertodt, fletching the roots",
+        "requirements": [
+          "Axe, knife and tinderbox",
+          "Four pieces of warm clothing"
+        ],
+        "xpPerHourLow": 264000,
+        "xpPerHourHigh": 290000,
+        "gpPerHour": null,
+        "notes": "Same method; the Wiki gives no GP figure for the loot.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Wintertodt/Strategies"
+      }
+    ]
+  }
+}

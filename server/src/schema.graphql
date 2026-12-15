@@ -48,6 +48,8 @@ type Query {
   cookingHub: CookingHub!
   "Fishing unique tabs: fishing spots, Tempoross and the fish table."
   fishingHub: FishingHub!
+  "Firemaking unique tabs: the Wintertodt, Shades of Mort'ton and log burning costs."
+  firemakingHub: FiremakingHub!
 }
 
 enum AccountType {
@@ -1432,4 +1434,144 @@ type FishingFish {
   rawPrice: ItemPrice
   "Latest Grand Exchange price of the cooked fish. Null when it is not cooked or untradeable."
   cookedPrice: ItemPrice
+}
+
+type FiremakingHub {
+  wintertodt: FiremakingWintertodt!
+  shades: FiremakingShades!
+  logs: FiremakingLogs!
+}
+
+type FiremakingWintertodt {
+  "When the Wintertodt snapshot was synced. Null until `pnpm sync:firemaking` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Firemaking level needed to take part."
+  level: Int
+  "Points that give certain reward rolls, lowest first. The first is the least for any reward."
+  thresholds: [FiremakingRollThreshold!]!
+  actions: [FiremakingWintertodtAction!]!
+  "Unique rewards a player keeps, in the Wiki's order."
+  uniques: [FiremakingWintertodtUnique!]!
+}
+
+type FiremakingRollThreshold {
+  points: Int!
+  rolls: Int!
+}
+
+type FiremakingWintertodtAction {
+  "light-brazier, cut-root, feed-root, fletch-root, feed-kindling, fix-brazier, make-potion, heal-pyromancer or win."
+  id: ID!
+  name: String!
+  "Skill id that gains XP. Null when the Wiki lists no XP."
+  skill: String
+  "XP is this times the player's level in the skill."
+  multiplier: Float
+  "Null when the Wiki lists no points."
+  points: Int
+}
+
+type FiremakingWintertodtUnique {
+  "Stable id from the Wiki item name, e.g. warm-gloves. The owned tick is wintertodt-<id>."
+  id: ID!
+  name: String!
+  "Chance per search is 1 in this, counting the earlier rolls that must fail first."
+  oneIn: Float!
+  "The roll's name when several items share it, e.g. Pyromancer outfit."
+  sharedRoll: String
+  wikiUrl: String!
+}
+
+type FiremakingShades {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Quest needed for the minigame."
+  quest: String
+  "Percent chance of coins instead of a key from one cremation."
+  coinChance: Float
+  logs: [FiremakingPyreLog!]!
+  "Lowest tier first."
+  remains: [FiremakingShadeRemains!]!
+  "Every pair of pyre log and remains the Wiki allows."
+  cremations: [FiremakingCremation!]!
+}
+
+type FiremakingPyreLog {
+  id: ID!
+  name: String!
+  "Firemaking level to burn it."
+  level: Int!
+  "Firemaking XP for one cremation."
+  xp: Float!
+  "The Wiki's own figure with the Elite Morytania Diary."
+  xpWithDiary: Float!
+  "Doses of sacred oil to make one."
+  oilDoses: Int!
+  itemId: Int
+  "The plain log and the oil vial it is made from."
+  log: String!
+  logItemId: Int
+  oil: String!
+  oilItemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price of the finished pyre log."
+  price: ItemPrice
+  "Instant-buy price of the plain log and the oil. Null when either has no price."
+  materialsCost: Float
+}
+
+type FiremakingShadeRemains {
+  id: ID!
+  name: String!
+  itemId: Int
+  shade: String!
+  combatLevel: Int!
+  "Key that opens the shade's part of the catacombs. Null when none is needed."
+  keyNeeded: String
+  coinsLow: Int!
+  coinsHigh: Int!
+  keys: [FiremakingShadeKey!]!
+  wikiUrl: String!
+  price: ItemPrice
+}
+
+type FiremakingShadeKey {
+  metal: String!
+  "Trim colours, worst loot first."
+  colours: [String!]!
+  "Percent chance of a key of this metal from one cremation."
+  chance: Float!
+}
+
+type FiremakingCremation {
+  logId: ID!
+  remainsId: ID!
+  prayerXp: Float!
+  "With the Hard Morytania Diary."
+  prayerXpWithDiary: Float!
+}
+
+type FiremakingLogs {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Logs an hour on a Forester's Campfire with little effort, and tended at once each time."
+  campfireLogsPerHourLow: Int
+  campfireLogsPerHourHigh: Int
+  "In the Wiki's order, lowest level first."
+  logs: [FiremakingLog!]!
+}
+
+type FiremakingLog {
+  id: ID!
+  name: String!
+  level: Int!
+  xp: Float!
+  itemId: Int
+  "XP per hour on a Forester's Campfire. Null when the Wiki's campfire table has no row for the log."
+  campfireXpPerHourLow: Float
+  campfireXpPerHourHigh: Float
+  wikiUrl: String!
+  "Latest Grand Exchange price. Null when it is not sold there."
+  price: ItemPrice
 }
