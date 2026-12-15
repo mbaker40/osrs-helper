@@ -28,5 +28,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'pouches', label: 'Pouches', load: () => import('./runecraft/PouchesTab') },
     { id: 'rift', label: 'Rift rewards', load: () => import('./runecraft/RiftTab') },
   ],
+  woodcutting: [
+    { id: 'axes', label: 'Axes', load: () => import('./woodcutting/AxesTab') },
+    { id: 'forestry', label: 'Forestry shop', load: () => import('./woodcutting/ForestryTab') },
+    { id: 'trees', label: 'Trees', load: () => import('./woodcutting/TreesTab') },
+  ],
   // hub-registry:insert
 };

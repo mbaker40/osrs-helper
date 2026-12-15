@@ -40,6 +40,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadRunecraftRunes: () => null,
   loadRunecraftPouches: () => null,
   loadRunecraftRift: () => null,
+  loadWoodcuttingAxes: () => null,
+  loadWoodcuttingForestry: () => null,
+  loadWoodcuttingTrees: () => null,
   listSnapshots: () => [],
   ...over,
 });

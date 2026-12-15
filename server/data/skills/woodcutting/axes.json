@@ -1,0 +1,269 @@
+{
+  "skill": "woodcutting",
+  "syncedAt": "2026-12-15T20:45:34.319Z",
+  "sources": [
+    {
+      "label": "Axe",
+      "url": "https://oldschool.runescape.wiki/w/Axe?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "axes": [
+    {
+      "id": "bronze-axe",
+      "name": "Bronze axe",
+      "group": "standard",
+      "woodcuttingLevel": 1,
+      "attackLevel": 1,
+      "shopPrice": 16,
+      "itemId": 1351,
+      "wikiPage": "Bronze axe",
+      "note": ""
+    },
+    {
+      "id": "iron-axe",
+      "name": "Iron axe",
+      "group": "standard",
+      "woodcuttingLevel": 1,
+      "attackLevel": 1,
+      "shopPrice": 56,
+      "itemId": 1349,
+      "wikiPage": "Iron axe",
+      "note": ""
+    },
+    {
+      "id": "steel-axe",
+      "name": "Steel axe",
+      "group": "standard",
+      "woodcuttingLevel": 6,
+      "attackLevel": 5,
+      "shopPrice": 200,
+      "itemId": 1353,
+      "wikiPage": "Steel axe",
+      "note": ""
+    },
+    {
+      "id": "black-axe",
+      "name": "Black axe",
+      "group": "standard",
+      "woodcuttingLevel": 11,
+      "attackLevel": 10,
+      "shopPrice": null,
+      "itemId": 1361,
+      "wikiPage": "Black axe",
+      "note": ""
+    },
+    {
+      "id": "mithril-axe",
+      "name": "Mithril axe",
+      "group": "standard",
+      "woodcuttingLevel": 21,
+      "attackLevel": 20,
+      "shopPrice": 520,
+      "itemId": 1355,
+      "wikiPage": "Mithril axe",
+      "note": ""
+    },
+    {
+      "id": "adamant-axe",
+      "name": "Adamant axe",
+      "group": "standard",
+      "woodcuttingLevel": 31,
+      "attackLevel": 30,
+      "shopPrice": 1280,
+      "itemId": 1357,
+      "wikiPage": "Adamant axe",
+      "note": ""
+    },
+    {
+      "id": "rune-axe",
+      "name": "Rune axe",
+      "group": "standard",
+      "woodcuttingLevel": 41,
+      "attackLevel": 40,
+      "shopPrice": 40960,
+      "itemId": 1359,
+      "wikiPage": "Rune axe",
+      "note": ""
+    },
+    {
+      "id": "dragon-axe",
+      "name": "Dragon axe",
+      "group": "standard",
+      "woodcuttingLevel": 61,
+      "attackLevel": 60,
+      "shopPrice": null,
+      "itemId": 6739,
+      "wikiPage": "Dragon axe",
+      "note": ""
+    },
+    {
+      "id": "crystal-axe",
+      "name": "Crystal axe",
+      "group": "standard",
+      "woodcuttingLevel": 71,
+      "attackLevel": 70,
+      "shopPrice": null,
+      "itemId": null,
+      "wikiPage": "Crystal axe",
+      "note": "Also requires the Song of the Elves quest and 50 Agility to use."
+    },
+    {
+      "id": "bronze-felling-axe",
+      "name": "Bronze felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 1,
+      "attackLevel": 1,
+      "shopPrice": null,
+      "itemId": 28196,
+      "wikiPage": "Bronze felling axe",
+      "note": ""
+    },
+    {
+      "id": "iron-felling-axe",
+      "name": "Iron felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 1,
+      "attackLevel": 1,
+      "shopPrice": null,
+      "itemId": 28199,
+      "wikiPage": "Iron felling axe",
+      "note": ""
+    },
+    {
+      "id": "steel-felling-axe",
+      "name": "Steel felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 6,
+      "attackLevel": 5,
+      "shopPrice": null,
+      "itemId": 28202,
+      "wikiPage": "Steel felling axe",
+      "note": ""
+    },
+    {
+      "id": "black-felling-axe",
+      "name": "Black felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 11,
+      "attackLevel": 10,
+      "shopPrice": null,
+      "itemId": 28205,
+      "wikiPage": "Black felling axe",
+      "note": ""
+    },
+    {
+      "id": "mithril-felling-axe",
+      "name": "Mithril felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 21,
+      "attackLevel": 20,
+      "shopPrice": null,
+      "itemId": 28208,
+      "wikiPage": "Mithril felling axe",
+      "note": ""
+    },
+    {
+      "id": "adamant-felling-axe",
+      "name": "Adamant felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 31,
+      "attackLevel": 30,
+      "shopPrice": null,
+      "itemId": 28211,
+      "wikiPage": "Adamant felling axe",
+      "note": ""
+    },
+    {
+      "id": "rune-felling-axe",
+      "name": "Rune felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 41,
+      "attackLevel": 40,
+      "shopPrice": null,
+      "itemId": 28214,
+      "wikiPage": "Rune felling axe",
+      "note": ""
+    },
+    {
+      "id": "dragon-felling-axe",
+      "name": "Dragon felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 61,
+      "attackLevel": 60,
+      "shopPrice": null,
+      "itemId": 28217,
+      "wikiPage": "Dragon felling axe",
+      "note": ""
+    },
+    {
+      "id": "crystal-felling-axe",
+      "name": "Crystal felling axe",
+      "group": "felling",
+      "woodcuttingLevel": 71,
+      "attackLevel": 70,
+      "shopPrice": null,
+      "itemId": null,
+      "wikiPage": "Crystal felling axe",
+      "note": "Also requires the Song of the Elves quest and 50 Agility to use."
+    },
+    {
+      "id": "blessed-axe",
+      "name": "Blessed axe",
+      "group": "other",
+      "woodcuttingLevel": 21,
+      "attackLevel": 20,
+      "shopPrice": null,
+      "itemId": null,
+      "wikiPage": "Blessed axe",
+      "note": ""
+    },
+    {
+      "id": "gilded-axe",
+      "name": "Gilded axe",
+      "group": "other",
+      "woodcuttingLevel": 41,
+      "attackLevel": 40,
+      "shopPrice": null,
+      "itemId": 23279,
+      "wikiPage": "Gilded axe",
+      "note": ""
+    },
+    {
+      "id": "infernal-axe",
+      "name": "Infernal axe",
+      "group": "other",
+      "woodcuttingLevel": 61,
+      "attackLevel": 60,
+      "shopPrice": null,
+      "itemId": null,
+      "wikiPage": "Infernal axe",
+      "note": "Also requires 85 Firemaking to use."
+    },
+    {
+      "id": "3rd-age-axe",
+      "name": "3rd Age axe",
+      "group": "other",
+      "woodcuttingLevel": 61,
+      "attackLevel": 65,
+      "shopPrice": null,
+      "itemId": 20011,
+      "wikiPage": "3rd Age axe",
+      "note": ""
+    },
+    {
+      "id": "3rd-age-felling-axe",
+      "name": "3rd Age felling axe",
+      "group": "other",
+      "woodcuttingLevel": 61,
+      "attackLevel": 65,
+      "shopPrice": null,
+      "itemId": 28226,
+      "wikiPage": "3rd Age felling axe",
+      "note": ""
+    }
+  ]
+}

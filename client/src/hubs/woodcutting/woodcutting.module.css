@@ -1,0 +1,34 @@
+/* Layout for Woodcutting's unique tabs (Axes, Forestry shop, Trees). Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+.lead strong {
+  color: var(--color-text);
+}
+
+/* A tick with its label: the whole label is the target. */
+.tick {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-weight: 600;
+}
+
+/* A link standing alone in a cell: tall enough to hit. */
+.cellLink a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  white-space: nowrap;
+}

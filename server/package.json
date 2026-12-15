@@ -13,6 +13,7 @@
     "sync:shared": "tsx scripts/sync-shared.ts",
     "sync:defence": "tsx scripts/sync-defence.ts",
     "sync:runecraft": "tsx scripts/sync-runecraft.ts",
+    "sync:woodcutting": "tsx scripts/sync-woodcutting.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

@@ -1,0 +1,214 @@
+{
+  "skill": "woodcutting",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 26,
+        "method": "Do the four Woodcutting XP quests",
+        "requirements": [
+          "Monk's Friend",
+          "Enlightened Journey",
+          "Icthlarin's Little Helper",
+          "Recipe for Disaster/Freeing Skrach Uglogwee"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 9,000 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 26,
+        "toLevel": 35,
+        "method": "Cut and drop oak logs",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Oaks stay slightly faster than willows until teaks unlock.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 50,
+        "method": "Cut and drop teak logs",
+        "requirements": [],
+        "xpPerHourLow": 34000,
+        "xpPerHourHigh": 46000,
+        "gpPerHour": null,
+        "notes": "Use the best axe you can wield, and a felling axe with forester's rations from level 41.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 65,
+        "method": "Cut and drop teak logs",
+        "requirements": ["Dragon felling axe at level 61", "Forester's rations"],
+        "xpPerHourLow": 46000,
+        "xpPerHourHigh": 65000,
+        "gpPerHour": null,
+        "notes": "Forestry events with a forestry kit add roughly 20,000 XP an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 77,
+        "method": "Chop sulliusceps in the Tar Swamp",
+        "requirements": ["Bone Voyage", "Dragon axe", "Lumberjack outfit"],
+        "xpPerHourLow": 82700,
+        "xpPerHourHigh": 86300,
+        "gpPerHour": null,
+        "notes": "Fossil Island; bring antipoison and a little food for tar monsters and spine mushrooms.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 99,
+        "method": "Cut three bloodwood trees at once",
+        "requirements": ["The Blood Moon Rises", "Dragon felling axe", "Forester's rations"],
+        "xpPerHourLow": 130000,
+        "xpPerHourHigh": 210000,
+        "gpPerHour": null,
+        "notes": "Vampyrium; fill the free buckets from the bucket dealer with sap instead of taking logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Cut regular trees",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No real AFK option yet, because each tree gives one log; 97 logs reach level 15.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 30,
+        "method": "Cut oak trees and bank",
+        "requirements": [],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 30000,
+        "gpPerHour": 54000,
+        "notes": "Two oaks stand side by side south of Seers' Village bank; the rate assumes level 60 or higher.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_oak_logs"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 45,
+        "method": "Cut willow trees and bank",
+        "requirements": [],
+        "xpPerHourLow": 33750,
+        "xpPerHourHigh": 33750,
+        "gpPerHour": 12000,
+        "notes": "Five willows south-west of Draynor Village bank; the rate assumes level 41 or higher.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_willow_logs"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 62,
+        "method": "Cut maple trees and bank",
+        "requirements": [],
+        "xpPerHourLow": 36000,
+        "xpPerHourHigh": 36000,
+        "gpPerHour": 2880,
+        "notes": "Behind Seers' Village bank; the rate assumes level 60 or higher.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_maple_logs"
+      },
+      {
+        "fromLevel": 62,
+        "toLevel": 90,
+        "method": "Cut the blisterwood tree",
+        "requirements": ["Sins of the Father (partial)"],
+        "xpPerHourLow": 69000,
+        "xpPerHourHigh": 69000,
+        "gpPerHour": null,
+        "notes": "Darkmeyer; the tree never depletes and a sound plays when you stop cutting, and the rate is an upper bound.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Cut redwood trees",
+        "requirements": ["Dragon axe"],
+        "xpPerHourLow": 55000,
+        "xpPerHourHigh": 65000,
+        "gpPerHour": null,
+        "notes": "Woodcutting Guild, up the ladders west of the magic trees; drop the logs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Cut regular trees",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No profitable method this early, so this repeats the AFK step.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 60,
+        "method": "Cut oak logs and bank",
+        "requirements": [],
+        "xpPerHourLow": 30000,
+        "xpPerHourHigh": 30000,
+        "gpPerHour": 54000,
+        "notes": "South of Seers' Village bank, keeping the oak leaves; the rate assumes level 60 or higher.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_oak_logs"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 77,
+        "method": "Cut yews with Forestry events",
+        "requirements": ["Dragon axe", "Forestry kit", "Secateurs attachments"],
+        "xpPerHourLow": 30625,
+        "xpPerHourHigh": 30625,
+        "gpPerHour": 340016,
+        "notes": "Use a Forestry world outside the Woodcutting Guild and trade the bark for felling axe handles; the rate assumes level 61.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_yew_logs"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 99,
+        "method": "Tap the engorged bloodwood tree for sap",
+        "requirements": [
+          "The Blood Moon Rises",
+          "Fletching 90",
+          "Dragon axe",
+          "Buckets, knife, redwood logs and dragon arrows"
+        ],
+        "xpPerHourLow": 47520,
+        "xpPerHourHigh": 47520,
+        "gpPerHour": 642832,
+        "notes": "Near the Ruined Village in Vampyrium; treat redwood logs with the sap and fletch seeking dragon arrows to sell.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Chopping_the_engorged_bloodwood_tree"
+      }
+    ]
+  }
+}

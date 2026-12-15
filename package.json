@@ -20,6 +20,7 @@
     "sync:shared": "pnpm --filter server sync:shared",
     "sync:defence": "pnpm --filter server sync:defence",
     "sync:runecraft": "pnpm --filter server sync:runecraft",
+    "sync:woodcutting": "pnpm --filter server sync:woodcutting",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

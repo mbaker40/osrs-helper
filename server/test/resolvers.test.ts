@@ -294,4 +294,144 @@ describe('schema and resolvers', () => {
     ]);
     expect(d.defenceHub.milestones.map((m) => m.id)).toContain('armour-40');
   });
+
+  it('serves the Woodcutting hub and prices axes, rewards and trees live', async () => {
+    const r = await run(
+      `{ woodcuttingHub {
+        axes { syncedAt axes { id group woodcuttingLevel attackLevel shopPrice price { high } } }
+        forestry { rewards { id name item barkCost logs { item quantity price { high } } skillReqs { skill level } price { high } } }
+        trees { trees { id level xp item price { low } gpPerXp } }
+      } }`,
+      fixtureLoaders({
+        loadWoodcuttingAxes: () => ({
+          skill: 'woodcutting',
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          axes: [
+            {
+              id: 'rune-axe',
+              name: 'Rune axe',
+              group: 'standard',
+              woodcuttingLevel: 41,
+              attackLevel: 40,
+              shopPrice: 40960,
+              // Item id 451 is priced in the fixture price book.
+              itemId: 451,
+              wikiPage: 'Rune axe',
+              note: '',
+            },
+            {
+              id: 'crystal-felling-axe',
+              name: 'Crystal felling axe',
+              group: 'felling',
+              woodcuttingLevel: 71,
+              attackLevel: null,
+              shopPrice: null,
+              itemId: null,
+              wikiPage: 'Crystal felling axe',
+              note: '',
+            },
+          ],
+        }),
+        loadWoodcuttingForestry: () => ({
+          skill: 'woodcutting',
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          rewards: [
+            {
+              id: 'sawmill-voucher',
+              name: 'Sawmill voucher (x10)',
+              barkCost: 150,
+              logs: [{ item: 'Snape grass', itemId: 231, quantity: 10 }],
+              items: [],
+              materials: [],
+              materialNotes: [],
+              skillReqs: [{ skill: 'woodcutting', level: 35 }],
+              members: true,
+              itemId: 1939,
+              wikiPage: 'Sawmill voucher',
+            },
+          ],
+        }),
+        loadWoodcuttingTrees: () => ({
+          skill: 'woodcutting',
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          trees: [
+            {
+              id: 'yew-tree',
+              name: 'Yew tree',
+              level: 60,
+              xp: 175,
+              members: false,
+              item: 'Yew logs',
+              itemId: 99,
+              wikiPage: 'Yew logs',
+            },
+            {
+              id: 'hollow-tree',
+              name: 'Hollow tree',
+              level: 45,
+              xp: 82.5,
+              members: true,
+              item: 'Bark',
+              itemId: null,
+              wikiPage: 'Bark',
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.woodcuttingHub).toEqual({
+      axes: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        axes: [
+          {
+            id: 'rune-axe',
+            group: 'STANDARD',
+            woodcuttingLevel: 41,
+            attackLevel: 40,
+            shopPrice: 40960,
+            price: { high: 11000 },
+          },
+          {
+            id: 'crystal-felling-axe',
+            group: 'FELLING',
+            woodcuttingLevel: 71,
+            attackLevel: null,
+            shopPrice: null,
+            price: null,
+          },
+        ],
+      },
+      forestry: {
+        rewards: [
+          {
+            id: 'sawmill-voucher',
+            name: 'Sawmill voucher (x10)',
+            item: 'Sawmill voucher',
+            barkCost: 150,
+            logs: [{ item: 'Snape grass', quantity: 10, price: { high: 300 } }],
+            skillReqs: [{ skill: 'woodcutting', level: 35 }],
+            price: { high: 4 },
+          },
+        ],
+      },
+      trees: {
+        trees: [
+          // 6,900 gp instant-sell over 175 XP.
+          {
+            id: 'yew-tree',
+            level: 60,
+            xp: 175,
+            item: 'Yew logs',
+            price: { low: 6900 },
+            gpPerXp: 6900 / 175,
+          },
+          { id: 'hollow-tree', level: 45, xp: 82.5, item: 'Bark', price: null, gpPerXp: null },
+        ],
+      },
+    });
+  });
 });

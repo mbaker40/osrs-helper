@@ -20,6 +20,9 @@ import {
   loadRunecraftPouches,
   loadRunecraftRift,
   loadRunecraftRunes,
+  loadWoodcuttingAxes,
+  loadWoodcuttingForestry,
+  loadWoodcuttingTrees,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -39,6 +42,9 @@ const snapshots: SnapshotLoaders = {
   loadRunecraftRunes,
   loadRunecraftPouches,
   loadRunecraftRift,
+  loadWoodcuttingAxes,
+  loadWoodcuttingForestry,
+  loadWoodcuttingTrees,
   listSnapshots,
 };
 

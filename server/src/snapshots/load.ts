@@ -20,6 +20,9 @@ import {
   type RunecraftRiftSnapshot,
   type RunecraftRunesSnapshot,
   type SkillId,
+  type WoodcuttingAxesSnapshot,
+  type WoodcuttingForestrySnapshot,
+  type WoodcuttingTreesSnapshot,
 } from './types.js';
 
 const DATA_DIR = new URL('../../data/', import.meta.url);
@@ -92,6 +95,18 @@ export function loadRunecraftRift(): RunecraftRiftSnapshot | null {
   return read<RunecraftRiftSnapshot>('skills/runecraft/rift.json');
 }
 
+export function loadWoodcuttingAxes(): WoodcuttingAxesSnapshot | null {
+  return read<WoodcuttingAxesSnapshot>('skills/woodcutting/axes.json');
+}
+
+export function loadWoodcuttingForestry(): WoodcuttingForestrySnapshot | null {
+  return read<WoodcuttingForestrySnapshot>('skills/woodcutting/forestry.json');
+}
+
+export function loadWoodcuttingTrees(): WoodcuttingTreesSnapshot | null {
+  return read<WoodcuttingTreesSnapshot>('skills/woodcutting/trees.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -141,6 +156,23 @@ export function listSnapshots(): SnapshotInfo[] {
   const rift = loadRunecraftRift();
   if (rift)
     out.push({ name: 'skills/runecraft/rift', syncedAt: rift.syncedAt, rows: rift.rewards.length });
+  const axes = loadWoodcuttingAxes();
+  if (axes)
+    out.push({ name: 'skills/woodcutting/axes', syncedAt: axes.syncedAt, rows: axes.axes.length });
+  const forestry = loadWoodcuttingForestry();
+  if (forestry)
+    out.push({
+      name: 'skills/woodcutting/forestry',
+      syncedAt: forestry.syncedAt,
+      rows: forestry.rewards.length,
+    });
+  const trees = loadWoodcuttingTrees();
+  if (trees)
+    out.push({
+      name: 'skills/woodcutting/trees',
+      syncedAt: trees.syncedAt,
+      rows: trees.trees.length,
+    });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

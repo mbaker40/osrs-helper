@@ -403,3 +403,92 @@ export interface RunecraftRiftSnapshot {
   sections: RiftSection[];
   rewards: RiftRewardRow[];
 }
+
+/* ---------- Woodcutting unique tabs (written by `pnpm sync:woodcutting`, never by hand) ---------- */
+
+export const AXE_GROUPS = ['standard', 'felling', 'other'] as const;
+/** The Axe page's table the row is in: "Standard axes", "Felling axes" or "Other axes". */
+export type AxeGroup = (typeof AXE_GROUPS)[number];
+
+/** One row of an axe table on the Wiki's Axe page. */
+export interface AxeRow {
+  /** Stable slug of the item name: "rune-axe", "3rd-age-felling-axe". */
+  id: string;
+  /** Item name as the table links it. */
+  name: string;
+  group: AxeGroup;
+  /** Woodcutting level to chop with the axe. */
+  woodcuttingLevel: number;
+  /** Attack level to wield it. Null when the cell is not a number. */
+  attackLevel: number | null;
+  /** The table's shop price in coins. Null for "Not sold" and for tables with no such column. */
+  shopPrice: number | null;
+  /** Grand Exchange item id, null when untradeable or unmatched. Prices are never stored. */
+  itemId: number | null;
+  wikiPage: string;
+  /** The footnotes on the row's item cell (other requirements), as plain text. Empty when none. */
+  note: string;
+}
+
+export interface WoodcuttingAxesSnapshot {
+  skill: 'woodcutting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  axes: AxeRow[];
+}
+
+/** One `{{StoreLine}}` of the Forestry Shop page. */
+export interface ForestryRewardRow {
+  /**
+   * Stable slug of the line's `name` (the Wiki item name, never its `displayname`). The owned
+   * tick saved in players' browsers is `forestry-<id>`.
+   */
+  id: string;
+  /** The line's `displayname` when it has one ("Sawmill voucher (x10)"), else its `name`. */
+  name: string;
+  /** Anima-infused bark the shop charges (`sell`). */
+  barkCost: number;
+  /** The "Logs required" entries that are logs. */
+  logs: ItemQty[];
+  /** The "Logs required" entries that are not logs (the Lumberjack piece a Forestry piece upgrades). */
+  items: ItemQty[];
+  /** The "Materials needed to craft" entries that name an item and a quantity. */
+  materials: ItemQty[];
+  /** "Materials needed to craft" entries that are free text ("A high-tier herb (Avantoe or higher)"). */
+  materialNotes: string[];
+  skillReqs: { skill: SkillId; level: number }[];
+  members: boolean;
+  /** Grand Exchange item id of the reward, null when untradeable or unmatched. */
+  itemId: number | null;
+  /** The line's `name`. */
+  wikiPage: string;
+}
+
+export interface WoodcuttingForestrySnapshot {
+  skill: 'woodcutting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  rewards: ForestryRewardRow[];
+}
+
+/** One distinct tree in the skill's actions.json: an action that gives XP and exactly one item. */
+export interface TreeRow {
+  /** The id of the action the row was taken from. */
+  id: string;
+  name: string;
+  level: number;
+  /** XP per item cut. */
+  xp: number;
+  members: boolean;
+  /** The item one cut gives ("Yew logs"). */
+  item: string;
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface WoodcuttingTreesSnapshot {
+  skill: 'woodcutting';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  trees: TreeRow[];
+}

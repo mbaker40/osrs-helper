@@ -36,6 +36,8 @@ type Query {
   defenceHub: DefenceHub!
   "Runecraft unique tabs: runes per essence, essence pouches and Guardians of the Rift rewards."
   runecraftHub: RunecraftHub!
+  "Woodcutting unique tabs: axes, the Forestry shop and trees."
+  woodcuttingHub: WoodcuttingHub!
 }
 
 enum AccountType {
@@ -693,4 +695,103 @@ type RiftReward {
   exclusiveGroup: String
   "Latest Grand Exchange price. Null when untradeable."
   price: ItemPrice
+}
+
+type WoodcuttingHub {
+  axes: WoodcuttingAxes!
+  forestry: WoodcuttingForestry!
+  trees: WoodcuttingTrees!
+}
+
+type WoodcuttingAxes {
+  "When the axe snapshot was synced. Null until `pnpm sync:woodcutting` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order: standard, felling, then other axes, each lowest level first."
+  axes: [Axe!]!
+}
+
+"Which table of the Wiki's Axe page a row is in."
+enum AxeGroup {
+  STANDARD
+  FELLING
+  OTHER
+}
+
+"One row of an axe table on the Wiki's Axe page."
+type Axe {
+  "Stable id, e.g. rune-axe."
+  id: ID!
+  name: String!
+  group: AxeGroup!
+  "Woodcutting level to chop with the axe."
+  woodcuttingLevel: Int!
+  "Attack level to wield it. Chopping from the inventory does not need it."
+  attackLevel: Int
+  "The Wiki's shop price in coins. Null when not sold, and for felling axes (their table has no shop column)."
+  shopPrice: Float
+  itemId: Int
+  wikiUrl: String!
+  "The Wiki's footnote on the axe (other requirements). Empty when none."
+  note: String!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
+}
+
+type WoodcuttingForestry {
+  syncedAt: String
+  sources: [DataSource!]!
+  "The Forestry Shop's stock, in the Wiki's order."
+  rewards: [ForestryReward!]!
+}
+
+"One line of the Forestry Shop's stock table."
+type ForestryReward {
+  "Stable id from the Wiki item name, e.g. log-basket. The owned tick is forestry-<id>."
+  id: ID!
+  "The shop's display name, e.g. Sawmill voucher (x10)."
+  name: String!
+  "The Wiki item name."
+  item: String!
+  itemId: Int
+  wikiUrl: String!
+  "Anima-infused bark the shop charges."
+  barkCost: Int!
+  "Logs handed over with the bark."
+  logs: [ItemQty!]!
+  "Other items handed over with the bark (the Lumberjack piece a Forestry piece upgrades)."
+  items: [ItemQty!]!
+  "Materials needed afterwards to craft the reward into its finished item."
+  materials: [ItemQty!]!
+  "Materials the Wiki describes in words rather than as an item and a quantity."
+  materialNotes: [String!]!
+  "Skill levels needed to craft the reward into its finished item."
+  skillReqs: [LevelReq!]!
+  members: Boolean!
+  "Latest Grand Exchange price of the reward. Null when untradeable."
+  price: ItemPrice
+}
+
+type WoodcuttingTrees {
+  syncedAt: String
+  sources: [DataSource!]!
+  "One row per distinct tree in the skill's actions, lowest level first."
+  trees: [WoodcuttingTree!]!
+}
+
+type WoodcuttingTree {
+  id: ID!
+  name: String!
+  level: Int!
+  "XP per item cut."
+  xp: Float!
+  members: Boolean!
+  "The item one cut gives, e.g. Yew logs."
+  item: String!
+  itemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price of the item."
+  price: ItemPrice
+  "GP earned per XP: the item's instant-sell price divided by the XP. Null without a price."
+  gpPerXp: Float
 }

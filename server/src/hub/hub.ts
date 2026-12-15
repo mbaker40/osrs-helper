@@ -23,6 +23,9 @@ import type {
   SkillId,
   SkillReq,
   SnapshotSource,
+  WoodcuttingAxesSnapshot,
+  WoodcuttingForestrySnapshot,
+  WoodcuttingTreesSnapshot,
 } from '../snapshots/types.js';
 
 type MaybePromise<T> = T | Promise<T>;
@@ -51,6 +54,9 @@ export interface SnapshotLoaders {
   loadRunecraftRunes(): MaybePromise<RunecraftRunesSnapshot | null>;
   loadRunecraftPouches(): MaybePromise<RunecraftPouchesSnapshot | null>;
   loadRunecraftRift(): MaybePromise<RunecraftRiftSnapshot | null>;
+  loadWoodcuttingAxes(): MaybePromise<WoodcuttingAxesSnapshot | null>;
+  loadWoodcuttingForestry(): MaybePromise<WoodcuttingForestrySnapshot | null>;
+  loadWoodcuttingTrees(): MaybePromise<WoodcuttingTreesSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

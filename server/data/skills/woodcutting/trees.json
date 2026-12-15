@@ -1,0 +1,220 @@
+{
+  "skill": "woodcutting",
+  "syncedAt": "2026-12-15T20:45:34.319Z",
+  "sources": [
+    {
+      "label": "skills/woodcutting/actions.json (recipe bucket)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Woodcutting').limit(5000).run()"
+    },
+    {
+      "label": "skills/woodcutting/actions.json (Module:Skill calc/Woodcutting)",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Woodcutting?action=raw"
+    },
+    {
+      "label": "skills/woodcutting/actions.json (GE item mapping)",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "trees": [
+    {
+      "id": "achey-tree",
+      "name": "Achey Tree",
+      "level": 1,
+      "xp": 25,
+      "members": true,
+      "item": "Achey tree logs",
+      "itemId": 2862,
+      "wikiPage": "Achey tree logs"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "level": 1,
+      "xp": 25,
+      "members": false,
+      "item": "Charcoal",
+      "itemId": 973,
+      "wikiPage": "Charcoal"
+    },
+    {
+      "id": "tree--3",
+      "name": "Tree",
+      "level": 1,
+      "xp": 25,
+      "members": false,
+      "item": "Logs",
+      "itemId": 1511,
+      "wikiPage": "Logs"
+    },
+    {
+      "id": "light-jungle",
+      "name": "Light Jungle",
+      "level": 10,
+      "xp": 32,
+      "members": true,
+      "item": "Thatch spar light",
+      "itemId": 6281,
+      "wikiPage": "Thatch spar light"
+    },
+    {
+      "id": "oak-tree--2",
+      "name": "Oak tree",
+      "level": 15,
+      "xp": 37.5,
+      "members": false,
+      "item": "Oak logs",
+      "itemId": 1521,
+      "wikiPage": "Oak logs"
+    },
+    {
+      "id": "medium-jungle",
+      "name": "Medium Jungle",
+      "level": 20,
+      "xp": 55,
+      "members": true,
+      "item": "Thatch spar med",
+      "itemId": 6283,
+      "wikiPage": "Thatch spar med"
+    },
+    {
+      "id": "willow-tree",
+      "name": "Willow tree",
+      "level": 30,
+      "xp": 67.5,
+      "members": false,
+      "item": "Willow logs",
+      "itemId": 1519,
+      "wikiPage": "Willow logs"
+    },
+    {
+      "id": "dense-jungle--2",
+      "name": "Dense Jungle",
+      "level": 35,
+      "xp": 80,
+      "members": true,
+      "item": "Thatch spar dense",
+      "itemId": 6285,
+      "wikiPage": "Thatch spar dense"
+    },
+    {
+      "id": "teak",
+      "name": "Teak",
+      "level": 35,
+      "xp": 85,
+      "members": true,
+      "item": "Teak logs",
+      "itemId": 6333,
+      "wikiPage": "Teak logs"
+    },
+    {
+      "id": "hollow-tree",
+      "name": "Hollow tree",
+      "level": 45,
+      "xp": 82.5,
+      "members": true,
+      "item": "Bark",
+      "itemId": 3239,
+      "wikiPage": "Bark"
+    },
+    {
+      "id": "maple-tree",
+      "name": "Maple tree",
+      "level": 45,
+      "xp": 100,
+      "members": false,
+      "item": "Maple logs",
+      "itemId": 1517,
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "maple-tree--2",
+      "name": "Maple tree",
+      "level": 45,
+      "xp": 110,
+      "members": false,
+      "item": "Maple logs",
+      "itemId": 1517,
+      "wikiPage": "Maple logs"
+    },
+    {
+      "id": "mahogany",
+      "name": "Mahogany",
+      "level": 50,
+      "xp": 125,
+      "members": true,
+      "item": "Mahogany logs",
+      "itemId": 6332,
+      "wikiPage": "Mahogany logs"
+    },
+    {
+      "id": "arctic-pine-tree",
+      "name": "Arctic pine tree",
+      "level": 54,
+      "xp": 40,
+      "members": true,
+      "item": "Arctic pine logs",
+      "itemId": 10810,
+      "wikiPage": "Arctic pine logs"
+    },
+    {
+      "id": "yew-tree",
+      "name": "Yew tree",
+      "level": 60,
+      "xp": 175,
+      "members": false,
+      "item": "Yew logs",
+      "itemId": 1515,
+      "wikiPage": "Yew logs"
+    },
+    {
+      "id": "camphor-tree",
+      "name": "Camphor tree",
+      "level": 66,
+      "xp": 143.5,
+      "members": true,
+      "item": "Camphor logs",
+      "itemId": 32904,
+      "wikiPage": "Camphor logs"
+    },
+    {
+      "id": "magic-tree",
+      "name": "Magic Tree",
+      "level": 75,
+      "xp": 250,
+      "members": true,
+      "item": "Magic logs",
+      "itemId": 1513,
+      "wikiPage": "Magic logs"
+    },
+    {
+      "id": "ironwood-tree",
+      "name": "Ironwood tree",
+      "level": 80,
+      "xp": 175,
+      "members": true,
+      "item": "Ironwood logs",
+      "itemId": 32907,
+      "wikiPage": "Ironwood logs"
+    },
+    {
+      "id": "redwood",
+      "name": "Redwood",
+      "level": 90,
+      "xp": 380,
+      "members": true,
+      "item": "Redwood logs",
+      "itemId": 19669,
+      "wikiPage": "Redwood logs"
+    },
+    {
+      "id": "rosewood-tree",
+      "name": "Rosewood tree",
+      "level": 92,
+      "xp": 212.5,
+      "members": true,
+      "item": "Rosewood logs",
+      "itemId": 32910,
+      "wikiPage": "Rosewood logs"
+    }
+  ]
+}

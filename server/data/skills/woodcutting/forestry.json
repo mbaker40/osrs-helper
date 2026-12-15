@@ -1,0 +1,730 @@
+{
+  "skill": "woodcutting",
+  "syncedAt": "2026-12-15T20:45:34.319Z",
+  "sources": [
+    {
+      "label": "Forestry Shop",
+      "url": "https://oldschool.runescape.wiki/w/Forestry_Shop?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "forestry-kit",
+      "name": "Forestry kit",
+      "barkCost": 0,
+      "logs": [],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": false,
+      "itemId": null,
+      "wikiPage": "Forestry kit"
+    },
+    {
+      "id": "secateurs-blade",
+      "name": "Secateurs blade",
+      "barkCost": 20,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 10
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 5
+        }
+      ],
+      "items": [],
+      "materials": [
+        {
+          "item": "Iron bar",
+          "itemId": 2351,
+          "quantity": 1
+        }
+      ],
+      "materialNotes": [],
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 35
+        },
+        {
+          "skill": "woodcutting",
+          "level": 35
+        }
+      ],
+      "members": true,
+      "itemId": 28159,
+      "wikiPage": "Secateurs blade"
+    },
+    {
+      "id": "ritual-mulch",
+      "name": "Ritual mulch",
+      "barkCost": 150,
+      "logs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 10
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [
+        "A high-tier herb (Avantoe or higher)"
+      ],
+      "skillReqs": [
+        {
+          "skill": "farming",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 68
+        }
+      ],
+      "members": true,
+      "itemId": 28154,
+      "wikiPage": "Ritual mulch"
+    },
+    {
+      "id": "log-brace",
+      "name": "Log brace",
+      "barkCost": 3000,
+      "logs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 300
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 300
+        }
+      ],
+      "items": [],
+      "materials": [
+        {
+          "item": "Steel nails",
+          "itemId": 1539,
+          "quantity": 45
+        },
+        {
+          "item": "Rope",
+          "itemId": 954,
+          "quantity": 2
+        },
+        {
+          "item": "Adamantite bar",
+          "itemId": 2361,
+          "quantity": 3
+        }
+      ],
+      "materialNotes": [],
+      "skillReqs": [
+        {
+          "skill": "smithing",
+          "level": 75
+        },
+        {
+          "skill": "woodcutting",
+          "level": 75
+        }
+      ],
+      "members": true,
+      "itemId": 28146,
+      "wikiPage": "Log brace"
+    },
+    {
+      "id": "clothes-pouch-blueprint",
+      "name": "Clothes pouch blueprint",
+      "barkCost": 10000,
+      "logs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 300
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 300
+        }
+      ],
+      "items": [],
+      "materials": [
+        {
+          "item": "Thread",
+          "itemId": 1734,
+          "quantity": 1
+        },
+        {
+          "item": "Leather",
+          "itemId": 1741,
+          "quantity": 1
+        }
+      ],
+      "materialNotes": [],
+      "skillReqs": [
+        {
+          "skill": "crafting",
+          "level": 50
+        },
+        {
+          "skill": "woodcutting",
+          "level": 50
+        }
+      ],
+      "members": true,
+      "itemId": 28166,
+      "wikiPage": "Clothes pouch blueprint"
+    },
+    {
+      "id": "cape-pouch",
+      "name": "Cape pouch",
+      "barkCost": 2500,
+      "logs": [],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [
+        {
+          "skill": "woodcutting",
+          "level": 99
+        }
+      ],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Cape pouch"
+    },
+    {
+      "id": "log-basket",
+      "name": "Log basket",
+      "barkCost": 5000,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 300
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 300
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Log basket"
+    },
+    {
+      "id": "felling-axe-handle",
+      "name": "Felling axe handle",
+      "barkCost": 10000,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 500
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": false,
+      "itemId": 28177,
+      "wikiPage": "Felling axe handle"
+    },
+    {
+      "id": "twitchers-gloves",
+      "name": "Twitcher's gloves",
+      "barkCost": 5000,
+      "logs": [
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 500
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Twitcher's gloves"
+    },
+    {
+      "id": "funky-shaped-log",
+      "name": "Funky shaped log",
+      "barkCost": 15000,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 500
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 500
+        },
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 500
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 500
+        },
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 500
+        },
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 500
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 500
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 500
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 500
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Funky shaped log"
+    },
+    {
+      "id": "sawmill-voucher",
+      "name": "Sawmill voucher (x10)",
+      "barkCost": 150,
+      "logs": [],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": 28628,
+      "wikiPage": "Sawmill voucher"
+    },
+    {
+      "id": "lumberjack-boots",
+      "name": "Lumberjack boots",
+      "barkCost": 1000,
+      "logs": [
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 100
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 200
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Lumberjack boots"
+    },
+    {
+      "id": "lumberjack-hat",
+      "name": "Lumberjack hat",
+      "barkCost": 1200,
+      "logs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 200
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 100
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Lumberjack hat"
+    },
+    {
+      "id": "lumberjack-legs",
+      "name": "Lumberjack legs",
+      "barkCost": 1300,
+      "logs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 160
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 140
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Lumberjack legs"
+    },
+    {
+      "id": "lumberjack-top",
+      "name": "Lumberjack top",
+      "barkCost": 1500,
+      "logs": [
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 60
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 120
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 120
+        }
+      ],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Lumberjack top"
+    },
+    {
+      "id": "forestry-boots",
+      "name": "Forestry boots",
+      "barkCost": 1250,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 60
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 60
+        },
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 60
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 60
+        },
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 60
+        },
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 60
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 60
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 60
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 60
+        }
+      ],
+      "items": [
+        {
+          "item": "Lumberjack boots",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Forestry boots"
+    },
+    {
+      "id": "forestry-hat",
+      "name": "Forestry hat",
+      "barkCost": 1250,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 60
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 60
+        },
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 60
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 60
+        },
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 60
+        },
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 60
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 60
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 60
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 60
+        }
+      ],
+      "items": [
+        {
+          "item": "Lumberjack hat",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Forestry hat"
+    },
+    {
+      "id": "forestry-legs",
+      "name": "Forestry legs",
+      "barkCost": 1250,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 60
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 60
+        },
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 60
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 60
+        },
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 60
+        },
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 60
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 60
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 60
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 60
+        }
+      ],
+      "items": [
+        {
+          "item": "Lumberjack legs",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Forestry legs"
+    },
+    {
+      "id": "forestry-top",
+      "name": "Forestry top",
+      "barkCost": 1250,
+      "logs": [
+        {
+          "item": "Oak logs",
+          "itemId": 1521,
+          "quantity": 60
+        },
+        {
+          "item": "Willow logs",
+          "itemId": 1519,
+          "quantity": 60
+        },
+        {
+          "item": "Teak logs",
+          "itemId": 6333,
+          "quantity": 60
+        },
+        {
+          "item": "Maple logs",
+          "itemId": 1517,
+          "quantity": 60
+        },
+        {
+          "item": "Mahogany logs",
+          "itemId": 6332,
+          "quantity": 60
+        },
+        {
+          "item": "Arctic pine logs",
+          "itemId": 10810,
+          "quantity": 60
+        },
+        {
+          "item": "Yew logs",
+          "itemId": 1515,
+          "quantity": 60
+        },
+        {
+          "item": "Magic logs",
+          "itemId": 1513,
+          "quantity": 60
+        },
+        {
+          "item": "Redwood logs",
+          "itemId": 19669,
+          "quantity": 60
+        }
+      ],
+      "items": [
+        {
+          "item": "Lumberjack top",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Forestry top"
+    },
+    {
+      "id": "golden-pheasant-egg",
+      "name": "Golden pheasant egg",
+      "barkCost": 75000,
+      "logs": [],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Golden pheasant egg"
+    },
+    {
+      "id": "fox-whistle",
+      "name": "Fox whistle",
+      "barkCost": 75000,
+      "logs": [],
+      "items": [],
+      "materials": [],
+      "materialNotes": [],
+      "skillReqs": [],
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Fox whistle"
+    }
+  ]
+}

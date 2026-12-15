@@ -92,6 +92,33 @@ export type Attention =
   | 'LOW'
   | 'MEDIUM';
 
+/** One row of an axe table on the Wiki's Axe page. */
+export type Axe = {
+  __typename?: 'Axe';
+  /** Attack level to wield it. Chopping from the inventory does not need it. */
+  attackLevel?: Maybe<Scalars['Int']['output']>;
+  group: AxeGroup;
+  /** Stable id, e.g. rune-axe. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The Wiki's footnote on the axe (other requirements). Empty when none. */
+  note: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  /** The Wiki's shop price in coins. Null when not sold, and for felling axes (their table has no shop column). */
+  shopPrice?: Maybe<Scalars['Float']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** Woodcutting level to chop with the axe. */
+  woodcuttingLevel: Scalars['Int']['output'];
+};
+
+/** Which table of the Wiki's Axe page a row is in. */
+export type AxeGroup =
+  | 'FELLING'
+  | 'OTHER'
+  | 'STANDARD';
+
 export type Boat = {
   __typename?: 'Boat';
   cost: Scalars['Int']['output'];
@@ -261,6 +288,34 @@ export type EssencePouch = {
   replacesPrevious: Scalars['Boolean']['output'];
   /** The Wiki's uses before decay, as written (No decay, 45). */
   usesBeforeDecay: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** One line of the Forestry Shop's stock table. */
+export type ForestryReward = {
+  __typename?: 'ForestryReward';
+  /** Anima-infused bark the shop charges. */
+  barkCost: Scalars['Int']['output'];
+  /** Stable id from the Wiki item name, e.g. log-basket. The owned tick is forestry-<id>. */
+  id: Scalars['ID']['output'];
+  /** The Wiki item name. */
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  /** Other items handed over with the bark (the Lumberjack piece a Forestry piece upgrades). */
+  items: Array<ItemQty>;
+  /** Logs handed over with the bark. */
+  logs: Array<ItemQty>;
+  /** Materials the Wiki describes in words rather than as an item and a quantity. */
+  materialNotes: Array<Scalars['String']['output']>;
+  /** Materials needed afterwards to craft the reward into its finished item. */
+  materials: Array<ItemQty>;
+  members: Scalars['Boolean']['output'];
+  /** The shop's display name, e.g. Sawmill voucher (x10). */
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price of the reward. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  /** Skill levels needed to craft the reward into its finished item. */
+  skillReqs: Array<LevelReq>;
   wikiUrl: Scalars['String']['output'];
 };
 
@@ -447,6 +502,8 @@ export type Query = {
   skillHub: SkillHub;
   /** The 24 skills, in in-game skill-tab order, with whether a hub has been generated. */
   skills: Array<SkillInfo>;
+  /** Woodcutting unique tabs: axes, the Forestry shop and trees. */
+  woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
   xpHistory: XpHistory;
 };
@@ -851,6 +908,56 @@ export type Tier = {
   sailing: Scalars['Int']['output'];
 };
 
+export type WoodcuttingAxes = {
+  __typename?: 'WoodcuttingAxes';
+  /** In the Wiki's order: standard, felling, then other axes, each lowest level first. */
+  axes: Array<Axe>;
+  sources: Array<DataSource>;
+  /** When the axe snapshot was synced. Null until `pnpm sync:woodcutting` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type WoodcuttingForestry = {
+  __typename?: 'WoodcuttingForestry';
+  /** The Forestry Shop's stock, in the Wiki's order. */
+  rewards: Array<ForestryReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type WoodcuttingHub = {
+  __typename?: 'WoodcuttingHub';
+  axes: WoodcuttingAxes;
+  forestry: WoodcuttingForestry;
+  trees: WoodcuttingTrees;
+};
+
+export type WoodcuttingTree = {
+  __typename?: 'WoodcuttingTree';
+  /** GP earned per XP: the item's instant-sell price divided by the XP. Null without a price. */
+  gpPerXp?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  /** The item one cut gives, e.g. Yew logs. */
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  level: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price of the item. */
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+  /** XP per item cut. */
+  xp: Scalars['Float']['output'];
+};
+
+export type WoodcuttingTrees = {
+  __typename?: 'WoodcuttingTrees';
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** One row per distinct tree in the skill's actions, lowest level first. */
+  trees: Array<WoodcuttingTree>;
+};
+
 export type XpHistory = {
   __typename?: 'XpHistory';
   points: Array<XpPoint>;
@@ -952,6 +1059,8 @@ export type ResolversTypes = ResolversObject<{
   ArmourPiece: ResolverTypeWrapper<ArmourPiece>;
   ArmourSlot: ArmourSlot;
   Attention: Attention;
+  Axe: ResolverTypeWrapper<Axe>;
+  AxeGroup: AxeGroup;
   Boat: ResolverTypeWrapper<Boat>;
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
@@ -969,6 +1078,7 @@ export type ResolversTypes = ResolversObject<{
   DropRate: ResolverTypeWrapper<DropRate>;
   EssencePouch: ResolverTypeWrapper<EssencePouch>;
   Float: ResolverTypeWrapper<Scalars['Float']['output']>;
+  ForestryReward: ResolverTypeWrapper<ForestryReward>;
   Guide: ResolverTypeWrapper<Guide>;
   GuideStep: ResolverTypeWrapper<GuideStep>;
   Hiscores: ResolverTypeWrapper<Hiscores>;
@@ -1014,6 +1124,11 @@ export type ResolversTypes = ResolversObject<{
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
   String: ResolverTypeWrapper<Scalars['String']['output']>;
   Tier: ResolverTypeWrapper<Tier>;
+  WoodcuttingAxes: ResolverTypeWrapper<WoodcuttingAxes>;
+  WoodcuttingForestry: ResolverTypeWrapper<WoodcuttingForestry>;
+  WoodcuttingHub: ResolverTypeWrapper<WoodcuttingHub>;
+  WoodcuttingTree: ResolverTypeWrapper<WoodcuttingTree>;
+  WoodcuttingTrees: ResolverTypeWrapper<WoodcuttingTrees>;
   XpHistory: ResolverTypeWrapper<XpHistory>;
   XpPoint: ResolverTypeWrapper<XpPoint>;
   XpReward: ResolverTypeWrapper<XpReward>;
@@ -1024,6 +1139,7 @@ export type ResolversParentTypes = ResolversObject<{
   AccountInput: AccountInput;
   Activity: Activity;
   ArmourPiece: ArmourPiece;
+  Axe: Axe;
   Boat: Boat;
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
@@ -1040,6 +1156,7 @@ export type ResolversParentTypes = ResolversObject<{
   DropRate: DropRate;
   EssencePouch: EssencePouch;
   Float: Scalars['Float']['output'];
+  ForestryReward: ForestryReward;
   Guide: Guide;
   GuideStep: GuideStep;
   Hiscores: Hiscores;
@@ -1081,6 +1198,11 @@ export type ResolversParentTypes = ResolversObject<{
   SnapshotInfo: SnapshotInfo;
   String: Scalars['String']['output'];
   Tier: Tier;
+  WoodcuttingAxes: WoodcuttingAxes;
+  WoodcuttingForestry: WoodcuttingForestry;
+  WoodcuttingHub: WoodcuttingHub;
+  WoodcuttingTree: WoodcuttingTree;
+  WoodcuttingTrees: WoodcuttingTrees;
   XpHistory: XpHistory;
   XpPoint: XpPoint;
   XpReward: XpReward;
@@ -1114,6 +1236,19 @@ export type ArmourPieceResolvers<ContextType = Context, ParentType extends Resol
   stab?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   version?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type AxeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Axe'] = ResolversParentTypes['Axe']> = ResolversObject<{
+  attackLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  group?: Resolver<ResolversTypes['AxeGroup'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  shopPrice?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  woodcuttingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
 export type BoatResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Boat'] = ResolversParentTypes['Boat']> = ResolversObject<{
@@ -1241,6 +1376,22 @@ export type EssencePouchResolvers<ContextType = Context, ParentType extends Reso
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type ForestryRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ForestryReward'] = ResolversParentTypes['ForestryReward']> = ResolversObject<{
+  barkCost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  items?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  logs?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  materialNotes?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  materials?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type GuideResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Guide'] = ResolversParentTypes['Guide']> = ResolversObject<{
   afk?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   fast?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
@@ -1362,6 +1513,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
   skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
+  woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
   xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
 
@@ -1569,6 +1721,43 @@ export type TierResolvers<ContextType = Context, ParentType extends ResolversPar
   sailing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
+export type WoodcuttingAxesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingAxes'] = ResolversParentTypes['WoodcuttingAxes']> = ResolversObject<{
+  axes?: Resolver<Array<ResolversTypes['Axe']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type WoodcuttingForestryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingForestry'] = ResolversParentTypes['WoodcuttingForestry']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['ForestryReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type WoodcuttingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingHub'] = ResolversParentTypes['WoodcuttingHub']> = ResolversObject<{
+  axes?: Resolver<ResolversTypes['WoodcuttingAxes'], ParentType, ContextType>;
+  forestry?: Resolver<ResolversTypes['WoodcuttingForestry'], ParentType, ContextType>;
+  trees?: Resolver<ResolversTypes['WoodcuttingTrees'], ParentType, ContextType>;
+}>;
+
+export type WoodcuttingTreeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingTree'] = ResolversParentTypes['WoodcuttingTree']> = ResolversObject<{
+  gpPerXp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type WoodcuttingTreesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingTrees'] = ResolversParentTypes['WoodcuttingTrees']> = ResolversObject<{
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  trees?: Resolver<Array<ResolversTypes['WoodcuttingTree']>, ParentType, ContextType>;
+}>;
+
 export type XpHistoryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['XpHistory'] = ResolversParentTypes['XpHistory']> = ResolversObject<{
   points?: Resolver<Array<ResolversTypes['XpPoint']>, ParentType, ContextType>;
   tracked?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
@@ -1587,6 +1776,7 @@ export type XpRewardResolvers<ContextType = Context, ParentType extends Resolver
 export type Resolvers<ContextType = Context> = ResolversObject<{
   Activity?: ActivityResolvers<ContextType>;
   ArmourPiece?: ArmourPieceResolvers<ContextType>;
+  Axe?: AxeResolvers<ContextType>;
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
@@ -1601,6 +1791,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   DiaryTier?: DiaryTierResolvers<ContextType>;
   DropRate?: DropRateResolvers<ContextType>;
   EssencePouch?: EssencePouchResolvers<ContextType>;
+  ForestryReward?: ForestryRewardResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;
@@ -1638,6 +1829,11 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SkillReq?: SkillReqResolvers<ContextType>;
   SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
+  WoodcuttingAxes?: WoodcuttingAxesResolvers<ContextType>;
+  WoodcuttingForestry?: WoodcuttingForestryResolvers<ContextType>;
+  WoodcuttingHub?: WoodcuttingHubResolvers<ContextType>;
+  WoodcuttingTree?: WoodcuttingTreeResolvers<ContextType>;
+  WoodcuttingTrees?: WoodcuttingTreesResolvers<ContextType>;
   XpHistory?: XpHistoryResolvers<ContextType>;
   XpPoint?: XpPointResolvers<ContextType>;
   XpReward?: XpRewardResolvers<ContextType>;

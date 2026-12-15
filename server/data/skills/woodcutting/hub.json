@@ -1,0 +1,19 @@
+{
+  "skill": "woodcutting",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "axes",
+      "label": "Axes"
+    },
+    {
+      "id": "forestry",
+      "label": "Forestry shop"
+    },
+    {
+      "id": "trees",
+      "label": "Trees"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Woodcutting training"
+}
