@@ -56,6 +56,8 @@ type Query {
   strengthHub: StrengthHub!
   "The Gear tab of the Strength, Ranged and Magic hubs. Other skills get an empty list."
   gear(skill: ID!): GearTab!
+  "Ranged unique tab: ammunition, enchanted bolts and Ava's devices."
+  rangedHub: RangedHub!
 }
 
 enum AccountType {
@@ -1854,4 +1856,114 @@ type GearRequirements {
   "Quest names; a partial completion ends in (partial)."
   quests: [String!]!
   other: [String!]!
+}
+
+# ---------- Ranged hub (unique tab) ----------
+
+type RangedHub {
+  ammunition: RangedAmmunition!
+}
+
+type RangedAmmunition {
+  "Null until `pnpm sync:ranged` has run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order: arrows, bolts, darts, javelins, tar, then cannonballs."
+  ammunition: [RangedAmmo!]!
+  "Every weapon that fires something in the list."
+  weapons: [RangedWeapon!]!
+  "By the Magic level that enchants them."
+  enchantedBolts: [RangedBoltEffect!]!
+  "Ava's devices."
+  recovery: [RangedRecoveryDevice!]!
+}
+
+enum RangedAmmoKind {
+  ARROW
+  BOLT
+  DART
+  JAVELIN
+  TAR
+  "For the dwarf multicannon."
+  CANNONBALL
+}
+
+enum RangedWeaponType {
+  BOW
+  "Includes ballistae."
+  CROSSBOW
+  BLOWPIPE
+  SALAMANDER
+}
+
+type RangedSkillReq {
+  skill: ID!
+  level: Int!
+}
+
+type RangedAmmo {
+  id: ID!
+  name: String!
+  kind: RangedAmmoKind!
+  "Ranged level of the weapon it needs. Null when the Wiki gives none."
+  level: Int
+  "Levels in other skills."
+  skillReqs: [RangedSkillReq!]!
+  "Null for cannonballs and for fire arrows, which vary."
+  rangedStrength: Int
+  rangedAttack: Int
+  "Cannonballs only: a fixed max hit instead of Ranged strength."
+  maxHit: Int
+  thrown: Boolean!
+  "Names in RangedAmmunition.weapons, lowest level first. The dwarf multicannon is not listed there."
+  weapons: [String!]!
+  "Whether Ava's devices recover it. Null when the Wiki does not say."
+  recoverable: Boolean
+  "Where it works or comes from, in the Wiki's words."
+  note: String!
+  wikiUrl: String!
+  price: ItemPrice
+  "Instant-buy price over Ranged strength."
+  gpPerStrength: Float
+}
+
+type RangedWeapon {
+  name: String!
+  type: RangedWeaponType!
+  level: Int!
+  wikiUrl: String!
+}
+
+type RangedBoltEffect {
+  id: ID!
+  effect: String!
+  description: String!
+  "Magic level to enchant the bolts."
+  magicLevel: Int!
+  "Percentages. Null when the effect does nothing there."
+  chancePvm: Float
+  chancePvp: Float
+  "With the hard Kandarin Diary."
+  chancePvmDiary: Float
+  chancePvpDiary: Float
+  "True when the effect skips the accuracy roll."
+  bypassesAccuracy: Boolean!
+  bolts: [RangedEnchantedBolt!]!
+}
+
+type RangedEnchantedBolt {
+  name: String!
+  rangedStrength: Int!
+  wikiUrl: String!
+  price: ItemPrice
+}
+
+type RangedRecoveryDevice {
+  name: String!
+  level: Int!
+  "Percentage of fired ammunition it brings back."
+  recoveryRate: Float!
+  "Average uses of one piece of ammunition."
+  uses: Float!
+  wikiUrl: String!
 }

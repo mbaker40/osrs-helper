@@ -30,6 +30,7 @@
     "sync:construction": "pnpm --filter server sync:construction",
     "sync:strength": "pnpm --filter server sync:strength",
     "sync:gear": "pnpm --filter server sync:gear",
+    "sync:ranged": "pnpm --filter server sync:ranged",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

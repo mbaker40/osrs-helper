@@ -1,0 +1,247 @@
+{
+  "skill": "ranged",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 36,
+        "method": "Early Ranged quests",
+        "requirements": [
+          "Crafting 30 for Shadow of the Storm",
+          "The Lost Tribe, Agility 23 and Thieving 23 for Death to the Dorgeshuun",
+          "Thieving 42 for Temple of Ikov",
+          "Agility 35 for Horror from the Deep"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The four quests give 27,163 Ranged XP, enough for level 36, if Shadow of the Storm's 10,000 is put into Ranged.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      },
+      {
+        "fromLevel": 36,
+        "toLevel": 45,
+        "method": "Dwarf multicannon at ogres",
+        "requirements": [
+          "Dwarf Cannon"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": null,
+        "notes": "Ogres east of Castle Wars; the figure is from the cannon alone, whose max hit of 30 does not depend on your Ranged level.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 55,
+        "method": "Grey chinchompas at maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 269100,
+        "xpPerHourHigh": 360000,
+        "gpPerHour": -2030208,
+        "notes": "The low end is the strategy page at Ranged 45, the top is the training guide at 55 in the best gear, and it reaches 556,000 to 740,000 at 99.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 65,
+        "method": "Red chinchompas at maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 411600,
+        "xpPerHourHigh": 540000,
+        "gpPerHour": -2606802,
+        "notes": "The low end is the strategy page at Ranged 55, the top is the training guide at 65 in the best gear, and it reaches 698,400 to 840,000 at 99.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 85,
+        "method": "Black chinchompas at maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 553400,
+        "xpPerHourHigh": 930000,
+        "gpPerHour": -7320318,
+        "notes": "The low end is the strategy page at Ranged 65 and the top is the training guide at 85 in the best gear; relaxed play is about 25% slower.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Black chinchompas at maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 731800,
+        "xpPerHourHigh": 1030000,
+        "gpPerHour": -7320318,
+        "notes": "The low end is the strategy page at Ranged 85 and the top is the training guide at 99 with Rigour and the best gear.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 75,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; darts are typically the best weapon, and it moves every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 80,
+        "method": "Nightmare Zone, toxic blowpipe",
+        "requirements": [
+          "Five Nightmare Zone quests",
+          "Toxic blowpipe"
+        ],
+        "xpPerHourLow": 90000,
+        "xpPerHourHigh": 95000,
+        "gpPerHour": null,
+        "notes": "The wiki gives this as the most you can gain, with amethyst darts and absorption potions; click once every 20 minutes.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Nightmare Zone, Venator bow",
+        "requirements": [
+          "Five Nightmare Zone quests",
+          "Venator bow"
+        ],
+        "xpPerHourLow": 140000,
+        "xpPerHourHigh": 150000,
+        "gpPerHour": null,
+        "notes": "The figure is for Ranged 99; pick 2x2 or smaller bosses and click once every 20 minutes.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 36,
+        "method": "Early Ranged quests",
+        "requirements": [
+          "Crafting 30 for Shadow of the Storm",
+          "The Lost Tribe, Agility 23 and Thieving 23 for Death to the Dorgeshuun",
+          "Thieving 42 for Temple of Ikov",
+          "Agility 35 for Horror from the Deep"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No source gives a profitable method this low, so this repeats the fast track's quests.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      },
+      {
+        "fromLevel": 36,
+        "toLevel": 40,
+        "method": "Dwarf multicannon at ogres",
+        "requirements": [
+          "Dwarf Cannon"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": null,
+        "notes": "No source gives a profitable method this low, so this repeats the fast track, and the cannonballs cost money.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 50,
+        "method": "Skogres and zogres",
+        "requirements": [
+          "Zogre Flesh Eaters",
+          "Comp ogre bow"
+        ],
+        "xpPerHourLow": 47712,
+        "xpPerHourHigh": 47712,
+        "gpPerHour": 394638,
+        "notes": "The wiki assumes 168 kills an hour; any other weapon loses 75% of its damage.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_skogres_and_zogres"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 85,
+        "method": "Cave horrors",
+        "requirements": [
+          "Cabin Fever",
+          "Slayer 58",
+          "Defence 70",
+          "Light source",
+          "Witchwood icon or Prayer 43"
+        ],
+        "xpPerHourLow": 66000,
+        "xpPerHourHigh": 66000,
+        "gpPerHour": 747575,
+        "notes": "The wiki assumes 300 kills an hour in level 70 gear, so expect less at Ranged 50.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_cave_horrors"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 90,
+        "method": "Brutal black dragons",
+        "requirements": [
+          "Slayer 77",
+          "Prayer 37",
+          "Dragon hunter crossbow"
+        ],
+        "xpPerHourLow": 90090,
+        "xpPerHourHigh": 90090,
+        "gpPerHour": 1629233,
+        "notes": "The wiki assumes 65 kills an hour, which it expects at Ranged 99 with Void, so expect less at 85.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_brutal_black_dragons"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Vorkath with toxic blowpipe",
+        "requirements": [
+          "Dragon Slayer II",
+          "Toxic blowpipe",
+          "Bandos godsword"
+        ],
+        "xpPerHourLow": 79200,
+        "xpPerHourHigh": 79200,
+        "gpPerHour": 2500856,
+        "notes": "The wiki assumes 22 kills an hour, with one or two Bandos godsword specials at the start of each kill.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Vorkath_(Toxic_blowpipe)"
+      }
+    ]
+  }
+}

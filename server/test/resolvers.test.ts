@@ -1259,4 +1259,96 @@ describe('schema and resolvers', () => {
       other: { items: [] },
     });
   });
+
+  it('prices ammunition per point of Ranged strength, by item id only', async () => {
+    const ammo = (name: string, itemId: number | null, rangedStrength: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      kind: 'bolt' as const,
+      level: 61,
+      skillReqs: [{ skill: 'slayer' as const, level: 55 }],
+      rangedStrength,
+      rangedAttack: 0,
+      maxHit: null,
+      thrown: false,
+      weapons: ['Rune crossbow'],
+      recoverable: null,
+      note: '',
+      itemId,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ rangedHub { ammunition {
+        syncedAt
+        ammunition { id kind skillReqs { skill level } recoverable price { high } gpPerStrength wikiUrl }
+        weapons { name type level }
+        enchantedBolts { effect chancePvm bolts { name price { high } } }
+        recovery { name recoveryRate }
+      } } }`,
+      fixtureLoaders({
+        loadRangedAmmunition: () => ({
+          skill: 'ranged' as const,
+          syncedAt: '2026-12-15T00:00:00.000Z',
+          sources: [],
+          // Item id 451 is priced in the fixture price book, and so is the name "Snape grass".
+          ammunition: [ammo('Broad bolts', 451, 100), ammo('Snape grass', null, 10)],
+          weapons: [
+            { name: 'Rune crossbow', type: 'crossbow', level: 61, wikiPage: 'Rune crossbow' },
+          ],
+          enchantedBolts: [
+            {
+              id: 'down-to-earth',
+              effect: 'Down to Earth',
+              description: 'Drains Magic.',
+              magicLevel: 29,
+              chancePvm: null,
+              chancePvp: 4,
+              chancePvmDiary: null,
+              chancePvpDiary: 4.4,
+              bypassesAccuracy: true,
+              bolts: [
+                { name: 'Topaz bolts (e)', rangedStrength: 66, itemId: 451, wikiPage: 'Topaz' },
+              ],
+            },
+          ],
+          recovery: [],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.rangedHub).toEqual({
+      ammunition: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        ammunition: [
+          {
+            id: 'broad-bolts',
+            kind: 'BOLT',
+            skillReqs: [{ skill: 'slayer', level: 55 }],
+            recoverable: null,
+            price: { high: 11000 },
+            gpPerStrength: 110,
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Broad_bolts',
+          },
+          {
+            id: 'snape-grass',
+            kind: 'BOLT',
+            skillReqs: [{ skill: 'slayer', level: 55 }],
+            recoverable: null,
+            price: null,
+            gpPerStrength: null,
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Snape_grass',
+          },
+        ],
+        weapons: [{ name: 'Rune crossbow', type: 'CROSSBOW', level: 61 }],
+        enchantedBolts: [
+          {
+            effect: 'Down to Earth',
+            chancePvm: null,
+            bolts: [{ name: 'Topaz bolts (e)', price: { high: 11000 } }],
+          },
+        ],
+        recovery: [],
+      },
+    });
+  });
 });

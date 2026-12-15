@@ -27,6 +27,7 @@ pnpm sync:firemaking           # refresh Firemaking's Wintertodt, Shades of Mort
 pnpm sync:construction         # refresh Construction's Mahogany Homes, House milestones and Planks and servants tabs
 pnpm sync:strength             # refresh Strength's Max hit tab
 pnpm sync:gear                 # refresh the gear tab shared by Strength, Ranged and Magic
+pnpm sync:ranged               # refresh Ranged's Ammunition tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

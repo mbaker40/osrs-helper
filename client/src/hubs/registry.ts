@@ -83,7 +83,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'max-hit', label: 'Max hit', load: () => import('./strength/MaxHitTab') },
     { id: 'gear', label: 'Strength gear', load: () => import('./gear/GearTab') },
   ],
-  ranged: [{ id: 'gear', label: 'Ranged gear', load: () => import('./gear/GearTab') }],
   magic: [{ id: 'gear', label: 'Magic gear', load: () => import('./gear/GearTab') }],
+  ranged: [
+    { id: 'ammunition', label: 'Ammunition', load: () => import('./ranged/AmmunitionTab') },
+    { id: 'gear', label: 'Ranged gear', load: () => import('./gear/GearTab') },
+  ],
   // hub-registry:insert
 };

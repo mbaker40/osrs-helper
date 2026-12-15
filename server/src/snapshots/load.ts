@@ -23,6 +23,7 @@ import {
   type ConstructionPlanksSnapshot,
   type GearSnapshot,
   type StrengthMaxHitSnapshot,
+  type RangedAmmunitionSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -216,6 +217,10 @@ export function loadStrengthMaxHit(): StrengthMaxHitSnapshot | null {
 /** Shared by the Strength, Ranged and Magic hubs. */
 export function loadGear(): GearSnapshot | null {
   return read<GearSnapshot>('shared/gear.json');
+}
+
+export function loadRangedAmmunition(): RangedAmmunitionSnapshot | null {
+  return read<RangedAmmunitionSnapshot>('skills/ranged/ammunition.json');
 }
 
 export interface SnapshotInfo {
@@ -430,6 +435,13 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/strength/max-hit',
       syncedAt: maxHit.syncedAt,
       rows: maxHit.boosts.length + maxHit.prayers.length + maxHit.effects.length,
+    });
+  const ammunition = loadRangedAmmunition();
+  if (ammunition)
+    out.push({
+      name: 'skills/ranged/ammunition',
+      syncedAt: ammunition.syncedAt,
+      rows: ammunition.ammunition.length + ammunition.enchantedBolts.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

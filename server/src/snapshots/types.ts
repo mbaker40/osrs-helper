@@ -1485,3 +1485,84 @@ export interface StrengthMaxHitSnapshot {
   /** Effects on the page whose multiplier depends on something else, so they are not offered. */
   variableEffects: string[];
 }
+
+/* ---------- Ranged unique tabs (written by `pnpm sync:ranged`, never by hand) ---------- */
+
+export const RANGED_AMMO_KINDS = ['arrow', 'bolt', 'dart', 'javelin', 'tar', 'cannonball'] as const;
+export type RangedAmmoKind = (typeof RANGED_AMMO_KINDS)[number];
+
+/** One row of the Wiki's Ammunition page. */
+export interface RangedAmmoRow {
+  /** Slug of the item name. Not a saved tick. */
+  id: string;
+  name: string;
+  kind: RangedAmmoKind;
+  /** The Ranged level of the weapon it needs. Null when the Wiki gives none. */
+  level: number | null;
+  /** Other levels it needs, e.g. Slayer 55 for broad bolts. */
+  skillReqs: { skill: SkillId; level: number }[];
+  /** Ranged strength from the item's own bonuses. Null for cannonballs and fire arrows. */
+  rangedStrength: number | null;
+  /** Ranged attack from the item's own bonuses; null when it has none listed. */
+  rangedAttack: number | null;
+  /** Cannonballs only: they have a fixed max hit instead of Ranged strength. */
+  maxHit: number | null;
+  /** Can be thrown by hand. */
+  thrown: boolean;
+  /** Weapons that fire it, by level. Empty when the Wiki's tables name none. */
+  weapons: string[];
+  /** True when Ava's devices recover it, false when the Wiki says it is lost, else null. */
+  recoverable: boolean | null;
+  /** The Wiki's own note, e.g. the one weapon or place it works in. */
+  note: string;
+  itemId: number | null;
+  wikiPage: string;
+}
+
+/** A weapon that fires at least one row of the ammunition table. */
+export interface RangedWeaponRow {
+  name: string;
+  /** The Wiki page whose table lists it. Ballistae are on the crossbow page. */
+  type: 'bow' | 'crossbow' | 'blowpipe' | 'salamander';
+  level: number;
+  wikiPage: string;
+}
+
+/** An enchanted bolt effect. A chance is a percentage, or null when the Wiki says N/A. */
+export interface RangedBoltEffectRow {
+  /** Slug of the effect name. Not a saved tick. */
+  id: string;
+  effect: string;
+  description: string;
+  /** Magic level to enchant the bolts. */
+  magicLevel: number;
+  chancePvm: number | null;
+  chancePvp: number | null;
+  /** With the hard Kandarin Diary. */
+  chancePvmDiary: number | null;
+  chancePvpDiary: number | null;
+  /** True when the effect is rolled before accuracy, so it always hits. */
+  bypassesAccuracy: boolean;
+  bolts: { name: string; rangedStrength: number; itemId: number | null; wikiPage: string }[];
+}
+
+/** One of Ava's devices. */
+export interface RangedRecoveryRow {
+  name: string;
+  level: number;
+  /** Percentage of fired ammunition it brings back. */
+  recoveryRate: number;
+  /** Average uses of one piece of ammunition. */
+  uses: number;
+  wikiPage: string;
+}
+
+export interface RangedAmmunitionSnapshot {
+  skill: 'ranged';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  ammunition: RangedAmmoRow[];
+  weapons: RangedWeaponRow[];
+  enchantedBolts: RangedBoltEffectRow[];
+  recovery: RangedRecoveryRow[];
+}

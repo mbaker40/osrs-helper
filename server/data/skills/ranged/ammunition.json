@@ -1,0 +1,2759 @@
+{
+  "skill": "ranged",
+  "syncedAt": "2026-12-15T23:46:08.726Z",
+  "sources": [
+    {
+      "label": "Ammunition",
+      "url": "https://oldschool.runescape.wiki/w/Ammunition?action=raw"
+    },
+    {
+      "label": "Brutal arrows",
+      "url": "https://oldschool.runescape.wiki/w/Brutal_arrows?action=raw"
+    },
+    {
+      "label": "Bow",
+      "url": "https://oldschool.runescape.wiki/w/Bow?action=raw"
+    },
+    {
+      "label": "Crossbow (weapon)",
+      "url": "https://oldschool.runescape.wiki/w/Crossbow_(weapon)?action=raw"
+    },
+    {
+      "label": "Blowpipe",
+      "url": "https://oldschool.runescape.wiki/w/Blowpipe?action=raw"
+    },
+    {
+      "label": "Salamander",
+      "url": "https://oldschool.runescape.wiki/w/Salamander?action=raw"
+    },
+    {
+      "label": "Enchanted bolts",
+      "url": "https://oldschool.runescape.wiki/w/Enchanted_bolts?action=raw"
+    },
+    {
+      "label": "Ranged",
+      "url": "https://oldschool.runescape.wiki/w/Ranged?action=raw"
+    },
+    {
+      "label": "Ava's device",
+      "url": "https://oldschool.runescape.wiki/w/Ava's_device?action=raw"
+    },
+    {
+      "label": "infobox_bonuses bucket (ammo)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('infobox_bonuses').select('page_name'%2C'page_name_sub'%2C'equipment_slot'%2C'range_attack_bonus'%2C'ranged_strength_bonus').where('equipment_slot'%2C'ammo').limit(5000).run()"
+    },
+    {
+      "label": "infobox_bonuses bucket (weapon)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('infobox_bonuses').select('page_name'%2C'page_name_sub'%2C'equipment_slot'%2C'range_attack_bonus'%2C'ranged_strength_bonus').where('equipment_slot'%2C'weapon').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "ammunition": [
+    {
+      "id": "bronze-arrow",
+      "name": "Bronze arrow",
+      "kind": "arrow",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 7,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Cursed goblin bow",
+        "Rain bow",
+        "Painted shortbow",
+        "Shortbow",
+        "Longbow",
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 882,
+      "wikiPage": "Bronze arrow"
+    },
+    {
+      "id": "iron-arrow",
+      "name": "Iron arrow",
+      "kind": "arrow",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 10,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Cursed goblin bow",
+        "Rain bow",
+        "Painted shortbow",
+        "Shortbow",
+        "Longbow",
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 884,
+      "wikiPage": "Iron arrow"
+    },
+    {
+      "id": "steel-arrow",
+      "name": "Steel arrow",
+      "kind": "arrow",
+      "level": 5,
+      "skillReqs": [],
+      "rangedStrength": 16,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 886,
+      "wikiPage": "Steel arrow"
+    },
+    {
+      "id": "mithril-arrow",
+      "name": "Mithril arrow",
+      "kind": "arrow",
+      "level": 20,
+      "skillReqs": [],
+      "rangedStrength": 22,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 888,
+      "wikiPage": "Mithril arrow"
+    },
+    {
+      "id": "adamant-arrow",
+      "name": "Adamant arrow",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 31,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 890,
+      "wikiPage": "Adamant arrow"
+    },
+    {
+      "id": "rune-arrow",
+      "name": "Rune arrow",
+      "kind": "arrow",
+      "level": 40,
+      "skillReqs": [],
+      "rangedStrength": 49,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 892,
+      "wikiPage": "Rune arrow"
+    },
+    {
+      "id": "amethyst-arrow",
+      "name": "Amethyst arrow",
+      "kind": "arrow",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 55,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 21326,
+      "wikiPage": "Amethyst arrow"
+    },
+    {
+      "id": "dragon-arrow",
+      "name": "Dragon arrow",
+      "kind": "arrow",
+      "level": 60,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 11212,
+      "wikiPage": "Dragon arrow"
+    },
+    {
+      "id": "seeking-bronze-arrow",
+      "name": "Seeking bronze arrow",
+      "kind": "arrow",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 7,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Cursed goblin bow",
+        "Rain bow",
+        "Painted shortbow",
+        "Shortbow",
+        "Longbow",
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33553,
+      "wikiPage": "Seeking bronze arrow"
+    },
+    {
+      "id": "seeking-iron-arrow",
+      "name": "Seeking iron arrow",
+      "kind": "arrow",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 10,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Cursed goblin bow",
+        "Rain bow",
+        "Painted shortbow",
+        "Shortbow",
+        "Longbow",
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33559,
+      "wikiPage": "Seeking iron arrow"
+    },
+    {
+      "id": "seeking-steel-arrow",
+      "name": "Seeking steel arrow",
+      "kind": "arrow",
+      "level": 5,
+      "skillReqs": [],
+      "rangedStrength": 16,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Oak shortbow",
+        "Oak longbow",
+        "Signed oak bow",
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33565,
+      "wikiPage": "Seeking steel arrow"
+    },
+    {
+      "id": "seeking-mithril-arrow",
+      "name": "Seeking mithril arrow",
+      "kind": "arrow",
+      "level": 20,
+      "skillReqs": [],
+      "rangedStrength": 22,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Willow shortbow",
+        "Willow longbow",
+        "Willow comp bow",
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33571,
+      "wikiPage": "Seeking mithril arrow"
+    },
+    {
+      "id": "seeking-adamant-arrow",
+      "name": "Seeking adamant arrow",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 31,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Maple shortbow",
+        "Maple longbow",
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33577,
+      "wikiPage": "Seeking adamant arrow"
+    },
+    {
+      "id": "seeking-rune-arrow",
+      "name": "Seeking rune arrow",
+      "kind": "arrow",
+      "level": 40,
+      "skillReqs": [],
+      "rangedStrength": 49,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33583,
+      "wikiPage": "Seeking rune arrow"
+    },
+    {
+      "id": "seeking-amethyst-arrow",
+      "name": "Seeking amethyst arrow",
+      "kind": "arrow",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 55,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33589,
+      "wikiPage": "Seeking amethyst arrow"
+    },
+    {
+      "id": "seeking-dragon-arrow",
+      "name": "Seeking dragon arrow",
+      "kind": "arrow",
+      "level": 60,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 20,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 33595,
+      "wikiPage": "Seeking dragon arrow"
+    },
+    {
+      "id": "ogre-arrow",
+      "name": "Ogre arrow",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 22,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "Can only be fired with an Ogre bow or Composite ogre bow.",
+      "itemId": 2866,
+      "wikiPage": "Ogre arrow"
+    },
+    {
+      "id": "ice-arrows",
+      "name": "Ice arrows",
+      "kind": "arrow",
+      "level": 40,
+      "skillReqs": [],
+      "rangedStrength": 16,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Yew shortbow",
+        "Yew longbow",
+        "Yew comp bow",
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "Only obtained within the Temple of Ikov. Able to harm various fire-themed enemies.",
+      "itemId": null,
+      "wikiPage": "Ice arrows"
+    },
+    {
+      "id": "broad-arrows",
+      "name": "Broad arrows",
+      "kind": "arrow",
+      "level": 50,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 55
+        }
+      ],
+      "rangedStrength": 28,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Bone shortbow",
+        "Seercull",
+        "Magic shortbow",
+        "Magic shortbow (i)",
+        "Magic longbow",
+        "Magic comp bow",
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "Purchased from any Slayer Master for 60 coins or fletched with Fletching 52 and Broader fletching.",
+      "itemId": null,
+      "wikiPage": "Broad arrows"
+    },
+    {
+      "id": "castle-wars-arrow",
+      "name": "Castle wars arrow",
+      "kind": "arrow",
+      "level": 60,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dark bow",
+        "Dark bow (bh)",
+        "3rd Age bow",
+        "Scorching bow",
+        "Venator bow",
+        "Twisted bow"
+      ],
+      "recoverable": true,
+      "note": "Can only be fired in Castle Wars. Otherwise identical to dragon arrows.",
+      "itemId": null,
+      "wikiPage": "Castle wars arrow"
+    },
+    {
+      "id": "bronze-brutal",
+      "name": "Bronze brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 11,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4773,
+      "wikiPage": "Bronze brutal"
+    },
+    {
+      "id": "iron-brutal",
+      "name": "Iron brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 13,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4778,
+      "wikiPage": "Iron brutal"
+    },
+    {
+      "id": "steel-brutal",
+      "name": "Steel brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 19,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4783,
+      "wikiPage": "Steel brutal"
+    },
+    {
+      "id": "black-brutal",
+      "name": "Black brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 22,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4788,
+      "wikiPage": "Black brutal"
+    },
+    {
+      "id": "mithril-brutal",
+      "name": "Mithril brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 34,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ogre bow",
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4793,
+      "wikiPage": "Mithril brutal"
+    },
+    {
+      "id": "adamant-brutal",
+      "name": "Adamant brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 45,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4798,
+      "wikiPage": "Adamant brutal"
+    },
+    {
+      "id": "rune-brutal",
+      "name": "Rune brutal",
+      "kind": "arrow",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Comp ogre bow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 4803,
+      "wikiPage": "Rune brutal"
+    },
+    {
+      "id": "fire-arrows",
+      "name": "Fire arrows",
+      "kind": "arrow",
+      "level": null,
+      "skillReqs": [],
+      "rangedStrength": null,
+      "rangedAttack": null,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [],
+      "recoverable": true,
+      "note": "Used in the Underground Pass to cross the drawbridge.",
+      "itemId": null,
+      "wikiPage": "Fire arrows"
+    },
+    {
+      "id": "bronze-bolts",
+      "name": "Bronze bolts",
+      "kind": "bolt",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 10,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Crossbow",
+        "Phoenix crossbow",
+        "Bronze crossbow",
+        "Blurite crossbow",
+        "Iron crossbow",
+        "Dorgeshuun crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 877,
+      "wikiPage": "Bronze bolts"
+    },
+    {
+      "id": "barbed-bolts",
+      "name": "Barbed bolts",
+      "kind": "bolt",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 12,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Blurite crossbow",
+        "Iron crossbow",
+        "Dorgeshuun crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 881,
+      "wikiPage": "Barbed bolts"
+    },
+    {
+      "id": "opal-bolts-e",
+      "name": "Opal bolts (e)",
+      "kind": "bolt",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 14,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Blurite crossbow",
+        "Iron crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9236,
+      "wikiPage": "Opal bolts (e)"
+    },
+    {
+      "id": "blurite-bolts",
+      "name": "Blurite bolts",
+      "kind": "bolt",
+      "level": 16,
+      "skillReqs": [],
+      "rangedStrength": 28,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Blurite crossbow",
+        "Iron crossbow",
+        "Dorgeshuun crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": null,
+      "wikiPage": "Blurite bolts"
+    },
+    {
+      "id": "jade-bolts-e",
+      "name": "Jade bolts (e)",
+      "kind": "bolt",
+      "level": 16,
+      "skillReqs": [],
+      "rangedStrength": 30,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Blurite crossbow",
+        "Iron crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": null,
+      "wikiPage": "Jade bolts (e)"
+    },
+    {
+      "id": "silver-bolts",
+      "name": "Silver bolts",
+      "kind": "bolt",
+      "level": 26,
+      "skillReqs": [],
+      "rangedStrength": 36,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Iron crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "Silver bolts are the only ranged ammunition that can be used effectively against vampyres.",
+      "itemId": 9145,
+      "wikiPage": "Silver bolts"
+    },
+    {
+      "id": "iron-bolts",
+      "name": "Iron bolts",
+      "kind": "bolt",
+      "level": 26,
+      "skillReqs": [],
+      "rangedStrength": 46,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Iron crossbow",
+        "Dorgeshuun crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9140,
+      "wikiPage": "Iron bolts"
+    },
+    {
+      "id": "pearl-bolts-e",
+      "name": "Pearl bolts (e)",
+      "kind": "bolt",
+      "level": 26,
+      "skillReqs": [],
+      "rangedStrength": 48,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Iron crossbow",
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9238,
+      "wikiPage": "Pearl bolts (e)"
+    },
+    {
+      "id": "steel-bolts",
+      "name": "Steel bolts",
+      "kind": "bolt",
+      "level": 31,
+      "skillReqs": [],
+      "rangedStrength": 64,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9141,
+      "wikiPage": "Steel bolts"
+    },
+    {
+      "id": "topaz-bolts-e",
+      "name": "Topaz bolts (e)",
+      "kind": "bolt",
+      "level": 31,
+      "skillReqs": [],
+      "rangedStrength": 66,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Steel crossbow",
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9239,
+      "wikiPage": "Topaz bolts (e)"
+    },
+    {
+      "id": "mithril-bolts",
+      "name": "Mithril bolts",
+      "kind": "bolt",
+      "level": 36,
+      "skillReqs": [],
+      "rangedStrength": 82,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9142,
+      "wikiPage": "Mithril bolts"
+    },
+    {
+      "id": "sapphire-bolts-e",
+      "name": "Sapphire bolts (e)",
+      "kind": "bolt",
+      "level": 36,
+      "skillReqs": [],
+      "rangedStrength": 83,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9240,
+      "wikiPage": "Sapphire bolts (e)"
+    },
+    {
+      "id": "emerald-bolts-e",
+      "name": "Emerald bolts (e)",
+      "kind": "bolt",
+      "level": 36,
+      "skillReqs": [],
+      "rangedStrength": 85,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Mithril crossbow",
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9241,
+      "wikiPage": "Emerald bolts (e)"
+    },
+    {
+      "id": "adamant-bolts",
+      "name": "Adamant bolts",
+      "kind": "bolt",
+      "level": 46,
+      "skillReqs": [],
+      "rangedStrength": 100,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9143,
+      "wikiPage": "Adamant bolts"
+    },
+    {
+      "id": "ruby-bolts-e",
+      "name": "Ruby bolts (e)",
+      "kind": "bolt",
+      "level": 46,
+      "skillReqs": [],
+      "rangedStrength": 103,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9242,
+      "wikiPage": "Ruby bolts (e)"
+    },
+    {
+      "id": "diamond-bolts-e",
+      "name": "Diamond bolts (e)",
+      "kind": "bolt",
+      "level": 46,
+      "skillReqs": [],
+      "rangedStrength": 105,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Adamant crossbow",
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9243,
+      "wikiPage": "Diamond bolts (e)"
+    },
+    {
+      "id": "kebbit-bolts",
+      "name": "Kebbit bolts",
+      "kind": "bolt",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 28,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Hunters' crossbow"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the hunters' crossbow",
+      "itemId": 10158,
+      "wikiPage": "Kebbit bolts"
+    },
+    {
+      "id": "long-kebbit-bolts",
+      "name": "Long kebbit bolts",
+      "kind": "bolt",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 38,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Hunters' crossbow"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the hunters' crossbow",
+      "itemId": 10159,
+      "wikiPage": "Long kebbit bolts"
+    },
+    {
+      "id": "broad-bolts",
+      "name": "Broad bolts",
+      "kind": "bolt",
+      "level": 61,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 55
+        }
+      ],
+      "rangedStrength": 100,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 11875,
+      "wikiPage": "Broad bolts"
+    },
+    {
+      "id": "runite-bolts",
+      "name": "Runite bolts",
+      "kind": "bolt",
+      "level": 61,
+      "skillReqs": [],
+      "rangedStrength": 115,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9144,
+      "wikiPage": "Runite bolts"
+    },
+    {
+      "id": "dragonstone-bolts-e",
+      "name": "Dragonstone bolts (e)",
+      "kind": "bolt",
+      "level": 61,
+      "skillReqs": [],
+      "rangedStrength": 117,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9244,
+      "wikiPage": "Dragonstone bolts (e)"
+    },
+    {
+      "id": "onyx-bolts-e",
+      "name": "Onyx bolts (e)",
+      "kind": "bolt",
+      "level": 61,
+      "skillReqs": [],
+      "rangedStrength": 120,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 9245,
+      "wikiPage": "Onyx bolts (e)"
+    },
+    {
+      "id": "amethyst-broad-bolts",
+      "name": "Amethyst broad bolts",
+      "kind": "bolt",
+      "level": 61,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 65
+        }
+      ],
+      "rangedStrength": 115,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Rune crossbow",
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 21316,
+      "wikiPage": "Amethyst broad bolts"
+    },
+    {
+      "id": "dragon-bolts",
+      "name": "Dragon bolts",
+      "kind": "bolt",
+      "level": 64,
+      "skillReqs": [],
+      "rangedStrength": 122,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 21905,
+      "wikiPage": "Dragon bolts"
+    },
+    {
+      "id": "castle-wars-bolts",
+      "name": "Castle wars bolts",
+      "kind": "bolt",
+      "level": 64,
+      "skillReqs": [],
+      "rangedStrength": 122,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dragon crossbow",
+        "Dragon hunter crossbow",
+        "Armadyl crossbow",
+        "Zaryte crossbow"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired in Castle Wars",
+      "itemId": null,
+      "wikiPage": "Castle wars bolts"
+    },
+    {
+      "id": "sunlight-antler-bolts",
+      "name": "Sunlight antler bolts",
+      "kind": "bolt",
+      "level": 66,
+      "skillReqs": [],
+      "rangedStrength": 55,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Hunters' sunlight crossbow"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the hunters' sunlight crossbow",
+      "itemId": 28872,
+      "wikiPage": "Sunlight antler bolts"
+    },
+    {
+      "id": "moonlight-antler-bolts",
+      "name": "Moonlight antler bolts",
+      "kind": "bolt",
+      "level": 66,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Hunters' sunlight crossbow"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the hunters' sunlight crossbow",
+      "itemId": 28878,
+      "wikiPage": "Moonlight antler bolts"
+    },
+    {
+      "id": "bolt-rack",
+      "name": "Bolt rack",
+      "kind": "bolt",
+      "level": 70,
+      "skillReqs": [],
+      "rangedStrength": 55,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Karil's crossbow"
+      ],
+      "recoverable": false,
+      "note": "Only able to be fired by Karil's crossbow",
+      "itemId": 4740,
+      "wikiPage": "Bolt rack"
+    },
+    {
+      "id": "ascension-bolts",
+      "name": "Ascension bolts",
+      "kind": "bolt",
+      "level": 80,
+      "skillReqs": [],
+      "rangedStrength": 53,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ascension crossbows"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the ascension crossbows",
+      "itemId": 34684,
+      "wikiPage": "Ascension bolts"
+    },
+    {
+      "id": "diamond-ascension-bolts-e",
+      "name": "Diamond ascension bolts (e)",
+      "kind": "bolt",
+      "level": 80,
+      "skillReqs": [],
+      "rangedStrength": 58,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ascension crossbows"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the ascension crossbows",
+      "itemId": 34696,
+      "wikiPage": "Diamond ascension bolts (e)"
+    },
+    {
+      "id": "onyx-ascension-bolts-e",
+      "name": "Onyx ascension bolts (e)",
+      "kind": "bolt",
+      "level": 80,
+      "skillReqs": [],
+      "rangedStrength": 58,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Ascension crossbows"
+      ],
+      "recoverable": true,
+      "note": "Only able to be fired by the ascension crossbows",
+      "itemId": 34708,
+      "wikiPage": "Onyx ascension bolts (e)"
+    },
+    {
+      "id": "bone-bolts",
+      "name": "Bone bolts",
+      "kind": "bolt",
+      "level": 28,
+      "skillReqs": [],
+      "rangedStrength": 49,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Dorgeshuun crossbow"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 8882,
+      "wikiPage": "Bone bolts"
+    },
+    {
+      "id": "bronze-dart",
+      "name": "Bronze dart",
+      "kind": "dart",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 1,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Camphor blowpipe",
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 806,
+      "wikiPage": "Bronze dart"
+    },
+    {
+      "id": "iron-dart",
+      "name": "Iron dart",
+      "kind": "dart",
+      "level": 1,
+      "skillReqs": [],
+      "rangedStrength": 2,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Camphor blowpipe",
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 807,
+      "wikiPage": "Iron dart"
+    },
+    {
+      "id": "steel-dart",
+      "name": "Steel dart",
+      "kind": "dart",
+      "level": 5,
+      "skillReqs": [],
+      "rangedStrength": 3,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Camphor blowpipe",
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 808,
+      "wikiPage": "Steel dart"
+    },
+    {
+      "id": "black-dart",
+      "name": "Black dart",
+      "kind": "dart",
+      "level": 10,
+      "skillReqs": [],
+      "rangedStrength": 6,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Camphor blowpipe",
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 3093,
+      "wikiPage": "Black dart"
+    },
+    {
+      "id": "mithril-dart",
+      "name": "Mithril dart",
+      "kind": "dart",
+      "level": 20,
+      "skillReqs": [],
+      "rangedStrength": 9,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Camphor blowpipe",
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 809,
+      "wikiPage": "Mithril dart"
+    },
+    {
+      "id": "adamant-dart",
+      "name": "Adamant dart",
+      "kind": "dart",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 17,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Ironwood blowpipe",
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 810,
+      "wikiPage": "Adamant dart"
+    },
+    {
+      "id": "rune-dart",
+      "name": "Rune dart",
+      "kind": "dart",
+      "level": 40,
+      "skillReqs": [],
+      "rangedStrength": 26,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Rosewood blowpipe",
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 811,
+      "wikiPage": "Rune dart"
+    },
+    {
+      "id": "amethyst-dart",
+      "name": "Amethyst dart",
+      "kind": "dart",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 28,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 25849,
+      "wikiPage": "Amethyst dart"
+    },
+    {
+      "id": "dragon-dart",
+      "name": "Dragon dart",
+      "kind": "dart",
+      "level": 60,
+      "skillReqs": [],
+      "rangedStrength": 35,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [
+        "Toxic blowpipe"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 11230,
+      "wikiPage": "Dragon dart"
+    },
+    {
+      "id": "atlatl-dart",
+      "name": "Atlatl dart",
+      "kind": "dart",
+      "level": 75,
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 50
+        },
+        {
+          "skill": "strength",
+          "level": 50
+        }
+      ],
+      "rangedStrength": 0,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Eclipse atlatl"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 28991,
+      "wikiPage": "Atlatl dart"
+    },
+    {
+      "id": "bronze-javelin",
+      "name": "Bronze javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 25,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 825,
+      "wikiPage": "Bronze javelin"
+    },
+    {
+      "id": "iron-javelin",
+      "name": "Iron javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 42,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 826,
+      "wikiPage": "Iron javelin"
+    },
+    {
+      "id": "steel-javelin",
+      "name": "Steel javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 64,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 827,
+      "wikiPage": "Steel javelin"
+    },
+    {
+      "id": "mithril-javelin",
+      "name": "Mithril javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 85,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 828,
+      "wikiPage": "Mithril javelin"
+    },
+    {
+      "id": "adamant-javelin",
+      "name": "Adamant javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 102,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "The Wiki's Ammunition page says +107; the item's own page is used.",
+      "itemId": 829,
+      "wikiPage": "Adamant javelin"
+    },
+    {
+      "id": "rune-javelin",
+      "name": "Rune javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 124,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 830,
+      "wikiPage": "Rune javelin"
+    },
+    {
+      "id": "amethyst-javelin",
+      "name": "Amethyst javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 135,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 21318,
+      "wikiPage": "Amethyst javelin"
+    },
+    {
+      "id": "dragon-javelin",
+      "name": "Dragon javelin",
+      "kind": "javelin",
+      "level": 65,
+      "skillReqs": [],
+      "rangedStrength": 150,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Light ballista",
+        "Heavy ballista"
+      ],
+      "recoverable": true,
+      "note": "",
+      "itemId": 19484,
+      "wikiPage": "Dragon javelin"
+    },
+    {
+      "id": "morrigans-javelin",
+      "name": "Morrigan's javelin",
+      "kind": "javelin",
+      "level": 75,
+      "skillReqs": [],
+      "rangedStrength": 145,
+      "rangedAttack": 105,
+      "maxHit": null,
+      "thrown": true,
+      "weapons": [],
+      "recoverable": null,
+      "note": "Unlike other javelins, Morrigan's javelin is a thrown weapon. It is only available in PvP minigames and deadman worlds.",
+      "itemId": 22636,
+      "wikiPage": "Morrigan's javelin (bh)"
+    },
+    {
+      "id": "guam-tar",
+      "name": "Guam tar",
+      "kind": "tar",
+      "level": 30,
+      "skillReqs": [],
+      "rangedStrength": 16,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Swamp lizard"
+      ],
+      "recoverable": null,
+      "note": "Can only be \"fired\" with Swamp lizards.",
+      "itemId": 10142,
+      "wikiPage": "Guam tar"
+    },
+    {
+      "id": "marrentill-tar",
+      "name": "Marrentill tar",
+      "kind": "tar",
+      "level": 50,
+      "skillReqs": [],
+      "rangedStrength": 22,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Orange salamander"
+      ],
+      "recoverable": null,
+      "note": "Can only be \"fired\" with Orange salamanders.",
+      "itemId": 10143,
+      "wikiPage": "Marrentill tar"
+    },
+    {
+      "id": "tarromin-tar",
+      "name": "Tarromin tar",
+      "kind": "tar",
+      "level": 60,
+      "skillReqs": [],
+      "rangedStrength": 31,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Red salamander"
+      ],
+      "recoverable": null,
+      "note": "Can only be \"fired\" with Red salamanders.",
+      "itemId": 10144,
+      "wikiPage": "Tarromin tar"
+    },
+    {
+      "id": "harralander-tar",
+      "name": "Harralander tar",
+      "kind": "tar",
+      "level": 70,
+      "skillReqs": [],
+      "rangedStrength": 49,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Black salamander"
+      ],
+      "recoverable": null,
+      "note": "Can only be \"fired\" with Black salamanders.",
+      "itemId": 10145,
+      "wikiPage": "Harralander tar"
+    },
+    {
+      "id": "irit-tar",
+      "name": "Irit tar",
+      "kind": "tar",
+      "level": 80,
+      "skillReqs": [],
+      "rangedStrength": 60,
+      "rangedAttack": 0,
+      "maxHit": null,
+      "thrown": false,
+      "weapons": [
+        "Tecu salamander"
+      ],
+      "recoverable": null,
+      "note": "Can only be \"fired\" with Tecu salamanders.",
+      "itemId": 28837,
+      "wikiPage": "Irit tar"
+    },
+    {
+      "id": "steel-cannonball",
+      "name": "Steel cannonball",
+      "kind": "cannonball",
+      "level": null,
+      "skillReqs": [],
+      "rangedStrength": null,
+      "rangedAttack": null,
+      "maxHit": 30,
+      "thrown": false,
+      "weapons": [
+        "Dwarf multicannon"
+      ],
+      "recoverable": null,
+      "note": "Useful for drawing aggression in multicombat areas.",
+      "itemId": 2,
+      "wikiPage": "Steel cannonball"
+    },
+    {
+      "id": "granite-cannonball",
+      "name": "Granite cannonball",
+      "kind": "cannonball",
+      "level": null,
+      "skillReqs": [
+        {
+          "skill": "slayer",
+          "level": 75
+        }
+      ],
+      "rangedStrength": null,
+      "rangedAttack": null,
+      "maxHit": 35,
+      "thrown": false,
+      "weapons": [
+        "Dwarf multicannon"
+      ],
+      "recoverable": null,
+      "note": "Must defeat the Grotesque Guardians or the Mad Angel to obtain untradeable granite dust.",
+      "itemId": null,
+      "wikiPage": "Granite cannonball"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Cursed goblin bow",
+      "type": "bow",
+      "level": 1,
+      "wikiPage": "Cursed goblin bow"
+    },
+    {
+      "name": "Rain bow",
+      "type": "bow",
+      "level": 1,
+      "wikiPage": "Rain bow"
+    },
+    {
+      "name": "Painted shortbow",
+      "type": "bow",
+      "level": 1,
+      "wikiPage": "Painted shortbow"
+    },
+    {
+      "name": "Shortbow",
+      "type": "bow",
+      "level": 1,
+      "wikiPage": "Shortbow"
+    },
+    {
+      "name": "Longbow",
+      "type": "bow",
+      "level": 1,
+      "wikiPage": "Longbow"
+    },
+    {
+      "name": "Oak shortbow",
+      "type": "bow",
+      "level": 5,
+      "wikiPage": "Oak shortbow"
+    },
+    {
+      "name": "Oak longbow",
+      "type": "bow",
+      "level": 5,
+      "wikiPage": "Oak longbow"
+    },
+    {
+      "name": "Signed oak bow",
+      "type": "bow",
+      "level": 5,
+      "wikiPage": "Signed oak bow"
+    },
+    {
+      "name": "Willow shortbow",
+      "type": "bow",
+      "level": 20,
+      "wikiPage": "Willow shortbow"
+    },
+    {
+      "name": "Willow longbow",
+      "type": "bow",
+      "level": 20,
+      "wikiPage": "Willow longbow"
+    },
+    {
+      "name": "Willow comp bow",
+      "type": "bow",
+      "level": 20,
+      "wikiPage": "Willow comp bow"
+    },
+    {
+      "name": "Maple shortbow",
+      "type": "bow",
+      "level": 30,
+      "wikiPage": "Maple shortbow"
+    },
+    {
+      "name": "Maple longbow",
+      "type": "bow",
+      "level": 30,
+      "wikiPage": "Maple longbow"
+    },
+    {
+      "name": "Ogre bow",
+      "type": "bow",
+      "level": 30,
+      "wikiPage": "Ogre bow"
+    },
+    {
+      "name": "Comp ogre bow",
+      "type": "bow",
+      "level": 30,
+      "wikiPage": "Comp ogre bow"
+    },
+    {
+      "name": "Yew shortbow",
+      "type": "bow",
+      "level": 40,
+      "wikiPage": "Yew shortbow"
+    },
+    {
+      "name": "Yew longbow",
+      "type": "bow",
+      "level": 40,
+      "wikiPage": "Yew longbow"
+    },
+    {
+      "name": "Yew comp bow",
+      "type": "bow",
+      "level": 40,
+      "wikiPage": "Yew comp bow"
+    },
+    {
+      "name": "Bone shortbow",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Bone shortbow"
+    },
+    {
+      "name": "Seercull",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Seercull"
+    },
+    {
+      "name": "Magic shortbow",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Magic shortbow"
+    },
+    {
+      "name": "Magic shortbow (i)",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Magic shortbow (i)"
+    },
+    {
+      "name": "Magic longbow",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Magic longbow"
+    },
+    {
+      "name": "Magic comp bow",
+      "type": "bow",
+      "level": 50,
+      "wikiPage": "Magic comp bow"
+    },
+    {
+      "name": "Dark bow",
+      "type": "bow",
+      "level": 60,
+      "wikiPage": "Dark bow"
+    },
+    {
+      "name": "Dark bow (bh)",
+      "type": "bow",
+      "level": 60,
+      "wikiPage": "Dark bow (bh)"
+    },
+    {
+      "name": "3rd Age bow",
+      "type": "bow",
+      "level": 65,
+      "wikiPage": "3rd Age bow"
+    },
+    {
+      "name": "Eclipse atlatl",
+      "type": "bow",
+      "level": 75,
+      "wikiPage": "Eclipse atlatl"
+    },
+    {
+      "name": "Scorching bow",
+      "type": "bow",
+      "level": 77,
+      "wikiPage": "Scorching bow"
+    },
+    {
+      "name": "Venator bow",
+      "type": "bow",
+      "level": 80,
+      "wikiPage": "Venator bow"
+    },
+    {
+      "name": "Twisted bow",
+      "type": "bow",
+      "level": 85,
+      "wikiPage": "Twisted bow"
+    },
+    {
+      "name": "Crossbow",
+      "type": "crossbow",
+      "level": 1,
+      "wikiPage": "Crossbow"
+    },
+    {
+      "name": "Phoenix crossbow",
+      "type": "crossbow",
+      "level": 1,
+      "wikiPage": "Phoenix crossbow"
+    },
+    {
+      "name": "Bronze crossbow",
+      "type": "crossbow",
+      "level": 1,
+      "wikiPage": "Bronze crossbow"
+    },
+    {
+      "name": "Blurite crossbow",
+      "type": "crossbow",
+      "level": 16,
+      "wikiPage": "Blurite crossbow"
+    },
+    {
+      "name": "Iron crossbow",
+      "type": "crossbow",
+      "level": 26,
+      "wikiPage": "Iron crossbow"
+    },
+    {
+      "name": "Dorgeshuun crossbow",
+      "type": "crossbow",
+      "level": 28,
+      "wikiPage": "Dorgeshuun crossbow"
+    },
+    {
+      "name": "Steel crossbow",
+      "type": "crossbow",
+      "level": 31,
+      "wikiPage": "Steel crossbow"
+    },
+    {
+      "name": "Mithril crossbow",
+      "type": "crossbow",
+      "level": 36,
+      "wikiPage": "Mithril crossbow"
+    },
+    {
+      "name": "Adamant crossbow",
+      "type": "crossbow",
+      "level": 46,
+      "wikiPage": "Adamant crossbow"
+    },
+    {
+      "name": "Hunters' crossbow",
+      "type": "crossbow",
+      "level": 50,
+      "wikiPage": "Hunters' crossbow"
+    },
+    {
+      "name": "Rune crossbow",
+      "type": "crossbow",
+      "level": 61,
+      "wikiPage": "Rune crossbow"
+    },
+    {
+      "name": "Dragon crossbow",
+      "type": "crossbow",
+      "level": 64,
+      "wikiPage": "Dragon crossbow"
+    },
+    {
+      "name": "Light ballista",
+      "type": "crossbow",
+      "level": 65,
+      "wikiPage": "Light ballista"
+    },
+    {
+      "name": "Hunters' sunlight crossbow",
+      "type": "crossbow",
+      "level": 66,
+      "wikiPage": "Hunters' sunlight crossbow"
+    },
+    {
+      "name": "Karil's crossbow",
+      "type": "crossbow",
+      "level": 70,
+      "wikiPage": "Karil's crossbow"
+    },
+    {
+      "name": "Dragon hunter crossbow",
+      "type": "crossbow",
+      "level": 70,
+      "wikiPage": "Dragon hunter crossbow"
+    },
+    {
+      "name": "Armadyl crossbow",
+      "type": "crossbow",
+      "level": 70,
+      "wikiPage": "Armadyl crossbow"
+    },
+    {
+      "name": "Heavy ballista",
+      "type": "crossbow",
+      "level": 75,
+      "wikiPage": "Heavy ballista"
+    },
+    {
+      "name": "Ascension crossbows",
+      "type": "crossbow",
+      "level": 80,
+      "wikiPage": "Ascension crossbows"
+    },
+    {
+      "name": "Zaryte crossbow",
+      "type": "crossbow",
+      "level": 80,
+      "wikiPage": "Zaryte crossbow"
+    },
+    {
+      "name": "Camphor blowpipe",
+      "type": "blowpipe",
+      "level": 45,
+      "wikiPage": "Camphor blowpipe"
+    },
+    {
+      "name": "Ironwood blowpipe",
+      "type": "blowpipe",
+      "level": 55,
+      "wikiPage": "Ironwood blowpipe"
+    },
+    {
+      "name": "Rosewood blowpipe",
+      "type": "blowpipe",
+      "level": 65,
+      "wikiPage": "Rosewood blowpipe"
+    },
+    {
+      "name": "Toxic blowpipe",
+      "type": "blowpipe",
+      "level": 75,
+      "wikiPage": "Toxic blowpipe"
+    },
+    {
+      "name": "Swamp lizard",
+      "type": "salamander",
+      "level": 30,
+      "wikiPage": "Swamp lizard"
+    },
+    {
+      "name": "Orange salamander",
+      "type": "salamander",
+      "level": 50,
+      "wikiPage": "Orange salamander"
+    },
+    {
+      "name": "Red salamander",
+      "type": "salamander",
+      "level": 60,
+      "wikiPage": "Red salamander"
+    },
+    {
+      "name": "Black salamander",
+      "type": "salamander",
+      "level": 70,
+      "wikiPage": "Black salamander"
+    },
+    {
+      "name": "Tecu salamander",
+      "type": "salamander",
+      "level": 80,
+      "wikiPage": "Tecu salamander"
+    }
+  ],
+  "enchantedBolts": [
+    {
+      "id": "lucky-lightning",
+      "effect": "Lucky Lightning",
+      "description": "A lightning bolt strikes the target, dealing extra damage (Visible Ranged level * 10%, rounded down).",
+      "magicLevel": 4,
+      "chancePvm": 5,
+      "chancePvp": 5,
+      "chancePvmDiary": 5.5,
+      "chancePvpDiary": 5.5,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Opal bolts (e)",
+          "rangedStrength": 14,
+          "itemId": 9236,
+          "wikiPage": "Opal bolts (e)"
+        },
+        {
+          "name": "Opal dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21932,
+          "wikiPage": "Opal dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "clear-mind",
+      "effect": "Clear Mind",
+      "description": "The target's mind is struck, draining Prayer points equal to 1/20th the attacker's Ranged level. The attacker gains about half of them.",
+      "magicLevel": 7,
+      "chancePvm": 25,
+      "chancePvp": 5,
+      "chancePvmDiary": 27.5,
+      "chancePvpDiary": 5.5,
+      "bypassesAccuracy": false,
+      "bolts": [
+        {
+          "name": "Sapphire bolts (e)",
+          "rangedStrength": 83,
+          "itemId": 9240,
+          "wikiPage": "Sapphire bolts (e)"
+        },
+        {
+          "name": "Sapphire dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21940,
+          "wikiPage": "Sapphire dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "earths-fury",
+      "effect": "Earth's Fury",
+      "description": "A rock slide tumbles down on the target, preventing it from moving for five seconds. Targets with higher Agility levels are less likely to be affected.",
+      "magicLevel": 14,
+      "chancePvm": 6,
+      "chancePvp": 6,
+      "chancePvmDiary": 6.6,
+      "chancePvpDiary": 6.6,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Jade bolts (e)",
+          "rangedStrength": 30,
+          "itemId": null,
+          "wikiPage": "Jade bolts (e)"
+        },
+        {
+          "name": "Jade dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21934,
+          "wikiPage": "Jade dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "sea-curse",
+      "effect": "Sea Curse",
+      "description": "A mighty bolt of water splashes onto the target, dealing extra damage. This effect is negated by targets wielding water staves, but increased by fiery monsters, such as dragons, or targets wielding fire staves.",
+      "magicLevel": 24,
+      "chancePvm": 6,
+      "chancePvp": 6,
+      "chancePvmDiary": 6.6,
+      "chancePvpDiary": 6.6,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Pearl bolts (e)",
+          "rangedStrength": 48,
+          "itemId": 9238,
+          "wikiPage": "Pearl bolts (e)"
+        },
+        {
+          "name": "Pearl dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21936,
+          "wikiPage": "Pearl dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "magical-poison",
+      "effect": "Magical Poison",
+      "description": "Poisonous gas appears around the target, applying 5-damage poison.",
+      "magicLevel": 27,
+      "chancePvm": 55,
+      "chancePvp": 54,
+      "chancePvmDiary": 60.5,
+      "chancePvpDiary": 59.4,
+      "bypassesAccuracy": false,
+      "bolts": [
+        {
+          "name": "Emerald bolts (e)",
+          "rangedStrength": 85,
+          "itemId": 9241,
+          "wikiPage": "Emerald bolts (e)"
+        },
+        {
+          "name": "Emerald dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21942,
+          "wikiPage": "Emerald dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "down-to-earth",
+      "effect": "Down to Earth",
+      "description": "A pair of arms claw the player from underground, draining the target's Magic level by 1.",
+      "magicLevel": 29,
+      "chancePvm": null,
+      "chancePvp": 4,
+      "chancePvmDiary": null,
+      "chancePvpDiary": 4.4,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Topaz bolts (e)",
+          "rangedStrength": 66,
+          "itemId": 9239,
+          "wikiPage": "Topaz bolts (e)"
+        },
+        {
+          "name": "Topaz dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21938,
+          "wikiPage": "Topaz dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "blood-forfeit",
+      "effect": "Blood Forfeit",
+      "description": "The attacker sacrifices 10% current hitpoints to deal damage equal to 20% of the target's current hitpoints, up to a maximum of 100 damage.",
+      "magicLevel": 49,
+      "chancePvm": 6,
+      "chancePvp": 11,
+      "chancePvmDiary": 6.6,
+      "chancePvpDiary": 12.1,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Ruby bolts (e)",
+          "rangedStrength": 103,
+          "itemId": 9242,
+          "wikiPage": "Ruby bolts (e)"
+        },
+        {
+          "name": "Ruby dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21944,
+          "wikiPage": "Ruby dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "armour-piercing",
+      "effect": "Armour Piercing",
+      "description": "The target's defence level is ignored and the max hit is increased by 15%.",
+      "magicLevel": 57,
+      "chancePvm": 10,
+      "chancePvp": 5,
+      "chancePvmDiary": 11,
+      "chancePvpDiary": 5.5,
+      "bypassesAccuracy": true,
+      "bolts": [
+        {
+          "name": "Diamond bolts (e)",
+          "rangedStrength": 105,
+          "itemId": 9243,
+          "wikiPage": "Diamond bolts (e)"
+        },
+        {
+          "name": "Diamond dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21946,
+          "wikiPage": "Diamond dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "dragons-breath",
+      "effect": "Dragon's Breath",
+      "description": "A breath of dragonfire strikes the target, dealing extra damage (Visible Ranged level * 20%, rounded down). This effect is negated by fiery monsters, such as dragons, and targets with dragonfire protection (e.g. Antifire potion or anti-dragon shield)",
+      "magicLevel": 68,
+      "chancePvm": 6,
+      "chancePvp": 6,
+      "chancePvmDiary": 6.6,
+      "chancePvpDiary": 6.6,
+      "bypassesAccuracy": false,
+      "bolts": [
+        {
+          "name": "Dragonstone bolts (e)",
+          "rangedStrength": 117,
+          "itemId": 9244,
+          "wikiPage": "Dragonstone bolts (e)"
+        },
+        {
+          "name": "Dragonstone dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21948,
+          "wikiPage": "Dragonstone dragon bolts (e)"
+        }
+      ]
+    },
+    {
+      "id": "life-leech",
+      "effect": "Life Leech",
+      "description": "The player leeches the target's vitality, dealing 20% extra damage and healing the player by 25% of the damage dealt. This effect does not apply against the undead.",
+      "magicLevel": 87,
+      "chancePvm": 11,
+      "chancePvp": 10,
+      "chancePvmDiary": 12.1,
+      "chancePvpDiary": 11,
+      "bypassesAccuracy": false,
+      "bolts": [
+        {
+          "name": "Onyx bolts (e)",
+          "rangedStrength": 120,
+          "itemId": 9245,
+          "wikiPage": "Onyx bolts (e)"
+        },
+        {
+          "name": "Onyx dragon bolts (e)",
+          "rangedStrength": 122,
+          "itemId": 21950,
+          "wikiPage": "Onyx dragon bolts (e)"
+        }
+      ]
+    }
+  ],
+  "recovery": [
+    {
+      "name": "Ava's attractor",
+      "level": 30,
+      "recoveryRate": 60,
+      "uses": 2.5,
+      "wikiPage": "Ava's attractor"
+    },
+    {
+      "name": "Ava's accumulator",
+      "level": 50,
+      "recoveryRate": 72,
+      "uses": 3.57,
+      "wikiPage": "Ava's accumulator"
+    },
+    {
+      "name": "Ava's assembler",
+      "level": 70,
+      "recoveryRate": 80,
+      "uses": 5,
+      "wikiPage": "Ava's assembler"
+    }
+  ]
+}

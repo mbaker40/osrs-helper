@@ -2,6 +2,7 @@ import type { GraphQLResolveInfo } from 'graphql';
 import type { MoneyMakerModel, SkillActionModel } from '../hub/hub.js';
 import type { BirdhouseTierModel } from '../skills/hunter/index.js';
 import type { ContractTierModel } from '../skills/construction/index.js';
+import type { RangedAmmoModel, RangedEnchantedBoltModel } from '../skills/ranged/index.js';
 import type { Context } from '../context.js';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
@@ -1269,6 +1270,8 @@ export type Query = {
   prices: Array<ItemPrice>;
   /** Every quest with skill and quest requirements and XP rewards. */
   quests: Array<QuestInfo>;
+  /** Ranged unique tab: ammunition, enchanted bolts and Ava's devices. */
+  rangedHub: RangedHub;
   /** Runecraft unique tabs: runes per essence, essence pouches and Guardians of the Rift rewards. */
   runecraftHub: RunecraftHub;
   /** Sailing unique tabs: boats, crew and shopping for one account at one Sailing level. */
@@ -1432,6 +1435,120 @@ export type QuestSkillReq = {
   level: Scalars['Int']['output'];
   skill: Scalars['ID']['output'];
 };
+
+export type RangedAmmo = {
+  __typename?: 'RangedAmmo';
+  /** Instant-buy price over Ranged strength. */
+  gpPerStrength?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  kind: RangedAmmoKind;
+  /** Ranged level of the weapon it needs. Null when the Wiki gives none. */
+  level?: Maybe<Scalars['Int']['output']>;
+  /** Cannonballs only: a fixed max hit instead of Ranged strength. */
+  maxHit?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** Where it works or comes from, in the Wiki's words. */
+  note: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  rangedAttack?: Maybe<Scalars['Int']['output']>;
+  /** Null for cannonballs and for fire arrows, which vary. */
+  rangedStrength?: Maybe<Scalars['Int']['output']>;
+  /** Whether Ava's devices recover it. Null when the Wiki does not say. */
+  recoverable?: Maybe<Scalars['Boolean']['output']>;
+  /** Levels in other skills. */
+  skillReqs: Array<RangedSkillReq>;
+  thrown: Scalars['Boolean']['output'];
+  /** Names in RangedAmmunition.weapons, lowest level first. The dwarf multicannon is not listed there. */
+  weapons: Array<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RangedAmmoKind =
+  | 'ARROW'
+  | 'BOLT'
+  /** For the dwarf multicannon. */
+  | 'CANNONBALL'
+  | 'DART'
+  | 'JAVELIN'
+  | 'TAR';
+
+export type RangedAmmunition = {
+  __typename?: 'RangedAmmunition';
+  /** In the Wiki's order: arrows, bolts, darts, javelins, tar, then cannonballs. */
+  ammunition: Array<RangedAmmo>;
+  /** By the Magic level that enchants them. */
+  enchantedBolts: Array<RangedBoltEffect>;
+  /** Ava's devices. */
+  recovery: Array<RangedRecoveryDevice>;
+  sources: Array<DataSource>;
+  /** Null until `pnpm sync:ranged` has run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Every weapon that fires something in the list. */
+  weapons: Array<RangedWeapon>;
+};
+
+export type RangedBoltEffect = {
+  __typename?: 'RangedBoltEffect';
+  bolts: Array<RangedEnchantedBolt>;
+  /** True when the effect skips the accuracy roll. */
+  bypassesAccuracy: Scalars['Boolean']['output'];
+  /** Percentages. Null when the effect does nothing there. */
+  chancePvm?: Maybe<Scalars['Float']['output']>;
+  /** With the hard Kandarin Diary. */
+  chancePvmDiary?: Maybe<Scalars['Float']['output']>;
+  chancePvp?: Maybe<Scalars['Float']['output']>;
+  chancePvpDiary?: Maybe<Scalars['Float']['output']>;
+  description: Scalars['String']['output'];
+  effect: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  /** Magic level to enchant the bolts. */
+  magicLevel: Scalars['Int']['output'];
+};
+
+export type RangedEnchantedBolt = {
+  __typename?: 'RangedEnchantedBolt';
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  rangedStrength: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RangedHub = {
+  __typename?: 'RangedHub';
+  ammunition: RangedAmmunition;
+};
+
+export type RangedRecoveryDevice = {
+  __typename?: 'RangedRecoveryDevice';
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** Percentage of fired ammunition it brings back. */
+  recoveryRate: Scalars['Float']['output'];
+  /** Average uses of one piece of ammunition. */
+  uses: Scalars['Float']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RangedSkillReq = {
+  __typename?: 'RangedSkillReq';
+  level: Scalars['Int']['output'];
+  skill: Scalars['ID']['output'];
+};
+
+export type RangedWeapon = {
+  __typename?: 'RangedWeapon';
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  type: RangedWeaponType;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type RangedWeaponType =
+  | 'BLOWPIPE'
+  | 'BOW'
+  /** Includes ballistae. */
+  | 'CROSSBOW'
+  | 'SALAMANDER';
 
 export type RateMethod = {
   __typename?: 'RateMethod';
@@ -2318,6 +2435,16 @@ export type ResolversTypes = ResolversObject<{
   Query: ResolverTypeWrapper<Record<PropertyKey, never>>;
   QuestInfo: ResolverTypeWrapper<QuestInfo>;
   QuestSkillReq: ResolverTypeWrapper<QuestSkillReq>;
+  RangedAmmo: ResolverTypeWrapper<RangedAmmoModel>;
+  RangedAmmoKind: RangedAmmoKind;
+  RangedAmmunition: ResolverTypeWrapper<Omit<RangedAmmunition, 'ammunition' | 'enchantedBolts'> & { ammunition: Array<ResolversTypes['RangedAmmo']>, enchantedBolts: Array<ResolversTypes['RangedBoltEffect']> }>;
+  RangedBoltEffect: ResolverTypeWrapper<Omit<RangedBoltEffect, 'bolts'> & { bolts: Array<ResolversTypes['RangedEnchantedBolt']> }>;
+  RangedEnchantedBolt: ResolverTypeWrapper<RangedEnchantedBoltModel>;
+  RangedHub: ResolverTypeWrapper<Omit<RangedHub, 'ammunition'> & { ammunition: ResolversTypes['RangedAmmunition'] }>;
+  RangedRecoveryDevice: ResolverTypeWrapper<RangedRecoveryDevice>;
+  RangedSkillReq: ResolverTypeWrapper<RangedSkillReq>;
+  RangedWeapon: ResolverTypeWrapper<RangedWeapon>;
+  RangedWeaponType: RangedWeaponType;
   RateMethod: ResolverTypeWrapper<RateMethod>;
   RiftReward: ResolverTypeWrapper<RiftReward>;
   RiftSection: ResolverTypeWrapper<RiftSection>;
@@ -2481,6 +2608,14 @@ export type ResolversParentTypes = ResolversObject<{
   Query: Record<PropertyKey, never>;
   QuestInfo: QuestInfo;
   QuestSkillReq: QuestSkillReq;
+  RangedAmmo: RangedAmmoModel;
+  RangedAmmunition: Omit<RangedAmmunition, 'ammunition' | 'enchantedBolts'> & { ammunition: Array<ResolversParentTypes['RangedAmmo']>, enchantedBolts: Array<ResolversParentTypes['RangedBoltEffect']> };
+  RangedBoltEffect: Omit<RangedBoltEffect, 'bolts'> & { bolts: Array<ResolversParentTypes['RangedEnchantedBolt']> };
+  RangedEnchantedBolt: RangedEnchantedBoltModel;
+  RangedHub: Omit<RangedHub, 'ammunition'> & { ammunition: ResolversParentTypes['RangedAmmunition'] };
+  RangedRecoveryDevice: RangedRecoveryDevice;
+  RangedSkillReq: RangedSkillReq;
+  RangedWeapon: RangedWeapon;
   RateMethod: RateMethod;
   RiftReward: RiftReward;
   RiftSection: RiftSection;
@@ -3377,6 +3512,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
   quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
+  rangedHub?: Resolver<ResolversTypes['RangedHub'], ParentType, ContextType>;
   runecraftHub?: Resolver<ResolversTypes['RunecraftHub'], ParentType, ContextType>;
   sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
@@ -3404,6 +3540,77 @@ export type QuestSkillReqResolvers<ContextType = Context, ParentType extends Res
   ironmanOnly?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type RangedAmmoResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedAmmo'] = ResolversParentTypes['RangedAmmo']> = ResolversObject<{
+  gpPerStrength?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['RangedAmmoKind'], ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  maxHit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  rangedAttack?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  rangedStrength?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  recoverable?: Resolver<Maybe<ResolversTypes['Boolean']>, ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['RangedSkillReq']>, ParentType, ContextType>;
+  thrown?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  weapons?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RangedAmmunitionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedAmmunition'] = ResolversParentTypes['RangedAmmunition']> = ResolversObject<{
+  ammunition?: Resolver<Array<ResolversTypes['RangedAmmo']>, ParentType, ContextType>;
+  enchantedBolts?: Resolver<Array<ResolversTypes['RangedBoltEffect']>, ParentType, ContextType>;
+  recovery?: Resolver<Array<ResolversTypes['RangedRecoveryDevice']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  weapons?: Resolver<Array<ResolversTypes['RangedWeapon']>, ParentType, ContextType>;
+}>;
+
+export type RangedBoltEffectResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedBoltEffect'] = ResolversParentTypes['RangedBoltEffect']> = ResolversObject<{
+  bolts?: Resolver<Array<ResolversTypes['RangedEnchantedBolt']>, ParentType, ContextType>;
+  bypassesAccuracy?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  chancePvm?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  chancePvmDiary?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  chancePvp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  chancePvpDiary?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  effect?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type RangedEnchantedBoltResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedEnchantedBolt'] = ResolversParentTypes['RangedEnchantedBolt']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  rangedStrength?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RangedHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedHub'] = ResolversParentTypes['RangedHub']> = ResolversObject<{
+  ammunition?: Resolver<ResolversTypes['RangedAmmunition'], ParentType, ContextType>;
+}>;
+
+export type RangedRecoveryDeviceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedRecoveryDevice'] = ResolversParentTypes['RangedRecoveryDevice']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  recoveryRate?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  uses?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type RangedSkillReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedSkillReq'] = ResolversParentTypes['RangedSkillReq']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+}>;
+
+export type RangedWeaponResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RangedWeapon'] = ResolversParentTypes['RangedWeapon']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  type?: Resolver<ResolversTypes['RangedWeaponType'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type RateMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RateMethod'] = ResolversParentTypes['RateMethod']> = ResolversObject<{
@@ -4001,6 +4208,14 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Query?: QueryResolvers<ContextType>;
   QuestInfo?: QuestInfoResolvers<ContextType>;
   QuestSkillReq?: QuestSkillReqResolvers<ContextType>;
+  RangedAmmo?: RangedAmmoResolvers<ContextType>;
+  RangedAmmunition?: RangedAmmunitionResolvers<ContextType>;
+  RangedBoltEffect?: RangedBoltEffectResolvers<ContextType>;
+  RangedEnchantedBolt?: RangedEnchantedBoltResolvers<ContextType>;
+  RangedHub?: RangedHubResolvers<ContextType>;
+  RangedRecoveryDevice?: RangedRecoveryDeviceResolvers<ContextType>;
+  RangedSkillReq?: RangedSkillReqResolvers<ContextType>;
+  RangedWeapon?: RangedWeaponResolvers<ContextType>;
   RateMethod?: RateMethodResolvers<ContextType>;
   RiftReward?: RiftRewardResolvers<ContextType>;
   RiftSection?: RiftSectionResolvers<ContextType>;

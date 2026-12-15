@@ -21,6 +21,8 @@ const config: CodegenConfig = {
           SkillAction: '../hub/hub.js#SkillActionModel',
           BirdhouseTier: '../skills/hunter/index.js#BirdhouseTierModel',
           ConstructionContractTier: '../skills/construction/index.js#ContractTierModel',
+          RangedAmmo: '../skills/ranged/index.js#RangedAmmoModel',
+          RangedEnchantedBolt: '../skills/ranged/index.js#RangedEnchantedBoltModel',
         },
       },
     },

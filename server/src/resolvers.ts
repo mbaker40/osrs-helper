@@ -25,6 +25,7 @@ import {
   pyreMaterialsCost,
 } from './skills/firemaking/index.js';
 import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
+import { RANGED_DATA_INFO, gpPerStrength, rangedHub } from './skills/ranged/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
 import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 import {
@@ -78,6 +79,7 @@ export const resolvers: Resolvers = {
         ...CONSTRUCTION_DATA_INFO.notes,
         ...STRENGTH_DATA_INFO.notes,
         ...GEAR_DATA_INFO.notes,
+        ...RANGED_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -93,6 +95,7 @@ export const resolvers: Resolvers = {
     constructionHub: (_p, _a, ctx) => constructionHub(ctx.snapshots),
     strengthHub: (_p, _a, ctx) => strengthHub(ctx.snapshots),
     gear: (_p, { skill }, ctx) => gearFor(skill, ctx.snapshots),
+    rangedHub: (_p, _a, ctx) => rangedHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -219,6 +222,19 @@ export const resolvers: Resolvers = {
     // By id only: an item without a GE id is not sold there.
     price: async (i, _a, ctx) =>
       i.itemId == null ? null : (await ctx.sources.prices.book()).byId(i.itemId),
+  },
+  RangedAmmo: {
+    // By id only: ammunition without a GE id is not sold there.
+    price: async (a, _a, ctx) =>
+      a.itemId == null ? null : (await ctx.sources.prices.book()).byId(a.itemId),
+    gpPerStrength: async (a, _a, ctx) =>
+      a.itemId == null
+        ? null
+        : gpPerStrength((await ctx.sources.prices.book()).byId(a.itemId), a.rangedStrength),
+  },
+  RangedEnchantedBolt: {
+    price: async (b, _a, ctx) =>
+      b.itemId == null ? null : (await ctx.sources.prices.book()).byId(b.itemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

@@ -3,6 +3,10 @@
   "variant": "combat",
   "uniqueTabs": [
     {
+      "id": "ammunition",
+      "label": "Ammunition"
+    },
+    {
       "id": "gear",
       "label": "Ranged gear"
     }
