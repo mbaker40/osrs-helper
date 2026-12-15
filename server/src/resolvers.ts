@@ -18,6 +18,7 @@ import {
   constructionHub,
   contractCost,
 } from './skills/construction/index.js';
+import { MAGIC_DATA_INFO, alchemyItems, magicHub } from './skills/magic/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -82,6 +83,7 @@ export const resolvers: Resolvers = {
         ...GEAR_DATA_INFO.notes,
         ...RANGED_DATA_INFO.notes,
         ...PRAYER_DATA_INFO.notes,
+        ...MAGIC_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -99,6 +101,7 @@ export const resolvers: Resolvers = {
     gear: (_p, { skill }, ctx) => gearFor(skill, ctx.snapshots),
     rangedHub: (_p, _a, ctx) => rangedHub(ctx.snapshots),
     prayerHub: (_p, _a, ctx) => prayerHub(ctx.snapshots),
+    magicHub: (_p, _a, ctx) => magicHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -264,6 +267,12 @@ export const resolvers: Resolvers = {
       const book = await ctx.sources.prices.book();
       return costWith(book.find(h.itemId, h.name), h.runes, (r) => book.find(r.itemId, r.item));
     },
+  },
+  MagicRune: {
+    price: async (r, _a, ctx) => (await ctx.sources.prices.book()).find(r.itemId, r.item),
+  },
+  MagicAlchemy: {
+    items: async (_p, _a, ctx) => alchemyItems(await ctx.sources.prices.market()),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

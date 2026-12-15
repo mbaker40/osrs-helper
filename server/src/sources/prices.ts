@@ -39,6 +39,17 @@ export interface PricePoint extends PriceAverage {
   timestamp: number;
 }
 
+/** One Grand Exchange item with its latest buy price and the last hour's trades. */
+export interface MarketItem {
+  item: MappingItem;
+  /** Latest instant-buy price. */
+  high: number | null;
+  /** Unix seconds of that trade. */
+  highTime: number | null;
+  /** Bought plus sold in the last full hour; 0 when none were. Null when that is not known. */
+  volume: number | null;
+}
+
 export type Lookback = 'SIX_HOURS' | 'DAY' | 'WEEK' | 'MONTH' | 'YEAR';
 export type Window = '5m' | '1h';
 
@@ -239,13 +250,42 @@ export class PricesSource {
       .slice(0, Math.max(1, Math.min(100, Math.floor(limit) || 20)));
   }
 
+  private getAverages(window: Window) {
+    return this.averages.get(window, async () =>
+      parseAverages(await getJson(this.fetchImpl, `${PRICES_API}/${window}`)),
+    );
+  }
+
   /** The 5-minute or 1-hour average for one item. Null when it did not trade or the API is down. */
   async average(id: number, window: Window): Promise<PriceAverage | null> {
     try {
-      const all = await this.averages.get(window, async () =>
-        parseAverages(await getJson(this.fetchImpl, `${PRICES_API}/${window}`)),
-      );
-      return all.get(id) ?? null;
+      return (await this.getAverages(window)).get(id) ?? null;
+    } catch {
+      return null;
+    }
+  }
+
+  /**
+   * Every item at once, from the same three cached downloads the other lookups share. Null when
+   * the API is down; a missing hourly average only leaves the volumes null.
+   */
+  async market(): Promise<MarketItem[] | null> {
+    try {
+      const [mapping, latest, hour] = await Promise.all([
+        this.getMapping(),
+        this.getLatest(),
+        this.getAverages('1h').catch(() => null),
+      ]);
+      return mapping.all.map((item) => {
+        const price = latest.get(item.id);
+        const traded = hour?.get(item.id);
+        return {
+          item,
+          high: price?.high ?? null,
+          highTime: price?.highTime ?? null,
+          volume: hour && (traded?.highVolume ?? 0) + (traded?.lowVolume ?? 0),
+        };
+      });
     } catch {
       return null;
     }

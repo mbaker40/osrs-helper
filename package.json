@@ -32,6 +32,7 @@
     "sync:gear": "pnpm --filter server sync:gear",
     "sync:ranged": "pnpm --filter server sync:ranged",
     "sync:prayer": "pnpm --filter server sync:prayer",
+    "sync:magic": "pnpm --filter server sync:magic",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

@@ -1,0 +1,30 @@
+{
+  "skill": "magic",
+  "syncedAt": "2026-12-15T23:38:36.066Z",
+  "sources": [
+    {
+      "label": "High Level Alchemy",
+      "url": "https://oldschool.runescape.wiki/w/High_Level_Alchemy?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "level": 55,
+  "xp": 65,
+  "castsPerHour": 1200,
+  "runes": [
+    {
+      "item": "Fire rune",
+      "itemId": 554,
+      "quantity": 5
+    },
+    {
+      "item": "Nature rune",
+      "itemId": 561,
+      "quantity": 1
+    }
+  ],
+  "wikiPage": "High Level Alchemy"
+}

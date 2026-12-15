@@ -49,6 +49,8 @@ import type {
   PrayerBonesSnapshot,
   PrayerEnsouledSnapshot,
   PrayerPrayersSnapshot,
+  MagicAlchemySnapshot,
+  MagicSpellsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -109,6 +111,8 @@ export interface SnapshotLoaders {
   loadPrayerBones(): MaybePromise<PrayerBonesSnapshot | null>;
   loadPrayerPrayers(): MaybePromise<PrayerPrayersSnapshot | null>;
   loadPrayerEnsouled(): MaybePromise<PrayerEnsouledSnapshot | null>;
+  loadMagicSpells(): MaybePromise<MagicSpellsSnapshot | null>;
+  loadMagicAlchemy(): MaybePromise<MagicAlchemySnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

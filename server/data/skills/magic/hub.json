@@ -3,6 +3,14 @@
   "variant": "standard",
   "uniqueTabs": [
     {
+      "id": "spells",
+      "label": "Spells"
+    },
+    {
+      "id": "alchemy",
+      "label": "High alchemy"
+    },
+    {
       "id": "gear",
       "label": "Magic gear"
     }

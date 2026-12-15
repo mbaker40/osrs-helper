@@ -1515,4 +1515,93 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('serves the Magic tabs with live rune prices and the alchemy market', async () => {
+    const stamp = { skill: 'magic' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const runes = [{ item: 'Runite ore', itemId: 451, quantity: 2 }];
+    const loaders = fixtureLoaders({
+      loadMagicSpells: () => ({
+        ...stamp,
+        spells: [
+          {
+            id: 'hunter-kit-spell',
+            name: 'Hunter Kit',
+            spellbook: 'lunar',
+            type: 'utility',
+            level: 71,
+            slayerLevel: null,
+            xp: 70,
+            members: true,
+            runes: [...runes, { item: 'Unpriced rune', itemId: null, quantity: 1 }],
+            alsoNeeds: [],
+            maxHit: null,
+            maxHitTop: null,
+            maxHitNote: null,
+            quests: ['Lunar Diplomacy'],
+            conflicts: [],
+            wikiPage: 'Hunter Kit (spell)',
+          },
+        ],
+      }),
+      loadMagicAlchemy: () => ({
+        ...stamp,
+        level: 55,
+        xp: 65,
+        castsPerHour: 1200,
+        runes,
+        wikiPage: 'High Level Alchemy',
+      }),
+    });
+    const query = `{ magicHub {
+      spells { spells { id runes { item price { high } } wikiUrl } }
+      alchemy { level castsPerHour runes { price { high } } items { itemId highAlch buyPrice volume } }
+    } }`;
+    const m = mockFetch((url) => {
+      if (url.pathname.endsWith('/mapping'))
+        return [
+          { id: 451, name: 'Runite ore', members: false, highalch: 1920 },
+          { id: 139, name: 'Prayer potion(3)', members: true, highalch: 91 },
+          { id: 99, name: 'Worthless', members: true },
+        ];
+      if (url.pathname.endsWith('/latest')) return PRICE_LATEST;
+      if (url.pathname.endsWith('/1h'))
+        return { data: { 139: { avgHighPrice: 1, highPriceVolume: 4, lowPriceVolume: 2 } } };
+      return undefined;
+    });
+    const r = await run(query, loaders, m);
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.magicHub).toEqual({
+      spells: {
+        spells: [
+          {
+            id: 'hunter-kit-spell',
+            runes: [
+              { item: 'Runite ore', price: { high: 11000 } },
+              { item: 'Unpriced rune', price: null },
+            ],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Hunter_Kit_(spell)',
+          },
+        ],
+      },
+      alchemy: {
+        level: 55,
+        castsPerHour: 1200,
+        runes: [{ price: { high: 11000 } }],
+        items: [
+          { itemId: 451, highAlch: 1920, buyPrice: 11000, volume: 0 },
+          { itemId: 139, highAlch: 91, buyPrice: 8200, volume: 6 },
+        ],
+      },
+    });
+    // One download each, however many items there are.
+    expect(m.calls).toHaveLength(3);
+
+    const down = await run(
+      query,
+      loaders,
+      mockFetch(() => undefined),
+    );
+    expect(down.errors).toBeUndefined();
+    expect(down.data?.magicHub).toMatchObject({ alchemy: { items: null } });
+  });
 });

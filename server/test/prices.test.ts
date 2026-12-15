@@ -184,10 +184,42 @@ describe('PricesSource (v2)', () => {
     expect(m.calls).toHaveLength(2);
   });
 
+  it('lists the whole market from the three shared downloads', async () => {
+    const m = api();
+    const src = new PricesSource(m.fetch);
+    const market = await src.market();
+    expect(market).toHaveLength(4);
+    expect(market?.find((i) => i.item.id === 4151)).toMatchObject({
+      high: 769999,
+      highTime: 1797313777,
+      volume: 116,
+    });
+    // Never traded: no price, and no trades in the hour.
+    expect(market?.find((i) => i.item.id === 960)).toMatchObject({
+      high: null,
+      highTime: null,
+      volume: 0,
+    });
+    await src.market();
+    await src.average(4151, '1h');
+    expect(m.calls).toHaveLength(3);
+  });
+
+  it('keeps the market without volumes when only the hourly download fails', async () => {
+    const m = mockFetch((url) => {
+      if (url.pathname.endsWith('/mapping')) return MAPPING;
+      if (url.pathname.endsWith('/latest')) return LATEST;
+      return json({}, 503);
+    });
+    const market = await new PricesSource(m.fetch).market();
+    expect(market?.find((i) => i.item.id === 4151)).toMatchObject({ high: 769999, volume: null });
+  });
+
   it('degrades when the API is down', async () => {
     const src = new PricesSource(mockFetch(() => json({}, 503)).fetch);
     expect(await src.byName('Plank')).toBeNull();
     expect(await src.average(4151, '5m')).toBeNull();
+    expect(await src.market()).toBeNull();
     expect((await src.book()).find(4151, 'Abyssal whip')).toBeNull();
     await expect(src.series(4151)).rejects.toMatchObject({
       extensions: { code: 'UPSTREAM_UNAVAILABLE' },

@@ -27,6 +27,8 @@ import {
   type PrayerBonesSnapshot,
   type PrayerEnsouledSnapshot,
   type PrayerPrayersSnapshot,
+  type MagicAlchemySnapshot,
+  type MagicSpellsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -236,6 +238,14 @@ export function loadPrayerPrayers(): PrayerPrayersSnapshot | null {
 
 export function loadPrayerEnsouled(): PrayerEnsouledSnapshot | null {
   return read<PrayerEnsouledSnapshot>('skills/prayer/ensouled.json');
+}
+
+export function loadMagicSpells(): MagicSpellsSnapshot | null {
+  return read<MagicSpellsSnapshot>('skills/magic/spells.json');
+}
+
+export function loadMagicAlchemy(): MagicAlchemySnapshot | null {
+  return read<MagicAlchemySnapshot>('skills/magic/alchemy.json');
 }
 
 export interface SnapshotInfo {
@@ -479,6 +489,15 @@ export function listSnapshots(): SnapshotInfo[] {
       syncedAt: ensouled.syncedAt,
       rows: ensouled.heads.length,
     });
+  const spells = loadMagicSpells();
+  if (spells)
+    out.push({
+      name: 'skills/magic/spells',
+      syncedAt: spells.syncedAt,
+      rows: spells.spells.length,
+    });
+  const alchemy = loadMagicAlchemy();
+  if (alchemy) out.push({ name: 'skills/magic/alchemy', syncedAt: alchemy.syncedAt, rows: 1 });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

@@ -1701,3 +1701,64 @@ export interface PrayerEnsouledSnapshot {
   headsPerHour: number;
   heads: PrayerEnsouledHeadRow[];
 }
+
+export type MagicSpellbook = 'standard' | 'ancient' | 'lunar' | 'arceuus' | 'all';
+export type MagicSpellType = 'combat' | 'teleport' | 'utility';
+
+/** Something besides runes that a cast needs or uses up: a staff, an unpowered orb, bolts. */
+export interface MagicSpellItem {
+  item: string;
+  /** Null when the Wiki gives no amount (a worn staff, or coins that vary). */
+  quantity: number | null;
+}
+
+/** Another Wiki page giving a different figure from the spell's own page, which is the one used. */
+export interface MagicSpellConflict {
+  page: string;
+  field: 'xp' | 'runes' | 'maxHit';
+  /** What that page says: "30", "1 cosmic, 5 body, 2 astral". */
+  says: string;
+}
+
+export interface MagicSpellRow {
+  id: string;
+  name: string;
+  spellbook: MagicSpellbook;
+  type: MagicSpellType;
+  level: number;
+  slayerLevel: number | null;
+  /** XP for a successful cast, before any XP for damage. */
+  xp: number;
+  members: boolean;
+  runes: ItemQty[];
+  alsoNeeds: MagicSpellItem[];
+  /** Base max hit when the spell is first unlocked. Null for a spell that deals none. */
+  maxHit: number | null;
+  /** Base max hit once every stronger spell of its group is unlocked; otherwise equal to `maxHit`. */
+  maxHitTop: number | null;
+  /** The rest of the Wiki's max hit, when it is a formula or has a second case. */
+  maxHitNote: string | null;
+  /** Quest names exactly as in shared/quests.json. */
+  quests: string[];
+  conflicts: MagicSpellConflict[];
+  wikiPage: string;
+}
+
+export interface MagicSpellsSnapshot {
+  skill: 'magic';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  spells: MagicSpellRow[];
+}
+
+/** The facts about High Level Alchemy that are not live. Items and prices are joined per request. */
+export interface MagicAlchemySnapshot {
+  skill: 'magic';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  level: number;
+  xp: number;
+  castsPerHour: number;
+  runes: ItemQty[];
+  wikiPage: string;
+}

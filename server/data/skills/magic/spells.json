@@ -1,0 +1,6913 @@
+{
+  "skill": "magic",
+  "syncedAt": "2026-12-15T23:39:25.933Z",
+  "sources": [
+    {
+      "label": "List of spells",
+      "url": "https://oldschool.runescape.wiki/w/List_of_spells?action=raw"
+    },
+    {
+      "label": "Standard spellbook",
+      "url": "https://oldschool.runescape.wiki/w/Standard_spellbook?action=raw"
+    },
+    {
+      "label": "Ancient Magicks",
+      "url": "https://oldschool.runescape.wiki/w/Ancient_Magicks?action=raw"
+    },
+    {
+      "label": "Lunar spellbook",
+      "url": "https://oldschool.runescape.wiki/w/Lunar_spellbook?action=raw"
+    },
+    {
+      "label": "Arceuus spellbook",
+      "url": "https://oldschool.runescape.wiki/w/Arceuus_spellbook?action=raw"
+    },
+    {
+      "label": "infobox_spell bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('infobox_spell').select('page_name'%2C'uses_material'%2C'json').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "spells": [
+    {
+      "id": "lumbridge-home-teleport",
+      "name": "Lumbridge Home Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 0,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lumbridge Home Teleport"
+    },
+    {
+      "id": "wind-strike",
+      "name": "Wind Strike",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 5.5,
+      "members": false,
+      "maxHit": 2,
+      "maxHitTop": 8,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Wind Strike"
+    },
+    {
+      "id": "confuse",
+      "name": "Confuse",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 3,
+      "slayerLevel": null,
+      "xp": 13,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Confuse"
+    },
+    {
+      "id": "enchant-crossbow-bolt-opal",
+      "name": "Enchant Crossbow Bolt (Opal)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 4,
+      "slayerLevel": null,
+      "xp": 9,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Opal bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Opal)"
+    },
+    {
+      "id": "water-strike",
+      "name": "Water Strike",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 5,
+      "slayerLevel": null,
+      "xp": 7.5,
+      "members": false,
+      "maxHit": 4,
+      "maxHitTop": 8,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Water Strike"
+    },
+    {
+      "id": "enchant-crossbow-bolt-sapphire",
+      "name": "Enchant Crossbow Bolt (Sapphire)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 7,
+      "slayerLevel": null,
+      "xp": 17.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Sapphire bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Sapphire)"
+    },
+    {
+      "id": "lvl-1-enchant",
+      "name": "Lvl-1 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 7,
+      "slayerLevel": null,
+      "xp": 17.5,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-1 Enchant"
+    },
+    {
+      "id": "earth-strike",
+      "name": "Earth Strike",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 9,
+      "slayerLevel": null,
+      "xp": 9.5,
+      "members": false,
+      "maxHit": 6,
+      "maxHitTop": 8,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Earth Strike"
+    },
+    {
+      "id": "weaken",
+      "name": "Weaken",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 11,
+      "slayerLevel": null,
+      "xp": 21,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Weaken"
+    },
+    {
+      "id": "fire-strike",
+      "name": "Fire Strike",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 13,
+      "slayerLevel": null,
+      "xp": 11.5,
+      "members": false,
+      "maxHit": 8,
+      "maxHitTop": 8,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fire Strike"
+    },
+    {
+      "id": "enchant-crossbow-bolt-jade",
+      "name": "Enchant Crossbow Bolt (Jade)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 14,
+      "slayerLevel": null,
+      "xp": 19,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Jade bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Jade)"
+    },
+    {
+      "id": "bones-to-bananas",
+      "name": "Bones to Bananas",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 15,
+      "slayerLevel": null,
+      "xp": 25,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Bones to Bananas"
+    },
+    {
+      "id": "wind-bolt",
+      "name": "Wind Bolt",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 17,
+      "slayerLevel": null,
+      "xp": 13.5,
+      "members": false,
+      "maxHit": 9,
+      "maxHitTop": 12,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Wind Bolt"
+    },
+    {
+      "id": "curse",
+      "name": "Curse",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 19,
+      "slayerLevel": null,
+      "xp": 29,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Curse"
+    },
+    {
+      "id": "bind",
+      "name": "Bind",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 20,
+      "slayerLevel": null,
+      "xp": 31,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 3
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "30"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "xp",
+          "says": "30"
+        }
+      ],
+      "wikiPage": "Bind"
+    },
+    {
+      "id": "low-level-alchemy",
+      "name": "Low Level Alchemy",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 21,
+      "slayerLevel": null,
+      "xp": 31,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Low Level Alchemy"
+    },
+    {
+      "id": "water-bolt",
+      "name": "Water Bolt",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 23,
+      "slayerLevel": null,
+      "xp": 16.5,
+      "members": false,
+      "maxHit": 10,
+      "maxHitTop": 12,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Water Bolt"
+    },
+    {
+      "id": "enchant-crossbow-bolt-pearl",
+      "name": "Enchant Crossbow Bolt (Pearl)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 24,
+      "slayerLevel": null,
+      "xp": 29,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Pearl bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Pearl)"
+    },
+    {
+      "id": "varrock-teleport",
+      "name": "Varrock Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 25,
+      "slayerLevel": null,
+      "xp": 35,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Varrock Teleport"
+    },
+    {
+      "id": "enchant-crossbow-bolt-emerald",
+      "name": "Enchant Crossbow Bolt (Emerald)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 27,
+      "slayerLevel": null,
+      "xp": 37,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Emerald bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Emerald)"
+    },
+    {
+      "id": "lvl-2-enchant",
+      "name": "Lvl-2 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 27,
+      "slayerLevel": null,
+      "xp": 37,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-2 Enchant"
+    },
+    {
+      "id": "earth-bolt",
+      "name": "Earth Bolt",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 29,
+      "slayerLevel": null,
+      "xp": 19.5,
+      "members": false,
+      "maxHit": 11,
+      "maxHitTop": 12,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Earth Bolt"
+    },
+    {
+      "id": "enchant-crossbow-bolt-red-topaz",
+      "name": "Enchant Crossbow Bolt (Red Topaz)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 29,
+      "slayerLevel": null,
+      "xp": 33.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Topaz bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "33"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "xp",
+          "says": "33"
+        }
+      ],
+      "wikiPage": "Enchant Crossbow Bolt (Red Topaz)"
+    },
+    {
+      "id": "lumbridge-teleport",
+      "name": "Lumbridge Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 31,
+      "slayerLevel": null,
+      "xp": 41,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lumbridge Teleport"
+    },
+    {
+      "id": "telekinetic-grab",
+      "name": "Telekinetic Grab",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 33,
+      "slayerLevel": null,
+      "xp": 43,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Telekinetic Grab"
+    },
+    {
+      "id": "fire-bolt",
+      "name": "Fire Bolt",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 35,
+      "slayerLevel": null,
+      "xp": 22.5,
+      "members": false,
+      "maxHit": 12,
+      "maxHitTop": 12,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fire Bolt"
+    },
+    {
+      "id": "falador-teleport",
+      "name": "Falador Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 37,
+      "slayerLevel": null,
+      "xp": 48,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "47"
+        }
+      ],
+      "wikiPage": "Falador Teleport"
+    },
+    {
+      "id": "crumble-undead",
+      "name": "Crumble Undead",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 39,
+      "slayerLevel": null,
+      "xp": 24.5,
+      "members": false,
+      "maxHit": 15,
+      "maxHitTop": 15,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Crumble Undead"
+    },
+    {
+      "id": "teleport-to-house",
+      "name": "Teleport to House",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 40,
+      "slayerLevel": null,
+      "xp": 30,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleport to House"
+    },
+    {
+      "id": "wind-blast",
+      "name": "Wind Blast",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 41,
+      "slayerLevel": null,
+      "xp": 25.5,
+      "members": false,
+      "maxHit": 13,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Wind Blast"
+    },
+    {
+      "id": "monster-inspect",
+      "name": "Monster Inspect",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 42,
+      "slayerLevel": null,
+      "xp": 30.5,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 2
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Monster Inspect"
+    },
+    {
+      "id": "superheat-item",
+      "name": "Superheat Item",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 43,
+      "slayerLevel": null,
+      "xp": 53,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Superheat Item"
+    },
+    {
+      "id": "camelot-teleport",
+      "name": "Camelot Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 45,
+      "slayerLevel": null,
+      "xp": 55.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Camelot Teleport"
+    },
+    {
+      "id": "water-blast",
+      "name": "Water Blast",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 47,
+      "slayerLevel": null,
+      "xp": 28.5,
+      "members": false,
+      "maxHit": 14,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Water Blast"
+    },
+    {
+      "id": "kourend-castle-teleport",
+      "name": "Kourend Castle Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 48,
+      "slayerLevel": null,
+      "xp": 58,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Client of Kourend"
+      ],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Kourend Castle Teleport"
+    },
+    {
+      "id": "enchant-crossbow-bolt-ruby",
+      "name": "Enchant Crossbow Bolt (Ruby)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 49,
+      "slayerLevel": null,
+      "xp": 59,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Ruby bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Ruby)"
+    },
+    {
+      "id": "lvl-3-enchant",
+      "name": "Lvl-3 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 49,
+      "slayerLevel": null,
+      "xp": 59,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-3 Enchant"
+    },
+    {
+      "id": "iban-blast",
+      "name": "Iban Blast",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 50,
+      "slayerLevel": null,
+      "xp": 30,
+      "members": true,
+      "maxHit": 25,
+      "maxHitTop": 25,
+      "maxHitNote": null,
+      "quests": [
+        "Underground Pass"
+      ],
+      "runes": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Iban's staff",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Iban Blast"
+    },
+    {
+      "id": "magic-dart",
+      "name": "Magic Dart",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 50,
+      "slayerLevel": 55,
+      "xp": 30,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": "10% of level + 10. Slayer's staff (e) & on task: 16.6% of level + 13",
+      "quests": [],
+      "runes": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Slayer's staff",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Magic Dart"
+    },
+    {
+      "id": "snare",
+      "name": "Snare",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 50,
+      "slayerLevel": null,
+      "xp": 61,
+      "members": false,
+      "maxHit": 2,
+      "maxHitTop": 2,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "60"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "xp",
+          "says": "60"
+        }
+      ],
+      "wikiPage": "Snare"
+    },
+    {
+      "id": "ardougne-teleport",
+      "name": "Ardougne Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 51,
+      "slayerLevel": null,
+      "xp": 61,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Plague City"
+      ],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ardougne Teleport"
+    },
+    {
+      "id": "earth-blast",
+      "name": "Earth Blast",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 53,
+      "slayerLevel": null,
+      "xp": 31.5,
+      "members": false,
+      "maxHit": 15,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Earth Blast"
+    },
+    {
+      "id": "civitas-illa-fortis-teleport",
+      "name": "Civitas illa Fortis Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 54,
+      "slayerLevel": null,
+      "xp": 64,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Twilight's Promise"
+      ],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Civitas illa Fortis Teleport"
+    },
+    {
+      "id": "high-level-alchemy",
+      "name": "High Level Alchemy",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 55,
+      "slayerLevel": null,
+      "xp": 65,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "High Level Alchemy"
+    },
+    {
+      "id": "charge-water-orb",
+      "name": "Charge Water Orb",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 56,
+      "slayerLevel": null,
+      "xp": 66,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 30
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Unpowered orb",
+          "quantity": 1
+        }
+      ],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "56"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "xp",
+          "says": "56"
+        }
+      ],
+      "wikiPage": "Charge Water Orb"
+    },
+    {
+      "id": "summon-boat",
+      "name": "Summon Boat",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 56,
+      "slayerLevel": null,
+      "xp": 66,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Pandemonium"
+      ],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Summon Boat"
+    },
+    {
+      "id": "enchant-crossbow-bolt-diamond",
+      "name": "Enchant Crossbow Bolt (Diamond)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 57,
+      "slayerLevel": null,
+      "xp": 67,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Diamond bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Diamond)"
+    },
+    {
+      "id": "lvl-4-enchant",
+      "name": "Lvl-4 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 57,
+      "slayerLevel": null,
+      "xp": 67,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-4 Enchant"
+    },
+    {
+      "id": "watchtower-teleport",
+      "name": "Watchtower Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 58,
+      "slayerLevel": null,
+      "xp": 68,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Watchtower"
+      ],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Watchtower Teleport"
+    },
+    {
+      "id": "fire-blast",
+      "name": "Fire Blast",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 59,
+      "slayerLevel": null,
+      "xp": 34.5,
+      "members": false,
+      "maxHit": 16,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fire Blast"
+    },
+    {
+      "id": "bones-to-peaches",
+      "name": "Bones to Peaches",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 35.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "runes",
+          "says": "2 earth, 2 nature, 4 water"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "runes",
+          "says": "2 earth, 2 nature, 4 water"
+        }
+      ],
+      "wikiPage": "Bones to Peaches"
+    },
+    {
+      "id": "charge-earth-orb",
+      "name": "Charge Earth Orb",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 30
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Unpowered orb",
+          "quantity": 1
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Charge Earth Orb"
+    },
+    {
+      "id": "claws-of-guthix",
+      "name": "Claws of Guthix",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 35,
+      "members": true,
+      "maxHit": 20,
+      "maxHitTop": 20,
+      "maxHitNote": "Charged & Guthix cape worn: 30",
+      "quests": [
+        "Mage Arena I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Guthix staff",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Claws of Guthix"
+    },
+    {
+      "id": "flames-of-zamorak",
+      "name": "Flames of Zamorak",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 35,
+      "members": true,
+      "maxHit": 20,
+      "maxHitTop": 20,
+      "maxHitNote": "Charged & Zamorak cape worn: 30",
+      "quests": [
+        "Mage Arena I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Zamorak staff",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Flames of Zamorak"
+    },
+    {
+      "id": "saradomin-strike",
+      "name": "Saradomin Strike",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 35,
+      "members": true,
+      "maxHit": 20,
+      "maxHitTop": 20,
+      "maxHitNote": "Charged & Saradomin cape worn: 30",
+      "quests": [
+        "Mage Arena I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Saradomin staff",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Saradomin Strike"
+    },
+    {
+      "id": "trollheim-teleport",
+      "name": "Trollheim Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 61,
+      "slayerLevel": null,
+      "xp": 68,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Eadgar's Ruse"
+      ],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Trollheim Teleport"
+    },
+    {
+      "id": "wind-wave",
+      "name": "Wind Wave",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 62,
+      "slayerLevel": null,
+      "xp": 36,
+      "members": true,
+      "maxHit": 17,
+      "maxHitTop": 20,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Wind Wave"
+    },
+    {
+      "id": "charge-fire-orb",
+      "name": "Charge Fire Orb",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 63,
+      "slayerLevel": null,
+      "xp": 73,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 3
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 30
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Unpowered orb",
+          "quantity": 1
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Charge Fire Orb"
+    },
+    {
+      "id": "ape-atoll-teleport-standard",
+      "name": "Ape Atoll Teleport",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 64,
+      "slayerLevel": null,
+      "xp": 74,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Recipe for Disaster/Freeing King Awowogei"
+      ],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Banana",
+          "quantity": 1
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Ape Atoll Teleport (standard)"
+    },
+    {
+      "id": "water-wave",
+      "name": "Water Wave",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 65,
+      "slayerLevel": null,
+      "xp": 37.5,
+      "members": true,
+      "maxHit": 18,
+      "maxHitTop": 20,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 7
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Water Wave"
+    },
+    {
+      "id": "charge-air-orb",
+      "name": "Charge Air Orb",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 30
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Unpowered orb",
+          "quantity": 1
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Charge Air Orb"
+    },
+    {
+      "id": "vulnerability",
+      "name": "Vulnerability",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 5
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Vulnerability"
+    },
+    {
+      "id": "teleport-to-boat",
+      "name": "Teleport to Boat",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 67,
+      "slayerLevel": null,
+      "xp": 77,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Pandemonium"
+      ],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleport to Boat"
+    },
+    {
+      "id": "enchant-crossbow-bolt-dragonstone",
+      "name": "Enchant Crossbow Bolt (Dragonstone)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 68,
+      "slayerLevel": null,
+      "xp": 78,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 15
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Dragonstone bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Dragonstone)"
+    },
+    {
+      "id": "lvl-5-enchant",
+      "name": "Lvl-5 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 68,
+      "slayerLevel": null,
+      "xp": 78,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 15
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 15
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-5 Enchant"
+    },
+    {
+      "id": "earth-wave",
+      "name": "Earth Wave",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 70,
+      "slayerLevel": null,
+      "xp": 40,
+      "members": true,
+      "maxHit": 19,
+      "maxHitTop": 20,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 7
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Earth Wave"
+    },
+    {
+      "id": "enfeeble",
+      "name": "Enfeeble",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 73,
+      "slayerLevel": null,
+      "xp": 83,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 8
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Enfeeble"
+    },
+    {
+      "id": "teleother-lumbridge",
+      "name": "Teleother Lumbridge",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 74,
+      "slayerLevel": null,
+      "xp": 84,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleother Lumbridge"
+    },
+    {
+      "id": "fire-wave",
+      "name": "Fire Wave",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 75,
+      "slayerLevel": null,
+      "xp": 42.5,
+      "members": true,
+      "maxHit": 20,
+      "maxHitTop": 20,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 7
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fire Wave"
+    },
+    {
+      "id": "entangle",
+      "name": "Entangle",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 79,
+      "slayerLevel": null,
+      "xp": 89,
+      "members": true,
+      "maxHit": 5,
+      "maxHitTop": 5,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 5
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 4
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Entangle"
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 80,
+      "slayerLevel": null,
+      "xp": 180,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 3
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Charge"
+    },
+    {
+      "id": "stun",
+      "name": "Stun",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 80,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 12
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 12
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Stun"
+    },
+    {
+      "id": "wind-surge",
+      "name": "Wind Surge",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 81,
+      "slayerLevel": null,
+      "xp": 44.5,
+      "members": true,
+      "maxHit": 21,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 7
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Wind Surge"
+    },
+    {
+      "id": "teleother-falador",
+      "name": "Teleother Falador",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 82,
+      "slayerLevel": null,
+      "xp": 92,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleother Falador"
+    },
+    {
+      "id": "tele-block",
+      "name": "Tele Block",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 85,
+      "slayerLevel": null,
+      "xp": 83.6,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "80"
+        },
+        {
+          "page": "Standard spellbook",
+          "field": "xp",
+          "says": "80"
+        }
+      ],
+      "wikiPage": "Tele Block"
+    },
+    {
+      "id": "water-surge",
+      "name": "Water Surge",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 85,
+      "slayerLevel": null,
+      "xp": 46.5,
+      "members": true,
+      "maxHit": 22,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 7
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 10
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Water Surge"
+    },
+    {
+      "id": "enchant-crossbow-bolt-onyx",
+      "name": "Enchant Crossbow Bolt (Onyx)",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 87,
+      "slayerLevel": null,
+      "xp": 97,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 20
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Onyx bolts",
+          "quantity": 10
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Enchant Crossbow Bolt (Onyx)"
+    },
+    {
+      "id": "lvl-6-enchant",
+      "name": "Lvl-6 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 87,
+      "slayerLevel": null,
+      "xp": 97,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 20
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 20
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-6 Enchant"
+    },
+    {
+      "id": "earth-surge",
+      "name": "Earth Surge",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 48.2,
+      "members": true,
+      "maxHit": 23,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 7
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "48.5"
+        }
+      ],
+      "wikiPage": "Earth Surge"
+    },
+    {
+      "id": "teleother-camelot",
+      "name": "Teleother Camelot",
+      "spellbook": "standard",
+      "type": "teleport",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 100,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleother Camelot"
+    },
+    {
+      "id": "lvl-7-enchant",
+      "name": "Lvl-7 Enchant",
+      "spellbook": "standard",
+      "type": "utility",
+      "level": 93,
+      "slayerLevel": null,
+      "xp": 110,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 20
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 20
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lvl-7 Enchant"
+    },
+    {
+      "id": "fire-surge",
+      "name": "Fire Surge",
+      "spellbook": "standard",
+      "type": "combat",
+      "level": 95,
+      "slayerLevel": null,
+      "xp": 50.5,
+      "members": true,
+      "maxHit": 24,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 7
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 10
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fire Surge"
+    },
+    {
+      "id": "edgeville-home-teleport",
+      "name": "Edgeville Home Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 0,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Edgeville Home Teleport"
+    },
+    {
+      "id": "smoke-rush",
+      "name": "Smoke Rush",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 50,
+      "slayerLevel": null,
+      "xp": 30,
+      "members": true,
+      "maxHit": 13,
+      "maxHitTop": 13,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Smoke Rush"
+    },
+    {
+      "id": "shadow-rush",
+      "name": "Shadow Rush",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 52,
+      "slayerLevel": null,
+      "xp": 31,
+      "members": true,
+      "maxHit": 14,
+      "maxHitTop": 14,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Shadow Rush"
+    },
+    {
+      "id": "paddewwa-teleport",
+      "name": "Paddewwa Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 54,
+      "slayerLevel": null,
+      "xp": 64,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Paddewwa Teleport"
+    },
+    {
+      "id": "blood-rush",
+      "name": "Blood Rush",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 56,
+      "slayerLevel": null,
+      "xp": 33,
+      "members": true,
+      "maxHit": 15,
+      "maxHitTop": 15,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Blood Rush"
+    },
+    {
+      "id": "ice-rush",
+      "name": "Ice Rush",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 58,
+      "slayerLevel": null,
+      "xp": 34,
+      "members": true,
+      "maxHit": 16,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ice Rush"
+    },
+    {
+      "id": "senntisten-teleport",
+      "name": "Senntisten Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 60,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Senntisten Teleport"
+    },
+    {
+      "id": "smoke-burst",
+      "name": "Smoke Burst",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 62,
+      "slayerLevel": null,
+      "xp": 36,
+      "members": true,
+      "maxHit": 17,
+      "maxHitTop": 17,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Smoke Burst"
+    },
+    {
+      "id": "shadow-burst",
+      "name": "Shadow Burst",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 64,
+      "slayerLevel": null,
+      "xp": 37,
+      "members": true,
+      "maxHit": 18,
+      "maxHitTop": 18,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 1
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Shadow Burst"
+    },
+    {
+      "id": "kharyrll-teleport",
+      "name": "Kharyrll Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Kharyrll Teleport"
+    },
+    {
+      "id": "blood-burst",
+      "name": "Blood Burst",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 68,
+      "slayerLevel": null,
+      "xp": 39,
+      "members": true,
+      "maxHit": 21,
+      "maxHitTop": 21,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Blood Burst"
+    },
+    {
+      "id": "ice-burst",
+      "name": "Ice Burst",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 70,
+      "slayerLevel": null,
+      "xp": 40,
+      "members": true,
+      "maxHit": 22,
+      "maxHitTop": 22,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ice Burst"
+    },
+    {
+      "id": "lassar-teleport",
+      "name": "Lassar Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 72,
+      "slayerLevel": null,
+      "xp": 82,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lassar Teleport"
+    },
+    {
+      "id": "smoke-blitz",
+      "name": "Smoke Blitz",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 74,
+      "slayerLevel": null,
+      "xp": 42,
+      "members": true,
+      "maxHit": 23,
+      "maxHitTop": 23,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Smoke Blitz"
+    },
+    {
+      "id": "shadow-blitz",
+      "name": "Shadow Blitz",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 43,
+      "members": true,
+      "maxHit": 24,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Shadow Blitz"
+    },
+    {
+      "id": "dareeyak-teleport",
+      "name": "Dareeyak Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 78,
+      "slayerLevel": null,
+      "xp": 88,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Dareeyak Teleport"
+    },
+    {
+      "id": "blood-blitz",
+      "name": "Blood Blitz",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 80,
+      "slayerLevel": null,
+      "xp": 45,
+      "members": true,
+      "maxHit": 25,
+      "maxHitTop": 25,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Blood Blitz"
+    },
+    {
+      "id": "ice-blitz",
+      "name": "Ice Blitz",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 82,
+      "slayerLevel": null,
+      "xp": 46,
+      "members": true,
+      "maxHit": 26,
+      "maxHitTop": 26,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ice Blitz"
+    },
+    {
+      "id": "carrallanger-teleport",
+      "name": "Carrallanger Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 84,
+      "slayerLevel": null,
+      "xp": 94,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Carrallanger Teleport"
+    },
+    {
+      "id": "smoke-barrage",
+      "name": "Smoke Barrage",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 86,
+      "slayerLevel": null,
+      "xp": 48,
+      "members": true,
+      "maxHit": 27,
+      "maxHitTop": 27,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 4
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Smoke Barrage"
+    },
+    {
+      "id": "shadow-barrage",
+      "name": "Shadow Barrage",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 88,
+      "slayerLevel": null,
+      "xp": 49,
+      "members": true,
+      "maxHit": 28,
+      "maxHitTop": 28,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 4
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "48"
+        }
+      ],
+      "wikiPage": "Shadow Barrage"
+    },
+    {
+      "id": "annakarl-teleport",
+      "name": "Annakarl Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 100,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Annakarl Teleport"
+    },
+    {
+      "id": "blood-barrage",
+      "name": "Blood Barrage",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 92,
+      "slayerLevel": null,
+      "xp": 51,
+      "members": true,
+      "maxHit": 29,
+      "maxHitTop": 29,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 4
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Blood Barrage"
+    },
+    {
+      "id": "ice-barrage",
+      "name": "Ice Barrage",
+      "spellbook": "ancient",
+      "type": "combat",
+      "level": 94,
+      "slayerLevel": null,
+      "xp": 52,
+      "members": true,
+      "maxHit": 30,
+      "maxHitTop": 30,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 4
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 6
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ice Barrage"
+    },
+    {
+      "id": "ghorrock-teleport",
+      "name": "Ghorrock Teleport",
+      "spellbook": "ancient",
+      "type": "teleport",
+      "level": 96,
+      "slayerLevel": null,
+      "xp": 106,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ghorrock Teleport"
+    },
+    {
+      "id": "lunar-home-teleport",
+      "name": "Lunar Home Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 0,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lunar Home Teleport"
+    },
+    {
+      "id": "bake-pie",
+      "name": "Bake Pie",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 65,
+      "slayerLevel": null,
+      "xp": 60,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Bake Pie"
+    },
+    {
+      "id": "geomancy",
+      "name": "Geomancy",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 65,
+      "slayerLevel": null,
+      "xp": 60,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 8
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Geomancy"
+    },
+    {
+      "id": "cure-plant",
+      "name": "Cure Plant",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 60,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "xp",
+          "says": "87"
+        }
+      ],
+      "wikiPage": "Cure Plant"
+    },
+    {
+      "id": "monster-examine",
+      "name": "Monster Examine",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 61,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Monster Examine"
+    },
+    {
+      "id": "astral-contact",
+      "name": "Astral Contact",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 67,
+      "slayerLevel": null,
+      "xp": 63,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 2
+        },
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Astral Contact"
+    },
+    {
+      "id": "cure-other",
+      "name": "Cure Other",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 68,
+      "slayerLevel": null,
+      "xp": 65,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Cure Other"
+    },
+    {
+      "id": "humidify",
+      "name": "Humidify",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 68,
+      "slayerLevel": null,
+      "xp": 65,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Humidify"
+    },
+    {
+      "id": "moonclan-teleport",
+      "name": "Moonclan Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 69,
+      "slayerLevel": null,
+      "xp": 66,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Moonclan Teleport"
+    },
+    {
+      "id": "tele-group-moonclan",
+      "name": "Tele Group Moonclan",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 70,
+      "slayerLevel": null,
+      "xp": 67,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 4
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Moonclan"
+    },
+    {
+      "id": "cure-me",
+      "name": "Cure Me",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 71,
+      "slayerLevel": null,
+      "xp": 69,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Cure Me"
+    },
+    {
+      "id": "hunter-kit-spell",
+      "name": "Hunter Kit",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 71,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Hunter Kit (spell)"
+    },
+    {
+      "id": "ourania-teleport",
+      "name": "Ourania Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 71,
+      "slayerLevel": null,
+      "xp": 69,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 6
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ourania Teleport"
+    },
+    {
+      "id": "waterbirth-teleport",
+      "name": "Waterbirth Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 72,
+      "slayerLevel": null,
+      "xp": 71,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Waterbirth Teleport"
+    },
+    {
+      "id": "tele-group-waterbirth",
+      "name": "Tele Group Waterbirth",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 73,
+      "slayerLevel": null,
+      "xp": 72,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Waterbirth"
+    },
+    {
+      "id": "cure-group",
+      "name": "Cure Group",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 74,
+      "slayerLevel": null,
+      "xp": 74,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Cure Group"
+    },
+    {
+      "id": "barbarian-teleport",
+      "name": "Barbarian Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 75,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Barbarian Teleport"
+    },
+    {
+      "id": "stat-spy",
+      "name": "Stat Spy",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 75,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 5
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [
+        {
+          "page": "List of spells",
+          "field": "runes",
+          "says": "2 astral, 5 body, 1 cosmic"
+        },
+        {
+          "page": "Lunar spellbook",
+          "field": "runes",
+          "says": "2 astral, 5 body, 1 cosmic"
+        }
+      ],
+      "wikiPage": "Stat Spy"
+    },
+    {
+      "id": "spin-flax",
+      "name": "Spin Flax",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 75,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 5
+        },
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Spin Flax"
+    },
+    {
+      "id": "tele-group-barbarian",
+      "name": "Tele Group Barbarian",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 77,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 6
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Barbarian"
+    },
+    {
+      "id": "superglass-make",
+      "name": "Superglass Make",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 77,
+      "slayerLevel": null,
+      "xp": 78,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 10
+        },
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 6
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Superglass Make"
+    },
+    {
+      "id": "khazard-teleport",
+      "name": "Khazard Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 78,
+      "slayerLevel": null,
+      "xp": 80,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Khazard Teleport"
+    },
+    {
+      "id": "tan-leather",
+      "name": "Tan Leather",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 78,
+      "slayerLevel": null,
+      "xp": 81,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tan Leather"
+    },
+    {
+      "id": "dream",
+      "name": "Dream",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 79,
+      "slayerLevel": null,
+      "xp": 82,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 5
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Dream"
+    },
+    {
+      "id": "tele-group-khazard",
+      "name": "Tele Group Khazard",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 79,
+      "slayerLevel": null,
+      "xp": 81,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Khazard"
+    },
+    {
+      "id": "string-jewellery",
+      "name": "String Jewellery",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 80,
+      "slayerLevel": null,
+      "xp": 83,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "String Jewellery"
+    },
+    {
+      "id": "stat-restore-pot-share",
+      "name": "Stat Restore Pot Share",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 81,
+      "slayerLevel": null,
+      "xp": 84,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Stat Restore Pot Share"
+    },
+    {
+      "id": "magic-imbue",
+      "name": "Magic Imbue",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 82,
+      "slayerLevel": null,
+      "xp": 86,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 7
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 7
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Magic Imbue"
+    },
+    {
+      "id": "fertile-soil",
+      "name": "Fertile Soil",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 83,
+      "slayerLevel": null,
+      "xp": 87,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 15
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fertile Soil"
+    },
+    {
+      "id": "boost-potion-share",
+      "name": "Boost Potion Share",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 84,
+      "slayerLevel": null,
+      "xp": 88,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 12
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Boost Potion Share"
+    },
+    {
+      "id": "fishing-guild-teleport",
+      "name": "Fishing Guild Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 85,
+      "slayerLevel": null,
+      "xp": 89,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fishing Guild Teleport"
+    },
+    {
+      "id": "plank-make",
+      "name": "Plank Make",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 86,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 15
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Coins",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Plank Make"
+    },
+    {
+      "id": "tele-group-fishing-guild",
+      "name": "Tele Group Fishing Guild",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 86,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 14
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Fishing Guild"
+    },
+    {
+      "id": "catherby-teleport",
+      "name": "Catherby Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 87,
+      "slayerLevel": null,
+      "xp": 92,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Catherby Teleport"
+    },
+    {
+      "id": "tele-group-catherby",
+      "name": "Tele Group Catherby",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 88,
+      "slayerLevel": null,
+      "xp": 93,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 15
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Catherby"
+    },
+    {
+      "id": "ice-plateau-teleport",
+      "name": "Ice Plateau Teleport",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 89,
+      "slayerLevel": null,
+      "xp": 96,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ice Plateau Teleport"
+    },
+    {
+      "id": "recharge-dragonstone",
+      "name": "Recharge Dragonstone",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 89,
+      "slayerLevel": null,
+      "xp": 97.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Recharge Dragonstone"
+    },
+    {
+      "id": "tele-group-ice-plateau",
+      "name": "Tele Group Ice Plateau",
+      "spellbook": "lunar",
+      "type": "teleport",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 99,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 16
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Tele Group Ice Plateau"
+    },
+    {
+      "id": "energy-transfer",
+      "name": "Energy Transfer",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 91,
+      "slayerLevel": null,
+      "xp": 100,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Energy Transfer"
+    },
+    {
+      "id": "heal-other",
+      "name": "Heal Other",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 92,
+      "slayerLevel": null,
+      "xp": 101,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Heal Other"
+    },
+    {
+      "id": "vengeance-other",
+      "name": "Vengeance Other",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 93,
+      "slayerLevel": null,
+      "xp": 108,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Vengeance Other"
+    },
+    {
+      "id": "vengeance",
+      "name": "Vengeance",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 94,
+      "slayerLevel": null,
+      "xp": 112,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 4
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Vengeance"
+    },
+    {
+      "id": "heal-group",
+      "name": "Heal Group",
+      "spellbook": "lunar",
+      "type": "combat",
+      "level": 95,
+      "slayerLevel": null,
+      "xp": 124,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 4
+        },
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 3
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 6
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Heal Group"
+    },
+    {
+      "id": "spellbook-swap",
+      "name": "Spellbook Swap",
+      "spellbook": "lunar",
+      "type": "utility",
+      "level": 96,
+      "slayerLevel": null,
+      "xp": 130,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "Lunar Diplomacy",
+        "Dream Mentor"
+      ],
+      "runes": [
+        {
+          "item": "Astral rune",
+          "itemId": 9075,
+          "quantity": 3
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Spellbook Swap"
+    },
+    {
+      "id": "arceuus-home-teleport",
+      "name": "Arceuus Home Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 0,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Arceuus Home Teleport"
+    },
+    {
+      "id": "arceuus-library-teleport",
+      "name": "Arceuus Library Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 6,
+      "slayerLevel": null,
+      "xp": 9.5,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Arceuus Library Teleport"
+    },
+    {
+      "id": "basic-reanimation",
+      "name": "Basic Reanimation",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 16,
+      "slayerLevel": null,
+      "xp": 32,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Basic Reanimation"
+    },
+    {
+      "id": "draynor-manor-teleport",
+      "name": "Draynor Manor Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 17,
+      "slayerLevel": null,
+      "xp": 16,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "itemId": 555,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Draynor Manor Teleport"
+    },
+    {
+      "id": "battlefront-teleport",
+      "name": "Battlefront Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 23,
+      "slayerLevel": null,
+      "xp": 19,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Battlefront Teleport"
+    },
+    {
+      "id": "mind-altar-teleport",
+      "name": "Mind Altar Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 28,
+      "slayerLevel": null,
+      "xp": 22,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Mind Altar Teleport"
+    },
+    {
+      "id": "respawn-teleport",
+      "name": "Respawn Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 34,
+      "slayerLevel": null,
+      "xp": 27,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Respawn Teleport"
+    },
+    {
+      "id": "ghostly-grasp",
+      "name": "Ghostly Grasp",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 35,
+      "slayerLevel": null,
+      "xp": 22.5,
+      "members": true,
+      "maxHit": 12,
+      "maxHitTop": 12,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 4
+        },
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ghostly Grasp"
+    },
+    {
+      "id": "resurrect-lesser-ghost",
+      "name": "Resurrect Lesser Ghost",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 38,
+      "slayerLevel": null,
+      "xp": 55,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 10
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 2
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Lesser Ghost"
+    },
+    {
+      "id": "resurrect-lesser-skeleton",
+      "name": "Resurrect Lesser Skeleton",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 38,
+      "slayerLevel": null,
+      "xp": 55,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 10
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 2
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Lesser Skeleton"
+    },
+    {
+      "id": "resurrect-lesser-zombie",
+      "name": "Resurrect Lesser Zombie",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 38,
+      "slayerLevel": null,
+      "xp": 55,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 10
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Mind rune",
+          "itemId": 558,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 2
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Lesser Zombie"
+    },
+    {
+      "id": "salve-graveyard-teleport",
+      "name": "Salve Graveyard Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 40,
+      "slayerLevel": null,
+      "xp": 30,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Salve Graveyard Teleport"
+    },
+    {
+      "id": "adept-reanimation",
+      "name": "Adept Reanimation",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 41,
+      "slayerLevel": null,
+      "xp": 80,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Body rune",
+          "itemId": 559,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Adept Reanimation"
+    },
+    {
+      "id": "inferior-demonbane",
+      "name": "Inferior Demonbane",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 44,
+      "slayerLevel": null,
+      "xp": 27,
+      "members": true,
+      "maxHit": 16,
+      "maxHitTop": 16,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Inferior Demonbane"
+    },
+    {
+      "id": "shadow-veil",
+      "name": "Shadow Veil",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 47,
+      "slayerLevel": null,
+      "xp": 58,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 5
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 5
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Shadow Veil"
+    },
+    {
+      "id": "fenkenstrains-castle-teleport",
+      "name": "Fenkenstrain's Castle Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 48,
+      "slayerLevel": null,
+      "xp": 50,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Fenkenstrain's Castle Teleport"
+    },
+    {
+      "id": "dark-lure",
+      "name": "Dark Lure",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 50,
+      "slayerLevel": null,
+      "xp": 60,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Dark Lure"
+    },
+    {
+      "id": "skeletal-grasp",
+      "name": "Skeletal Grasp",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 56,
+      "slayerLevel": null,
+      "xp": 33,
+      "members": true,
+      "maxHit": 17,
+      "maxHitTop": 17,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Skeletal Grasp"
+    },
+    {
+      "id": "resurrect-superior-ghost",
+      "name": "Resurrect Superior Ghost",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 57,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 5
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 4
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Superior Ghost"
+    },
+    {
+      "id": "resurrect-superior-skeleton",
+      "name": "Resurrect Superior Skeleton",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 57,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 5
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 4
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Superior Skeleton"
+    },
+    {
+      "id": "resurrect-superior-zombie",
+      "name": "Resurrect Superior Zombie",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 57,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 5
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 4
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Superior Zombie"
+    },
+    {
+      "id": "mark-of-darkness",
+      "name": "Mark of Darkness",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 59,
+      "slayerLevel": null,
+      "xp": 70,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Mark of Darkness"
+    },
+    {
+      "id": "west-ardougne-teleport",
+      "name": "West Ardougne Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 61,
+      "slayerLevel": null,
+      "xp": 68,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "West Ardougne Teleport"
+    },
+    {
+      "id": "superior-demonbane",
+      "name": "Superior Demonbane",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 62,
+      "slayerLevel": null,
+      "xp": 36,
+      "members": true,
+      "maxHit": 23,
+      "maxHitTop": 23,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 5
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Superior Demonbane"
+    },
+    {
+      "id": "lesser-corruption",
+      "name": "Lesser Corruption",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 64,
+      "slayerLevel": null,
+      "xp": 75,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Lesser Corruption"
+    },
+    {
+      "id": "harmony-island-teleport",
+      "name": "Harmony Island Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 65,
+      "slayerLevel": null,
+      "xp": 74,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Harmony Island Teleport"
+    },
+    {
+      "id": "vile-vigour",
+      "name": "Vile Vigour",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 66,
+      "slayerLevel": null,
+      "xp": 76,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Air rune",
+          "itemId": 556,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Vile Vigour"
+    },
+    {
+      "id": "degrime",
+      "name": "Degrime",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 70,
+      "slayerLevel": null,
+      "xp": 83,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 4
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Degrime"
+    },
+    {
+      "id": "cemetery-teleport",
+      "name": "Cemetery Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 71,
+      "slayerLevel": null,
+      "xp": 82,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Cemetery Teleport"
+    },
+    {
+      "id": "expert-reanimation",
+      "name": "Expert Reanimation",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 72,
+      "slayerLevel": null,
+      "xp": 138,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 3
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Expert Reanimation"
+    },
+    {
+      "id": "ward-of-arceuus",
+      "name": "Ward of Arceuus",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 73,
+      "slayerLevel": null,
+      "xp": 83,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ward of Arceuus"
+    },
+    {
+      "id": "resurrect-greater-ghost",
+      "name": "Resurrect Greater Ghost",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 88,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 5
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 6
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Greater Ghost"
+    },
+    {
+      "id": "resurrect-greater-skeleton",
+      "name": "Resurrect Greater Skeleton",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 88,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 5
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 6
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Greater Skeleton"
+    },
+    {
+      "id": "resurrect-greater-zombie",
+      "name": "Resurrect Greater Zombie",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 76,
+      "slayerLevel": null,
+      "xp": 88,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 5
+        },
+        {
+          "item": "Cosmic rune",
+          "itemId": 564,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 10
+        }
+      ],
+      "alsoNeeds": [
+        {
+          "item": "Prayer points",
+          "quantity": 6
+        },
+        {
+          "item": "Book of the Dead",
+          "quantity": null
+        }
+      ],
+      "conflicts": [],
+      "wikiPage": "Resurrect Greater Zombie"
+    },
+    {
+      "id": "resurrect-crops",
+      "name": "Resurrect Crops",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 78,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 8
+        },
+        {
+          "item": "Earth rune",
+          "itemId": 557,
+          "quantity": 25
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 12
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 8
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Resurrect Crops"
+    },
+    {
+      "id": "undead-grasp",
+      "name": "Undead Grasp",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 79,
+      "slayerLevel": null,
+      "xp": 46.5,
+      "members": true,
+      "maxHit": 24,
+      "maxHitTop": 24,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 12
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Undead Grasp"
+    },
+    {
+      "id": "death-charge",
+      "name": "Death Charge",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 80,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Death Charge"
+    },
+    {
+      "id": "dark-demonbane",
+      "name": "Dark Demonbane",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 82,
+      "slayerLevel": null,
+      "xp": 43.5,
+      "members": true,
+      "maxHit": 30,
+      "maxHitTop": 30,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Fire rune",
+          "itemId": 554,
+          "quantity": 7
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Dark Demonbane"
+    },
+    {
+      "id": "barrows-teleport",
+      "name": "Barrows Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 83,
+      "slayerLevel": null,
+      "xp": 90,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Barrows Teleport"
+    },
+    {
+      "id": "demonic-offering",
+      "name": "Demonic Offering",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 84,
+      "slayerLevel": null,
+      "xp": 175,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 1
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Demonic Offering"
+    },
+    {
+      "id": "greater-corruption",
+      "name": "Greater Corruption",
+      "spellbook": "arceuus",
+      "type": "combat",
+      "level": 85,
+      "slayerLevel": null,
+      "xp": 95,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 3
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Greater Corruption"
+    },
+    {
+      "id": "ape-atoll-teleport-arceuus",
+      "name": "Ape Atoll Teleport",
+      "spellbook": "arceuus",
+      "type": "teleport",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 100,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 2
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 2
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Ape Atoll Teleport (Arceuus)"
+    },
+    {
+      "id": "master-reanimation",
+      "name": "Master Reanimation",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 90,
+      "slayerLevel": null,
+      "xp": 170,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 2
+        },
+        {
+          "item": "Nature rune",
+          "itemId": 561,
+          "quantity": 4
+        },
+        {
+          "item": "Soul rune",
+          "itemId": 566,
+          "quantity": 4
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Master Reanimation"
+    },
+    {
+      "id": "sinister-offering",
+      "name": "Sinister Offering",
+      "spellbook": "arceuus",
+      "type": "utility",
+      "level": 92,
+      "slayerLevel": null,
+      "xp": 180,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [
+        "A Kingdom Divided"
+      ],
+      "runes": [
+        {
+          "item": "Blood rune",
+          "itemId": 565,
+          "quantity": 1
+        },
+        {
+          "item": "Wrath rune",
+          "itemId": 21880,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Sinister Offering"
+    },
+    {
+      "id": "minigame-teleport",
+      "name": "Minigame Teleport",
+      "spellbook": "all",
+      "type": "teleport",
+      "level": 1,
+      "slayerLevel": null,
+      "xp": 0,
+      "members": false,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Minigame Teleport"
+    },
+    {
+      "id": "teleport-to-target",
+      "name": "Teleport to Target",
+      "spellbook": "all",
+      "type": "teleport",
+      "level": 85,
+      "slayerLevel": null,
+      "xp": 45,
+      "members": true,
+      "maxHit": null,
+      "maxHitTop": null,
+      "maxHitNote": null,
+      "quests": [],
+      "runes": [
+        {
+          "item": "Chaos rune",
+          "itemId": 562,
+          "quantity": 1
+        },
+        {
+          "item": "Death rune",
+          "itemId": 560,
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "itemId": 563,
+          "quantity": 1
+        }
+      ],
+      "alsoNeeds": [],
+      "conflicts": [],
+      "wikiPage": "Teleport to Target"
+    }
+  ]
+}

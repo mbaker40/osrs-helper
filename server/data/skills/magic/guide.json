@@ -1,0 +1,286 @@
+{
+  "skill": "magic",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 34,
+        "method": "Complete the early Magic quests",
+        "requirements": [
+          "Witch's Potion",
+          "Imp Catcher",
+          "The Grand Tree",
+          "Watchtower",
+          "Recipe for Disaster/Freeing the Lumbridge Guide",
+          "Agility 25",
+          "Cooking 40",
+          "Herblore 14",
+          "Mining 40",
+          "Thieving 15"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Start with the first two, which reach level 10, and do The Grand Tree before Watchtower, which needs level 15.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 34,
+        "toLevel": 43,
+        "method": "Enchant emerald bolts",
+        "requirements": [],
+        "xpPerHourLow": 74000,
+        "xpPerHourHigh": 74000,
+        "gpPerHour": -1886000,
+        "notes": "Use a staff of air and let each cast run through its ten sets of bolts.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Enchant_Crossbow_Bolt"
+      },
+      {
+        "fromLevel": 43,
+        "toLevel": 49,
+        "method": "Superheat iron ore",
+        "requirements": [
+          "Smithing 15"
+        ],
+        "xpPerHourLow": 90000,
+        "xpPerHourHigh": 100000,
+        "gpPerHour": -145350,
+        "notes": "Cast it beside a bank with a staff of fire; it also trains Smithing.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Superheat_Item"
+      },
+      {
+        "fromLevel": 49,
+        "toLevel": 55,
+        "method": "Enchant ruby bolts",
+        "requirements": [],
+        "xpPerHourLow": 118000,
+        "xpPerHourHigh": 118000,
+        "gpPerHour": -1558000,
+        "notes": "Use a staff of fire and let each cast run through its ten sets of bolts.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Enchant_Crossbow_Bolt"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 70,
+        "method": "High Level Alchemy with Camelot Teleport",
+        "requirements": [],
+        "xpPerHourLow": 144600,
+        "xpPerHourHigh": 144600,
+        "gpPerHour": null,
+        "notes": "Cast the alchemy, then the teleport straight after it, and repeat; the rate is the most the Wiki gives.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 94,
+        "method": "Ice Burst maniacal monkeys, stacking them",
+        "requirements": [
+          "Desert Treasure I",
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 250000,
+        "xpPerHourHigh": 310000,
+        "gpPerHour": null,
+        "notes": "In Kruk's Dungeon; the top rate needs constant stacking and magic damage gear above level 70.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 94,
+        "toLevel": 99,
+        "method": "Ice Barrage maniacal monkeys, stacking them",
+        "requirements": [
+          "Desert Treasure I",
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 320000,
+        "xpPerHourHigh": 400000,
+        "gpPerHour": null,
+        "notes": "In Kruk's Dungeon; the low figure is for standing still on auto-retaliate.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 10,
+        "method": "Complete Witch's Potion and Imp Catcher",
+        "requirements": [
+          "Witch's Potion",
+          "Imp Catcher"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Both quests are short and can be done at any level, for 1,200 XP in total.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 10,
+        "toLevel": 13,
+        "method": "Splash Earth Strike",
+        "requirements": [],
+        "xpPerHourLow": 11400,
+        "xpPerHourHigh": 11400,
+        "gpPerHour": -10800,
+        "notes": "Wear armour that takes your magic attack bonus to -64 or lower, and click once every 20 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Splashing/Guide"
+      },
+      {
+        "fromLevel": 13,
+        "toLevel": 35,
+        "method": "Fire Strike the Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 17500,
+        "xpPerHourHigh": 17500,
+        "gpPerHour": -18000,
+        "notes": "Autocast with a staff of fire in the Tlati Rainforest, and follow the crab every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 55,
+        "method": "Fire Bolt the Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 35000,
+        "xpPerHourHigh": 35000,
+        "gpPerHour": -145200,
+        "notes": "Autocast with a staff of fire in the Tlati Rainforest, and follow the crab every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 70,
+        "method": "High Level Alchemy",
+        "requirements": [],
+        "xpPerHourLow": 77025,
+        "xpPerHourHigh": 77025,
+        "gpPerHour": 699570,
+        "notes": "Needs a click per cast, but fits around other activities at 20,000 to 50,000 XP an hour.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/High_alching_profitable_free-to-play_items"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 94,
+        "method": "Ice Burst maniacal monkeys on auto-retaliate",
+        "requirements": [
+          "Desert Treasure I",
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 199700,
+        "xpPerHourHigh": 277800,
+        "gpPerHour": -937440,
+        "notes": "The range runs from no magic damage gear to the best; String Jewellery from level 80 is slower but needs only Lunar Diplomacy.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      },
+      {
+        "fromLevel": 94,
+        "toLevel": 99,
+        "method": "Ice Barrage maniacal monkeys on auto-retaliate",
+        "requirements": [
+          "Desert Treasure I",
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Light source"
+        ],
+        "xpPerHourLow": 269500,
+        "xpPerHourHigh": 390300,
+        "gpPerHour": -1623160,
+        "notes": "The range runs from no magic damage gear to the best; reset the monkeys' aggression every 10 minutes.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 10,
+        "method": "Complete Witch's Potion and Imp Catcher",
+        "requirements": [
+          "Witch's Potion",
+          "Imp Catcher"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No spell makes a profit before level 7, so start with these quests.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+      },
+      {
+        "fromLevel": 10,
+        "toLevel": 27,
+        "method": "Enchant sapphire rings",
+        "requirements": [],
+        "xpPerHourLow": 28000,
+        "xpPerHourHigh": 28000,
+        "gpPerHour": 545600,
+        "notes": "Use a staff of water and cast by hand; test a small batch before buying in bulk.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Enchanting_sapphire_rings"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 55,
+        "method": "Enchant jade amulets",
+        "requirements": [],
+        "xpPerHourLow": 59200,
+        "xpPerHourHigh": 59200,
+        "gpPerHour": 616000,
+        "notes": "Use a staff of air; they become amulets of chemistry, so test the price before buying in bulk.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Enchanting_jade_amulets"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 78,
+        "method": "High Level Alchemy on rune armour and weapons",
+        "requirements": [],
+        "xpPerHourLow": 77025,
+        "xpPerHourHigh": 77025,
+        "gpPerHour": 699570,
+        "notes": "Use a staff of fire; enchanting diamond ascension bolts from level 57 is faster but earns less.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/High_alching_profitable_free-to-play_items"
+      },
+      {
+        "fromLevel": 78,
+        "toLevel": 99,
+        "method": "Tan Leather on blue dragonhide",
+        "requirements": [
+          "Lunar Diplomacy",
+          "Hard Fremennik Diary"
+        ],
+        "xpPerHourLow": 129600,
+        "xpPerHourHigh": 129600,
+        "gpPerHour": 2384000,
+        "notes": "Use a staff of fire; without the diary, Plank Make from level 86 needs Dream Mentor and earns less.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Casting_Tan_Leather"
+      }
+    ]
+  }
+}
