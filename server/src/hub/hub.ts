@@ -62,6 +62,9 @@ import type {
   FletchingBowsSnapshot,
   FletchingProjectilesSnapshot,
   FletchingValeTotemsSnapshot,
+  ThievingPickpocketingSnapshot,
+  ThievingPlunderSnapshot,
+  ThievingStallsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -135,6 +138,9 @@ export interface SnapshotLoaders {
   loadFletchingBows(): MaybePromise<FletchingBowsSnapshot | null>;
   loadFletchingProjectiles(): MaybePromise<FletchingProjectilesSnapshot | null>;
   loadFletchingValeTotems(): MaybePromise<FletchingValeTotemsSnapshot | null>;
+  loadThievingPickpocketing(): MaybePromise<ThievingPickpocketingSnapshot | null>;
+  loadThievingStalls(): MaybePromise<ThievingStallsSnapshot | null>;
+  loadThievingPlunder(): MaybePromise<ThievingPlunderSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

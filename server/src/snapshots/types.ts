@@ -2229,3 +2229,169 @@ export interface FletchingValeTotemsSnapshot {
   tiers: ValeTotemTierRow[];
   rewards: ValeTotemRewardRow[];
 }
+
+/* ---------- Thieving unique tabs (written by `pnpm sync:thieving`, never by hand) ---------- */
+
+/** One thieving `{{DropsLineSkill}}` line of a target's, stall's or chest's page. */
+export interface ThievingLootRow {
+  name: string;
+  itemId: number | null;
+  quantityMin: number;
+  quantityMax: number;
+  noted: boolean;
+  /** As the Wiki writes it: "105/128", "Always", "Varies". */
+  rarity: string;
+  /** The second rate of a line that has two (Master Farmer seeds scale with Farming). */
+  altRarity: string | null;
+  /** The rate as one in N. Null when the Wiki gives no figure. */
+  oneIn: number | null;
+  /** Which version of the page's loot it belongs to, e.g. "Hard Wilderness Diary". Often empty. */
+  version: string;
+}
+
+/** What the Wiki's success charts compare. `cape-diary` needs the Thieving cape (level 99). */
+export type ThievingBonus = 'none' | 'gloves' | 'diary' | 'cape-diary';
+
+/** One line of a page's pickpocket success chart: the chance out of 256 at levels 1 and 99. */
+export interface ThievingSuccessCurve {
+  bonus: ThievingBonus;
+  low: number;
+  high: number;
+}
+
+/** One NPC of the "Thievable NPCs" table; NPCs sharing a row get one entry each. */
+export interface ThievingTargetRow {
+  id: string;
+  name: string;
+  wikiPage: string;
+  level: number;
+  xp: number;
+  damageMin: number;
+  damageMax: number;
+  /** Null when the NPC's page gives no stun time. */
+  stunSeconds: number | null;
+  /**
+   * The table's "100% success lvl", which counts the Ardougne Diary bonus: `level` with a
+   * level, `always-can-fail` for N/A, `unknown` when the Wiki says so.
+   */
+  neverFails: 'level' | 'always-can-fail' | 'unknown';
+  neverFailsLevel: number | null;
+  /** Empty when the page has no pickpocket chart. */
+  curves: ThievingSuccessCurve[];
+  /** Coins from one pickpocket, only when coins are all it ever gives. */
+  coins: number | null;
+  loot: ThievingLootRow[];
+  locations: string[];
+  /** Quests and items the table's notes call for. */
+  requirements: string[];
+  /** Found only in the Wilderness. */
+  wilderness: boolean;
+  note: string;
+}
+
+/** Equipment, a spell or a diary that helps with pickpocketing. */
+export interface ThievingHelpRow {
+  id: string;
+  name: string;
+  wikiPage: string;
+  /** Added chance of success, in percent. */
+  successPercent: number | null;
+  /** Chance to avoid the stun and damage after a failure, in percent. */
+  avoidStunPercent: number | null;
+  doubleLoot: boolean;
+  needs: string;
+}
+
+export interface ThievingPickpocketingSnapshot {
+  skill: 'thieving';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  targets: ThievingTargetRow[];
+  help: ThievingHelpRow[];
+}
+
+export type ThievingStealKind = 'stall' | 'chest' | 'door';
+
+/** One row of the "Thievable stalls", "Thievable chests" or "Pickable doors" table. */
+export interface ThievingStealRow {
+  id: string;
+  kind: ThievingStealKind;
+  name: string;
+  wikiPage: string;
+  level: number;
+  xp: number;
+  /** Null for doors, and for a chest whose respawn the Wiki does not know. */
+  respawnSeconds: number | null;
+  respawnNote: string;
+  /** Stalls only: the Wiki's calculated rate. */
+  xpPerHour: number | null;
+  xpPerHourNote: string;
+  locations: string[];
+  /** Quests, levels and tools. */
+  requirements: string[];
+  /** Whether all, some or none of the places are in the Wilderness. */
+  wilderness: 'all' | 'some' | 'none';
+  loot: ThievingLootRow[];
+}
+
+export interface ThievingStallsSnapshot {
+  skill: 'thieving';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  rows: ThievingStealRow[];
+}
+
+export interface ThievingPlunderRoom {
+  room: number;
+  level: number;
+  urns: number;
+  urnXp: number;
+  /** No XP when a scarab swarm appears. */
+  chestXp: number;
+  /** Null in the last room. Halved with a lockpick. */
+  doorXp: number | null;
+  /** Strength XP, not Thieving. */
+  sarcophagusStrengthXp: number;
+  /** One in N, the same for the chest and the sarcophagus. */
+  sceptreOneIn: number;
+}
+
+/** Sceptre odds for a whole run at a level range, as one in N. */
+export interface ThievingSceptreRun {
+  levelFrom: number;
+  levelTo: number;
+  everything: number;
+  /** Every chest, and sarcophagi from room 4 on. */
+  skipEarlySarcophagi: number;
+  chestsOnly: number;
+}
+
+export interface ThievingArtefactRow {
+  id: string;
+  name: string;
+  itemId: number | null;
+  wikiPage: string;
+  roomFrom: number;
+  roomTo: number;
+  /** Coins Simon Templeton pays. */
+  templetonPrice: number;
+}
+
+export interface ThievingPlunderSnapshot {
+  skill: 'thieving';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  minutesPerRun: number;
+  spearTrapXp: number;
+  /** For XP, the Wiki loots golden chests from this room on. */
+  chestsFromRoom: number;
+  /** Seconds the Wiki says to keep for the last room. */
+  lastRoomSeconds: number;
+  /** "up to" rates the page states, by level. */
+  rates: { level: number; xpPerHour: number }[];
+  rooms: ThievingPlunderRoom[];
+  sceptreRuns: ThievingSceptreRun[];
+  artefacts: ThievingArtefactRow[];
+  /** The collection log item. The tick saved in players' browsers is `pyramid-plunder-<id>`. */
+  unique: { id: string; name: string; itemId: number | null; wikiPage: string };
+}

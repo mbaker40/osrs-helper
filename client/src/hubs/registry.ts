@@ -120,5 +120,18 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'projectiles', label: 'Projectiles', load: () => import('./fletching/ProjectilesTab') },
     { id: 'vale-totems', label: 'Vale Totems', load: () => import('./fletching/ValeTotemsTab') },
   ],
+  thieving: [
+    {
+      id: 'pickpocketing',
+      label: 'Pickpocketing',
+      load: () => import('./thieving/PickpocketingTab'),
+    },
+    { id: 'stalls', label: 'Stalls and chests', load: () => import('./thieving/StallsTab') },
+    {
+      id: 'pyramid-plunder',
+      label: 'Pyramid Plunder',
+      load: () => import('./thieving/PyramidPlunderTab'),
+    },
+  ],
   // hub-registry:insert
 };

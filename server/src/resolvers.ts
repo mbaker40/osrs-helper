@@ -24,6 +24,7 @@ import { SLAYER_DATA_INFO, slayerHub } from './skills/slayer/index.js';
 import { CRAFTING_DATA_INFO, craftingHub } from './skills/crafting/index.js';
 import { FLETCHING_DATA_INFO, fletchingHub } from './skills/fletching/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
+import { THIEVING_DATA_INFO, thievingHub } from './skills/thieving/index.js';
 import {
   FIREMAKING_DATA_INFO,
   firemakingHub,
@@ -92,6 +93,7 @@ export const resolvers: Resolvers = {
         ...SLAYER_DATA_INFO.notes,
         ...CRAFTING_DATA_INFO.notes,
         ...FLETCHING_DATA_INFO.notes,
+        ...THIEVING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -114,6 +116,7 @@ export const resolvers: Resolvers = {
     slayerHub: (_p, _a, ctx) => slayerHub(ctx.snapshots),
     craftingHub: (_p, _a, ctx) => craftingHub(ctx.snapshots),
     fletchingHub: (_p, _a, ctx) => fletchingHub(ctx.snapshots),
+    thievingHub: (_p, _a, ctx) => thievingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -335,6 +338,18 @@ export const resolvers: Resolvers = {
   ValeTotem: {
     logPrice: async (t, _a, ctx) =>
       t.logItemId == null ? null : (await ctx.sources.prices.book()).byId(t.logItemId),
+  },
+  ThievingLoot: {
+    price: async (l, _a, ctx) =>
+      l.itemId == null ? null : (await ctx.sources.prices.book()).byId(l.itemId),
+  },
+  ThievingArtefact: {
+    price: async (a, _a, ctx) =>
+      a.itemId == null ? null : (await ctx.sources.prices.book()).byId(a.itemId),
+  },
+  ThievingPlunderUnique: {
+    price: async (u, _a, ctx) =>
+      u.itemId == null ? null : (await ctx.sources.prices.book()).byId(u.itemId),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

@@ -1,0 +1,292 @@
+{
+  "skill": "thieving",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 42,
+        "method": "Do the 14 Thieving XP quests",
+        "requirements": [
+          "Biohazard",
+          "Hazeel Cult",
+          "Fight Arena",
+          "Tower of Life",
+          "Tribal Totem",
+          "The Queen of Thieves",
+          "The Giant Dwarf",
+          "Death to the Dorgeshuun",
+          "The Golem",
+          "Creature of Fenkenstrain",
+          "Twilight's Promise",
+          "Ethically Acquired Antiquities",
+          "The Feud",
+          "Death on the Isle"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The first five give 7,200 XP and take you to level 24, and the other nine give 41,500 XP.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 42,
+        "toLevel": 45,
+        "method": "Loot the Aldarin Villas chests",
+        "requirements": [
+          "Children of the Sun",
+          "Lockpick",
+          "Stamina or super energy potions"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 50000,
+        "gpPerHour": null,
+        "notes": "Use the chest in the western villa, which has the shortest run back after a failure.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 49,
+        "method": "Blackjack bearded Pollnivnian bandits",
+        "requirements": [
+          "The Feud (partial)",
+          "Blackjack",
+          "Saradomin brews"
+        ],
+        "xpPerHourLow": 80000,
+        "xpPerHourHigh": 103000,
+        "gpPerHour": null,
+        "notes": "Lure one into an empty house, knock it out and pickpocket it twice.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 49,
+        "toLevel": 65,
+        "method": "Steal artefacts in Port Piscarilius",
+        "requirements": [
+          "The Queen of Thieves",
+          "Lockpick",
+          "Kharedst's memoirs",
+          "Stamina potions"
+        ],
+        "xpPerHourLow": 150000,
+        "xpPerHourHigh": 186000,
+        "gpPerHour": null,
+        "notes": "Lure the two guards off the bridges first, then teleport to each house with the memoirs.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 84,
+        "method": "Blackjack Menaphite Thugs",
+        "requirements": [
+          "The Feud (partial)",
+          "Blackjack",
+          "Saradomin brews"
+        ],
+        "xpPerHourLow": 230000,
+        "xpPerHourHigh": 252000,
+        "gpPerHour": null,
+        "notes": "They are in the southern part of Pollnivneach, and this is very click-intensive.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 99,
+        "method": "Loot the Rogues' Castle chests",
+        "requirements": [
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 280000,
+        "xpPerHourHigh": 290000,
+        "gpPerHour": null,
+        "notes": "This is deep multi-combat Wilderness, so turn on Protect from Melee and bring only what you can lose.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 5,
+        "method": "Pick the locked door in East Ardougne",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "There is no AFK method this early, but failing here does no damage.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 5,
+        "toLevel": 25,
+        "method": "Steal from East Ardougne's eastern bakery stall",
+        "requirements": [],
+        "xpPerHourLow": 13700,
+        "xpPerHourHigh": 19200,
+        "gpPerHour": null,
+        "notes": "Stand under the baker so the guards cannot see you, and drop the loot.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 25,
+        "toLevel": 50,
+        "method": "Steal from the Hosidius fruit stalls",
+        "requirements": [],
+        "xpPerHourLow": 34200,
+        "xpPerHourHigh": 42750,
+        "gpPerHour": null,
+        "notes": "Use the two stalls in the easternmost house near the beach, and drop the fruit.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 70,
+        "method": "Steal valuables in Civitas illa Fortis",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 72000,
+        "xpPerHourHigh": 93000,
+        "gpPerHour": 110000,
+        "notes": "Rates leave out the time spent pickpocketing house keys from wealthy citizens.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 99,
+        "method": "Steal valuables in Civitas illa Fortis",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 93000,
+        "xpPerHourHigh": 105000,
+        "gpPerHour": 110000,
+        "notes": "Rates leave out the time spent pickpocketing house keys from wealthy citizens.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 24,
+        "method": "Do five Thieving XP quests",
+        "requirements": [
+          "Biohazard",
+          "Hazeel Cult",
+          "Fight Arena",
+          "Tower of Life",
+          "Tribal Totem"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No method makes money this early, so take the 7,200 XP from quests.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Thieving_training"
+      },
+      {
+        "fromLevel": 24,
+        "toLevel": 38,
+        "method": "Steal and bank silk from stalls",
+        "requirements": [],
+        "xpPerHourLow": 14400,
+        "xpPerHourHigh": 14400,
+        "gpPerHour": 7200,
+        "notes": "Steal from the northern silk stall in East Ardougne and bank at the south bank.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Stealing_from_silk_stalls"
+      },
+      {
+        "fromLevel": 38,
+        "toLevel": 50,
+        "method": "Pickpocket Master Farmers",
+        "requirements": [],
+        "xpPerHourLow": 27474,
+        "xpPerHourHigh": 34609,
+        "gpPerHour": null,
+        "notes": "The Wiki puts profit at 94,828 GP/hr at level 38, rising with level.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Pickpocketing_master_farmers"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 70,
+        "method": "Steal valuables in Civitas illa Fortis",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 72000,
+        "xpPerHourHigh": 93000,
+        "gpPerHour": 141995,
+        "notes": "The profit assumes Gladiator rank at the Fortis Colosseum.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Stealing_valuables"
+      },
+      {
+        "fromLevel": 70,
+        "toLevel": 82,
+        "method": "Pickpocket Paladins in East Ardougne",
+        "requirements": [
+          "Ardougne Diary (medium)",
+          "Rogue equipment",
+          "Dodgy necklaces"
+        ],
+        "xpPerHourLow": 96871,
+        "xpPerHourHigh": 173811,
+        "gpPerHour": 638288,
+        "notes": "The profit and top XP rate assume level 99, with about 343,000 GP/hr at level 70.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Pickpocketing_paladins"
+      },
+      {
+        "fromLevel": 82,
+        "toLevel": 85,
+        "method": "Pickpocket vyres in Darkmeyer",
+        "requirements": [
+          "Sins of the Father",
+          "A Kingdom Divided",
+          "Magic 47",
+          "Ardougne Diary (hard)",
+          "Rogue equipment",
+          "Dodgy necklaces"
+        ],
+        "xpPerHourLow": 120000,
+        "xpPerHourHigh": 180000,
+        "gpPerHour": 2797250,
+        "notes": "The profit assumes level 99, with about 1,830,000 GP/hr at level 82.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Pickpocketing_vyres"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Pickpocket elves in Prifddinas",
+        "requirements": [
+          "Song of the Elves",
+          "A Kingdom Divided",
+          "Magic 47",
+          "Ardougne Diary (hard)",
+          "Rogue equipment",
+          "Dodgy necklaces"
+        ],
+        "xpPerHourLow": 141673,
+        "xpPerHourHigh": 197848,
+        "gpPerHour": 3756514,
+        "notes": "The profit and top XP rate assume level 99 with a Thieving cape, with about 2,850,000 GP/hr at level 85.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Pickpocketing_elves"
+      }
+    ]
+  }
+}

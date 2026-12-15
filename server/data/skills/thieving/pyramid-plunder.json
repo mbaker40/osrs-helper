@@ -1,0 +1,257 @@
+{
+  "skill": "thieving",
+  "syncedAt": "2026-12-15T23:44:50.746Z",
+  "sources": [
+    {
+      "label": "Pyramid Plunder",
+      "url": "https://oldschool.runescape.wiki/w/Pyramid_Plunder?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "minutesPerRun": 5,
+  "spearTrapXp": 10,
+  "chestsFromRoom": 4,
+  "lastRoomSeconds": 90,
+  "rates": [
+    {
+      "level": 71,
+      "xpPerHour": 120000
+    },
+    {
+      "level": 91,
+      "xpPerHour": 275000
+    }
+  ],
+  "rooms": [
+    {
+      "room": 1,
+      "level": 21,
+      "urns": 13,
+      "urnXp": 60,
+      "chestXp": 40,
+      "doorXp": 40,
+      "sarcophagusStrengthXp": 20,
+      "sceptreOneIn": 4200
+    },
+    {
+      "room": 2,
+      "level": 31,
+      "urns": 13,
+      "urnXp": 90,
+      "chestXp": 60,
+      "doorXp": 60,
+      "sarcophagusStrengthXp": 30,
+      "sceptreOneIn": 2800
+    },
+    {
+      "room": 3,
+      "level": 41,
+      "urns": 12,
+      "urnXp": 150,
+      "chestXp": 100,
+      "doorXp": 100,
+      "sarcophagusStrengthXp": 50,
+      "sceptreOneIn": 1600
+    },
+    {
+      "room": 4,
+      "level": 51,
+      "urns": 13,
+      "urnXp": 215,
+      "chestXp": 140,
+      "doorXp": 140,
+      "sarcophagusStrengthXp": 70,
+      "sceptreOneIn": 950
+    },
+    {
+      "room": 5,
+      "level": 61,
+      "urns": 13,
+      "urnXp": 300,
+      "chestXp": 200,
+      "doorXp": 200,
+      "sarcophagusStrengthXp": 100,
+      "sceptreOneIn": 800
+    },
+    {
+      "room": 6,
+      "level": 71,
+      "urns": 13,
+      "urnXp": 450,
+      "chestXp": 300,
+      "doorXp": 300,
+      "sarcophagusStrengthXp": 150,
+      "sceptreOneIn": 750
+    },
+    {
+      "room": 7,
+      "level": 81,
+      "urns": 13,
+      "urnXp": 675,
+      "chestXp": 450,
+      "doorXp": 450,
+      "sarcophagusStrengthXp": 225,
+      "sceptreOneIn": 650
+    },
+    {
+      "room": 8,
+      "level": 91,
+      "urns": 13,
+      "urnXp": 825,
+      "chestXp": 550,
+      "doorXp": null,
+      "sarcophagusStrengthXp": 275,
+      "sceptreOneIn": 650
+    }
+  ],
+  "sceptreRuns": [
+    {
+      "levelFrom": 21,
+      "levelTo": 30,
+      "everything": 2100,
+      "skipEarlySarcophagi": 4200,
+      "chestsOnly": 4200
+    },
+    {
+      "levelFrom": 31,
+      "levelTo": 40,
+      "everything": 840,
+      "skipEarlySarcophagi": 1680,
+      "chestsOnly": 1680
+    },
+    {
+      "levelFrom": 41,
+      "levelTo": 50,
+      "everything": 410,
+      "skipEarlySarcophagi": 820,
+      "chestsOnly": 820
+    },
+    {
+      "levelFrom": 51,
+      "levelTo": 60,
+      "everything": 220,
+      "skipEarlySarcophagi": 301,
+      "chestsOnly": 440
+    },
+    {
+      "levelFrom": 61,
+      "levelTo": 70,
+      "everything": 142,
+      "skipEarlySarcophagi": 172,
+      "chestsOnly": 284
+    },
+    {
+      "levelFrom": 71,
+      "levelTo": 80,
+      "everything": 103,
+      "skipEarlySarcophagi": 118,
+      "chestsOnly": 206
+    },
+    {
+      "levelFrom": 81,
+      "levelTo": 90,
+      "everything": 78.5,
+      "skipEarlySarcophagi": 87,
+      "chestsOnly": 157
+    },
+    {
+      "levelFrom": 91,
+      "levelTo": 99,
+      "everything": 63.5,
+      "skipEarlySarcophagi": 69,
+      "chestsOnly": 126
+    }
+  ],
+  "artefacts": [
+    {
+      "id": "ivory-comb",
+      "name": "Ivory comb",
+      "wikiPage": "Ivory comb",
+      "roomFrom": 1,
+      "roomTo": 2,
+      "templetonPrice": 50,
+      "itemId": 9026
+    },
+    {
+      "id": "pottery-scarab",
+      "name": "Pottery scarab",
+      "wikiPage": "Pottery scarab",
+      "roomFrom": 1,
+      "roomTo": 1,
+      "templetonPrice": 75,
+      "itemId": 9032
+    },
+    {
+      "id": "pottery-statuette",
+      "name": "Pottery statuette",
+      "wikiPage": "Pottery statuette",
+      "roomFrom": 1,
+      "roomTo": 3,
+      "templetonPrice": 100,
+      "itemId": 9036
+    },
+    {
+      "id": "stone-seal",
+      "name": "Stone seal",
+      "wikiPage": "Stone seal",
+      "roomFrom": 1,
+      "roomTo": 5,
+      "templetonPrice": 150,
+      "itemId": 9042
+    },
+    {
+      "id": "stone-scarab",
+      "name": "Stone scarab",
+      "wikiPage": "Stone scarab",
+      "roomFrom": 1,
+      "roomTo": 7,
+      "templetonPrice": 175,
+      "itemId": 9030
+    },
+    {
+      "id": "stone-statuette",
+      "name": "Stone statuette",
+      "wikiPage": "Stone statuette",
+      "roomFrom": 1,
+      "roomTo": 8,
+      "templetonPrice": 200,
+      "itemId": 9038
+    },
+    {
+      "id": "gold-seal",
+      "name": "Gold seal",
+      "wikiPage": "Gold seal",
+      "roomFrom": 3,
+      "roomTo": 8,
+      "templetonPrice": 750,
+      "itemId": 9040
+    },
+    {
+      "id": "golden-scarab",
+      "name": "Golden scarab",
+      "wikiPage": "Golden scarab",
+      "roomFrom": 5,
+      "roomTo": 8,
+      "templetonPrice": 1000,
+      "itemId": 9028
+    },
+    {
+      "id": "golden-statuette",
+      "name": "Golden statuette",
+      "wikiPage": "Golden statuette",
+      "roomFrom": 7,
+      "roomTo": 8,
+      "templetonPrice": 1250,
+      "itemId": 9034
+    }
+  ],
+  "unique": {
+    "id": "pharaohs-sceptre",
+    "name": "Pharaoh's sceptre (uncharged)",
+    "wikiPage": "Pharaoh's sceptre",
+    "itemId": 26945
+  }
+}

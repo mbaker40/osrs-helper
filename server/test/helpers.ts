@@ -82,6 +82,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadFletchingBows: () => null,
   loadFletchingProjectiles: () => null,
   loadFletchingValeTotems: () => null,
+  loadThievingPickpocketing: () => null,
+  loadThievingStalls: () => null,
+  loadThievingPlunder: () => null,
   listSnapshots: () => [],
   ...over,
 });

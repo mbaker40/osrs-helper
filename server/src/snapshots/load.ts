@@ -40,6 +40,9 @@ import {
   type FletchingBowsSnapshot,
   type FletchingProjectilesSnapshot,
   type FletchingValeTotemsSnapshot,
+  type ThievingPickpocketingSnapshot,
+  type ThievingPlunderSnapshot,
+  type ThievingStallsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -301,6 +304,18 @@ export function loadFletchingProjectiles(): FletchingProjectilesSnapshot | null 
 
 export function loadFletchingValeTotems(): FletchingValeTotemsSnapshot | null {
   return read<FletchingValeTotemsSnapshot>('skills/fletching/vale-totems.json');
+}
+
+export function loadThievingPickpocketing(): ThievingPickpocketingSnapshot | null {
+  return read<ThievingPickpocketingSnapshot>('skills/thieving/pickpocketing.json');
+}
+
+export function loadThievingStalls(): ThievingStallsSnapshot | null {
+  return read<ThievingStallsSnapshot>('skills/thieving/stalls.json');
+}
+
+export function loadThievingPlunder(): ThievingPlunderSnapshot | null {
+  return read<ThievingPlunderSnapshot>('skills/thieving/pyramid-plunder.json');
 }
 
 export interface SnapshotInfo {
@@ -625,6 +640,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/fletching/vale-totems',
       syncedAt: vale.syncedAt,
       rows: vale.tiers.length + vale.rewards.length,
+    });
+  const pickpockets = loadThievingPickpocketing();
+  if (pickpockets)
+    out.push({
+      name: 'skills/thieving/pickpocketing',
+      syncedAt: pickpockets.syncedAt,
+      rows: pickpockets.targets.length,
+    });
+  const steals = loadThievingStalls();
+  if (steals)
+    out.push({
+      name: 'skills/thieving/stalls',
+      syncedAt: steals.syncedAt,
+      rows: steals.rows.length,
+    });
+  const plunder = loadThievingPlunder();
+  if (plunder)
+    out.push({
+      name: 'skills/thieving/pyramid-plunder',
+      syncedAt: plunder.syncedAt,
+      rows: plunder.rooms.length + plunder.artefacts.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

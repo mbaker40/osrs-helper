@@ -1955,6 +1955,8 @@ export type Query = {
   smithingHub: SmithingHub;
   /** Strength unique tab: the max hit calculator's numbers. */
   strengthHub: StrengthHub;
+  /** Thieving unique tabs: pickpocket targets, stalls and chests, and Pyramid Plunder. */
+  thievingHub: ThievingHub;
   /** Woodcutting unique tabs: axes, the Forestry shop and trees. */
   woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
@@ -3012,6 +3014,200 @@ export type TemporossRate = {
   xpPerHour: TemporossHarpoonXp;
 };
 
+export type ThievingArtefact = {
+  __typename?: 'ThievingArtefact';
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  roomFrom: Scalars['Int']['output'];
+  roomTo: Scalars['Int']['output'];
+  /** Coins Simon Templeton pays. */
+  templetonPrice: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ThievingHelp = {
+  __typename?: 'ThievingHelp';
+  /** Percent chance to avoid the stun and damage of a failure. */
+  avoidStunPercent?: Maybe<Scalars['Int']['output']>;
+  doubleLoot: Scalars['Boolean']['output'];
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  needs: Scalars['String']['output'];
+  /** Percent added to the chance of success. */
+  successPercent?: Maybe<Scalars['Int']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ThievingHub = {
+  __typename?: 'ThievingHub';
+  pickpocketing: ThievingPickpocketing;
+  pyramidPlunder: ThievingPyramidPlunder;
+  stalls: ThievingStalls;
+};
+
+export type ThievingLoot = {
+  __typename?: 'ThievingLoot';
+  /** The other end of a rate that varies. */
+  altRarity?: Maybe<Scalars['String']['output']>;
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  noted: Scalars['Boolean']['output'];
+  /** One in this many. Null when the Wiki gives no figure. */
+  oneIn?: Maybe<Scalars['Float']['output']>;
+  /** Latest Grand Exchange price. Null when it is not sold there. */
+  price?: Maybe<ItemPrice>;
+  quantityMax: Scalars['Int']['output'];
+  quantityMin: Scalars['Int']['output'];
+  /** As the Wiki writes it, e.g. 105/128 or Always. */
+  rarity: Scalars['String']['output'];
+  /** Which version of the loot it is in, e.g. Hard Wilderness Diary. Empty when there is only one. */
+  version: Scalars['String']['output'];
+};
+
+export type ThievingPickpocketing = {
+  __typename?: 'ThievingPickpocketing';
+  /** Equipment, a spell and diaries that help. */
+  help: Array<ThievingHelp>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:thieving` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** In the Wiki's order, lowest level first. */
+  targets: Array<ThievingTarget>;
+};
+
+export type ThievingPlunderRate = {
+  __typename?: 'ThievingPlunderRate';
+  level: Scalars['Int']['output'];
+  xpPerHour: Scalars['Int']['output'];
+};
+
+export type ThievingPlunderRoom = {
+  __typename?: 'ThievingPlunderRoom';
+  /** None is given when a scarab swarm appears. */
+  chestXp: Scalars['Float']['output'];
+  /** Halved with a lockpick. Null in the last room. */
+  doorXp?: Maybe<Scalars['Float']['output']>;
+  level: Scalars['Int']['output'];
+  room: Scalars['Int']['output'];
+  /** Strength XP, not Thieving. */
+  sarcophagusStrengthXp: Scalars['Float']['output'];
+  /** Sceptre odds, one in this many, for the chest and the sarcophagus alike. */
+  sceptreOneIn: Scalars['Float']['output'];
+  urnXp: Scalars['Float']['output'];
+  urns: Scalars['Int']['output'];
+};
+
+export type ThievingPlunderUnique = {
+  __typename?: 'ThievingPlunderUnique';
+  /** The owned tick is pyramid-plunder-<id>. */
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  price?: Maybe<ItemPrice>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type ThievingPyramidPlunder = {
+  __typename?: 'ThievingPyramidPlunder';
+  artefacts: Array<ThievingArtefact>;
+  /** For XP, golden chests are worth looting from this room on. */
+  chestsFromRoom?: Maybe<Scalars['Int']['output']>;
+  /** Seconds to keep for the last room. */
+  lastRoomSeconds?: Maybe<Scalars['Int']['output']>;
+  minutesPerRun?: Maybe<Scalars['Int']['output']>;
+  /** The best XP per hour the Wiki gives, by level. */
+  rates: Array<ThievingPlunderRate>;
+  rooms: Array<ThievingPlunderRoom>;
+  sceptreRuns: Array<ThievingSceptreRun>;
+  sources: Array<DataSource>;
+  /** XP for the spear trap at the start of each room. */
+  spearTrapXp?: Maybe<Scalars['Int']['output']>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** The collection log item. Null until the snapshot has been synced. */
+  unique?: Maybe<ThievingPlunderUnique>;
+};
+
+/** Sceptre odds for one whole run, one in this many. */
+export type ThievingSceptreRun = {
+  __typename?: 'ThievingSceptreRun';
+  chestsOnly: Scalars['Float']['output'];
+  everything: Scalars['Float']['output'];
+  levelFrom: Scalars['Int']['output'];
+  levelTo: Scalars['Int']['output'];
+  /** Every chest, and sarcophagi from room 4 on. */
+  skipEarlySarcophagi: Scalars['Float']['output'];
+};
+
+export type ThievingStalls = {
+  __typename?: 'ThievingStalls';
+  /** Stalls, then chests, then doors. */
+  rows: Array<ThievingSteal>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type ThievingSteal = {
+  __typename?: 'ThievingSteal';
+  id: Scalars['ID']['output'];
+  /** stall, chest or door. */
+  kind: Scalars['String']['output'];
+  level: Scalars['Int']['output'];
+  locations: Array<Scalars['String']['output']>;
+  loot: Array<ThievingLoot>;
+  name: Scalars['String']['output'];
+  requirements: Array<Scalars['String']['output']>;
+  respawnNote: Scalars['String']['output'];
+  /** Null for doors, and when the Wiki does not know it. */
+  respawnSeconds?: Maybe<Scalars['Float']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  /** all, some or none of its places are in the Wilderness. */
+  wilderness: Scalars['String']['output'];
+  /** XP for one steal, or for picking the lock. */
+  xp: Scalars['Float']['output'];
+  /** The Wiki's calculated rate. Stalls only. */
+  xpPerHour?: Maybe<Scalars['Int']['output']>;
+  xpPerHourNote: Scalars['String']['output'];
+};
+
+/** The chance out of 256 at levels 1 and 99, for one set of bonuses. */
+export type ThievingSuccessCurve = {
+  __typename?: 'ThievingSuccessCurve';
+  /** none, gloves, diary or cape-diary. */
+  bonus: Scalars['String']['output'];
+  high: Scalars['Int']['output'];
+  low: Scalars['Int']['output'];
+};
+
+export type ThievingTarget = {
+  __typename?: 'ThievingTarget';
+  /** Coins from one pickpocket, only when coins are all it gives. */
+  coins?: Maybe<Scalars['Int']['output']>;
+  /** Success chart lines. Empty when the Wiki has no chart. */
+  curves: Array<ThievingSuccessCurve>;
+  damageMax: Scalars['Int']['output'];
+  /** Damage from a failure. */
+  damageMin: Scalars['Int']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  locations: Array<Scalars['String']['output']>;
+  loot: Array<ThievingLoot>;
+  name: Scalars['String']['output'];
+  /** level, always-can-fail or unknown, with the Ardougne Diary bonus. */
+  neverFails: Scalars['String']['output'];
+  /** Set when neverFails is level. */
+  neverFailsLevel?: Maybe<Scalars['Int']['output']>;
+  note: Scalars['String']['output'];
+  requirements: Array<Scalars['String']['output']>;
+  /** Null when the target's Wiki page gives no stun time. */
+  stunSeconds?: Maybe<Scalars['Float']['output']>;
+  wikiUrl: Scalars['String']['output'];
+  wilderness: Scalars['Boolean']['output'];
+  /** XP for one pickpocket. */
+  xp: Scalars['Float']['output'];
+};
+
 export type Tier = {
   __typename?: 'Tier';
   construction: Scalars['Int']['output'];
@@ -3455,6 +3651,20 @@ export type ResolversTypes = ResolversObject<{
   TemporossPermits: ResolverTypeWrapper<TemporossPermits>;
   TemporossPoints: ResolverTypeWrapper<TemporossPoints>;
   TemporossRate: ResolverTypeWrapper<TemporossRate>;
+  ThievingArtefact: ResolverTypeWrapper<ThievingArtefact>;
+  ThievingHelp: ResolverTypeWrapper<ThievingHelp>;
+  ThievingHub: ResolverTypeWrapper<ThievingHub>;
+  ThievingLoot: ResolverTypeWrapper<ThievingLoot>;
+  ThievingPickpocketing: ResolverTypeWrapper<ThievingPickpocketing>;
+  ThievingPlunderRate: ResolverTypeWrapper<ThievingPlunderRate>;
+  ThievingPlunderRoom: ResolverTypeWrapper<ThievingPlunderRoom>;
+  ThievingPlunderUnique: ResolverTypeWrapper<ThievingPlunderUnique>;
+  ThievingPyramidPlunder: ResolverTypeWrapper<ThievingPyramidPlunder>;
+  ThievingSceptreRun: ResolverTypeWrapper<ThievingSceptreRun>;
+  ThievingStalls: ResolverTypeWrapper<ThievingStalls>;
+  ThievingSteal: ResolverTypeWrapper<ThievingSteal>;
+  ThievingSuccessCurve: ResolverTypeWrapper<ThievingSuccessCurve>;
+  ThievingTarget: ResolverTypeWrapper<ThievingTarget>;
   Tier: ResolverTypeWrapper<Tier>;
   ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
   ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
@@ -3691,6 +3901,20 @@ export type ResolversParentTypes = ResolversObject<{
   TemporossPermits: TemporossPermits;
   TemporossPoints: TemporossPoints;
   TemporossRate: TemporossRate;
+  ThievingArtefact: ThievingArtefact;
+  ThievingHelp: ThievingHelp;
+  ThievingHub: ThievingHub;
+  ThievingLoot: ThievingLoot;
+  ThievingPickpocketing: ThievingPickpocketing;
+  ThievingPlunderRate: ThievingPlunderRate;
+  ThievingPlunderRoom: ThievingPlunderRoom;
+  ThievingPlunderUnique: ThievingPlunderUnique;
+  ThievingPyramidPlunder: ThievingPyramidPlunder;
+  ThievingSceptreRun: ThievingSceptreRun;
+  ThievingStalls: ThievingStalls;
+  ThievingSteal: ThievingSteal;
+  ThievingSuccessCurve: ThievingSuccessCurve;
+  ThievingTarget: ThievingTarget;
   Tier: Tier;
   ValeTotem: ValeTotemModel;
   ValeTotemDecoration: ValeTotemDecoration;
@@ -5013,6 +5237,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   slayerHub?: Resolver<ResolversTypes['SlayerHub'], ParentType, ContextType>;
   smithingHub?: Resolver<ResolversTypes['SmithingHub'], ParentType, ContextType>;
   strengthHub?: Resolver<ResolversTypes['StrengthHub'], ParentType, ContextType>;
+  thievingHub?: Resolver<ResolversTypes['ThievingHub'], ParentType, ContextType>;
   woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
   xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
@@ -5654,6 +5879,148 @@ export type TemporossRateResolvers<ContextType = Context, ParentType extends Res
   xpPerHour?: Resolver<ResolversTypes['TemporossHarpoonXp'], ParentType, ContextType>;
 }>;
 
+export type ThievingArtefactResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingArtefact'] = ResolversParentTypes['ThievingArtefact']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  roomFrom?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  roomTo?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  templetonPrice?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ThievingHelpResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingHelp'] = ResolversParentTypes['ThievingHelp']> = ResolversObject<{
+  avoidStunPercent?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  doubleLoot?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  needs?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  successPercent?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ThievingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingHub'] = ResolversParentTypes['ThievingHub']> = ResolversObject<{
+  pickpocketing?: Resolver<ResolversTypes['ThievingPickpocketing'], ParentType, ContextType>;
+  pyramidPlunder?: Resolver<ResolversTypes['ThievingPyramidPlunder'], ParentType, ContextType>;
+  stalls?: Resolver<ResolversTypes['ThievingStalls'], ParentType, ContextType>;
+}>;
+
+export type ThievingLootResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingLoot'] = ResolversParentTypes['ThievingLoot']> = ResolversObject<{
+  altRarity?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  noted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  oneIn?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  quantityMax?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  quantityMin?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  version?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ThievingPickpocketingResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingPickpocketing'] = ResolversParentTypes['ThievingPickpocketing']> = ResolversObject<{
+  help?: Resolver<Array<ResolversTypes['ThievingHelp']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  targets?: Resolver<Array<ResolversTypes['ThievingTarget']>, ParentType, ContextType>;
+}>;
+
+export type ThievingPlunderRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingPlunderRate'] = ResolversParentTypes['ThievingPlunderRate']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  xpPerHour?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type ThievingPlunderRoomResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingPlunderRoom'] = ResolversParentTypes['ThievingPlunderRoom']> = ResolversObject<{
+  chestXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  doorXp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  room?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sarcophagusStrengthXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  sceptreOneIn?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  urnXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  urns?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type ThievingPlunderUniqueResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingPlunderUnique'] = ResolversParentTypes['ThievingPlunderUnique']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ThievingPyramidPlunderResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingPyramidPlunder'] = ResolversParentTypes['ThievingPyramidPlunder']> = ResolversObject<{
+  artefacts?: Resolver<Array<ResolversTypes['ThievingArtefact']>, ParentType, ContextType>;
+  chestsFromRoom?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  lastRoomSeconds?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  minutesPerRun?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  rates?: Resolver<Array<ResolversTypes['ThievingPlunderRate']>, ParentType, ContextType>;
+  rooms?: Resolver<Array<ResolversTypes['ThievingPlunderRoom']>, ParentType, ContextType>;
+  sceptreRuns?: Resolver<Array<ResolversTypes['ThievingSceptreRun']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  spearTrapXp?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  unique?: Resolver<Maybe<ResolversTypes['ThievingPlunderUnique']>, ParentType, ContextType>;
+}>;
+
+export type ThievingSceptreRunResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingSceptreRun'] = ResolversParentTypes['ThievingSceptreRun']> = ResolversObject<{
+  chestsOnly?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  everything?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  levelFrom?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  levelTo?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  skipEarlySarcophagi?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type ThievingStallsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingStalls'] = ResolversParentTypes['ThievingStalls']> = ResolversObject<{
+  rows?: Resolver<Array<ResolversTypes['ThievingSteal']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type ThievingStealResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingSteal'] = ResolversParentTypes['ThievingSteal']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  locations?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  loot?: Resolver<Array<ResolversTypes['ThievingLoot']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  respawnNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  respawnSeconds?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wilderness?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpPerHour?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  xpPerHourNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type ThievingSuccessCurveResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingSuccessCurve'] = ResolversParentTypes['ThievingSuccessCurve']> = ResolversObject<{
+  bonus?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  high?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  low?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type ThievingTargetResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ThievingTarget'] = ResolversParentTypes['ThievingTarget']> = ResolversObject<{
+  coins?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  curves?: Resolver<Array<ResolversTypes['ThievingSuccessCurve']>, ParentType, ContextType>;
+  damageMax?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  damageMin?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  locations?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  loot?: Resolver<Array<ResolversTypes['ThievingLoot']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  neverFails?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  neverFailsLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  stunSeconds?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wilderness?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
 export type TierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Tier'] = ResolversParentTypes['Tier']> = ResolversObject<{
   construction?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   index?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -5960,6 +6327,20 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   TemporossPermits?: TemporossPermitsResolvers<ContextType>;
   TemporossPoints?: TemporossPointsResolvers<ContextType>;
   TemporossRate?: TemporossRateResolvers<ContextType>;
+  ThievingArtefact?: ThievingArtefactResolvers<ContextType>;
+  ThievingHelp?: ThievingHelpResolvers<ContextType>;
+  ThievingHub?: ThievingHubResolvers<ContextType>;
+  ThievingLoot?: ThievingLootResolvers<ContextType>;
+  ThievingPickpocketing?: ThievingPickpocketingResolvers<ContextType>;
+  ThievingPlunderRate?: ThievingPlunderRateResolvers<ContextType>;
+  ThievingPlunderRoom?: ThievingPlunderRoomResolvers<ContextType>;
+  ThievingPlunderUnique?: ThievingPlunderUniqueResolvers<ContextType>;
+  ThievingPyramidPlunder?: ThievingPyramidPlunderResolvers<ContextType>;
+  ThievingSceptreRun?: ThievingSceptreRunResolvers<ContextType>;
+  ThievingStalls?: ThievingStallsResolvers<ContextType>;
+  ThievingSteal?: ThievingStealResolvers<ContextType>;
+  ThievingSuccessCurve?: ThievingSuccessCurveResolvers<ContextType>;
+  ThievingTarget?: ThievingTargetResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
   ValeTotem?: ValeTotemResolvers<ContextType>;
   ValeTotemDecoration?: ValeTotemDecorationResolvers<ContextType>;

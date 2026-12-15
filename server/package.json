@@ -30,6 +30,7 @@
     "sync:slayer": "tsx scripts/sync-slayer.ts",
     "sync:crafting": "tsx scripts/sync-crafting.ts",
     "sync:fletching": "tsx scripts/sync-fletching.ts",
+    "sync:thieving": "tsx scripts/sync-thieving.ts",
     "sync:icons": "tsx scripts/sync-icons.ts",
     "validate:editorial": "tsx scripts/validate-editorial.ts"
   },

@@ -70,6 +70,8 @@ type Query {
   craftingHub: CraftingHub!
   "Fletching unique tabs: bows, projectiles and Vale Totems."
   fletchingHub: FletchingHub!
+  "Thieving unique tabs: pickpocket targets, stalls and chests, and Pyramid Plunder."
+  thievingHub: ThievingHub!
 }
 
 enum AccountType {
@@ -2790,4 +2792,184 @@ type ValeTotemReward {
   unique: Boolean!
   description: String!
   wikiUrl: String!
+}
+
+type ThievingHub {
+  pickpocketing: ThievingPickpocketing!
+  stalls: ThievingStalls!
+  pyramidPlunder: ThievingPyramidPlunder!
+}
+
+type ThievingPickpocketing {
+  "When the snapshot was synced. Null until `pnpm sync:thieving` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order, lowest level first."
+  targets: [ThievingTarget!]!
+  "Equipment, a spell and diaries that help."
+  help: [ThievingHelp!]!
+}
+
+type ThievingTarget {
+  id: ID!
+  name: String!
+  level: Int!
+  "XP for one pickpocket."
+  xp: Float!
+  "Damage from a failure."
+  damageMin: Int!
+  damageMax: Int!
+  "Null when the target's Wiki page gives no stun time."
+  stunSeconds: Float
+  "level, always-can-fail or unknown, with the Ardougne Diary bonus."
+  neverFails: String!
+  "Set when neverFails is level."
+  neverFailsLevel: Int
+  "Success chart lines. Empty when the Wiki has no chart."
+  curves: [ThievingSuccessCurve!]!
+  "Coins from one pickpocket, only when coins are all it gives."
+  coins: Int
+  loot: [ThievingLoot!]!
+  locations: [String!]!
+  requirements: [String!]!
+  wilderness: Boolean!
+  note: String!
+  wikiUrl: String!
+}
+
+"The chance out of 256 at levels 1 and 99, for one set of bonuses."
+type ThievingSuccessCurve {
+  "none, gloves, diary or cape-diary."
+  bonus: String!
+  low: Int!
+  high: Int!
+}
+
+type ThievingLoot {
+  name: String!
+  itemId: Int
+  quantityMin: Int!
+  quantityMax: Int!
+  noted: Boolean!
+  "As the Wiki writes it, e.g. 105/128 or Always."
+  rarity: String!
+  "The other end of a rate that varies."
+  altRarity: String
+  "One in this many. Null when the Wiki gives no figure."
+  oneIn: Float
+  "Which version of the loot it is in, e.g. Hard Wilderness Diary. Empty when there is only one."
+  version: String!
+  "Latest Grand Exchange price. Null when it is not sold there."
+  price: ItemPrice
+}
+
+type ThievingHelp {
+  id: ID!
+  name: String!
+  "Percent added to the chance of success."
+  successPercent: Int
+  "Percent chance to avoid the stun and damage of a failure."
+  avoidStunPercent: Int
+  doubleLoot: Boolean!
+  needs: String!
+  wikiUrl: String!
+}
+
+type ThievingStalls {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Stalls, then chests, then doors."
+  rows: [ThievingSteal!]!
+}
+
+type ThievingSteal {
+  id: ID!
+  "stall, chest or door."
+  kind: String!
+  name: String!
+  level: Int!
+  "XP for one steal, or for picking the lock."
+  xp: Float!
+  "Null for doors, and when the Wiki does not know it."
+  respawnSeconds: Float
+  respawnNote: String!
+  "The Wiki's calculated rate. Stalls only."
+  xpPerHour: Int
+  xpPerHourNote: String!
+  locations: [String!]!
+  requirements: [String!]!
+  "all, some or none of its places are in the Wilderness."
+  wilderness: String!
+  loot: [ThievingLoot!]!
+  wikiUrl: String!
+}
+
+type ThievingPyramidPlunder {
+  syncedAt: String
+  sources: [DataSource!]!
+  minutesPerRun: Int
+  "XP for the spear trap at the start of each room."
+  spearTrapXp: Int
+  "For XP, golden chests are worth looting from this room on."
+  chestsFromRoom: Int
+  "Seconds to keep for the last room."
+  lastRoomSeconds: Int
+  "The best XP per hour the Wiki gives, by level."
+  rates: [ThievingPlunderRate!]!
+  rooms: [ThievingPlunderRoom!]!
+  sceptreRuns: [ThievingSceptreRun!]!
+  artefacts: [ThievingArtefact!]!
+  "The collection log item. Null until the snapshot has been synced."
+  unique: ThievingPlunderUnique
+}
+
+type ThievingPlunderRate {
+  level: Int!
+  xpPerHour: Int!
+}
+
+type ThievingPlunderRoom {
+  room: Int!
+  level: Int!
+  urns: Int!
+  urnXp: Float!
+  "None is given when a scarab swarm appears."
+  chestXp: Float!
+  "Halved with a lockpick. Null in the last room."
+  doorXp: Float
+  "Strength XP, not Thieving."
+  sarcophagusStrengthXp: Float!
+  "Sceptre odds, one in this many, for the chest and the sarcophagus alike."
+  sceptreOneIn: Float!
+}
+
+"Sceptre odds for one whole run, one in this many."
+type ThievingSceptreRun {
+  levelFrom: Int!
+  levelTo: Int!
+  everything: Float!
+  "Every chest, and sarcophagi from room 4 on."
+  skipEarlySarcophagi: Float!
+  chestsOnly: Float!
+}
+
+type ThievingArtefact {
+  id: ID!
+  name: String!
+  itemId: Int
+  roomFrom: Int!
+  roomTo: Int!
+  "Coins Simon Templeton pays."
+  templetonPrice: Int!
+  wikiUrl: String!
+  price: ItemPrice
+}
+
+type ThievingPlunderUnique {
+  "The owned tick is pyramid-plunder-<id>."
+  id: ID!
+  name: String!
+  itemId: Int
+  wikiUrl: String!
+  price: ItemPrice
 }

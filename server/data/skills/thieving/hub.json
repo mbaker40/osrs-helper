@@ -1,6 +1,19 @@
 {
   "skill": "thieving",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "pickpocketing",
+      "label": "Pickpocketing"
+    },
+    {
+      "id": "stalls",
+      "label": "Stalls and chests"
+    },
+    {
+      "id": "pyramid-plunder",
+      "label": "Pyramid Plunder"
+    }
+  ],
   "wikiTrainingPage": "Thieving training"
 }

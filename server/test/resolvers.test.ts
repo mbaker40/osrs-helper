@@ -2088,4 +2088,139 @@ describe('schema and resolvers', () => {
       },
     });
   });
+  it('serves the Thieving hub and prices loot, artefacts and the sceptre live', async () => {
+    const stamp = {
+      skill: 'thieving' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const line = {
+      quantityMin: 1,
+      quantityMax: 1,
+      noted: false,
+      rarity: 'Always',
+      altRarity: null,
+      oneIn: 1,
+      version: '',
+    };
+    // Item ids 231 (280 gp) and 451 are priced in the fixture price book.
+    const loot = [
+      { ...line, name: 'Snape grass', itemId: 231 },
+      { ...line, name: 'Coins', itemId: null },
+    ];
+    const r = await run(
+      `{ thievingHub {
+        pickpocketing { syncedAt targets { id curves { bonus } loot { name price { low } } wikiUrl } help { id } }
+        stalls { rows { id kind loot { price { low } } } }
+        pyramidPlunder { rooms { room } artefacts { id price { high } } unique { id price { high } } }
+      } }`,
+      fixtureLoaders({
+        loadThievingPickpocketing: () => ({
+          ...stamp,
+          targets: [
+            {
+              id: 'elf',
+              name: 'Elf',
+              wikiPage: 'Elf (Thieving)',
+              level: 85,
+              xp: 353.3,
+              damageMin: 5,
+              damageMax: 5,
+              stunSeconds: 6,
+              neverFails: 'always-can-fail',
+              neverFailsLevel: null,
+              curves: [{ bonus: 'diary', low: 6, high: 110 }],
+              coins: null,
+              loot,
+              locations: [],
+              requirements: [],
+              wilderness: false,
+              note: '',
+            },
+          ],
+          help: [],
+        }),
+        loadThievingStalls: () => ({
+          ...stamp,
+          rows: [
+            {
+              id: 'stall-silk-stall',
+              kind: 'stall',
+              name: 'Silk stall',
+              wikiPage: 'Silk stall',
+              level: 20,
+              xp: 24,
+              respawnSeconds: 4.8,
+              respawnNote: '',
+              xpPerHour: 13000,
+              xpPerHourNote: '',
+              locations: ['East Ardougne'],
+              requirements: [],
+              wilderness: 'none',
+              loot,
+            },
+          ],
+        }),
+        loadThievingPlunder: () => ({
+          ...stamp,
+          minutesPerRun: 5,
+          spearTrapXp: 10,
+          chestsFromRoom: 4,
+          lastRoomSeconds: 90,
+          rates: [],
+          rooms: [],
+          sceptreRuns: [],
+          artefacts: [
+            {
+              id: 'ivory-comb',
+              name: 'Ivory comb',
+              itemId: null,
+              wikiPage: 'Ivory comb',
+              roomFrom: 1,
+              roomTo: 2,
+              templetonPrice: 50,
+            },
+          ],
+          unique: {
+            id: 'pharaohs-sceptre',
+            name: "Pharaoh's sceptre (uncharged)",
+            itemId: 451,
+            wikiPage: "Pharaoh's sceptre",
+          },
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.thievingHub).toEqual({
+      pickpocketing: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        targets: [
+          {
+            id: 'elf',
+            curves: [{ bonus: 'diary' }],
+            loot: [
+              { name: 'Snape grass', price: { low: 280 } },
+              { name: 'Coins', price: null },
+            ],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Elf_(Thieving)',
+          },
+        ],
+        help: [],
+      },
+      stalls: {
+        rows: [
+          {
+            id: 'stall-silk-stall',
+            kind: 'stall',
+            loot: [{ price: { low: 280 } }, { price: null }],
+          },
+        ],
+      },
+      pyramidPlunder: {
+        rooms: [],
+        artefacts: [{ id: 'ivory-comb', price: null }],
+        unique: { id: 'pharaohs-sceptre', price: { high: 11000 } },
+      },
+    });
+  });
 });
