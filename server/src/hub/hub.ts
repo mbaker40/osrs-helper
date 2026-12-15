@@ -32,6 +32,8 @@ import type {
   SmithingBlastFurnaceSnapshot,
   SmithingFoundrySnapshot,
   SmithingSmithablesSnapshot,
+  CookingBurnLevelsSnapshot,
+  CookingFoodSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -75,6 +77,8 @@ export interface SnapshotLoaders {
   loadSmithingBlastFurnace(): MaybePromise<SmithingBlastFurnaceSnapshot | null>;
   loadSmithingFoundry(): MaybePromise<SmithingFoundrySnapshot | null>;
   loadSmithingSmithables(): MaybePromise<SmithingSmithablesSnapshot | null>;
+  loadCookingBurnLevels(): MaybePromise<CookingBurnLevelsSnapshot | null>;
+  loadCookingFood(): MaybePromise<CookingFoodSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

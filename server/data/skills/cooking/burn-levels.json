@@ -1,0 +1,3375 @@
+{
+  "skill": "cooking",
+  "syncedAt": "2026-12-15T22:50:17.177Z",
+  "sources": [
+    {
+      "label": "Cooking/Burn level",
+      "url": "https://oldschool.runescape.wiki/w/Cooking/Burn_level?action=raw"
+    },
+    {
+      "label": "skills/cooking/actions.json (recipe bucket)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Cooking').limit(5000).run()"
+    },
+    {
+      "label": "skills/cooking/actions.json (Module:Skill calc/Cooking)",
+      "url": "https://oldschool.runescape.wiki/w/Module:Skill_calc/Cooking?action=raw"
+    }
+  ],
+  "foods": [
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "cookingLevel": 40,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 70
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 64
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 60
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Lobster"
+    },
+    {
+      "id": "swordfish",
+      "name": "Swordfish",
+      "cookingLevel": 45,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 86
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 80
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 76
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 80
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 76
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Swordfish"
+    },
+    {
+      "id": "cooked-kyatt",
+      "name": "Cooked kyatt",
+      "cookingLevel": 51,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 86
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 80
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 76
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 80
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 76
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked kyatt"
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "cookingLevel": 62,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 92
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 90
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 86
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 82
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 86
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 82
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Monkfish"
+    },
+    {
+      "id": "shark",
+      "name": "Shark",
+      "cookingLevel": 80,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 98
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 94
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 89
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "stops",
+          "level": 84
+        }
+      ],
+      "note": "",
+      "wikiPage": "Shark"
+    },
+    {
+      "id": "anglerfish",
+      "name": "Anglerfish",
+      "cookingLevel": 84,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "gauntlets",
+          "status": "stops",
+          "level": 97
+        },
+        {
+          "method": "gauntlets_hosidius_5",
+          "status": "stops",
+          "level": 93
+        },
+        {
+          "method": "gauntlets_hosidius_10",
+          "status": "stops",
+          "level": 87
+        }
+      ],
+      "note": "",
+      "wikiPage": "Anglerfish"
+    },
+    {
+      "id": "cooked-meat",
+      "name": "Cooked meat",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked meat"
+    },
+    {
+      "id": "cooked-chicken",
+      "name": "Cooked chicken",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked chicken"
+    },
+    {
+      "id": "shrimps",
+      "name": "Shrimps",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Shrimps"
+    },
+    {
+      "id": "anchovies",
+      "name": "Anchovies",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Anchovies"
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Bread"
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "cookingLevel": 1,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Sardine"
+    },
+    {
+      "id": "herring",
+      "name": "Herring",
+      "cookingLevel": 5,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 41
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Herring"
+    },
+    {
+      "id": "giant-carp",
+      "name": "Giant carp",
+      "cookingLevel": 10,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 41
+        }
+      ],
+      "note": "",
+      "wikiPage": "Giant carp"
+    },
+    {
+      "id": "mackerel",
+      "name": "Mackerel",
+      "cookingLevel": 10,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 41
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 42
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Mackerel"
+    },
+    {
+      "id": "redberry-pie",
+      "name": "Redberry pie",
+      "cookingLevel": 10,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 42
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 42
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Redberry pie"
+    },
+    {
+      "id": "thin-snail-meat",
+      "name": "Thin snail meat",
+      "cookingLevel": 12,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 47
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 43
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 43
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Thin snail meat"
+    },
+    {
+      "id": "lean-snail-meat",
+      "name": "Lean snail meat",
+      "cookingLevel": 17,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 47
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 46
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 47
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Lean snail meat"
+    },
+    {
+      "id": "trout",
+      "name": "Trout",
+      "cookingLevel": 15,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 46
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Trout"
+    },
+    {
+      "id": "cod",
+      "name": "Cod",
+      "cookingLevel": 18,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 51
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 47
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 46
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cod"
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "cookingLevel": 20,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Pike"
+    },
+    {
+      "id": "meat-pie",
+      "name": "Meat pie",
+      "cookingLevel": 20,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Meat pie"
+    },
+    {
+      "id": "fat-snail-meat",
+      "name": "Fat snail meat",
+      "cookingLevel": 22,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 56
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 51
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 52
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Fat snail meat"
+    },
+    {
+      "id": "stew",
+      "name": "Stew",
+      "cookingLevel": 25,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 58
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 58
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 55
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Stew"
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "cookingLevel": 25,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 58
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 55
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 55
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Salmon"
+    },
+    {
+      "id": "botanical-pie",
+      "name": "Botanical pie",
+      "cookingLevel": 52,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 84
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 52
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 80
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Botanical pie"
+    },
+    {
+      "id": "mushroom-pie",
+      "name": "Mushroom pie",
+      "cookingLevel": 60,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 89
+        },
+        {
+          "method": "lumbridge",
+          "status": "stops",
+          "level": 60
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 84
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Mushroom pie"
+    },
+    {
+      "id": "cooked-rabbit",
+      "name": "Cooked rabbit",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 31
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked rabbit"
+    },
+    {
+      "id": "spider-on-shaft",
+      "name": "Spider on shaft",
+      "cookingLevel": 16,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 48
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Spider on shaft"
+    },
+    {
+      "id": "spider-on-stick",
+      "name": "Spider on stick",
+      "cookingLevel": 16,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 48
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Spider on stick"
+    },
+    {
+      "id": "paddlefish",
+      "name": "Paddlefish",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 48
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Paddlefish"
+    },
+    {
+      "id": "cooked-t-bone-steak",
+      "name": "Cooked t-bone steak",
+      "cookingLevel": 13,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 46
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked t-bone steak"
+    },
+    {
+      "id": "cooked-wild-kebbit",
+      "name": "Cooked wild kebbit",
+      "cookingLevel": 23,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 47
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked wild kebbit"
+    },
+    {
+      "id": "red-crab-meat",
+      "name": "Red crab meat",
+      "cookingLevel": 21,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 56
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 51
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 49
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 46
+        }
+      ],
+      "note": "",
+      "wikiPage": "Red crab meat"
+    },
+    {
+      "id": "cooked-larupia",
+      "name": "Cooked larupia",
+      "cookingLevel": 31,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 55
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked larupia"
+    },
+    {
+      "id": "cooked-slimy-eel",
+      "name": "Cooked slimy eel",
+      "cookingLevel": 28,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 61
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 57
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked slimy eel"
+    },
+    {
+      "id": "cooked-giant-crab-meat",
+      "name": "Cooked giant crab meat",
+      "cookingLevel": 21,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 62
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked giant crab meat"
+    },
+    {
+      "id": "cooked-fishcake",
+      "name": "Cooked fishcake",
+      "cookingLevel": 31,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 62
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked fishcake"
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "cookingLevel": 30,
+      "members": false,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 63
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Tuna"
+    },
+    {
+      "id": "cooked-barb-tailed-kebbit",
+      "name": "Cooked barb-tailed kebbit",
+      "cookingLevel": 32,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 63
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 60
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked barb-tailed kebbit"
+    },
+    {
+      "id": "rainbow-fish",
+      "name": "Rainbow fish",
+      "cookingLevel": 35,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 64
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 60
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Rainbow fish"
+    },
+    {
+      "id": "cave-eel",
+      "name": "Cave eel",
+      "cookingLevel": 38,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 70
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cave eel"
+    },
+    {
+      "id": "cooked-graahk",
+      "name": "Cooked graahk",
+      "cookingLevel": 41,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 75
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 71
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked graahk"
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "cookingLevel": 43,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 79
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 75
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Bass"
+    },
+    {
+      "id": "blue-crab-meat",
+      "name": "Blue crab meat",
+      "cookingLevel": 48,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 83
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 77
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 75
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 72
+        }
+      ],
+      "note": "",
+      "wikiPage": "Blue crab meat"
+    },
+    {
+      "id": "swordtip-squid",
+      "name": "Swordtip squid",
+      "cookingLevel": 56,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 91
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 85
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 82
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 80
+        }
+      ],
+      "note": "",
+      "wikiPage": "Swordtip squid"
+    },
+    {
+      "id": "cooked-pyre-fox",
+      "name": "Cooked pyre fox",
+      "cookingLevel": 59,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 93
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 92
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 87
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked pyre fox"
+    },
+    {
+      "id": "cooked-sunlight-antelope",
+      "name": "Cooked sunlight antelope",
+      "cookingLevel": 68,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 95
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 91
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 86
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked sunlight antelope"
+    },
+    {
+      "id": "cooked-chompy",
+      "name": "Cooked chompy",
+      "cookingLevel": 30,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked chompy"
+    },
+    {
+      "id": "cooked-karambwan",
+      "name": "Cooked karambwan",
+      "cookingLevel": 30,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 93
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 87
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked karambwan"
+    },
+    {
+      "id": "poison-karambwan",
+      "name": "Poison karambwan",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 93
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 87
+        }
+      ],
+      "note": "",
+      "wikiPage": "Poison karambwan"
+    },
+    {
+      "id": "roast-beast-meat",
+      "name": "Roast beast meat",
+      "cookingLevel": 21,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Roast beast meat"
+    },
+    {
+      "id": "roast-bird-meat",
+      "name": "Roast bird meat",
+      "cookingLevel": 11,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Roast bird meat"
+    },
+    {
+      "id": "roast-rabbit",
+      "name": "Roast rabbit",
+      "cookingLevel": 16,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Roast rabbit"
+    },
+    {
+      "id": "ugthanki-meat",
+      "name": "Ugthanki meat",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 95
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 90
+        }
+      ],
+      "note": "",
+      "wikiPage": "Ugthanki meat"
+    },
+    {
+      "id": "giant-krill",
+      "name": "Giant krill",
+      "cookingLevel": 69,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 98
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 95
+        }
+      ],
+      "note": "",
+      "wikiPage": "Giant krill"
+    },
+    {
+      "id": "jumbo-squid",
+      "name": "Jumbo squid",
+      "cookingLevel": 71,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 98
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 96
+        }
+      ],
+      "note": "",
+      "wikiPage": "Jumbo squid"
+    },
+    {
+      "id": "haddock",
+      "name": "Haddock",
+      "cookingLevel": 73,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 99
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 96
+        }
+      ],
+      "note": "",
+      "wikiPage": "Haddock"
+    },
+    {
+      "id": "rainbow-crab-meat",
+      "name": "Rainbow crab meat",
+      "cookingLevel": 77,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 98
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 96
+        }
+      ],
+      "note": "",
+      "wikiPage": "Rainbow crab meat"
+    },
+    {
+      "id": "yellowfin",
+      "name": "Yellowfin",
+      "cookingLevel": 79,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 98
+        }
+      ],
+      "note": "",
+      "wikiPage": "Yellowfin"
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut",
+      "cookingLevel": 83,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 99
+        }
+      ],
+      "note": "",
+      "wikiPage": "Halibut"
+    },
+    {
+      "id": "bluefin",
+      "name": "Bluefin",
+      "cookingLevel": 87,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 99
+        }
+      ],
+      "note": "",
+      "wikiPage": "Bluefin"
+    },
+    {
+      "id": "sea-turtle",
+      "name": "Sea turtle",
+      "cookingLevel": 82,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Sea turtle"
+    },
+    {
+      "id": "cooked-dashing-kebbit",
+      "name": "Cooked dashing kebbit",
+      "cookingLevel": 82,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked dashing kebbit"
+    },
+    {
+      "id": "dark-crab",
+      "name": "Dark crab",
+      "cookingLevel": 90,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Dark crab"
+    },
+    {
+      "id": "manta-ray",
+      "name": "Manta ray",
+      "cookingLevel": 91,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Manta ray"
+    },
+    {
+      "id": "cooked-moonlight-antelope",
+      "name": "Cooked moonlight antelope",
+      "cookingLevel": 92,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked moonlight antelope"
+    },
+    {
+      "id": "cooked-jubbly",
+      "name": "Cooked jubbly",
+      "cookingLevel": 41,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked jubbly"
+    },
+    {
+      "id": "marlin",
+      "name": "Marlin",
+      "cookingLevel": 91,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Marlin"
+    },
+    {
+      "id": "pitta-bread",
+      "name": "Pitta bread",
+      "cookingLevel": 58,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Pitta bread"
+    },
+    {
+      "id": "apple-pie",
+      "name": "Apple pie",
+      "cookingLevel": 30,
+      "members": false,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 63
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Apple pie"
+    },
+    {
+      "id": "mud-pie",
+      "name": "Mud pie",
+      "cookingLevel": 29,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 63
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 59
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Mud pie"
+    },
+    {
+      "id": "plain-pizza",
+      "name": "Plain pizza",
+      "cookingLevel": 35,
+      "members": false,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 68
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 64
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Plain pizza"
+    },
+    {
+      "id": "garden-pie",
+      "name": "Garden pie",
+      "cookingLevel": 34,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 68
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 64
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Garden pie"
+    },
+    {
+      "id": "fish-pie",
+      "name": "Fish pie",
+      "cookingLevel": 47,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 70
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Fish pie"
+    },
+    {
+      "id": "cake",
+      "name": "Cake",
+      "cookingLevel": 40,
+      "members": false,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 70
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cake"
+    },
+    {
+      "id": "admiral-pie",
+      "name": "Admiral pie",
+      "cookingLevel": 70,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 94
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 89
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 84
+        }
+      ],
+      "note": "",
+      "wikiPage": "Admiral pie"
+    },
+    {
+      "id": "dragonfruit-pie",
+      "name": "Dragonfruit pie",
+      "cookingLevel": 73,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 97
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 92
+        }
+      ],
+      "note": "",
+      "wikiPage": "Dragonfruit pie"
+    },
+    {
+      "id": "wild-pie",
+      "name": "Wild pie",
+      "cookingLevel": 85,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Wild pie"
+    },
+    {
+      "id": "summer-pie",
+      "name": "Summer pie",
+      "cookingLevel": 95,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_5",
+          "status": "never",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "never",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Summer pie"
+    },
+    {
+      "id": "baked-potato",
+      "name": "Baked potato",
+      "cookingLevel": 7,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 41
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 41
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Baked potato"
+    },
+    {
+      "id": "scrambled-egg",
+      "name": "Scrambled egg",
+      "cookingLevel": 13,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 48
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 48
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 45
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Scrambled egg"
+    },
+    {
+      "id": "cooked-sweetcorn",
+      "name": "Cooked sweetcorn",
+      "cookingLevel": 28,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cooked sweetcorn"
+    },
+    {
+      "id": "nettle-tea",
+      "name": "Nettle tea",
+      "cookingLevel": 20,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 54
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 50
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Nettle tea"
+    },
+    {
+      "id": "curry",
+      "name": "Curry",
+      "cookingLevel": 60,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 74
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 70
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Curry"
+    },
+    {
+      "id": "fried-onions",
+      "name": "Fried onions",
+      "cookingLevel": 42,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 77
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 77
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 73
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Fried onions"
+    },
+    {
+      "id": "fried-mushrooms",
+      "name": "Fried mushrooms",
+      "cookingLevel": 46,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 90
+        },
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 90
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 85
+        },
+        {
+          "method": "hosidius_10",
+          "status": "stops",
+          "level": 81
+        }
+      ],
+      "note": "",
+      "wikiPage": "Fried mushrooms"
+    },
+    {
+      "id": "guppy",
+      "name": "Guppy",
+      "cookingLevel": 7,
+      "members": false,
+      "burn": [
+        {
+          "method": "preparation",
+          "status": "stops",
+          "level": 42
+        },
+        {
+          "method": "preparation_buff",
+          "status": "stops",
+          "level": 36
+        }
+      ],
+      "note": "",
+      "wikiPage": "Guppy"
+    },
+    {
+      "id": "cavefish",
+      "name": "Cavefish",
+      "cookingLevel": 20,
+      "members": false,
+      "burn": [
+        {
+          "method": "preparation",
+          "status": "stops",
+          "level": 53
+        },
+        {
+          "method": "preparation_buff",
+          "status": "stops",
+          "level": 45
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cavefish"
+    },
+    {
+      "id": "tetra",
+      "name": "Tetra",
+      "cookingLevel": 33,
+      "members": false,
+      "burn": [
+        {
+          "method": "preparation",
+          "status": "stops",
+          "level": 61
+        },
+        {
+          "method": "preparation_buff",
+          "status": "stops",
+          "level": 54
+        }
+      ],
+      "note": "",
+      "wikiPage": "Tetra"
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish",
+      "cookingLevel": 46,
+      "members": true,
+      "burn": [
+        {
+          "method": "preparation",
+          "status": "stops",
+          "level": 78
+        },
+        {
+          "method": "preparation_buff",
+          "status": "stops",
+          "level": 70
+        }
+      ],
+      "note": "",
+      "wikiPage": "Catfish"
+    },
+    {
+      "id": "toad-crunchies",
+      "name": "Toad crunchies",
+      "cookingLevel": 10,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Toad crunchies"
+    },
+    {
+      "id": "spicy-crunchies",
+      "name": "Spicy crunchies",
+      "cookingLevel": 12,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Spicy crunchies"
+    },
+    {
+      "id": "worm-crunchies",
+      "name": "Worm crunchies",
+      "cookingLevel": 14,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Worm crunchies"
+    },
+    {
+      "id": "chocchip-crunchies",
+      "name": "Chocchip crunchies",
+      "cookingLevel": 16,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Chocchip crunchies"
+    },
+    {
+      "id": "fruit-batta",
+      "name": "Fruit batta",
+      "cookingLevel": 25,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Fruit batta"
+    },
+    {
+      "id": "toad-batta",
+      "name": "Toad batta",
+      "cookingLevel": 26,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Toad batta"
+    },
+    {
+      "id": "worm-batta",
+      "name": "Worm batta",
+      "cookingLevel": 27,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Worm batta"
+    },
+    {
+      "id": "vegetable-batta",
+      "name": "Vegetable batta",
+      "cookingLevel": 28,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Vegetable batta"
+    },
+    {
+      "id": "cheese-plus-tom-batta",
+      "name": "Cheese+tom batta",
+      "cookingLevel": 29,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Cheese+tom batta"
+    },
+    {
+      "id": "worm-hole",
+      "name": "Worm hole",
+      "cookingLevel": 30,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "stops",
+          "level": 34
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Worm hole"
+    },
+    {
+      "id": "veg-ball",
+      "name": "Veg ball",
+      "cookingLevel": 35,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Veg ball"
+    },
+    {
+      "id": "tangled-toads-legs",
+      "name": "Tangled toad's legs",
+      "cookingLevel": 40,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Tangled toad's legs"
+    },
+    {
+      "id": "chocolate-bomb",
+      "name": "Chocolate bomb",
+      "cookingLevel": 42,
+      "members": true,
+      "burn": [
+        {
+          "method": "range",
+          "status": "stops",
+          "level": 38
+        },
+        {
+          "method": "hosidius_5",
+          "status": "na",
+          "level": null
+        },
+        {
+          "method": "hosidius_10",
+          "status": "na",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Chocolate bomb"
+    },
+    {
+      "id": "kyren-fish-6",
+      "name": "Kyren fish",
+      "cookingLevel": 90,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 99
+        }
+      ],
+      "note": "",
+      "wikiPage": "Kyren fish (6)"
+    },
+    {
+      "id": "psykk-bat-6",
+      "name": "Psykk bat",
+      "cookingLevel": 90,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Psykk bat (6)"
+    },
+    {
+      "id": "roqed-fish-5",
+      "name": "Roqed fish",
+      "cookingLevel": 75,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "stops",
+          "level": 95
+        }
+      ],
+      "note": "",
+      "wikiPage": "Roqed fish (5)"
+    },
+    {
+      "id": "murng-bat-5",
+      "name": "Murng bat",
+      "cookingLevel": 75,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Murng bat (5)"
+    },
+    {
+      "id": "mycil-fish-4",
+      "name": "Mycil fish",
+      "cookingLevel": 60,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Mycil fish (4)"
+    },
+    {
+      "id": "kryket-bat-4",
+      "name": "Kryket bat",
+      "cookingLevel": 60,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Kryket bat (4)"
+    },
+    {
+      "id": "brawk-fish-3",
+      "name": "Brawk fish",
+      "cookingLevel": 45,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Brawk fish (3)"
+    },
+    {
+      "id": "phluxia-bat-3",
+      "name": "Phluxia bat",
+      "cookingLevel": 45,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Phluxia bat (3)"
+    },
+    {
+      "id": "leckish-fish-2",
+      "name": "Leckish fish",
+      "cookingLevel": 30,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Leckish fish (2)"
+    },
+    {
+      "id": "giral-bat-2",
+      "name": "Giral bat",
+      "cookingLevel": 30,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Giral bat (2)"
+    },
+    {
+      "id": "suphi-fish-1",
+      "name": "Suphi fish",
+      "cookingLevel": 15,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Suphi fish (1)"
+    },
+    {
+      "id": "prael-bat-1",
+      "name": "Prael bat",
+      "cookingLevel": 15,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Prael bat (1)"
+    },
+    {
+      "id": "pysk-fish-0",
+      "name": "Pysk fish",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Pysk fish (0)"
+    },
+    {
+      "id": "guanic-bat-0",
+      "name": "Guanic bat",
+      "cookingLevel": 1,
+      "members": true,
+      "burn": [
+        {
+          "method": "fire",
+          "status": "unknown",
+          "level": null
+        }
+      ],
+      "note": "",
+      "wikiPage": "Guanic bat (0)"
+    }
+  ]
+}

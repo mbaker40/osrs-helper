@@ -697,4 +697,111 @@ describe('schema and resolvers', () => {
       },
     });
   });
+  it('serves the Cooking hub and prices food per hitpoint', async () => {
+    const stamp = { skill: 'cooking' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const food = (
+      name: string,
+      itemId: number | null,
+      low: number | null,
+      high: number | null,
+    ) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      group: 'popular' as const,
+      healsLow: low,
+      healsHigh: high,
+      healsText: 'text',
+      healsScale: false,
+      cookingLevel: 84,
+      skillReqs: [{ skill: 'cooking' as const, level: 84 }],
+      requirementText: '',
+      members: true,
+      itemId,
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ cookingHub {
+        burnLevels { syncedAt foods { id cookingLevel burn { method status level } wikiUrl } }
+        food { foods { id group price { high } gpPerHitpointLow gpPerHitpointHigh } }
+      } }`,
+      fixtureLoaders({
+        loadCookingBurnLevels: () => ({
+          ...stamp,
+          foods: [
+            {
+              id: 'shark',
+              name: 'Shark',
+              cookingLevel: 80,
+              members: true,
+              burn: [
+                { method: 'fire', status: 'never', level: null },
+                { method: 'gauntlets_hosidius_10', status: 'stops', level: 84 },
+              ],
+              note: '',
+              wikiPage: 'Shark',
+            },
+          ],
+        }),
+        loadCookingFood: () => ({
+          ...stamp,
+          // Item id 451 is priced in the fixture price book, and so is the name "Snape grass".
+          foods: [
+            food('Anglerfish', 451, 2, 20),
+            food('Onions(10)', 451, null, null),
+            food('Snape grass', null, 5, 5),
+            food('No price', 999999, 5, 5),
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.cookingHub).toEqual({
+      burnLevels: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        foods: [
+          {
+            id: 'shark',
+            cookingLevel: 80,
+            burn: [
+              { method: 'FIRE', status: 'NEVER', level: null },
+              { method: 'GAUNTLETS_HOSIDIUS_10', status: 'STOPS', level: 84 },
+            ],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Shark',
+          },
+        ],
+      },
+      food: {
+        foods: [
+          {
+            id: 'anglerfish',
+            group: 'POPULAR',
+            price: { high: 11000 },
+            gpPerHitpointLow: 550,
+            gpPerHitpointHigh: 5500,
+          },
+          {
+            id: 'onions(10)',
+            group: 'POPULAR',
+            price: { high: 11000 },
+            gpPerHitpointLow: null,
+            gpPerHitpointHigh: null,
+          },
+          {
+            id: 'snape-grass',
+            group: 'POPULAR',
+            price: null,
+            gpPerHitpointLow: null,
+            gpPerHitpointHigh: null,
+          },
+          {
+            id: 'no-price',
+            group: 'POPULAR',
+            price: null,
+            gpPerHitpointLow: null,
+            gpPerHitpointHigh: null,
+          },
+        ],
+      },
+    });
+  });
 });

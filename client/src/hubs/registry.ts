@@ -52,5 +52,9 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'foundry', label: "Giants' Foundry", load: () => import('./smithing/FoundryTab') },
     { id: 'smithables', label: 'Smithing table', load: () => import('./smithing/SmithablesTab') },
   ],
+  cooking: [
+    { id: 'burn-levels', label: 'Burn levels', load: () => import('./cooking/BurnLevelsTab') },
+    { id: 'food', label: 'Healing food', load: () => import('./cooking/FoodTab') },
+  ],
   // hub-registry:insert
 };

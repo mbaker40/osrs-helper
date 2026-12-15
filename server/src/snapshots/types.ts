@@ -867,3 +867,89 @@ export interface SmithingSmithablesSnapshot {
   sources: SnapshotSource[];
   metals: SmithingMetalRow[];
 }
+
+/* ---------- Cooking unique tabs (written by `pnpm sync:cooking`, never by hand) ---------- */
+
+/** A way to cook, as a column of the Wiki's burn level tables. */
+export type BurnMethod =
+  | 'fire'
+  | 'range'
+  /** The Lumbridge Castle range. */
+  | 'lumbridge'
+  /** The Hosidius Kitchen. */
+  | 'hosidius_5'
+  /** The Hosidius Kitchen with the elite Kourend & Kebos Diary. */
+  | 'hosidius_10'
+  /** Cooking gauntlets at a fire or normal range. */
+  | 'gauntlets'
+  | 'gauntlets_hosidius_5'
+  | 'gauntlets_hosidius_10'
+  /** The Ruins of Camdozaal's Preparation Table, without and with its buff. */
+  | 'preparation'
+  | 'preparation_buff';
+
+export interface BurnPoint {
+  method: BurnMethod;
+  /**
+   * `stops`: never burns from `level` on. `never`: can still burn at 99 (a dash on the Wiki).
+   * `na`: N/A on the Wiki. `unknown`: "?" on the Wiki. A method the Wiki's table for the food
+   * does not have is left out of `burn`.
+   */
+  status: 'stops' | 'never' | 'na' | 'unknown';
+  /** Set only for `stops`. */
+  level: number | null;
+}
+
+/** One food from the tables under "Food types" on the Wiki's Cooking/Burn level page. */
+export interface BurnLevelRow {
+  /** Slug of the Wiki page. Not a saved tick. */
+  id: string;
+  name: string;
+  /** From actions.json. Null when no action makes the food, or its levels are ambiguous. */
+  cookingLevel: number | null;
+  members: boolean;
+  burn: BurnPoint[];
+  /** Set when two of the Wiki's tables give different levels. */
+  note: string;
+  wikiPage: string;
+}
+
+export interface CookingBurnLevelsSnapshot {
+  skill: 'cooking';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  foods: BurnLevelRow[];
+}
+
+export type FoodGroup = 'popular' | 'blighted' | 'niche';
+
+/** One row of the Wiki's Food page. */
+export interface HealingFoodRow {
+  /** Slug of the Wiki page. Not a saved tick. */
+  id: string;
+  name: string;
+  group: FoodGroup;
+  /** Total hitpoints for the whole item, every bite included. Null when only `healsText` is clear. */
+  healsLow: number | null;
+  healsHigh: number | null;
+  /** The Wiki's own wording: "4 × 3", "9 + 8", "3 to 22". */
+  healsText: string;
+  /** True when the amount depends on the player's Hitpoints level. */
+  healsScale: boolean;
+  cookingLevel: number | null;
+  /** Every level the Wiki lists, gathering skills included. */
+  skillReqs: { skill: SkillId; level: number }[];
+  /** The Wiki's wording when the requirement is not a plain list of levels. */
+  requirementText: string;
+  members: boolean;
+  /** Grand Exchange item id, null when untradeable or unmatched. Prices are never stored. */
+  itemId: number | null;
+  wikiPage: string;
+}
+
+export interface CookingFoodSnapshot {
+  skill: 'cooking';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  foods: HealingFoodRow[];
+}

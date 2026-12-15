@@ -1,0 +1,1441 @@
+{
+  "skill": "cooking",
+  "syncedAt": "2026-12-15T22:50:17.177Z",
+  "sources": [
+    {
+      "label": "Food",
+      "url": "https://oldschool.runescape.wiki/w/Food?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "foods": [
+    {
+      "id": "shrimps",
+      "name": "Shrimps",
+      "group": "popular",
+      "healsLow": 3,
+      "healsHigh": 3,
+      "healsText": "3",
+      "healsScale": false,
+      "cookingLevel": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 1
+        },
+        {
+          "skill": "fishing",
+          "level": 1
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 315,
+      "wikiPage": "Shrimps"
+    },
+    {
+      "id": "cooked-chicken",
+      "name": "Cooked chicken",
+      "group": "popular",
+      "healsLow": 3,
+      "healsHigh": 3,
+      "healsText": "3",
+      "healsScale": false,
+      "cookingLevel": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 1
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2140,
+      "wikiPage": "Cooked chicken"
+    },
+    {
+      "id": "cooked-meat",
+      "name": "Cooked meat",
+      "group": "popular",
+      "healsLow": 3,
+      "healsHigh": 3,
+      "healsText": "3",
+      "healsScale": false,
+      "cookingLevel": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 1
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2142,
+      "wikiPage": "Cooked meat"
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "group": "popular",
+      "healsLow": 4,
+      "healsHigh": 4,
+      "healsText": "4",
+      "healsScale": false,
+      "cookingLevel": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 1
+        },
+        {
+          "skill": "fishing",
+          "level": 5
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 325,
+      "wikiPage": "Sardine"
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "group": "popular",
+      "healsLow": 5,
+      "healsHigh": 5,
+      "healsText": "5",
+      "healsScale": false,
+      "cookingLevel": 1,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 1
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2309,
+      "wikiPage": "Bread"
+    },
+    {
+      "id": "herring",
+      "name": "Herring",
+      "group": "popular",
+      "healsLow": 5,
+      "healsHigh": 5,
+      "healsText": "5",
+      "healsScale": false,
+      "cookingLevel": 5,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 5
+        },
+        {
+          "skill": "fishing",
+          "level": 10
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 347,
+      "wikiPage": "Herring"
+    },
+    {
+      "id": "mackerel",
+      "name": "Mackerel",
+      "group": "popular",
+      "healsLow": 6,
+      "healsHigh": 6,
+      "healsText": "6",
+      "healsScale": false,
+      "cookingLevel": 10,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 10
+        },
+        {
+          "skill": "fishing",
+          "level": 16
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 355,
+      "wikiPage": "Mackerel"
+    },
+    {
+      "id": "trout",
+      "name": "Trout",
+      "group": "popular",
+      "healsLow": 7,
+      "healsHigh": 7,
+      "healsText": "7",
+      "healsScale": false,
+      "cookingLevel": 15,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 15
+        },
+        {
+          "skill": "fishing",
+          "level": 20
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 333,
+      "wikiPage": "Trout"
+    },
+    {
+      "id": "pike",
+      "name": "Pike",
+      "group": "popular",
+      "healsLow": 8,
+      "healsHigh": 8,
+      "healsText": "8",
+      "healsScale": false,
+      "cookingLevel": 20,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 20
+        },
+        {
+          "skill": "fishing",
+          "level": 25
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 351,
+      "wikiPage": "Pike"
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "group": "popular",
+      "healsLow": 8,
+      "healsHigh": 8,
+      "healsText": "8",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 60
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Peach"
+    },
+    {
+      "id": "red-crab-meat",
+      "name": "Red crab meat",
+      "group": "popular",
+      "healsLow": 8,
+      "healsHigh": 8,
+      "healsText": "8",
+      "healsScale": false,
+      "cookingLevel": 21,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 21
+        },
+        {
+          "skill": "hunter",
+          "level": 21
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31689,
+      "wikiPage": "Red crab meat"
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "group": "popular",
+      "healsLow": 9,
+      "healsHigh": 9,
+      "healsText": "9",
+      "healsScale": false,
+      "cookingLevel": 25,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 25
+        },
+        {
+          "skill": "fishing",
+          "level": 30
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 329,
+      "wikiPage": "Salmon"
+    },
+    {
+      "id": "cooked-t-bone-steak",
+      "name": "Cooked t-bone steak",
+      "group": "popular",
+      "healsLow": 9,
+      "healsHigh": 9,
+      "healsText": "9",
+      "healsScale": false,
+      "cookingLevel": 13,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 13
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 33109,
+      "wikiPage": "Cooked t-bone steak"
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "group": "popular",
+      "healsLow": 10,
+      "healsHigh": 10,
+      "healsText": "10",
+      "healsScale": false,
+      "cookingLevel": 30,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 30
+        },
+        {
+          "skill": "fishing",
+          "level": 35
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 361,
+      "wikiPage": "Tuna"
+    },
+    {
+      "id": "jug-of-wine",
+      "name": "Jug of wine",
+      "group": "popular",
+      "healsLow": 11,
+      "healsHigh": 11,
+      "healsText": "11",
+      "healsScale": false,
+      "cookingLevel": 35,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 35
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 1993,
+      "wikiPage": "Jug of wine"
+    },
+    {
+      "id": "cake",
+      "name": "Cake",
+      "group": "popular",
+      "healsLow": 12,
+      "healsHigh": 12,
+      "healsText": "4 × 3",
+      "healsScale": false,
+      "cookingLevel": 40,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 40
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 1891,
+      "wikiPage": "Cake"
+    },
+    {
+      "id": "meat-pie",
+      "name": "Meat pie",
+      "group": "popular",
+      "healsLow": 12,
+      "healsHigh": 12,
+      "healsText": "6 × 2",
+      "healsScale": false,
+      "cookingLevel": 20,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 20
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2327,
+      "wikiPage": "Meat pie"
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "group": "popular",
+      "healsLow": 12,
+      "healsHigh": 12,
+      "healsText": "12",
+      "healsScale": false,
+      "cookingLevel": 40,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 40
+        },
+        {
+          "skill": "fishing",
+          "level": 40
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 379,
+      "wikiPage": "Lobster"
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "group": "popular",
+      "healsLow": 13,
+      "healsHigh": 13,
+      "healsText": "13",
+      "healsScale": false,
+      "cookingLevel": 43,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 43
+        },
+        {
+          "skill": "fishing",
+          "level": 46
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 365,
+      "wikiPage": "Bass"
+    },
+    {
+      "id": "plain-pizza",
+      "name": "Plain pizza",
+      "group": "popular",
+      "healsLow": 14,
+      "healsHigh": 14,
+      "healsText": "7 × 2",
+      "healsScale": false,
+      "cookingLevel": 35,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 35
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2289,
+      "wikiPage": "Plain pizza"
+    },
+    {
+      "id": "swordfish",
+      "name": "Swordfish",
+      "group": "popular",
+      "healsLow": 14,
+      "healsHigh": 14,
+      "healsText": "14",
+      "healsScale": false,
+      "cookingLevel": 45,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 45
+        },
+        {
+          "skill": "fishing",
+          "level": 50
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 373,
+      "wikiPage": "Swordfish"
+    },
+    {
+      "id": "blue-crab-meat",
+      "name": "Blue crab meat",
+      "group": "popular",
+      "healsLow": 14,
+      "healsHigh": 14,
+      "healsText": "14",
+      "healsScale": false,
+      "cookingLevel": 48,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 48
+        },
+        {
+          "skill": "hunter",
+          "level": 48
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31695,
+      "wikiPage": "Blue crab meat"
+    },
+    {
+      "id": "apple-pie",
+      "name": "Apple pie",
+      "group": "popular",
+      "healsLow": 14,
+      "healsHigh": 14,
+      "healsText": "7 × 2",
+      "healsScale": false,
+      "cookingLevel": 30,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 30
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2323,
+      "wikiPage": "Apple pie"
+    },
+    {
+      "id": "chocolate-cake",
+      "name": "Chocolate cake",
+      "group": "popular",
+      "healsLow": 15,
+      "healsHigh": 15,
+      "healsText": "5 × 3",
+      "healsScale": false,
+      "cookingLevel": 50,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 50
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 1897,
+      "wikiPage": "Chocolate cake"
+    },
+    {
+      "id": "swordtip-squid",
+      "name": "Swordtip squid",
+      "group": "popular",
+      "healsLow": 15,
+      "healsHigh": 15,
+      "healsText": "15",
+      "healsScale": false,
+      "cookingLevel": 56,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 56
+        },
+        {
+          "skill": "fishing",
+          "level": 52
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31556,
+      "wikiPage": "Swordtip squid"
+    },
+    {
+      "id": "snowy-knight-item",
+      "name": "Snowy knight",
+      "group": "popular",
+      "healsLow": 15,
+      "healsHigh": 15,
+      "healsText": "15",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "hunter",
+          "level": 35
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 10016,
+      "wikiPage": "Snowy knight (item)"
+    },
+    {
+      "id": "potato-with-cheese",
+      "name": "Potato with cheese",
+      "group": "popular",
+      "healsLow": 16,
+      "healsHigh": 16,
+      "healsText": "16",
+      "healsScale": false,
+      "cookingLevel": 47,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 47
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 6705,
+      "wikiPage": "Potato with cheese"
+    },
+    {
+      "id": "monkfish",
+      "name": "Monkfish",
+      "group": "popular",
+      "healsLow": 16,
+      "healsHigh": 16,
+      "healsText": "16",
+      "healsScale": false,
+      "cookingLevel": 62,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 62
+        },
+        {
+          "skill": "fishing",
+          "level": 62
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 7946,
+      "wikiPage": "Monkfish"
+    },
+    {
+      "id": "ixcoztic-white",
+      "name": "Ixcoztic white",
+      "group": "popular",
+      "healsLow": 16,
+      "healsHigh": 16,
+      "healsText": "16",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29952,
+      "wikiPage": "Ixcoztic white"
+    },
+    {
+      "id": "giant-krill",
+      "name": "Giant krill",
+      "group": "popular",
+      "healsLow": 17,
+      "healsHigh": 17,
+      "healsText": "17",
+      "healsScale": false,
+      "cookingLevel": 69,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 69
+        },
+        {
+          "skill": "fishing",
+          "level": 69
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32312,
+      "wikiPage": "Giant krill"
+    },
+    {
+      "id": "jumbo-squid",
+      "name": "Jumbo squid",
+      "group": "popular",
+      "healsLow": 17,
+      "healsHigh": 17,
+      "healsText": "17",
+      "healsScale": false,
+      "cookingLevel": 71,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 71
+        },
+        {
+          "skill": "fishing",
+          "level": 69
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31564,
+      "wikiPage": "Jumbo squid"
+    },
+    {
+      "id": "cooked-kyatt",
+      "name": "Cooked kyatt",
+      "group": "popular",
+      "healsLow": 17,
+      "healsHigh": 17,
+      "healsText": "9 + 8",
+      "healsScale": false,
+      "cookingLevel": 51,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 51
+        },
+        {
+          "skill": "hunter",
+          "level": 55
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29152,
+      "wikiPage": "Cooked kyatt"
+    },
+    {
+      "id": "anchovy-pizza",
+      "name": "Anchovy pizza",
+      "group": "popular",
+      "healsLow": 18,
+      "healsHigh": 18,
+      "healsText": "9 × 2",
+      "healsScale": false,
+      "cookingLevel": 55,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 55
+        }
+      ],
+      "requirementText": "",
+      "members": false,
+      "itemId": 2297,
+      "wikiPage": "Anchovy pizza"
+    },
+    {
+      "id": "cooked-karambwan",
+      "name": "Cooked karambwan",
+      "group": "popular",
+      "healsLow": 18,
+      "healsHigh": 18,
+      "healsText": "18",
+      "healsScale": false,
+      "cookingLevel": 30,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 30
+        },
+        {
+          "skill": "fishing",
+          "level": 65
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 3144,
+      "wikiPage": "Cooked karambwan"
+    },
+    {
+      "id": "haddock",
+      "name": "Haddock",
+      "group": "popular",
+      "healsLow": 18,
+      "healsHigh": 18,
+      "healsText": "18",
+      "healsScale": false,
+      "cookingLevel": 73,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 73
+        },
+        {
+          "skill": "fishing",
+          "level": 73
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32320,
+      "wikiPage": "Haddock"
+    },
+    {
+      "id": "curry",
+      "name": "Curry",
+      "group": "popular",
+      "healsLow": 19,
+      "healsHigh": 19,
+      "healsText": "19",
+      "healsScale": false,
+      "cookingLevel": 60,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 60
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 2011,
+      "wikiPage": "Curry"
+    },
+    {
+      "id": "rainbow-crab-meat",
+      "name": "Rainbow crab meat",
+      "group": "popular",
+      "healsLow": 19,
+      "healsHigh": 19,
+      "healsText": "19",
+      "healsScale": false,
+      "cookingLevel": 77,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 77
+        },
+        {
+          "skill": "hunter",
+          "level": 77
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31703,
+      "wikiPage": "Rainbow crab meat"
+    },
+    {
+      "id": "yellowfin",
+      "name": "Yellowfin",
+      "group": "popular",
+      "healsLow": 19,
+      "healsHigh": 19,
+      "healsText": "19",
+      "healsScale": false,
+      "cookingLevel": 79,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 79
+        },
+        {
+          "skill": "fishing",
+          "level": 79
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32328,
+      "wikiPage": "Yellowfin"
+    },
+    {
+      "id": "cooked-pyre-fox",
+      "name": "Cooked pyre fox",
+      "group": "popular",
+      "healsLow": 19,
+      "healsHigh": 19,
+      "healsText": "11 + 8",
+      "healsScale": false,
+      "cookingLevel": 59,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 59
+        },
+        {
+          "skill": "hunter",
+          "level": 57
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29137,
+      "wikiPage": "Cooked pyre fox"
+    },
+    {
+      "id": "guthix-rest",
+      "name": "Guthix rest",
+      "group": "popular",
+      "healsLow": 20,
+      "healsHigh": 20,
+      "healsText": "5 × 4",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 18
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 4417,
+      "wikiPage": "Guthix rest"
+    },
+    {
+      "id": "shark",
+      "name": "Shark",
+      "group": "popular",
+      "healsLow": 20,
+      "healsHigh": 20,
+      "healsText": "20",
+      "healsScale": false,
+      "cookingLevel": 80,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 80
+        },
+        {
+          "skill": "fishing",
+          "level": 76
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 385,
+      "wikiPage": "Shark"
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut",
+      "group": "popular",
+      "healsLow": 20,
+      "healsHigh": 20,
+      "healsText": "20",
+      "healsScale": false,
+      "cookingLevel": 83,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 83
+        },
+        {
+          "skill": "fishing",
+          "level": 83
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32336,
+      "wikiPage": "Halibut"
+    },
+    {
+      "id": "dragonfruit-pie",
+      "name": "Dragonfruit pie",
+      "group": "popular",
+      "healsLow": 20,
+      "healsHigh": 20,
+      "healsText": "10 × 2",
+      "healsScale": false,
+      "cookingLevel": 73,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 73
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 22795,
+      "wikiPage": "Dragonfruit pie"
+    },
+    {
+      "id": "sea-turtle",
+      "name": "Sea turtle",
+      "group": "popular",
+      "healsLow": 21,
+      "healsHigh": 21,
+      "healsText": "21",
+      "healsScale": false,
+      "cookingLevel": 82,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 82
+        },
+        {
+          "skill": "fishing",
+          "level": 79
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 397,
+      "wikiPage": "Sea turtle"
+    },
+    {
+      "id": "cooked-sunlight-antelope",
+      "name": "Cooked sunlight antelope",
+      "group": "popular",
+      "healsLow": 21,
+      "healsHigh": 21,
+      "healsText": "12 + 9",
+      "healsScale": false,
+      "cookingLevel": 68,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 68
+        },
+        {
+          "skill": "hunter",
+          "level": 72
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29140,
+      "wikiPage": "Cooked sunlight antelope"
+    },
+    {
+      "id": "pineapple-pizza",
+      "name": "Pineapple pizza",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "11 × 2",
+      "healsScale": false,
+      "cookingLevel": 65,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 65
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 2301,
+      "wikiPage": "Pineapple pizza"
+    },
+    {
+      "id": "summer-pie",
+      "name": "Summer pie",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "11 × 2",
+      "healsScale": false,
+      "cookingLevel": 95,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 95
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 7218,
+      "wikiPage": "Summer pie"
+    },
+    {
+      "id": "wild-pie",
+      "name": "Wild pie",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "11 × 2",
+      "healsScale": false,
+      "cookingLevel": 85,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 85
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 7208,
+      "wikiPage": "Wild pie"
+    },
+    {
+      "id": "manta-ray",
+      "name": "Manta ray",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "22",
+      "healsScale": false,
+      "cookingLevel": 91,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 91
+        },
+        {
+          "skill": "fishing",
+          "level": 81
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 391,
+      "wikiPage": "Manta ray"
+    },
+    {
+      "id": "tuna-potato",
+      "name": "Tuna potato",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "22",
+      "healsScale": false,
+      "cookingLevel": 68,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 68
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 7060,
+      "wikiPage": "Tuna potato"
+    },
+    {
+      "id": "dark-crab",
+      "name": "Dark crab",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "22",
+      "healsScale": false,
+      "cookingLevel": 90,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 90
+        },
+        {
+          "skill": "fishing",
+          "level": 85
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 11936,
+      "wikiPage": "Dark crab"
+    },
+    {
+      "id": "bluefin",
+      "name": "Bluefin",
+      "group": "popular",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "22",
+      "healsScale": false,
+      "cookingLevel": 87,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 87
+        },
+        {
+          "skill": "fishing",
+          "level": 86
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32344,
+      "wikiPage": "Bluefin"
+    },
+    {
+      "id": "anglerfish",
+      "name": "Anglerfish",
+      "group": "popular",
+      "healsLow": 3,
+      "healsHigh": 22,
+      "healsText": "3 to 22",
+      "healsScale": true,
+      "cookingLevel": 84,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 84
+        },
+        {
+          "skill": "fishing",
+          "level": 82
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 13441,
+      "wikiPage": "Anglerfish"
+    },
+    {
+      "id": "cooked-dashing-kebbit",
+      "name": "Cooked dashing kebbit",
+      "group": "popular",
+      "healsLow": 23,
+      "healsHigh": 23,
+      "healsText": "13 + 10",
+      "healsScale": false,
+      "cookingLevel": 82,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 82
+        },
+        {
+          "skill": "hunter",
+          "level": 69
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29134,
+      "wikiPage": "Cooked dashing kebbit"
+    },
+    {
+      "id": "marlin",
+      "name": "Marlin",
+      "group": "popular",
+      "healsLow": 24,
+      "healsHigh": 24,
+      "healsText": "24",
+      "healsScale": false,
+      "cookingLevel": 91,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 91
+        },
+        {
+          "skill": "fishing",
+          "level": 91
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 32352,
+      "wikiPage": "Marlin"
+    },
+    {
+      "id": "cooked-moonlight-antelope",
+      "name": "Cooked moonlight antelope",
+      "group": "popular",
+      "healsLow": 26,
+      "healsHigh": 26,
+      "healsText": "14 + 12",
+      "healsScale": false,
+      "cookingLevel": 92,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 92
+        },
+        {
+          "skill": "hunter",
+          "level": 91
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 29143,
+      "wikiPage": "Cooked moonlight antelope"
+    },
+    {
+      "id": "strawberries",
+      "name": "Basket of strawberries",
+      "group": "popular",
+      "healsLow": 5,
+      "healsHigh": 30,
+      "healsText": "(1 to 6) × 5",
+      "healsScale": true,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "farming",
+          "level": 31
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 5406,
+      "wikiPage": "Strawberries"
+    },
+    {
+      "id": "armadyl-brew",
+      "name": "Armadyl brew",
+      "group": "popular",
+      "healsLow": 8,
+      "healsHigh": 44,
+      "healsText": "(2 to 11) × 4",
+      "healsScale": true,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 89
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 31650,
+      "wikiPage": "Armadyl brew"
+    },
+    {
+      "id": "saradomin-brew",
+      "name": "Saradomin brew",
+      "group": "popular",
+      "healsLow": 12,
+      "healsHigh": 64,
+      "healsText": "(3 to 16) × 4",
+      "healsScale": true,
+      "cookingLevel": null,
+      "skillReqs": [
+        {
+          "skill": "herblore",
+          "level": 81
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 6685,
+      "wikiPage": "Saradomin brew"
+    },
+    {
+      "id": "blighted-karambwan",
+      "name": "Blighted karambwan",
+      "group": "blighted",
+      "healsLow": 18,
+      "healsHigh": 18,
+      "healsText": "18",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "",
+      "members": true,
+      "itemId": 24595,
+      "wikiPage": "Blighted karambwan"
+    },
+    {
+      "id": "blighted-manta-ray",
+      "name": "Blighted manta ray",
+      "group": "blighted",
+      "healsLow": 22,
+      "healsHigh": 22,
+      "healsText": "22",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "",
+      "members": true,
+      "itemId": 24589,
+      "wikiPage": "Blighted manta ray"
+    },
+    {
+      "id": "blighted-anglerfish",
+      "name": "Blighted anglerfish",
+      "group": "blighted",
+      "healsLow": 3,
+      "healsHigh": 22,
+      "healsText": "3 to 22",
+      "healsScale": true,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "",
+      "members": true,
+      "itemId": 24592,
+      "wikiPage": "Blighted anglerfish"
+    },
+    {
+      "id": "moonlight-mead-m-keg",
+      "name": "Moonlight mead(m) (keg)",
+      "group": "niche",
+      "healsLow": 24,
+      "healsHigh": 24,
+      "healsText": "6 × 4",
+      "healsScale": false,
+      "cookingLevel": 44,
+      "skillReqs": [
+        {
+          "skill": "cooking",
+          "level": 44
+        },
+        {
+          "skill": "farming",
+          "level": 72
+        }
+      ],
+      "requirementText": "",
+      "members": true,
+      "itemId": 5897,
+      "wikiPage": "Moonlight mead(m) (keg)"
+    },
+    {
+      "id": "purple-sweets",
+      "name": "Purple sweets",
+      "group": "niche",
+      "healsLow": 1,
+      "healsHigh": 3,
+      "healsText": "1 to 3",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "",
+      "members": true,
+      "itemId": 10476,
+      "wikiPage": "Purple sweets"
+    },
+    {
+      "id": "onions-10",
+      "name": "Onions(10)",
+      "group": "niche",
+      "healsLow": null,
+      "healsHigh": null,
+      "healsText": "1 × 10 or 5 × 10",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "None or Cooking 42",
+      "members": true,
+      "itemId": 5458,
+      "wikiPage": "Onions(10)"
+    },
+    {
+      "id": "stymphike-tartare",
+      "name": "Stymphike tartare",
+      "group": "niche",
+      "healsLow": 26,
+      "healsHigh": 26,
+      "healsText": "26 + 1 poison",
+      "healsScale": false,
+      "cookingLevel": null,
+      "skillReqs": [],
+      "requirementText": "Completion of The Blood Moon Rises",
+      "members": true,
+      "itemId": null,
+      "wikiPage": "Stymphike tartare"
+    }
+  ]
+}

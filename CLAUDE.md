@@ -21,6 +21,7 @@ pnpm sync:woodcutting          # refresh Woodcutting's Axes, Forestry shop and T
 pnpm sync:hunter               # refresh Hunter's Rumours, Bird houses and Hunter areas tabs
 pnpm sync:agility              # refresh Agility's Courses, Shortcuts and Sepulchre shop tabs
 pnpm sync:smithing             # refresh Smithing's Blast Furnace, Giants' Foundry and Smithing table tabs
+pnpm sync:cooking              # refresh Cooking's Burn levels and Healing food tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

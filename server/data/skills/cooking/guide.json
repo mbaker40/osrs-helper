@@ -1,0 +1,211 @@
+{
+  "skill": "cooking",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 27,
+        "method": "Do the four early Cooking XP quests",
+        "requirements": [
+          "Cook's Assistant",
+          "Rag and Bone Man I",
+          "Gertrude's Cat",
+          "Children of the Sun",
+          "Meat and Greet"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 10,325 XP; Children of the Sun only unlocks Meat and Greet.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 35,
+        "method": "Bake meat pies with the Bake Pie spell",
+        "requirements": [
+          "Lunar Diplomacy",
+          "Magic 65",
+          "Astral runes",
+          "Steam battlestaff or similar"
+        ],
+        "xpPerHourLow": 207000,
+        "xpPerHourHigh": 207000,
+        "gpPerHour": -909000,
+        "notes": "The pies never burn, and the staff supplies the water and fire runes.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 68,
+        "method": "Make jugs of wine",
+        "requirements": [],
+        "xpPerHourLow": 295000,
+        "xpPerHourHigh": 490000,
+        "gpPerHour": null,
+        "notes": "Stop for 12 seconds at each new level so the wines ferment; about 40% fail at level 35 and none from 68.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 68,
+        "toLevel": 99,
+        "method": "Make jugs of wine",
+        "requirements": [],
+        "xpPerHourLow": 470000,
+        "xpPerHourHigh": 490000,
+        "gpPerHour": -188650,
+        "notes": "Bank each batch unfermented and keep going, since they all ferment 12 seconds after you stop.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 15,
+        "method": "Cook raw chicken",
+        "requirements": [],
+        "xpPerHourLow": 39000,
+        "xpPerHourHigh": 39000,
+        "gpPerHour": 37700,
+        "notes": "Use the fires other players light at the Grand Exchange; the rate assumes no burns, which takes level 34.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_chicken"
+      },
+      {
+        "fromLevel": 15,
+        "toLevel": 30,
+        "method": "Cook trout",
+        "requirements": [],
+        "xpPerHourLow": 91000,
+        "xpPerHourHigh": 91000,
+        "gpPerHour": -33800,
+        "notes": "Use the fires other players light at the Grand Exchange; the rate assumes no burns, which takes level 49.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_trout"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "Cook karambwan",
+        "requirements": [
+          "Tai Bwo Wannai Trio",
+          "Kourend & Kebos Diary (easy)"
+        ],
+        "xpPerHourLow": 141000,
+        "xpPerHourHigh": 198000,
+        "gpPerHour": null,
+        "notes": "Talk to Tinsay after the quest, then cook in the Hosidius Kitchen; burns make it a loss at first.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 80,
+        "method": "Cook karambwan",
+        "requirements": [
+          "Tai Bwo Wannai Trio",
+          "Kourend & Kebos Diary (easy)"
+        ],
+        "xpPerHourLow": 198000,
+        "xpPerHourHigh": 251000,
+        "gpPerHour": 153400,
+        "notes": "Hosidius Kitchen; the top rate needs the elite Kourend & Kebos Diary at level 80, and the profit assumes no burns.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_karambwan"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 84,
+        "method": "Cook sharks",
+        "requirements": [
+          "Family Crest",
+          "Cooking gauntlets",
+          "Kourend & Kebos Diary (elite)"
+        ],
+        "xpPerHourLow": 273000,
+        "xpPerHourHigh": 285000,
+        "gpPerHour": 357500,
+        "notes": "Wear the gauntlets in the Hosidius Kitchen; the profit assumes no burns, which takes level 84.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_sharks"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 99,
+        "method": "Cook anglerfish",
+        "requirements": [
+          "Family Crest",
+          "Cooking gauntlets",
+          "Kourend & Kebos Diary (elite)"
+        ],
+        "xpPerHourLow": 299000,
+        "xpPerHourHigh": 330000,
+        "gpPerHour": 244400,
+        "notes": "Wear the gauntlets in the Hosidius Kitchen until level 93, then use the Rogues' Den fire; the profit assumes no burns.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_anglerfish"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 35,
+        "method": "Cook raw chicken",
+        "requirements": [],
+        "xpPerHourLow": 39000,
+        "xpPerHourHigh": 39000,
+        "gpPerHour": 37700,
+        "notes": "Use the fires other players light at the Grand Exchange; the rate assumes no burns, which takes level 34.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_chicken"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 65,
+        "method": "Make forester's rations",
+        "requirements": [
+          "Woodcutting 35"
+        ],
+        "xpPerHourLow": 97407,
+        "xpPerHourHigh": 97407,
+        "gpPerHour": 659545,
+        "notes": "Use cooked meat or fish on tree leaves beside a bank; the guide lists which pairs pay best.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Creating_forester's_rations"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 80,
+        "method": "Make pineapple pizzas",
+        "requirements": [],
+        "xpPerHourLow": 112500,
+        "xpPerHourHigh": 112500,
+        "gpPerHour": 730000,
+        "notes": "Use pineapple rings on plain pizzas beside a bank, 14 at a time.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Making_pineapple_pizzas"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Cook sharks",
+        "requirements": [
+          "Family Crest",
+          "Cooking gauntlets",
+          "Kourend & Kebos Diary (elite)"
+        ],
+        "xpPerHourLow": 273000,
+        "xpPerHourHigh": 285000,
+        "gpPerHour": 357500,
+        "notes": "Wear the gauntlets in the Hosidius Kitchen; the profit assumes no burns, which takes level 84.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_sharks"
+      }
+    ]
+  }
+}

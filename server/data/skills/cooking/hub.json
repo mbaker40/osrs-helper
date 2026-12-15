@@ -1,0 +1,15 @@
+{
+  "skill": "cooking",
+  "variant": "standard",
+  "uniqueTabs": [
+    {
+      "id": "burn-levels",
+      "label": "Burn levels"
+    },
+    {
+      "id": "food",
+      "label": "Healing food"
+    }
+  ],
+  "wikiTrainingPage": "Pay-to-play Cooking training"
+}

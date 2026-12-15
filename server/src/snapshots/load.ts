@@ -14,6 +14,8 @@ import {
   type SmithingSmithablesSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
+  type CookingBurnLevelsSnapshot,
+  type CookingFoodSnapshot,
   type DefenceArmourSnapshot,
   type DefenceMilestonesSnapshot,
   type DiariesSnapshot,
@@ -152,6 +154,14 @@ export function loadSmithingSmithables(): SmithingSmithablesSnapshot | null {
   return read<SmithingSmithablesSnapshot>('skills/smithing/smithables.json');
 }
 
+export function loadCookingBurnLevels(): CookingBurnLevelsSnapshot | null {
+  return read<CookingBurnLevelsSnapshot>('skills/cooking/burn-levels.json');
+}
+
+export function loadCookingFood(): CookingFoodSnapshot | null {
+  return read<CookingFoodSnapshot>('skills/cooking/food.json');
+}
+
 export interface SnapshotInfo {
   /** Path under server/data without the extension, e.g. "skills/mining/actions". */
   name: string;
@@ -280,6 +290,20 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/smithing/smithables',
       syncedAt: smithables.syncedAt,
       rows: smithables.metals.reduce((n, m) => n + m.items.length, 0),
+    });
+  const burnLevels = loadCookingBurnLevels();
+  if (burnLevels)
+    out.push({
+      name: 'skills/cooking/burn-levels',
+      syncedAt: burnLevels.syncedAt,
+      rows: burnLevels.foods.length,
+    });
+  const healingFood = loadCookingFood();
+  if (healingFood)
+    out.push({
+      name: 'skills/cooking/food',
+      syncedAt: healingFood.syncedAt,
+      rows: healingFood.foods.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

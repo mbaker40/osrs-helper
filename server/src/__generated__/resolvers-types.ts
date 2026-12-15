@@ -269,6 +269,114 @@ export type CombatMethod = {
   xpPerHourLow?: Maybe<Scalars['Int']['output']>;
 };
 
+export type CookingBurnFood = {
+  __typename?: 'CookingBurnFood';
+  /** Methods the Wiki's tables do not list for this food are left out. */
+  burn: Array<CookingBurnPoint>;
+  /** Level to cook it. Null when the Cooking actions do not settle it. */
+  cookingLevel?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Set when two of the Wiki's tables give different levels. */
+  note: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type CookingBurnLevels = {
+  __typename?: 'CookingBurnLevels';
+  /** In the Wiki's order. A food in two of its tables is one row. */
+  foods: Array<CookingBurnFood>;
+  sources: Array<DataSource>;
+  /** When the burn level snapshot was synced. Null until `pnpm sync:cooking` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type CookingBurnPoint = {
+  __typename?: 'CookingBurnPoint';
+  /** Set only when status is STOPS. */
+  level?: Maybe<Scalars['Int']['output']>;
+  method: CookingMethod;
+  status: CookingBurnStatus;
+};
+
+export type CookingBurnStatus =
+  /** N/A on the Wiki: the method does not apply or changes nothing. */
+  | 'NA'
+  /** Can still burn at level 99. */
+  | 'NEVER'
+  /** Never burns from the point's level on. */
+  | 'STOPS'
+  /** The Wiki does not know the level. */
+  | 'UNKNOWN';
+
+export type CookingFood = {
+  __typename?: 'CookingFood';
+  /** In the Wiki's order: popular, then blighted, then niche. */
+  foods: Array<CookingHealingFood>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type CookingFoodGroup =
+  /** Can only be eaten in the Wilderness and other PvP places. */
+  | 'BLIGHTED'
+  | 'NICHE'
+  | 'POPULAR';
+
+export type CookingHealingFood = {
+  __typename?: 'CookingHealingFood';
+  /** Null when it is not made with Cooking. */
+  cookingLevel?: Maybe<Scalars['Int']['output']>;
+  /** Instant-buy price over the fewest hitpoints it can heal. */
+  gpPerHitpointHigh?: Maybe<Scalars['Float']['output']>;
+  /** Instant-buy price over the most hitpoints it can heal. Null without a price or a number. */
+  gpPerHitpointLow?: Maybe<Scalars['Float']['output']>;
+  group: CookingFoodGroup;
+  healsHigh?: Maybe<Scalars['Int']['output']>;
+  /** Total hitpoints for the whole item, every bite included. Null when only healsText is clear. */
+  healsLow?: Maybe<Scalars['Int']['output']>;
+  /** True when the amount depends on the player's Hitpoints level. */
+  healsScale: Scalars['Boolean']['output'];
+  /** The Wiki's own wording, e.g. 4 × 3 or 9 + 8. */
+  healsText: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Latest Grand Exchange price. Null when untradeable. */
+  price?: Maybe<ItemPrice>;
+  /** The Wiki's wording when the requirement is not a plain list of levels. */
+  requirementText: Scalars['String']['output'];
+  /** Every level the Wiki lists, gathering skills included. */
+  skillReqs: Array<LevelReq>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type CookingHub = {
+  __typename?: 'CookingHub';
+  burnLevels: CookingBurnLevels;
+  food: CookingFood;
+};
+
+/** A way to cook, as the Wiki's burn level tables name it. */
+export type CookingMethod =
+  | 'FIRE'
+  /** Cooking gauntlets at a fire or normal range. */
+  | 'GAUNTLETS'
+  | 'GAUNTLETS_HOSIDIUS_5'
+  | 'GAUNTLETS_HOSIDIUS_10'
+  /** The Hosidius Kitchen. */
+  | 'HOSIDIUS_5'
+  /** The Hosidius Kitchen with the elite Kourend & Kebos Diary. */
+  | 'HOSIDIUS_10'
+  /** The Lumbridge Castle range. */
+  | 'LUMBRIDGE'
+  /** The Ruins of Camdozaal's Preparation Table. */
+  | 'PREPARATION'
+  | 'PREPARATION_BUFF'
+  | 'RANGE';
+
 export type CrewAssignment = {
   __typename?: 'CrewAssignment';
   activity: Scalars['String']['output'];
@@ -652,6 +760,8 @@ export type Query = {
   __typename?: 'Query';
   /** Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop. */
   agilityHub: AgilityHub;
+  /** Cooking unique tabs: stop-burn levels and healing food. */
+  cookingHub: CookingHub;
   /** When each snapshot was synced, and where the data comes from. */
   dataInfo: DataInfo;
   /** Defence unique tabs: armour gated by Defence level, and level milestones. */
@@ -1485,6 +1595,15 @@ export type ResolversTypes = ResolversObject<{
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
   CombatMethod: ResolverTypeWrapper<CombatMethod>;
+  CookingBurnFood: ResolverTypeWrapper<CookingBurnFood>;
+  CookingBurnLevels: ResolverTypeWrapper<CookingBurnLevels>;
+  CookingBurnPoint: ResolverTypeWrapper<CookingBurnPoint>;
+  CookingBurnStatus: CookingBurnStatus;
+  CookingFood: ResolverTypeWrapper<CookingFood>;
+  CookingFoodGroup: CookingFoodGroup;
+  CookingHealingFood: ResolverTypeWrapper<CookingHealingFood>;
+  CookingHub: ResolverTypeWrapper<CookingHub>;
+  CookingMethod: CookingMethod;
   CrewAssignment: ResolverTypeWrapper<CrewAssignment>;
   CrewPlan: ResolverTypeWrapper<CrewPlan>;
   Crewmate: ResolverTypeWrapper<Crewmate>;
@@ -1597,6 +1716,12 @@ export type ResolversParentTypes = ResolversObject<{
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
   CombatMethod: CombatMethod;
+  CookingBurnFood: CookingBurnFood;
+  CookingBurnLevels: CookingBurnLevels;
+  CookingBurnPoint: CookingBurnPoint;
+  CookingFood: CookingFood;
+  CookingHealingFood: CookingHealingFood;
+  CookingHub: CookingHub;
   CrewAssignment: CrewAssignment;
   CrewPlan: CrewPlan;
   Crewmate: Crewmate;
@@ -1838,6 +1963,58 @@ export type CombatMethodResolvers<ContextType = Context, ParentType extends Reso
   trains?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
   xpPerHourHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
   xpPerHourLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type CookingBurnFoodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingBurnFood'] = ResolversParentTypes['CookingBurnFood']> = ResolversObject<{
+  burn?: Resolver<Array<ResolversTypes['CookingBurnPoint']>, ParentType, ContextType>;
+  cookingLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  note?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CookingBurnLevelsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingBurnLevels'] = ResolversParentTypes['CookingBurnLevels']> = ResolversObject<{
+  foods?: Resolver<Array<ResolversTypes['CookingBurnFood']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type CookingBurnPointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingBurnPoint'] = ResolversParentTypes['CookingBurnPoint']> = ResolversObject<{
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  method?: Resolver<ResolversTypes['CookingMethod'], ParentType, ContextType>;
+  status?: Resolver<ResolversTypes['CookingBurnStatus'], ParentType, ContextType>;
+}>;
+
+export type CookingFoodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingFood'] = ResolversParentTypes['CookingFood']> = ResolversObject<{
+  foods?: Resolver<Array<ResolversTypes['CookingHealingFood']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type CookingHealingFoodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingHealingFood'] = ResolversParentTypes['CookingHealingFood']> = ResolversObject<{
+  cookingLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  gpPerHitpointHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  gpPerHitpointLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  group?: Resolver<ResolversTypes['CookingFoodGroup'], ParentType, ContextType>;
+  healsHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  healsLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  healsScale?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  healsText?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  requirementText?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type CookingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CookingHub'] = ResolversParentTypes['CookingHub']> = ResolversObject<{
+  burnLevels?: Resolver<ResolversTypes['CookingBurnLevels'], ParentType, ContextType>;
+  food?: Resolver<ResolversTypes['CookingFood'], ParentType, ContextType>;
 }>;
 
 export type CrewAssignmentResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CrewAssignment'] = ResolversParentTypes['CrewAssignment']> = ResolversObject<{
@@ -2105,6 +2282,7 @@ export type PricePointResolvers<ContextType = Context, ParentType extends Resolv
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
   agilityHub?: Resolver<ResolversTypes['AgilityHub'], ParentType, ContextType>;
+  cookingHub?: Resolver<ResolversTypes['CookingHub'], ParentType, ContextType>;
   dataInfo?: Resolver<ResolversTypes['DataInfo'], ParentType, ContextType>;
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
@@ -2565,6 +2743,12 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
+  CookingBurnFood?: CookingBurnFoodResolvers<ContextType>;
+  CookingBurnLevels?: CookingBurnLevelsResolvers<ContextType>;
+  CookingBurnPoint?: CookingBurnPointResolvers<ContextType>;
+  CookingFood?: CookingFoodResolvers<ContextType>;
+  CookingHealingFood?: CookingHealingFoodResolvers<ContextType>;
+  CookingHub?: CookingHubResolvers<ContextType>;
   CrewAssignment?: CrewAssignmentResolvers<ContextType>;
   CrewPlan?: CrewPlanResolvers<ContextType>;
   Crewmate?: CrewmateResolvers<ContextType>;

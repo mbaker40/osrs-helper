@@ -44,6 +44,8 @@ type Query {
   agilityHub: AgilityHub!
   "Smithing unique tabs: Blast Furnace, Giants' Foundry and what each metal makes."
   smithingHub: SmithingHub!
+  "Cooking unique tabs: stop-burn levels and healing food."
+  cookingHub: CookingHub!
 }
 
 enum AccountType {
@@ -1173,4 +1175,109 @@ type SmithingItem {
   materialCost: Float
   "Live sale price of everything one go makes, before Grand Exchange tax."
   value: Float
+}
+
+type CookingHub {
+  burnLevels: CookingBurnLevels!
+  food: CookingFood!
+}
+
+type CookingBurnLevels {
+  "When the burn level snapshot was synced. Null until `pnpm sync:cooking` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order. A food in two of its tables is one row."
+  foods: [CookingBurnFood!]!
+}
+
+"A way to cook, as the Wiki's burn level tables name it."
+enum CookingMethod {
+  FIRE
+  RANGE
+  "The Lumbridge Castle range."
+  LUMBRIDGE
+  "The Hosidius Kitchen."
+  HOSIDIUS_5
+  "The Hosidius Kitchen with the elite Kourend & Kebos Diary."
+  HOSIDIUS_10
+  "Cooking gauntlets at a fire or normal range."
+  GAUNTLETS
+  GAUNTLETS_HOSIDIUS_5
+  GAUNTLETS_HOSIDIUS_10
+  "The Ruins of Camdozaal's Preparation Table."
+  PREPARATION
+  PREPARATION_BUFF
+}
+
+enum CookingBurnStatus {
+  "Never burns from the point's level on."
+  STOPS
+  "Can still burn at level 99."
+  NEVER
+  "N/A on the Wiki: the method does not apply or changes nothing."
+  NA
+  "The Wiki does not know the level."
+  UNKNOWN
+}
+
+type CookingBurnPoint {
+  method: CookingMethod!
+  status: CookingBurnStatus!
+  "Set only when status is STOPS."
+  level: Int
+}
+
+type CookingBurnFood {
+  id: ID!
+  name: String!
+  "Level to cook it. Null when the Cooking actions do not settle it."
+  cookingLevel: Int
+  members: Boolean!
+  "Methods the Wiki's tables do not list for this food are left out."
+  burn: [CookingBurnPoint!]!
+  "Set when two of the Wiki's tables give different levels."
+  note: String!
+  wikiUrl: String!
+}
+
+type CookingFood {
+  syncedAt: String
+  sources: [DataSource!]!
+  "In the Wiki's order: popular, then blighted, then niche."
+  foods: [CookingHealingFood!]!
+}
+
+enum CookingFoodGroup {
+  POPULAR
+  "Can only be eaten in the Wilderness and other PvP places."
+  BLIGHTED
+  NICHE
+}
+
+type CookingHealingFood {
+  id: ID!
+  name: String!
+  group: CookingFoodGroup!
+  "Total hitpoints for the whole item, every bite included. Null when only healsText is clear."
+  healsLow: Int
+  healsHigh: Int
+  "The Wiki's own wording, e.g. 4 × 3 or 9 + 8."
+  healsText: String!
+  "True when the amount depends on the player's Hitpoints level."
+  healsScale: Boolean!
+  "Null when it is not made with Cooking."
+  cookingLevel: Int
+  "Every level the Wiki lists, gathering skills included."
+  skillReqs: [LevelReq!]!
+  "The Wiki's wording when the requirement is not a plain list of levels."
+  requirementText: String!
+  members: Boolean!
+  itemId: Int
+  wikiUrl: String!
+  "Latest Grand Exchange price. Null when untradeable."
+  price: ItemPrice
+  "Instant-buy price over the most hitpoints it can heal. Null without a price or a number."
+  gpPerHitpointLow: Float
+  "Instant-buy price over the fewest hitpoints it can heal."
+  gpPerHitpointHigh: Float
 }

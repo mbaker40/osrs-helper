@@ -52,6 +52,8 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadSmithingBlastFurnace: () => null,
   loadSmithingFoundry: () => null,
   loadSmithingSmithables: () => null,
+  loadCookingBurnLevels: () => null,
+  loadCookingFood: () => null,
   listSnapshots: () => [],
   ...over,
 });

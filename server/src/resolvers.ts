@@ -10,6 +10,7 @@ import {
 } from './hub/hub.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
+import { COOKING_DATA_INFO, cookingHub, gpPerHitpoint } from './skills/cooking/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import { HUNTER_DATA_INFO, hunterHub, logCostPerRun } from './skills/hunter/index.js';
 import { RUNECRAFT_DATA_INFO, runecraftHub } from './skills/runecraft/index.js';
@@ -58,6 +59,7 @@ export const resolvers: Resolvers = {
         ...HUNTER_DATA_INFO.notes,
         ...AGILITY_DATA_INFO.notes,
         ...SMITHING_DATA_INFO.notes,
+        ...COOKING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -67,6 +69,7 @@ export const resolvers: Resolvers = {
     hunterHub: (_p, _a, ctx) => hunterHub(ctx.snapshots),
     agilityHub: (_p, _a, ctx) => agilityHub(ctx.snapshots),
     smithingHub: (_p, _a, ctx) => smithingHub(ctx.snapshots),
+    cookingHub: (_p, _a, ctx) => cookingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -133,6 +136,19 @@ export const resolvers: Resolvers = {
   SmithingItem: {
     materialCost: async (i, _a, ctx) => materialCost(i.inputs, await ctx.sources.prices.book()),
     value: async (i, _a, ctx) => saleValue(i.itemId, i.quantity, await ctx.sources.prices.book()),
+  },
+  // By id only, as for Sepulchre rewards.
+  CookingHealingFood: {
+    price: async (f, _a, ctx) =>
+      f.itemId == null ? null : (await ctx.sources.prices.book()).byId(f.itemId),
+    gpPerHitpointLow: async (f, _a, ctx) =>
+      f.itemId == null
+        ? null
+        : gpPerHitpoint((await ctx.sources.prices.book()).byId(f.itemId), f.healsHigh),
+    gpPerHitpointHigh: async (f, _a, ctx) =>
+      f.itemId == null
+        ? null
+        : gpPerHitpoint((await ctx.sources.prices.book()).byId(f.itemId), f.healsLow),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),
