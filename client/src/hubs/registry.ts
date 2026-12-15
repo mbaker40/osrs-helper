@@ -97,5 +97,13 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
     { id: 'alchemy', label: 'High alchemy', load: () => import('./magic/AlchemyTab') },
     { id: 'gear', label: 'Magic gear', load: () => import('./gear/GearTab') },
   ],
+  hitpoints: [
+    { id: 'planner', label: 'Combat XP planner', load: () => import('./hitpoints/PlannerTab') },
+    {
+      id: 'healing',
+      label: 'Healing and regeneration',
+      load: () => import('./hitpoints/HealingTab'),
+    },
+  ],
   // hub-registry:insert
 };

@@ -1,0 +1,553 @@
+{
+  "skill": "hitpoints",
+  "writtenAt": "2026-12-15",
+  "methods": [
+    {
+      "id": "hitpoints-quests",
+      "name": "Witch's House, A Soul's Bane, Nature Spirit",
+      "style": "Quest XP rewards",
+      "trains": [
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Priest in Peril and The Restless Ghost for Nature Spirit"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "They give 6,325, 500 and 2,000 Hitpoints XP, which takes a new account from level 10 to 27, and Witch's House can be done with only rings of recoil.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Hitpoints"
+    },
+    {
+      "id": "lamps-and-manuals",
+      "name": "Lamps, manuals and quest choices",
+      "style": "XP put into Hitpoints alone",
+      "trains": [
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "The wiki lists 1,442,300 XP of quest rewards that can go into Hitpoints, and experience lamps, Varrock Museum finds and training manuals from gang meetings also count.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Hitpoints"
+    },
+    {
+      "id": "sand-crabs",
+      "name": "Sand Crabs or Ammonite Crabs",
+      "style": "Melee or Ranged, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Hosidius south coast, or Ammonite Crabs with 100 Hitpoints; leave the area to reset aggression every ten minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+    },
+    {
+      "id": "gemstone-crab",
+      "name": "Gemstone Crab",
+      "style": "Melee or Ranged, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Children of the Sun"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Gives 12.5% less XP per hit but never dies; it burrows about every 10 minutes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+    },
+    {
+      "id": "bandits-afk",
+      "name": "Desert Bandit Camp",
+      "style": "Melee, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Saradomin or Zamorak item"
+      ],
+      "xpPerHourLow": 9975,
+      "xpPerHourHigh": 43225,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the wiki's 30,000 to 130,000, where the top needs Hallowfell.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Bandit_(Bandit_Camp)"
+    },
+    {
+      "id": "nmz-absorption-afk",
+      "name": "Nightmare Zone normal rumble, absorptions",
+      "style": "Melee, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Attack 60",
+        "Strength 60"
+      ],
+      "xpPerHourLow": 33250,
+      "xpPerHourHigh": 34913,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the wiki's 100,000 to 105,000; click once every 20 minutes.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "nmz-hard-overload",
+      "name": "Nightmare Zone hard rumble, overloads",
+      "style": "Melee, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Attack 50",
+        "Strength 50"
+      ],
+      "xpPerHourLow": 16625,
+      "xpPerHourHigh": 39900,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the wiki's 50,000 at melee 50 to 75 up to 120,000 with Hallowfell.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+    },
+    {
+      "id": "nmz-venator-bow",
+      "name": "Nightmare Zone with a venator bow",
+      "style": "Ranged, rapid, normal rumble with absorptions",
+      "trains": [
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Five Nightmare Zone quests",
+        "Ranged 80 for the venator bow"
+      ],
+      "xpPerHourLow": 46550,
+      "xpPerHourHigh": 49875,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 Ranged XP from the wiki's 140,000 to 150,000 at Ranged 99; click once every 20 minutes.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+    },
+    {
+      "id": "monkeys-venator-bow",
+      "name": "Maniacal monkeys with a venator bow",
+      "style": "Ranged, rapid",
+      "trains": [
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Ranged 80 for the venator bow",
+        "Light source"
+      ],
+      "xpPerHourLow": 46550,
+      "xpPerHourHigh": 76475,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 Ranged XP from the wiki's 140,000 to 230,000 with amethyst arrows.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+    },
+    {
+      "id": "chin-grey",
+      "name": "Grey chinchompas at maniacal monkeys",
+      "style": "Chinchompas, rapid (Medium fuse)",
+      "trains": [
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Ranged 45",
+        "Light source"
+      ],
+      "xpPerHourLow": 89700,
+      "xpPerHourHigh": 246050,
+      "gpPerHour": -2030208,
+      "attention": "high",
+      "notes": "The low end is the wiki's Hitpoints column at Ranged 45 and the top is its idealised 740,000 Ranged XP at 99, converted at 1.33 Hitpoints XP per 4 Ranged XP.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "chin-red",
+      "name": "Red chinchompas at maniacal monkeys",
+      "style": "Chinchompas, rapid (Medium fuse)",
+      "trains": [
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Ranged 55",
+        "Light source"
+      ],
+      "xpPerHourLow": 137200,
+      "xpPerHourHigh": 279300,
+      "gpPerHour": -2606802,
+      "attention": "high",
+      "notes": "The low end is the wiki's Hitpoints column at Ranged 55 and the top is its idealised 840,000 Ranged XP at 99, converted at 1.33 Hitpoints XP per 4 Ranged XP.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "chin-black",
+      "name": "Black chinchompas at maniacal monkeys",
+      "style": "Chinchompas, rapid (Medium fuse)",
+      "trains": [
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Ranged 65",
+        "Light source"
+      ],
+      "xpPerHourLow": 184500,
+      "xpPerHourHigh": 342475,
+      "gpPerHour": -7320318,
+      "attention": "high",
+      "notes": "The low end is the wiki's Hitpoints column at Ranged 65 and the top is its idealised 1,030,000 Ranged XP at 99, converted at 1.33 Hitpoints XP per 4 Ranged XP.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "burst-monkeys",
+      "name": "Ice Burst at maniacal monkeys",
+      "style": "Burst, standard or defensive casting",
+      "trains": [
+        "hitpoints",
+        "magic",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Desert Treasure I",
+        "Magic 70",
+        "Light source"
+      ],
+      "xpPerHourLow": 103900,
+      "xpPerHourHigh": 155900,
+      "gpPerHour": -778379,
+      "attention": "low",
+      "notes": "The wiki's Hitpoints column for max hits 22 to 33 at 1,085 casts an hour on the low-intensity method, with its kodai wand cost.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "barrage-monkeys",
+      "name": "Ice Barrage at maniacal monkeys",
+      "style": "Barrage, standard or defensive casting",
+      "trains": [
+        "hitpoints",
+        "magic",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Desert Treasure I",
+        "Magic 94",
+        "Light source"
+      ],
+      "xpPerHourLow": 141700,
+      "xpPerHourHigh": 222000,
+      "gpPerHour": -1352019,
+      "attention": "low",
+      "notes": "The wiki's Hitpoints column for max hits 30 to 47 at 1,085 casts an hour on the low-intensity method, with its kodai wand cost.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+    },
+    {
+      "id": "skeletal-monkeys",
+      "name": "Skeletal monkeys in Ape Atoll Dungeon",
+      "style": "Ice Burst, Ice Barrage or chinchompas",
+      "trains": [
+        "hitpoints",
+        "magic",
+        "ranged",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness I (partial)",
+        "Desert Treasure I and Magic 70 to burst",
+        "Ranged 45 for chinchompas"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "The stand-in for maniacal monkeys until you reach them; the wiki gives no rate.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Hitpoints_training"
+    },
+    {
+      "id": "barrage-wilderness-bandits",
+      "name": "Ice Barrage at Wilderness bandits",
+      "style": "Barrage, standard casting",
+      "trains": [
+        "hitpoints",
+        "magic"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 94",
+        "Burning amulet"
+      ],
+      "xpPerHourLow": 108781,
+      "xpPerHourHigh": 161981,
+      "gpPerHour": 750000,
+      "attention": "medium",
+      "notes": "From the wiki's 220,000 idle and 300,000 active Magic XP less 52 base XP for each of an assumed 1,085 casts, at 1.33 Hitpoints XP per 2 Magic XP.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Magic_training"
+    },
+    {
+      "id": "slayer-tasks",
+      "name": "Slayer tasks",
+      "style": "Any style on task",
+      "trains": [
+        "hitpoints",
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "ranged",
+        "magic"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": 6650,
+      "xpPerHourHigh": 140714,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Slayer XP equals the monster's hitpoints, so this is 1.33 times Wise Old Man's 5,000 Slayer XP an hour at Slayer 1 and 105,800 at 99, if you deal all the damage.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "monkeys-hallowfell",
+      "name": "Maniacal monkeys with Hallowfell",
+      "style": "Melee, any style",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Monkey Madness II (partial)",
+        "Prayer 43",
+        "Attack 75 for Hallowfell",
+        "Light source"
+      ],
+      "xpPerHourLow": 66500,
+      "xpPerHourHigh": 99750,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the wiki's 200,000 to 300,000; stack monkeys so Hallowfell hits three at once.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+    },
+    {
+      "id": "sulphur-naguas",
+      "name": "Sulphur Naguas",
+      "style": "Melee with a double-hit weapon",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Perilous Moons (partial)",
+        "Slayer 48",
+        "Prayer 43",
+        "Attack 60",
+        "Strength 60"
+      ],
+      "xpPerHourLow": 24938,
+      "xpPerHourHigh": 43225,
+      "gpPerHour": 187711,
+      "attention": "medium",
+      "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the melee guide's 75,000 to 130,000; the profit assumes 290 kills an hour.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_sulphur_naguas"
+    },
+    {
+      "id": "pest-control-novice",
+      "name": "Pest Control points, novice lander",
+      "style": "Commendation points spent on Hitpoints alone",
+      "trains": [
+        "hitpoints"
+      ],
+      "fromLevel": 25,
+      "requirements": [
+        "Combat level 40"
+      ],
+      "xpPerHourLow": 3465,
+      "xpPerHourHigh": 24255,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 3 points traded 100 at a time, from Hitpoints 25 up to Hitpoints 65 to 69.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "soul-wars-zeal",
+      "name": "Soul Wars zeal",
+      "style": "Zeal Tokens spent on Hitpoints alone",
+      "trains": [
+        "hitpoints"
+      ],
+      "fromLevel": 30,
+      "requirements": [
+        "Soul Wars tutorial",
+        "Combat level 40",
+        "Total level 500"
+      ],
+      "xpPerHourLow": 3600,
+      "xpPerHourHigh": 86400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 3 games an hour at 40 to 60 zeal, worth 30 XP each at Hitpoints 30 and 480 at Hitpoints 98.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Zeal_Tokens"
+    },
+    {
+      "id": "scurrius",
+      "name": "Scurrius",
+      "style": "Melee with a rat bone weapon",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Prayer 43",
+        "Combat level 60",
+        "Rat bone weapon"
+      ],
+      "xpPerHourLow": 31480,
+      "xpPerHourHigh": 33250,
+      "gpPerHour": 212792,
+      "attention": "high",
+      "notes": "The low end is the wiki's Hitpoints XP at 40 kills an hour and the top converts its 100,000 melee XP at base 70 stats, at 1.33 per 4.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Scurrius"
+    },
+    {
+      "id": "pest-control-veteran",
+      "name": "Pest Control points, veteran lander",
+      "style": "Commendation points spent on Hitpoints alone",
+      "trains": [
+        "hitpoints"
+      ],
+      "fromLevel": 70,
+      "requirements": [
+        "Combat level 100"
+      ],
+      "xpPerHourLow": 46200,
+      "xpPerHourHigh": 92400,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Assumes 2-minute wins at 5 points traded 100 at a time, from Hitpoints 70 to Hitpoints 98; Hard combat achievements raise it to 8 points.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knights%27_Reward_Options"
+    },
+    {
+      "id": "tormented-demons",
+      "name": "Tormented Demons",
+      "style": "Melee and Ranged or Magic, switching",
+      "trains": [
+        "hitpoints",
+        "attack",
+        "strength",
+        "defence",
+        "ranged",
+        "magic",
+        "slayer"
+      ],
+      "fromLevel": 80,
+      "requirements": [
+        "While Guthix Sleeps",
+        "Attack 80",
+        "Strength 85",
+        "Defence 80",
+        "Ranged 85",
+        "Magic 82",
+        "Prayer 74"
+      ],
+      "xpPerHourLow": 78100,
+      "xpPerHourHigh": 78100,
+      "gpPerHour": 4198040,
+      "attention": "high",
+      "notes": "The wiki's figures for 55 kills an hour with above recommended stats on a Slayer task.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Tormented_Demons"
+    }
+  ]
+}

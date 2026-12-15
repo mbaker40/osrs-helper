@@ -29,6 +29,8 @@ import {
   type PrayerPrayersSnapshot,
   type MagicAlchemySnapshot,
   type MagicSpellsSnapshot,
+  type HitpointsHealingSnapshot,
+  type HitpointsPlannerSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -246,6 +248,14 @@ export function loadMagicSpells(): MagicSpellsSnapshot | null {
 
 export function loadMagicAlchemy(): MagicAlchemySnapshot | null {
   return read<MagicAlchemySnapshot>('skills/magic/alchemy.json');
+}
+
+export function loadHitpointsPlanner(): HitpointsPlannerSnapshot | null {
+  return read<HitpointsPlannerSnapshot>('skills/hitpoints/planner.json');
+}
+
+export function loadHitpointsHealing(): HitpointsHealingSnapshot | null {
+  return read<HitpointsHealingSnapshot>('skills/hitpoints/healing.json');
 }
 
 export interface SnapshotInfo {
@@ -498,6 +508,20 @@ export function listSnapshots(): SnapshotInfo[] {
     });
   const alchemy = loadMagicAlchemy();
   if (alchemy) out.push({ name: 'skills/magic/alchemy', syncedAt: alchemy.syncedAt, rows: 1 });
+  const combatXp = loadHitpointsPlanner();
+  if (combatXp)
+    out.push({
+      name: 'skills/hitpoints/planner',
+      syncedAt: combatXp.syncedAt,
+      rows: combatXp.styles.length,
+    });
+  const healing = loadHitpointsHealing();
+  if (healing)
+    out.push({
+      name: 'skills/hitpoints/healing',
+      syncedAt: healing.syncedAt,
+      rows: healing.rows.length,
+    });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)
     out.push({ name: 'shared/quests', syncedAt: quests.syncedAt, rows: quests.quests.length });

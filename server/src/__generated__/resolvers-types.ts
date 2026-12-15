@@ -1052,6 +1052,106 @@ export type HistoryPeriod =
   | 'WEEK'
   | 'YEAR';
 
+export type HitpointsCombatStyle = {
+  __typename?: 'HitpointsCombatStyle';
+  /** True when casting also gives Magic XP that does not come from damage. */
+  baseSpellXp: Scalars['Boolean']['output'];
+  group: HitpointsStyleGroup;
+  /** 0 for a cannon. */
+  hitpointsXp: Scalars['Float']['output'];
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+  /** XP for a point of damage, Hitpoints left out. */
+  xpPerDamage: Array<HitpointsXpShare>;
+};
+
+export type HitpointsHealFormula = {
+  __typename?: 'HitpointsHealFormula';
+  flat: Scalars['Int']['output'];
+  percent: Scalars['Float']['output'];
+};
+
+export type HitpointsHealing = {
+  __typename?: 'HitpointsHealing';
+  /** Hitpoints above the maximum lost each minute. */
+  overhealDecayPerMinute?: Maybe<Scalars['Float']['output']>;
+  /** Every combination of effects. Empty until synced. */
+  regenRates: Array<HitpointsRegenRate>;
+  rows: Array<HitpointsHealingSource>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:hitpoints` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type HitpointsHealingKind =
+  | 'ITEM'
+  | 'LEECH'
+  | 'OTHERS'
+  | 'OVERHEAL'
+  | 'PLACE'
+  | 'REGENERATION';
+
+/** A way to heal that is not food. */
+export type HitpointsHealingSource = {
+  __typename?: 'HitpointsHealingSource';
+  /** In the Wiki's terms. Empty when the Wiki gives no amount. */
+  amount: Scalars['String']['output'];
+  /** Hitpoints by Hitpoints level: flat + floor(level * percent / 100). Null without a formula. */
+  byLevel?: Maybe<HitpointsHealFormula>;
+  /** Instant-buy price of every item. Null when any of them has no price. */
+  cost?: Maybe<Scalars['Float']['output']>;
+  detail: Scalars['String']['output'];
+  id: Scalars['ID']['output'];
+  /** More than one when a whole set is needed. Empty for spells, prayers and places. */
+  items: Array<ItemQty>;
+  kind: HitpointsHealingKind;
+  name: Scalars['String']['output'];
+  /** Quest needed, or empty. */
+  quest: Scalars['String']['output'];
+  /** Levels the Wiki page states. Empty when it states none. */
+  skillReqs: Array<LevelReq>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type HitpointsHub = {
+  __typename?: 'HitpointsHub';
+  healing: HitpointsHealing;
+  planner: HitpointsPlanner;
+};
+
+export type HitpointsPlanner = {
+  __typename?: 'HitpointsPlanner';
+  /** Hitpoints XP for a point of damage, by default. */
+  hitpointsXpPerDamage?: Maybe<Scalars['Float']['output']>;
+  /** Slayer XP for each hitpoint of a monster killed on a task, before any experience bonus. */
+  slayerXpPerHitpoint?: Maybe<Scalars['Float']['output']>;
+  sources: Array<DataSource>;
+  styles: Array<HitpointsCombatStyle>;
+  /** When the snapshot was synced. Null until `pnpm sync:hitpoints` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type HitpointsRegenRate = {
+  __typename?: 'HitpointsRegenRate';
+  bracelet: Scalars['Boolean']['output'];
+  dream: Scalars['Boolean']['output'];
+  perMinute: Scalars['Float']['output'];
+  /** Rapid Heal or the Hitpoints cape: the two do not stack. */
+  rapid: Scalars['Boolean']['output'];
+};
+
+export type HitpointsStyleGroup =
+  | 'MAGIC'
+  | 'MELEE'
+  | 'RANGED';
+
+export type HitpointsXpShare = {
+  __typename?: 'HitpointsXpShare';
+  skill: Scalars['String']['output'];
+  xp: Scalars['Float']['output'];
+};
+
 export type HubTab = {
   __typename?: 'HubTab';
   id: Scalars['ID']['output'];
@@ -1510,6 +1610,8 @@ export type Query = {
   gear: GearTab;
   /** Levels, XP and activity scores from the official OSRS Hiscores for one account type. */
   hiscores: Hiscores;
+  /** Hitpoints unique tabs: the combat XP planner, and healing and regeneration. */
+  hitpointsHub: HitpointsHub;
   /** Hunter unique tabs: rumours, bird houses and Hunter areas. */
   hunterHub: HunterHub;
   /** One Grand Exchange item with latest and averaged prices. */
@@ -2668,6 +2770,16 @@ export type ResolversTypes = ResolversObject<{
   GuildHunter: ResolverTypeWrapper<GuildHunter>;
   Hiscores: ResolverTypeWrapper<Hiscores>;
   HistoryPeriod: HistoryPeriod;
+  HitpointsCombatStyle: ResolverTypeWrapper<HitpointsCombatStyle>;
+  HitpointsHealFormula: ResolverTypeWrapper<HitpointsHealFormula>;
+  HitpointsHealing: ResolverTypeWrapper<HitpointsHealing>;
+  HitpointsHealingKind: HitpointsHealingKind;
+  HitpointsHealingSource: ResolverTypeWrapper<HitpointsHealingSource>;
+  HitpointsHub: ResolverTypeWrapper<HitpointsHub>;
+  HitpointsPlanner: ResolverTypeWrapper<HitpointsPlanner>;
+  HitpointsRegenRate: ResolverTypeWrapper<HitpointsRegenRate>;
+  HitpointsStyleGroup: HitpointsStyleGroup;
+  HitpointsXpShare: ResolverTypeWrapper<HitpointsXpShare>;
   HubTab: ResolverTypeWrapper<HubTab>;
   HubVariant: HubVariant;
   HunterArea: ResolverTypeWrapper<HunterArea>;
@@ -2862,6 +2974,14 @@ export type ResolversParentTypes = ResolversObject<{
   GuideStep: GuideStep;
   GuildHunter: GuildHunter;
   Hiscores: Hiscores;
+  HitpointsCombatStyle: HitpointsCombatStyle;
+  HitpointsHealFormula: HitpointsHealFormula;
+  HitpointsHealing: HitpointsHealing;
+  HitpointsHealingSource: HitpointsHealingSource;
+  HitpointsHub: HitpointsHub;
+  HitpointsPlanner: HitpointsPlanner;
+  HitpointsRegenRate: HitpointsRegenRate;
+  HitpointsXpShare: HitpointsXpShare;
   HubTab: HubTab;
   HunterArea: HunterArea;
   HunterAreas: HunterAreas;
@@ -3661,6 +3781,68 @@ export type HiscoresResolvers<ContextType = Context, ParentType extends Resolver
   username?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type HitpointsCombatStyleResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsCombatStyle'] = ResolversParentTypes['HitpointsCombatStyle']> = ResolversObject<{
+  baseSpellXp?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  group?: Resolver<ResolversTypes['HitpointsStyleGroup'], ParentType, ContextType>;
+  hitpointsXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPerDamage?: Resolver<Array<ResolversTypes['HitpointsXpShare']>, ParentType, ContextType>;
+}>;
+
+export type HitpointsHealFormulaResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsHealFormula'] = ResolversParentTypes['HitpointsHealFormula']> = ResolversObject<{
+  flat?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  percent?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type HitpointsHealingResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsHealing'] = ResolversParentTypes['HitpointsHealing']> = ResolversObject<{
+  overhealDecayPerMinute?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  regenRates?: Resolver<Array<ResolversTypes['HitpointsRegenRate']>, ParentType, ContextType>;
+  rows?: Resolver<Array<ResolversTypes['HitpointsHealingSource']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type HitpointsHealingSourceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsHealingSource'] = ResolversParentTypes['HitpointsHealingSource']> = ResolversObject<{
+  amount?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  byLevel?: Resolver<Maybe<ResolversTypes['HitpointsHealFormula']>, ParentType, ContextType>;
+  cost?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  detail?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  items?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['HitpointsHealingKind'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quest?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  skillReqs?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type HitpointsHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsHub'] = ResolversParentTypes['HitpointsHub']> = ResolversObject<{
+  healing?: Resolver<ResolversTypes['HitpointsHealing'], ParentType, ContextType>;
+  planner?: Resolver<ResolversTypes['HitpointsPlanner'], ParentType, ContextType>;
+}>;
+
+export type HitpointsPlannerResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsPlanner'] = ResolversParentTypes['HitpointsPlanner']> = ResolversObject<{
+  hitpointsXpPerDamage?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  slayerXpPerHitpoint?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  styles?: Resolver<Array<ResolversTypes['HitpointsCombatStyle']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type HitpointsRegenRateResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsRegenRate'] = ResolversParentTypes['HitpointsRegenRate']> = ResolversObject<{
+  bracelet?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  dream?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  perMinute?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  rapid?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type HitpointsXpShareResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HitpointsXpShare'] = ResolversParentTypes['HitpointsXpShare']> = ResolversObject<{
+  skill?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
 export type HubTabResolvers<ContextType = Context, ParentType extends ResolversParentTypes['HubTab'] = ResolversParentTypes['HubTab']> = ResolversObject<{
   id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   label?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
@@ -3981,6 +4163,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
   gear?: Resolver<ResolversTypes['GearTab'], ParentType, ContextType, RequireFields<QueryGearArgs, 'skill'>>;
   hiscores?: Resolver<ResolversTypes['Hiscores'], ParentType, ContextType, RequireFields<QueryHiscoresArgs, 'accountType' | 'username'>>;
+  hitpointsHub?: Resolver<ResolversTypes['HitpointsHub'], ParentType, ContextType>;
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
@@ -4666,6 +4849,14 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   GuideStep?: GuideStepResolvers<ContextType>;
   GuildHunter?: GuildHunterResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;
+  HitpointsCombatStyle?: HitpointsCombatStyleResolvers<ContextType>;
+  HitpointsHealFormula?: HitpointsHealFormulaResolvers<ContextType>;
+  HitpointsHealing?: HitpointsHealingResolvers<ContextType>;
+  HitpointsHealingSource?: HitpointsHealingSourceResolvers<ContextType>;
+  HitpointsHub?: HitpointsHubResolvers<ContextType>;
+  HitpointsPlanner?: HitpointsPlannerResolvers<ContextType>;
+  HitpointsRegenRate?: HitpointsRegenRateResolvers<ContextType>;
+  HitpointsXpShare?: HitpointsXpShareResolvers<ContextType>;
   HubTab?: HubTabResolvers<ContextType>;
   HunterArea?: HunterAreaResolvers<ContextType>;
   HunterAreas?: HunterAreasResolvers<ContextType>;

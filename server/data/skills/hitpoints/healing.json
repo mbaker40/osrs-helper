@@ -1,0 +1,819 @@
+{
+  "skill": "hitpoints",
+  "syncedAt": "2026-12-15T23:47:10.415Z",
+  "sources": [
+    {
+      "label": "Hitpoints",
+      "url": "https://oldschool.runescape.wiki/w/Hitpoints?action=raw"
+    },
+    {
+      "label": "Dream",
+      "url": "https://oldschool.runescape.wiki/w/Dream?action=raw"
+    },
+    {
+      "label": "Life leech/Sources",
+      "url": "https://oldschool.runescape.wiki/w/Life_leech/Sources?action=raw"
+    },
+    {
+      "label": "Temporary skill boost/Hitpoints",
+      "url": "https://oldschool.runescape.wiki/w/Temporary_skill_boost/Hitpoints?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "regenRates": [
+    {
+      "rapid": false,
+      "bracelet": false,
+      "dream": false,
+      "perMinute": 1
+    },
+    {
+      "rapid": true,
+      "bracelet": false,
+      "dream": false,
+      "perMinute": 2
+    },
+    {
+      "rapid": false,
+      "bracelet": true,
+      "dream": false,
+      "perMinute": 2
+    },
+    {
+      "rapid": true,
+      "bracelet": true,
+      "dream": false,
+      "perMinute": 4
+    },
+    {
+      "rapid": false,
+      "bracelet": false,
+      "dream": true,
+      "perMinute": 3
+    },
+    {
+      "rapid": false,
+      "bracelet": true,
+      "dream": true,
+      "perMinute": 5
+    },
+    {
+      "rapid": true,
+      "bracelet": false,
+      "dream": true,
+      "perMinute": 5
+    },
+    {
+      "rapid": true,
+      "bracelet": true,
+      "dream": true,
+      "perMinute": 7
+    }
+  ],
+  "overhealDecayPerMinute": 1,
+  "rows": [
+    {
+      "id": "regeneration-rapid-heal",
+      "name": "Rapid Heal",
+      "kind": "regeneration",
+      "amount": "2 a minute",
+      "byLevel": null,
+      "detail": "The Rapid Heal Prayer or the Hitpoints cape double the regeneration rate, healing an additional 1 Hitpoint per minute. These effects do not stack with each other.",
+      "skillReqs": [
+        {
+          "skill": "prayer",
+          "level": 22
+        }
+      ],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Rapid Heal"
+    },
+    {
+      "id": "regeneration-hitpoints-cape",
+      "name": "Hitpoints cape",
+      "kind": "regeneration",
+      "amount": "2 a minute",
+      "byLevel": null,
+      "detail": "The Rapid Heal Prayer or the Hitpoints cape double the regeneration rate, healing an additional 1 Hitpoint per minute. These effects do not stack with each other.",
+      "skillReqs": [
+        {
+          "skill": "hitpoints",
+          "level": 99
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Hitpoints cape",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Hitpoints cape"
+    },
+    {
+      "id": "regeneration-regen-bracelet",
+      "name": "Regen bracelet",
+      "kind": "regeneration",
+      "amount": "2 a minute",
+      "byLevel": null,
+      "detail": "The Regen bracelet also doubles the regeneration rate. This can stack with either of the above effects, resulting in a regeneration rate of 4 Hitpoints per minute.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Regen bracelet",
+          "itemId": 11133,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Regen bracelet"
+    },
+    {
+      "id": "regeneration-dream",
+      "name": "Dream",
+      "kind": "regeneration",
+      "amount": "3 a minute",
+      "byLevel": null,
+      "detail": "The Lunar spell Dream will incapacitate the player, ending only once the caster reaches full health, and increase the regeneration rate to 3 Hitpoints per minute.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 79
+        }
+      ],
+      "quest": "Dream Mentor",
+      "items": [],
+      "wikiPage": "Dream"
+    },
+    {
+      "id": "place-edgeville-monastery-monks",
+      "name": "Edgeville Monastery monks",
+      "kind": "place",
+      "amount": "2 + 20% of current Hitpoints",
+      "byLevel": null,
+      "detail": "The monks at the Edgeville Monastery will heal players when asked. They heal 2 + 20% of the player's current Hitpoints, except Abbot Langley, which heals 4 + 12% of the player's current Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Edgeville Monastery"
+    },
+    {
+      "id": "place-abbot-langley",
+      "name": "Abbot Langley",
+      "kind": "place",
+      "amount": "4 + 12% of current Hitpoints",
+      "byLevel": null,
+      "detail": "The monks at the Edgeville Monastery will heal players when asked. They heal 2 + 20% of the player's current Hitpoints, except Abbot Langley, which heals 4 + 12% of the player's current Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Abbot Langley"
+    },
+    {
+      "id": "place-nelta-and-cuali-of-ralos",
+      "name": "Nelta and Cuali of Ralos",
+      "kind": "place",
+      "amount": "20% of current Hitpoints",
+      "byLevel": null,
+      "detail": "Two Neltas and the Cuali located at the church south of the Varlamore bazaar will heal 20% of the player's current Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Nelta of Ralos"
+    },
+    {
+      "id": "place-litlihui-teoki-of-ralos",
+      "name": "Litlihui, Teoki of Ralos",
+      "kind": "place",
+      "amount": "2 + 20% of current Hitpoints",
+      "byLevel": null,
+      "detail": "Litlihui, Teoki of Ralos located directly next to Fairy ring (AIS) in Auburn Valley. Heals 2 + 20% of the player's current Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Litlihui, Teoki of Ralos"
+    },
+    {
+      "id": "place-emirs-arena-nurses",
+      "name": "Emir's Arena nurses",
+      "kind": "place",
+      "amount": "2 + 20% of current Hitpoints",
+      "byLevel": null,
+      "detail": "The nurses at the Emir's Arena hospital will heal players when asked. They heal 2 + 20% of the player's current Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Emir's Arena"
+    },
+    {
+      "id": "place-elidinis-statuette",
+      "name": "Elidinis Statuette",
+      "kind": "place",
+      "amount": "All",
+      "byLevel": null,
+      "detail": "The Elidinis Statuette in Nardah fully restores a player's Prayer points, completely heals them, restores their run energy and special attack energy, cures poison, and gives a temporary Hitpoints boost depending on the player's Hitpoints level. Players who have completed the Elite Desert Diary can take advantage of the desert amulet 4, which provides unlimited Nardah teleports and teleports the player close to the statue.",
+      "skillReqs": [],
+      "quest": "Spirits of the Elid",
+      "items": [],
+      "wikiPage": "Elidinis Statuette"
+    },
+    {
+      "id": "place-ornate-rejuvenation-pool",
+      "name": "Ornate rejuvenation pool",
+      "kind": "place",
+      "amount": "All",
+      "byLevel": null,
+      "detail": "Drinking from an ornate rejuvenation pool in a player-owned house or a pool of refreshment at the Ferox Enclave restores all of a player's Hitpoints.",
+      "skillReqs": [
+        {
+          "skill": "construction",
+          "level": 90
+        }
+      ],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Ornate rejuvenation pool"
+    },
+    {
+      "id": "place-pool-of-refreshment",
+      "name": "Pool of Refreshment",
+      "kind": "place",
+      "amount": "All",
+      "byLevel": null,
+      "detail": "Drinking from an ornate rejuvenation pool in a player-owned house or a pool of refreshment at the Ferox Enclave restores all of a player's Hitpoints.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Pool of Refreshment"
+    },
+    {
+      "id": "place-free-for-all-portal",
+      "name": "Free-for-all portal",
+      "kind": "place",
+      "amount": "All",
+      "byLevel": null,
+      "detail": "Entering the Free-for-all portal in the Ferox Enclave and then exiting will restore all of the player's Hitpoints and drained stats.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Free-for-all portal"
+    },
+    {
+      "id": "place-the-gauntlet-lobby",
+      "name": "The Gauntlet lobby",
+      "kind": "place",
+      "amount": "All",
+      "byLevel": null,
+      "detail": "Entering the Gauntlet or Corrupted Gauntlet in Prifddinas and then exiting will restore all of the player's Hitpoints and drained stats.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "The Gauntlet"
+    },
+    {
+      "id": "place-fairy-nuff",
+      "name": "Fairy Nuff",
+      "kind": "place",
+      "amount": "",
+      "byLevel": null,
+      "detail": "Before starting Fairytale I, Fairy Nuff will offer to heal some of the player's hitpoints in exchange for cut gems",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Fairy Nuff"
+    },
+    {
+      "id": "item-phoenix-necklace",
+      "name": "Phoenix necklace",
+      "kind": "item",
+      "amount": "30% of maximum Hitpoints",
+      "byLevel": null,
+      "detail": "Phoenix necklaces automatically restore the wearer's Hitpoints by 30% of their maximum if their Hitpoints drop below 20% of their maximum.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Phoenix necklace",
+          "itemId": 11090,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Phoenix necklace"
+    },
+    {
+      "id": "others-heal-other",
+      "name": "Heal Other",
+      "kind": "others",
+      "amount": "75% of the caster's current Hitpoints",
+      "byLevel": null,
+      "detail": "Heal Other is a Lunar spell which transfers up to 75% of the caster's current Hitpoints to the targeted player.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 92
+        }
+      ],
+      "quest": "Lunar Diplomacy",
+      "items": [],
+      "wikiPage": "Heal Other"
+    },
+    {
+      "id": "others-heal-group",
+      "name": "Heal Group",
+      "kind": "others",
+      "amount": "75% of the caster's current Hitpoints",
+      "byLevel": null,
+      "detail": "Heal Group is a Lunar spell which reduces the caster's current Hitpoints by 75% and heals up to five injured players.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 95
+        }
+      ],
+      "quest": "Lunar Diplomacy",
+      "items": [],
+      "wikiPage": "Heal Group"
+    },
+    {
+      "id": "others-snowy-knight",
+      "name": "Snowy knight",
+      "kind": "others",
+      "amount": "15",
+      "byLevel": null,
+      "detail": "The Snowy knight butterfly restores another player's Hitpoints by 15.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Snowy knight (item)",
+          "itemId": 10016,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Snowy knight"
+    },
+    {
+      "id": "leech-guthans-set",
+      "name": "Guthan's set",
+      "kind": "leech",
+      "amount": "25% of damage, passive",
+      "byLevel": null,
+      "detail": "Equipping a full Guthan's set grants a 25% chance to heal for 100% of damage dealt. Additionally, with an amulet of the damned equipped, the leech effect allows for over-healing Hitpoints up to 10 above the current maximum.",
+      "skillReqs": [
+        {
+          "skill": "defence",
+          "level": 70
+        },
+        {
+          "skill": "attack",
+          "level": 70
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Guthan's warspear",
+          "itemId": 4726,
+          "quantity": 1
+        },
+        {
+          "item": "Guthan's helm",
+          "itemId": 4724,
+          "quantity": 1
+        },
+        {
+          "item": "Guthan's platebody",
+          "itemId": 4728,
+          "quantity": 1
+        },
+        {
+          "item": "Guthan's chainskirt",
+          "itemId": 4730,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Guthan the Infested's equipment"
+    },
+    {
+      "id": "leech-blood-rush",
+      "name": "Blood Rush",
+      "kind": "leech",
+      "amount": "25% of damage, passive",
+      "byLevel": null,
+      "detail": "Blood spells heal for 25% of damage dealt. An ancient sceptre increases this by 2.5%. Each piece of Bloodbark armour increases it by 2% for a total of 10% with a full set. A blood ancient sceptre allows for over-healing Hitpoints up to 10% above the current maximum.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 56
+        }
+      ],
+      "quest": "Desert Treasure I",
+      "items": [],
+      "wikiPage": "Blood Rush"
+    },
+    {
+      "id": "leech-blood-burst",
+      "name": "Blood Burst",
+      "kind": "leech",
+      "amount": "25% of damage, passive",
+      "byLevel": null,
+      "detail": "Blood spells heal for 25% of damage dealt. An ancient sceptre increases this by 2.5%. Each piece of Bloodbark armour increases it by 2% for a total of 10% with a full set. A blood ancient sceptre allows for over-healing Hitpoints up to 10% above the current maximum.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 68
+        }
+      ],
+      "quest": "Desert Treasure I",
+      "items": [],
+      "wikiPage": "Blood Burst"
+    },
+    {
+      "id": "leech-blood-blitz",
+      "name": "Blood Blitz",
+      "kind": "leech",
+      "amount": "25% of damage, passive",
+      "byLevel": null,
+      "detail": "Blood spells heal for 25% of damage dealt. An ancient sceptre increases this by 2.5%. Each piece of Bloodbark armour increases it by 2% for a total of 10% with a full set. A blood ancient sceptre allows for over-healing Hitpoints up to 10% above the current maximum.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 80
+        }
+      ],
+      "quest": "Desert Treasure I",
+      "items": [],
+      "wikiPage": "Blood Blitz"
+    },
+    {
+      "id": "leech-blood-barrage",
+      "name": "Blood Barrage",
+      "kind": "leech",
+      "amount": "25% of damage, passive",
+      "byLevel": null,
+      "detail": "Blood spells heal for 25% of damage dealt. An ancient sceptre increases this by 2.5%. Each piece of Bloodbark armour increases it by 2% for a total of 10% with a full set. A blood ancient sceptre allows for over-healing Hitpoints up to 10% above the current maximum.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 92
+        }
+      ],
+      "quest": "Desert Treasure I",
+      "items": [],
+      "wikiPage": "Blood Barrage"
+    },
+    {
+      "id": "leech-sanguinesti-staff",
+      "name": "Sanguinesti staff",
+      "kind": "leech",
+      "amount": "~12.5% of damage, passive",
+      "byLevel": null,
+      "detail": "The built in spell has a 1/5 (~20%) chance to deal 8 additional damage and heal for 50% of damage dealt.",
+      "skillReqs": [
+        {
+          "skill": "magic",
+          "level": 82
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Sanguinesti staff (uncharged)",
+          "itemId": 22481,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Sanguinesti staff"
+    },
+    {
+      "id": "leech-amulet-of-blood-fury",
+      "name": "Amulet of blood fury",
+      "kind": "leech",
+      "amount": "6% of damage, passive",
+      "byLevel": null,
+      "detail": "Melee attacks while wearing this amulet have a 20% chance to heal for 30% of the damage dealt.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Amulet of blood fury",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Amulet of blood fury"
+    },
+    {
+      "id": "leech-onyx-bolts-e",
+      "name": "Onyx bolts (e)",
+      "kind": "leech",
+      "amount": "2.75% of damage, passive",
+      "byLevel": null,
+      "detail": "Hits with these bolts have a 11% chance (12.1% with completion of the Hard Kandarin Diary) to heal for 25% of damage dealt.",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 61
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Onyx bolts (e)",
+          "itemId": 9245,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Onyx bolts (e)"
+    },
+    {
+      "id": "leech-onyx-dragon-bolts-e",
+      "name": "Onyx dragon bolts (e)",
+      "kind": "leech",
+      "amount": "2.75% of damage, passive",
+      "byLevel": null,
+      "detail": "Hits with these bolts have a 11% chance (12.1% with completion of the Hard Kandarin Diary) to heal for 25% of damage dealt.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Onyx dragon bolts (e)",
+          "itemId": 21950,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Onyx dragon bolts (e)"
+    },
+    {
+      "id": "leech-toxic-blowpipe",
+      "name": "Toxic blowpipe",
+      "kind": "leech",
+      "amount": "50% of damage, special attack",
+      "byLevel": null,
+      "detail": "Heals for 50% of damage dealt.",
+      "skillReqs": [
+        {
+          "skill": "ranged",
+          "level": 75
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Toxic blowpipe (empty)",
+          "itemId": 12924,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Toxic blowpipe"
+    },
+    {
+      "id": "leech-saradomin-godsword",
+      "name": "Saradomin godsword",
+      "kind": "leech",
+      "amount": "50% of damage, special attack",
+      "byLevel": null,
+      "detail": "Heals for 50% of damage dealt, always restoring a minimum of 10 Hitpoints. (Also restores 25% of damage as prayer points)",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 75
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Saradomin godsword",
+          "itemId": 11806,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Saradomin godsword"
+    },
+    {
+      "id": "leech-ancient-godsword",
+      "name": "Ancient godsword",
+      "kind": "leech",
+      "amount": "100% of damage, special attack",
+      "byLevel": null,
+      "detail": "Marks a target. If the target fails to move far enough away within 8 ticks (4.8 seconds) then 25 damage is dealt, and the player is healed for 15% of the target's hitpoints level, up to a cap.",
+      "skillReqs": [
+        {
+          "skill": "attack",
+          "level": 75
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Ancient godsword",
+          "itemId": 26233,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Ancient godsword"
+    },
+    {
+      "id": "overheal-hitpoints-cape",
+      "name": "Hitpoints cape",
+      "kind": "overheal",
+      "amount": "+1",
+      "byLevel": {
+        "flat": 1,
+        "percent": 0
+      },
+      "detail": "When the Hitpoints cape is equipped, the player's natural Hitpoints regeneration rate is doubled to 2 Hitpoints per minute instead of the natural rate of 1 Hitpoint per minute.",
+      "skillReqs": [
+        {
+          "skill": "hitpoints",
+          "level": 99
+        }
+      ],
+      "quest": "",
+      "items": [
+        {
+          "item": "Hitpoints cape",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Hitpoints cape"
+    },
+    {
+      "id": "overheal-bloody-bracer",
+      "name": "Bloody bracer",
+      "kind": "overheal",
+      "amount": "+2",
+      "byLevel": {
+        "flat": 2,
+        "percent": 0
+      },
+      "detail": "Prayer: - (CurrentLevel × 0.04) - 2.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Bloody bracer",
+          "itemId": 22430,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Bloody bracer"
+    },
+    {
+      "id": "overheal-elidinis-statuette",
+      "name": "Elidinis Statuette",
+      "kind": "overheal",
+      "amount": "+7",
+      "byLevel": {
+        "flat": 7,
+        "percent": 0
+      },
+      "detail": "Requires completion of Spirits of the Elid. Any lost Hitpoints are restored prior to the boost. Fully restores prayer points and special attack.",
+      "skillReqs": [],
+      "quest": "Spirits of the Elid",
+      "items": [],
+      "wikiPage": "Elidinis Statuette"
+    },
+    {
+      "id": "overheal-blood-ancient-sceptre",
+      "name": "Blood ancient sceptre",
+      "kind": "overheal",
+      "amount": "+1 to +10",
+      "byLevel": null,
+      "detail": "While wielding the blood ancient sceptre, Blood spells are able to boost Hitpoints above the base level by floor(StaticLevel * 0.1).",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Blood ancient sceptre",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Blood ancient sceptre"
+    },
+    {
+      "id": "overheal-amulet-of-the-damned",
+      "name": "Amulet of the Damned",
+      "kind": "overheal",
+      "amount": "+10",
+      "byLevel": {
+        "flat": 10,
+        "percent": 0
+      },
+      "detail": "When wearing the amulet with the Guthan's set, the player is able to heal for up to 10 points above their maximum health.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Amulet of the Damned (full)",
+          "itemId": 12851,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Amulet of the Damned"
+    },
+    {
+      "id": "overheal-abidor-crank",
+      "name": "Abidor Crank",
+      "kind": "overheal",
+      "amount": "+15",
+      "byLevel": {
+        "flat": 15,
+        "percent": 0
+      },
+      "detail": "Only found in the Temple Trekking minigame.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [],
+      "wikiPage": "Abidor Crank"
+    },
+    {
+      "id": "overheal-nectar",
+      "name": "Nectar",
+      "kind": "overheal",
+      "amount": "+4 to +17",
+      "byLevel": {
+        "flat": 3,
+        "percent": 15
+      },
+      "detail": "Attack, Defence, Magic, Ranged, Strength: - floor(CurrentLevel × 0.05) - 5. Only usable within the Tombs of Amascut.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Nectar",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Nectar"
+    },
+    {
+      "id": "overheal-smouldering-pile-of-flesh",
+      "name": "Smouldering pile of flesh",
+      "kind": "overheal",
+      "amount": "Up to +18",
+      "byLevel": null,
+      "detail": "Hitpoints can rise above base level with this boost. This stat boost scales at an unknown rate with level and the listed one is the boost received at level 99.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Smouldering pile of flesh",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Smouldering pile of flesh"
+    },
+    {
+      "id": "overheal-honey-locust",
+      "name": "Honey locust",
+      "kind": "overheal",
+      "amount": "+20",
+      "byLevel": {
+        "flat": 20,
+        "percent": 0
+      },
+      "detail": "Prayer: 7 + (StaticLevel × 0.25). Only usable within the Tombs of Amascut.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Honey locust",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Honey locust"
+    },
+    {
+      "id": "overheal-ambrosia",
+      "name": "Ambrosia",
+      "kind": "overheal",
+      "amount": "+4 to +26",
+      "byLevel": {
+        "flat": 2,
+        "percent": 25
+      },
+      "detail": "Prayer: 5 + floor(StaticLevel × 0.2). Any lost Hitpoints or prayer points are fully restored prior to the boosts. Only usable within the Tombs of Amascut.",
+      "skillReqs": [],
+      "quest": "",
+      "items": [
+        {
+          "item": "Ambrosia",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "wikiPage": "Ambrosia"
+    }
+  ]
+}

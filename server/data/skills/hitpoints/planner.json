@@ -1,0 +1,200 @@
+{
+  "skill": "hitpoints",
+  "syncedAt": "2026-12-15T23:45:52.135Z",
+  "sources": [
+    {
+      "label": "Hitpoints",
+      "url": "https://oldschool.runescape.wiki/w/Hitpoints?action=raw"
+    },
+    {
+      "label": "Combat Options",
+      "url": "https://oldschool.runescape.wiki/w/Combat_Options?action=raw"
+    },
+    {
+      "label": "Powered staff",
+      "url": "https://oldschool.runescape.wiki/w/Powered_staff?action=raw"
+    },
+    {
+      "label": "Dwarf multicannon",
+      "url": "https://oldschool.runescape.wiki/w/Dwarf_multicannon?action=raw"
+    },
+    {
+      "label": "Slayer",
+      "url": "https://oldschool.runescape.wiki/w/Slayer?action=raw"
+    }
+  ],
+  "hitpointsXpPerDamage": 1.33,
+  "slayerXpPerHitpoint": 1,
+  "styles": [
+    {
+      "id": "melee-accurate",
+      "name": "Accurate",
+      "group": "melee",
+      "xpPerDamage": [
+        {
+          "skill": "attack",
+          "xp": 4
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "melee-aggressive",
+      "name": "Aggressive",
+      "group": "melee",
+      "xpPerDamage": [
+        {
+          "skill": "strength",
+          "xp": 4
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "melee-defensive",
+      "name": "Defensive",
+      "group": "melee",
+      "xpPerDamage": [
+        {
+          "skill": "defence",
+          "xp": 4
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "melee-controlled",
+      "name": "Controlled",
+      "group": "melee",
+      "xpPerDamage": [
+        {
+          "skill": "attack",
+          "xp": 1.33
+        },
+        {
+          "skill": "strength",
+          "xp": 1.33
+        },
+        {
+          "skill": "defence",
+          "xp": 1.33
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "ranged-accurate",
+      "name": "Accurate",
+      "group": "ranged",
+      "xpPerDamage": [
+        {
+          "skill": "ranged",
+          "xp": 4
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "ranged-rapid",
+      "name": "Rapid",
+      "group": "ranged",
+      "xpPerDamage": [
+        {
+          "skill": "ranged",
+          "xp": 4
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "ranged-longrange",
+      "name": "Longrange",
+      "group": "ranged",
+      "xpPerDamage": [
+        {
+          "skill": "ranged",
+          "xp": 2
+        },
+        {
+          "skill": "defence",
+          "xp": 2
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "ranged-cannon",
+      "name": "Dwarf multicannon",
+      "group": "ranged",
+      "xpPerDamage": [
+        {
+          "skill": "ranged",
+          "xp": 2
+        }
+      ],
+      "hitpointsXp": 0,
+      "baseSpellXp": false,
+      "wikiPage": "Dwarf multicannon"
+    },
+    {
+      "id": "magic-standard-casting",
+      "name": "Standard casting",
+      "group": "magic",
+      "xpPerDamage": [
+        {
+          "skill": "magic",
+          "xp": 2
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": true,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "magic-defensive-casting",
+      "name": "Defensive casting",
+      "group": "magic",
+      "xpPerDamage": [
+        {
+          "skill": "magic",
+          "xp": 1.33
+        },
+        {
+          "skill": "defence",
+          "xp": 1
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": true,
+      "wikiPage": "Combat Options"
+    },
+    {
+      "id": "magic-powered-staff",
+      "name": "Powered staff",
+      "group": "magic",
+      "xpPerDamage": [
+        {
+          "skill": "magic",
+          "xp": 2
+        }
+      ],
+      "hitpointsXp": 1.33,
+      "baseSpellXp": false,
+      "wikiPage": "Powered staff"
+    }
+  ]
+}

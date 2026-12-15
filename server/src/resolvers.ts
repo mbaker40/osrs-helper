@@ -19,6 +19,7 @@ import {
   contractCost,
 } from './skills/construction/index.js';
 import { MAGIC_DATA_INFO, alchemyItems, magicHub } from './skills/magic/index.js';
+import { HITPOINTS_DATA_INFO, healingCost, hitpointsHub } from './skills/hitpoints/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -84,6 +85,7 @@ export const resolvers: Resolvers = {
         ...RANGED_DATA_INFO.notes,
         ...PRAYER_DATA_INFO.notes,
         ...MAGIC_DATA_INFO.notes,
+        ...HITPOINTS_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -102,6 +104,7 @@ export const resolvers: Resolvers = {
     rangedHub: (_p, _a, ctx) => rangedHub(ctx.snapshots),
     prayerHub: (_p, _a, ctx) => prayerHub(ctx.snapshots),
     magicHub: (_p, _a, ctx) => magicHub(ctx.snapshots),
+    hitpointsHub: (_p, _a, ctx) => hitpointsHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -273,6 +276,10 @@ export const resolvers: Resolvers = {
   },
   MagicAlchemy: {
     items: async (_p, _a, ctx) => alchemyItems(await ctx.sources.prices.market()),
+  },
+  HitpointsHealingSource: {
+    // By id only: a thing without a GE id is untradeable.
+    cost: async (h, _a, ctx) => healingCost(h.items, await ctx.sources.prices.book()),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

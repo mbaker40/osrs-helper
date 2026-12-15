@@ -1,6 +1,15 @@
 {
   "skill": "hitpoints",
   "variant": "combat",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "planner",
+      "label": "Combat XP planner"
+    },
+    {
+      "id": "healing",
+      "label": "Healing and regeneration"
+    }
+  ],
   "wikiTrainingPage": "Pay-to-play Hitpoints training"
 }

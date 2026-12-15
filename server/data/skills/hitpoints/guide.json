@@ -1,0 +1,166 @@
+{
+  "skill": "hitpoints",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 27,
+        "method": "Witch's House, A Soul's Bane, Nature Spirit",
+        "requirements": [
+          "Priest in Peril and The Restless Ghost for Nature Spirit"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "They give 6,325, 500 and 2,000 Hitpoints XP, which takes a new account from level 10 to 27, and Witch's House can be done with only rings of recoil.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hitpoints"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 99,
+        "method": "Black chinchompas on Medium fuse, maniacal monkeys",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Ranged 65",
+          "Light source"
+        ],
+        "xpPerHourLow": 184500,
+        "xpPerHourHigh": 342475,
+        "gpPerHour": -7320318,
+        "notes": "The low end is the wiki's Hitpoints column at Ranged 65 and the top is its idealised 1,030,000 Ranged XP at 99, converted at 1.33 Hitpoints XP per 4 Ranged XP.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 27,
+        "method": "Sand Crabs or Ammonite Crabs",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Hosidius south coast, or Ammonite Crabs with 100 Hitpoints; leave the area to reset aggression every ten minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 55,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 12.5% less XP per hit but never dies; it burrows about every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 68,
+        "method": "Nightmare Zone with absorptions",
+        "requirements": [
+          "Five Nightmare Zone quests",
+          "Attack 60",
+          "Strength 60"
+        ],
+        "xpPerHourLow": 33250,
+        "xpPerHourHigh": 34913,
+        "gpPerHour": null,
+        "notes": "Converted at 1.33 Hitpoints XP per 4 melee XP from the wiki's 100,000 to 105,000; click once every 20 minutes.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      },
+      {
+        "fromLevel": 68,
+        "toLevel": 99,
+        "method": "Maniacal monkeys with a venator bow",
+        "requirements": [
+          "Monkey Madness II (partial)",
+          "Prayer 43",
+          "Ranged 80 for the venator bow",
+          "Light source"
+        ],
+        "xpPerHourLow": 46550,
+        "xpPerHourHigh": 76475,
+        "gpPerHour": null,
+        "notes": "Converted at 1.33 Hitpoints XP per 4 Ranged XP from the wiki's 140,000 to 230,000 with amethyst arrows.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Ranged_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 27,
+        "method": "Witch's House, A Soul's Bane, Nature Spirit",
+        "requirements": [
+          "Priest in Peril and The Restless Ghost for Nature Spirit"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "No method this low has a stated profit, so this repeats the quest route from level 10.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hitpoints"
+      },
+      {
+        "fromLevel": 27,
+        "toLevel": 50,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The 16 players who dealt the most damage can mine the crab for gems.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 80,
+        "method": "Scurrius",
+        "requirements": [
+          "Prayer 43",
+          "Combat level 60",
+          "Rat bone weapon"
+        ],
+        "xpPerHourLow": 31480,
+        "xpPerHourHigh": 33250,
+        "gpPerHour": 212792,
+        "notes": "Drops cover the supplies at the wiki's 40 kills an hour, in Varrock Sewers.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Scurrius"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Tormented Demons",
+        "requirements": [
+          "While Guthix Sleeps",
+          "Attack 80",
+          "Strength 85",
+          "Defence 80",
+          "Ranged 85",
+          "Magic 82",
+          "Prayer 74"
+        ],
+        "xpPerHourLow": 78100,
+        "xpPerHourHigh": 78100,
+        "gpPerHour": 4198040,
+        "notes": "The wiki's figures for 55 kills an hour with above recommended stats on a Slayer task.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Tormented_Demons"
+      }
+    ]
+  }
+}

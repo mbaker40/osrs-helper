@@ -51,6 +51,8 @@ import type {
   PrayerPrayersSnapshot,
   MagicAlchemySnapshot,
   MagicSpellsSnapshot,
+  HitpointsHealingSnapshot,
+  HitpointsPlannerSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -113,6 +115,8 @@ export interface SnapshotLoaders {
   loadPrayerEnsouled(): MaybePromise<PrayerEnsouledSnapshot | null>;
   loadMagicSpells(): MaybePromise<MagicSpellsSnapshot | null>;
   loadMagicAlchemy(): MaybePromise<MagicAlchemySnapshot | null>;
+  loadHitpointsPlanner(): MaybePromise<HitpointsPlannerSnapshot | null>;
+  loadHitpointsHealing(): MaybePromise<HitpointsHealingSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

@@ -62,6 +62,8 @@ type Query {
   prayerHub: PrayerHub!
   "Magic unique tabs: every spell, and live High Level Alchemy profits."
   magicHub: MagicHub!
+  "Hitpoints unique tabs: the combat XP planner, and healing and regeneration."
+  hitpointsHub: HitpointsHub!
 }
 
 enum AccountType {
@@ -2202,4 +2204,98 @@ type MagicAlchemyItem {
   buyTime: Int
   "Bought plus sold in the last full hour. Null when the hourly figures could not be fetched."
   volume: Int
+}
+
+type HitpointsHub {
+  planner: HitpointsPlanner!
+  healing: HitpointsHealing!
+}
+
+type HitpointsPlanner {
+  "When the snapshot was synced. Null until `pnpm sync:hitpoints` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Hitpoints XP for a point of damage, by default."
+  hitpointsXpPerDamage: Float
+  "Slayer XP for each hitpoint of a monster killed on a task, before any experience bonus."
+  slayerXpPerHitpoint: Float
+  styles: [HitpointsCombatStyle!]!
+}
+
+enum HitpointsStyleGroup {
+  MELEE
+  RANGED
+  MAGIC
+}
+
+type HitpointsCombatStyle {
+  id: ID!
+  name: String!
+  group: HitpointsStyleGroup!
+  "XP for a point of damage, Hitpoints left out."
+  xpPerDamage: [HitpointsXpShare!]!
+  "0 for a cannon."
+  hitpointsXp: Float!
+  "True when casting also gives Magic XP that does not come from damage."
+  baseSpellXp: Boolean!
+  wikiUrl: String!
+}
+
+type HitpointsXpShare {
+  skill: String!
+  xp: Float!
+}
+
+type HitpointsHealing {
+  "When the snapshot was synced. Null until `pnpm sync:hitpoints` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  "Every combination of effects. Empty until synced."
+  regenRates: [HitpointsRegenRate!]!
+  "Hitpoints above the maximum lost each minute."
+  overhealDecayPerMinute: Float
+  rows: [HitpointsHealingSource!]!
+}
+
+type HitpointsRegenRate {
+  "Rapid Heal or the Hitpoints cape: the two do not stack."
+  rapid: Boolean!
+  bracelet: Boolean!
+  dream: Boolean!
+  perMinute: Float!
+}
+
+enum HitpointsHealingKind {
+  REGENERATION
+  PLACE
+  ITEM
+  OTHERS
+  LEECH
+  OVERHEAL
+}
+
+"A way to heal that is not food."
+type HitpointsHealingSource {
+  id: ID!
+  name: String!
+  kind: HitpointsHealingKind!
+  "In the Wiki's terms. Empty when the Wiki gives no amount."
+  amount: String!
+  "Hitpoints by Hitpoints level: flat + floor(level * percent / 100). Null without a formula."
+  byLevel: HitpointsHealFormula
+  detail: String!
+  "Levels the Wiki page states. Empty when it states none."
+  skillReqs: [LevelReq!]!
+  "Quest needed, or empty."
+  quest: String!
+  "More than one when a whole set is needed. Empty for spells, prayers and places."
+  items: [ItemQty!]!
+  "Instant-buy price of every item. Null when any of them has no price."
+  cost: Float
+  wikiUrl: String!
+}
+
+type HitpointsHealFormula {
+  flat: Int!
+  percent: Float!
 }

@@ -1604,4 +1604,86 @@ describe('schema and resolvers', () => {
     expect(down.errors).toBeUndefined();
     expect(down.data?.magicHub).toMatchObject({ alchemy: { items: null } });
   });
+
+  it('serves the Hitpoints hub and prices only what has a GE id', async () => {
+    const stamp = {
+      skill: 'hitpoints' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const row = (name: string, itemId: number | null) => ({
+      id: name.toLowerCase().replaceAll(' ', '-'),
+      name,
+      kind: 'leech' as const,
+      amount: '25% of damage, passive',
+      byLevel: null,
+      detail: 'Heals.',
+      skillReqs: [{ skill: 'magic' as const, level: 82 }],
+      quest: '',
+      items: [{ item: name, itemId, quantity: 2 }],
+      wikiPage: name,
+    });
+    const r = await run(
+      `{ hitpointsHub {
+        planner { hitpointsXpPerDamage styles { id group xpPerDamage { skill xp } wikiUrl } }
+        healing { regenRates { rapid perMinute } rows { id kind cost skillReqs { skill level } } }
+      } }`,
+      fixtureLoaders({
+        loadHitpointsPlanner: () => ({
+          ...stamp,
+          hitpointsXpPerDamage: 1.33,
+          slayerXpPerHitpoint: 1,
+          styles: [
+            {
+              id: 'melee-accurate',
+              name: 'Accurate',
+              group: 'melee',
+              xpPerDamage: [{ skill: 'attack', xp: 4 }],
+              hitpointsXp: 1.33,
+              baseSpellXp: false,
+              wikiPage: 'Combat Options',
+            },
+          ],
+        }),
+        loadHitpointsHealing: () => ({
+          ...stamp,
+          regenRates: [{ rapid: false, bracelet: false, dream: false, perMinute: 1 }],
+          overhealDecayPerMinute: 1,
+          // Item id 451 is priced in the fixture price book, and so is the name "Snape grass".
+          rows: [row('Priced staff', 451), row('Snape grass', null)],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.hitpointsHub).toEqual({
+      planner: {
+        hitpointsXpPerDamage: 1.33,
+        styles: [
+          {
+            id: 'melee-accurate',
+            group: 'MELEE',
+            xpPerDamage: [{ skill: 'attack', xp: 4 }],
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Combat_Options',
+          },
+        ],
+      },
+      healing: {
+        regenRates: [{ rapid: false, perMinute: 1 }],
+        rows: [
+          {
+            id: 'priced-staff',
+            kind: 'LEECH',
+            cost: 22000,
+            skillReqs: [{ skill: 'magic', level: 82 }],
+          },
+          {
+            id: 'snape-grass',
+            kind: 'LEECH',
+            cost: null,
+            skillReqs: [{ skill: 'magic', level: 82 }],
+          },
+        ],
+      },
+    });
+  });
 });

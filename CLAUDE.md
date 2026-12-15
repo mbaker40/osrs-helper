@@ -30,6 +30,7 @@ pnpm sync:gear                 # refresh the gear tab shared by Strength, Ranged
 pnpm sync:ranged               # refresh Ranged's Ammunition tabs
 pnpm sync:prayer               # refresh Prayer's Bones and altars, Prayers and Ensouled heads tabs
 pnpm sync:magic                # refresh Magic's Spells and High alchemy tabs
+pnpm sync:hitpoints            # refresh Hitpoints's Combat XP planner and Healing and regeneration tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

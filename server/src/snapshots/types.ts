@@ -1762,3 +1762,79 @@ export interface MagicAlchemySnapshot {
   runes: ItemQty[];
   wikiPage: string;
 }
+
+/* ---------- Hitpoints unique tabs (written by `pnpm sync:hitpoints`, never by hand) ---------- */
+
+export type HitpointsStyleGroup = 'melee' | 'ranged' | 'magic';
+
+/** One way of fighting and the XP it gives for each point of damage dealt. */
+export interface HitpointsStyleRow {
+  /** "melee-accurate", "ranged-longrange", "magic-defensive-autocast", ... */
+  id: string;
+  name: string;
+  group: HitpointsStyleGroup;
+  /** XP per damage in the skills trained, Hitpoints left out. Never empty. */
+  xpPerDamage: { skill: SkillId; xp: number }[];
+  /** Hitpoints XP per damage. 0 for a cannon, which the Wiki says gives none. */
+  hitpointsXp: number;
+  /** True when casting also gives Magic XP that does not come from damage. */
+  baseSpellXp: boolean;
+  wikiPage: string;
+}
+
+export interface HitpointsPlannerSnapshot {
+  skill: 'hitpoints';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** The Hitpoints page's default XP for a point of damage, whatever the style. */
+  hitpointsXpPerDamage: number;
+  /** Slayer XP for each hitpoint of a monster killed on a task, before any experience bonus. */
+  slayerXpPerHitpoint: number;
+  styles: HitpointsStyleRow[];
+}
+
+export type HitpointsHealingKind =
+  'regeneration' | 'place' | 'item' | 'others' | 'leech' | 'overheal';
+
+/** One way to heal that is not food. */
+export interface HitpointsHealingRow {
+  /** `<kind>-<slug of the Wiki page>`: one thing can be in two kinds. */
+  id: string;
+  name: string;
+  kind: HitpointsHealingKind;
+  /** The amount in the Wiki's terms: "2 + 20% of current Hitpoints", "25%", "4-17". */
+  amount: string;
+  /**
+   * Hitpoints at a given Hitpoints level: `flat + floor(level * percent / 100)`. Null when the
+   * amount depends on something else, or the Wiki gives no formula.
+   */
+  byLevel: { flat: number; percent: number } | null;
+  detail: string;
+  /** Levels the Wiki page states. Empty when it states none. */
+  skillReqs: { skill: SkillId; level: number }[];
+  /** Quest needed, or empty. */
+  quest: string;
+  /** What to buy. More than one when a whole set is needed. Empty for spells, prayers and places. */
+  items: ItemQty[];
+  wikiPage: string;
+}
+
+/** Hitpoints regenerated each minute with one combination of effects. */
+export interface HitpointsRegenRate {
+  /** Rapid Heal or the Hitpoints cape: the two do not stack. */
+  rapid: boolean;
+  bracelet: boolean;
+  dream: boolean;
+  perMinute: number;
+}
+
+export interface HitpointsHealingSnapshot {
+  skill: 'hitpoints';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** All eight combinations. */
+  regenRates: HitpointsRegenRate[];
+  /** Hitpoints above the maximum lost each minute. */
+  overhealDecayPerMinute: number;
+  rows: HitpointsHealingRow[];
+}
