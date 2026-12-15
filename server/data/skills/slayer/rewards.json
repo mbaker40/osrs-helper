@@ -1,0 +1,1272 @@
+{
+  "skill": "slayer",
+  "syncedAt": "2026-12-15T23:52:21.591Z",
+  "sources": [
+    {
+      "label": "Slayer Rewards",
+      "url": "https://oldschool.runescape.wiki/w/Slayer_Rewards?action=raw"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "gargoyle-smasher",
+      "section": "unlock",
+      "name": "Gargoyle Smasher",
+      "points": 120,
+      "pointsHigh": 120,
+      "toggle": "permanent",
+      "effect": "Gargoyles are automatically dealt the finishing blow if the player has a rock hammer in their inventory.",
+      "tasks": []
+    },
+    {
+      "id": "slug-salter",
+      "section": "unlock",
+      "name": "Slug Salter",
+      "points": 10,
+      "pointsHigh": 10,
+      "toggle": "permanent",
+      "effect": "Rock slugs are automatically dealt the finishing blow if the player has a bag of salt in their inventory.",
+      "tasks": []
+    },
+    {
+      "id": "reptile-freezer",
+      "section": "unlock",
+      "name": "Reptile Freezer",
+      "points": 10,
+      "pointsHigh": 10,
+      "toggle": "permanent",
+      "effect": "Desert lizards are automatically dealt the finishing blow if the player has an ice cooler in their inventory.",
+      "tasks": []
+    },
+    {
+      "id": "shroom-sprayer",
+      "section": "unlock",
+      "name": "'Shroom Sprayer",
+      "points": 110,
+      "pointsHigh": 110,
+      "toggle": "permanent",
+      "effect": "Mutated zygomites are automatically dealt the finishing blow if the player has fungicide spray and fungicide in their inventory.",
+      "tasks": []
+    },
+    {
+      "id": "malevolent-masquerade",
+      "section": "unlock",
+      "name": "Malevolent Masquerade",
+      "points": 400,
+      "pointsHigh": 400,
+      "toggle": "permanent",
+      "effect": "Learn to assemble a Slayer helmet, which requires level 55 Crafting.",
+      "tasks": []
+    },
+    {
+      "id": "ring-bling",
+      "section": "unlock",
+      "name": "Ring Bling",
+      "points": 150,
+      "pointsHigh": 150,
+      "toggle": "permanent",
+      "effect": "Learn to craft a Slayer ring, which requires level 75 Crafting.",
+      "tasks": []
+    },
+    {
+      "id": "broader-fletching",
+      "section": "unlock",
+      "name": "Broader Fletching",
+      "points": 300,
+      "pointsHigh": 300,
+      "toggle": "permanent",
+      "effect": "Learn to fletch broad arrows (level 52 Fletching), broad bolts (level 55 Fletching), and amethyst broad bolts (level 76 Fletching).",
+      "tasks": []
+    },
+    {
+      "id": "seeing-red",
+      "section": "unlock",
+      "name": "Seeing Red",
+      "points": 50,
+      "pointsHigh": 50,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, and Nieve will be able to assign you red dragons as your task.",
+      "tasks": [
+        {
+          "taskId": "red-dragons",
+          "taskName": "Red dragons",
+          "effect": "unlock",
+          "masters": [
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "watch-the-birdie",
+      "section": "unlock",
+      "name": "Watch the Birdie",
+      "points": 80,
+      "pointsHigh": 80,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, Nieve, Chaeldar, and Krystilia will be able to assign you Aviansie as your task. Requires level 60 Agility or 60 Strength to unlock.",
+      "tasks": [
+        {
+          "taskId": "aviansie",
+          "taskName": "Aviansie",
+          "effect": "unlock",
+          "masters": [
+            "krystilia",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hot-stuff",
+      "section": "unlock",
+      "name": "Hot Stuff",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Duradel, Nieve, and Chaeldar will be able to assign TzHaar as your task. You will be offered a chance to slay TzTok-Jad.",
+      "tasks": [
+        {
+          "taskId": "tzhaar",
+          "taskName": "TzHaar",
+          "effect": "unlock",
+          "masters": [
+            "chaeldar",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "like-a-boss",
+      "section": "unlock",
+      "name": "Like a Boss",
+      "points": 200,
+      "pointsHigh": 200,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, Krystilia, and Nieve will be able to assign various boss monsters as your task.",
+      "tasks": [
+        {
+          "taskId": "bosses",
+          "taskName": "Bosses",
+          "effect": "unlock",
+          "masters": [
+            "krystilia",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reptile-got-ripped",
+      "section": "unlock",
+      "name": "Reptile Got Ripped",
+      "points": 75,
+      "pointsHigh": 75,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, Nieve, and Chaeldar will be able to assign Lizardmen as your task.",
+      "tasks": [
+        {
+          "taskId": "lizardmen",
+          "taskName": "Lizardmen",
+          "effect": "unlock",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigger-and-badder",
+      "section": "unlock",
+      "name": "Bigger and Badder",
+      "points": 50,
+      "pointsHigh": 50,
+      "toggle": "free",
+      "effect": "Certain Slayer monsters will have the chance of spawning a superior version whilst on a Slayer task.",
+      "tasks": []
+    },
+    {
+      "id": "duly-noted",
+      "section": "unlock",
+      "name": "Duly Noted",
+      "points": 200,
+      "pointsHigh": 200,
+      "toggle": "permanent",
+      "effect": "Mithril dragons drop mithril bars in banknote form while killed on assignment.",
+      "tasks": []
+    },
+    {
+      "id": "stop-the-wyvern",
+      "section": "unlock",
+      "name": "Stop the Wyvern",
+      "points": 500,
+      "pointsHigh": 500,
+      "toggle": "free",
+      "effect": "Stops you getting Fossil Island Wyvern tasks, without counting towards your blocked task limit. This does not cancel a current fossil wyvern task.",
+      "tasks": [
+        {
+          "taskId": "fossil-island-wyverns",
+          "taskName": "Fossil Island Wyverns",
+          "effect": "remove",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double-trouble",
+      "section": "unlock",
+      "name": "Double Trouble",
+      "points": 500,
+      "pointsHigh": 500,
+      "toggle": "paid",
+      "effect": "Slaying Dusk and Dawn now counts for two kills towards your task rather than one.",
+      "tasks": []
+    },
+    {
+      "id": "basilocked",
+      "section": "unlock",
+      "name": "Basilocked",
+      "points": 80,
+      "pointsHigh": 80,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, and Nieve will be able to assign Basilisks as your task.",
+      "tasks": [
+        {
+          "taskId": "basilisks",
+          "taskName": "Basilisks",
+          "effect": "unlock",
+          "masters": [
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actual-vampyre-slayer",
+      "section": "unlock",
+      "name": "Actual Vampyre Slayer",
+      "points": 80,
+      "pointsHigh": 80,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, Nieve, and Chaeldar will be able to assign Vampyres as your task.",
+      "tasks": [
+        {
+          "taskId": "vampyres",
+          "taskName": "Vampyres",
+          "effect": "unlock",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "task-storage",
+      "section": "unlock",
+      "name": "Task Storage",
+      "points": 500,
+      "pointsHigh": 500,
+      "toggle": "permanent",
+      "effect": "Gain the ability to store your task.",
+      "tasks": []
+    },
+    {
+      "id": "i-wildy-more-slayer",
+      "section": "unlock",
+      "name": "I Wildy More Slayer",
+      "points": 0,
+      "pointsHigh": 0,
+      "toggle": "free",
+      "effect": "Krystilia will be able to assign Jellies, Dust Devils, Nechryaels, and Abyssal Demons as your task.",
+      "tasks": [
+        {
+          "taskId": "abyssal-demons",
+          "taskName": "Abyssal demons",
+          "effect": "unlock",
+          "masters": [
+            "krystilia"
+          ]
+        },
+        {
+          "taskId": "dust-devils",
+          "taskName": "Dust devils",
+          "effect": "unlock",
+          "masters": [
+            "krystilia"
+          ]
+        },
+        {
+          "taskId": "jellies",
+          "taskName": "Jellies",
+          "effect": "unlock",
+          "masters": [
+            "krystilia"
+          ]
+        },
+        {
+          "taskId": "nechryael",
+          "taskName": "Nechryael",
+          "effect": "unlock",
+          "masters": [
+            "krystilia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warped-reality",
+      "section": "unlock",
+      "name": "Warped Reality",
+      "points": 60,
+      "pointsHigh": 60,
+      "toggle": "paid",
+      "effect": "Konar, Duradel, Nieve, and Chaeldar will be able to assign Warped creatures as your task. After completion of The Path of Glouphrie.",
+      "tasks": [
+        {
+          "taskId": "warped-creatures",
+          "taskName": "Warped creatures",
+          "effect": "unlock",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lured-in",
+      "section": "unlock",
+      "name": "Lured In",
+      "points": 80,
+      "pointsHigh": 80,
+      "toggle": "paid",
+      "effect": "Nieve and Duradel will be able to assign Aquanites as your task.",
+      "tasks": [
+        {
+          "taskId": "aquanites",
+          "taskName": "Aquanites",
+          "effect": "unlock",
+          "masters": [
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wings-spread",
+      "section": "unlock",
+      "name": "Wings Spread",
+      "points": 80,
+      "pointsHigh": 80,
+      "toggle": "paid",
+      "effect": "Nieve and Duradel will be able to assign Gryphons as your task. After completion of Troubled Tortugans.",
+      "tasks": [
+        {
+          "taskId": "gryphons",
+          "taskName": "Gryphons",
+          "effect": "unlock",
+          "masters": [
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chance-of-heavy-frost",
+      "section": "unlock",
+      "name": "Chance of Heavy Frost",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Weighting increased from 5 to 8 for Frost dragon tasks from Nieve and Duradel.",
+      "tasks": [
+        {
+          "taskId": "frost-dragons",
+          "taskName": "Frost dragons",
+          "effect": "weight",
+          "masters": [
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "need-more-darkness",
+      "section": "extend",
+      "name": "Need More Darkness",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of dark beasts assigned is increased to 110-135.",
+      "tasks": [
+        {
+          "taskId": "dark-beasts",
+          "taskName": "Dark beasts",
+          "effect": "extend",
+          "masters": [
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ankou-very-much",
+      "section": "extend",
+      "name": "Ankou Very Much",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of ankou assigned is increased to 91-150.",
+      "tasks": [
+        {
+          "taskId": "ankou",
+          "taskName": "Ankou",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suq-a-nother-one",
+      "section": "extend",
+      "name": "Suq-a-nother One",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of suqahs assigned is increased to 186-250.",
+      "tasks": [
+        {
+          "taskId": "suqahs",
+          "taskName": "Suqahs",
+          "effect": "extend",
+          "masters": [
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire-darkness",
+      "section": "extend",
+      "name": "Fire & Darkness",
+      "points": 50,
+      "pointsHigh": 50,
+      "toggle": "paid",
+      "effect": "Number of black dragons assigned is increased to 40-60.",
+      "tasks": [
+        {
+          "taskId": "black-dragons",
+          "taskName": "Black dragons",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedal-to-the-metals",
+      "section": "extend",
+      "name": "Pedal to the Metals",
+      "points": 200,
+      "pointsHigh": 200,
+      "toggle": "paid",
+      "effect": "Number of metal dragons assigned is increased to 150-200.",
+      "tasks": [
+        {
+          "taskId": "metal-dragons",
+          "taskName": "Metal dragons",
+          "effect": "extend",
+          "masters": [
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spiritual-fervour",
+      "section": "extend",
+      "name": "Spiritual Fervour",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of spiritual creatures assigned is increased to 181-250.",
+      "tasks": [
+        {
+          "taskId": "spiritual-creatures",
+          "taskName": "Spiritual creatures",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "chaeldar",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "augment-my-abbies",
+      "section": "extend",
+      "name": "Augment my Abbies",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of abyssal demons assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "abyssal-demons",
+          "taskName": "Abyssal demons",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "its-dark-in-here",
+      "section": "extend",
+      "name": "It's Dark in Here",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of black demons assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "black-demons",
+          "taskName": "Black demons",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greater-challenge",
+      "section": "extend",
+      "name": "Greater Challenge",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of greater demons assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "greater-demons",
+          "taskName": "Greater demons",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bleed-me-dry",
+      "section": "extend",
+      "name": "Bleed Me Dry",
+      "points": 75,
+      "pointsHigh": 75,
+      "toggle": "paid",
+      "effect": "Number of bloodveld assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "bloodvelds",
+          "taskName": "Bloodvelds",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smell-ya-later",
+      "section": "extend",
+      "name": "Smell Ya Later",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of aberrant spectres assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "aberrant-spectres",
+          "taskName": "Aberrant spectres",
+          "effect": "extend",
+          "masters": [
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "birds-of-a-feather",
+      "section": "extend",
+      "name": "Birds of a Feather",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of aviansie assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "aviansie",
+          "taskName": "Aviansie",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horrorific",
+      "section": "extend",
+      "name": "Horrorific",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of cave horrors assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "cave-horrors",
+          "taskName": "Cave horrors",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-dust-you-shall-return",
+      "section": "extend",
+      "name": "To Dust You Shall Return",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of dust devils assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "dust-devils",
+          "taskName": "Dust devils",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wyver-nother-one",
+      "section": "extend",
+      "name": "Wyver-nother One",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of Skeletal Wyverns assigned is increased to 50-75.",
+      "tasks": [
+        {
+          "taskId": "skeletal-wyverns",
+          "taskName": "Skeletal Wyverns",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "get-smashed",
+      "section": "extend",
+      "name": "Get Smashed",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of gargoyles assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "gargoyles",
+          "taskName": "Gargoyles",
+          "effect": "extend",
+          "masters": [
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nechs-please",
+      "section": "extend",
+      "name": "Nechs Please",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of nechryael assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "nechryael",
+          "taskName": "Nechryael",
+          "effect": "extend",
+          "masters": [
+            "krystilia",
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "krack-on",
+      "section": "extend",
+      "name": "Krack On",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of cave kraken assigned is increased to 150-200.",
+      "tasks": [
+        {
+          "taskId": "cave-kraken",
+          "taskName": "Cave kraken",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "get-scabaright-on-it",
+      "section": "extend",
+      "name": "Get Scabaright on It",
+      "points": 50,
+      "pointsHigh": 50,
+      "toggle": "paid",
+      "effect": "Number of scabarites assigned is increased to 130-170.",
+      "tasks": [
+        {
+          "taskId": "scabarites",
+          "taskName": "Scabarites",
+          "effect": "extend",
+          "masters": [
+            "nieve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wyver-nother-two",
+      "section": "extend",
+      "name": "Wyver-nother Two",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of Fossil Island Wyverns assigned is increased to 55-75.",
+      "tasks": [
+        {
+          "taskId": "fossil-island-wyverns",
+          "taskName": "Fossil Island Wyverns",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basilonger",
+      "section": "extend",
+      "name": "Basilonger",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of basilisks assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "basilisks",
+          "taskName": "Basilisks",
+          "effect": "extend",
+          "masters": [
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more-at-stake",
+      "section": "extend",
+      "name": "More at Stake",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of vampyres assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "vampyres",
+          "taskName": "Vampyres",
+          "effect": "extend",
+          "masters": [
+            "mazchna",
+            "vannaka",
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revenenenenenants",
+      "section": "extend",
+      "name": "Revenenenenenants",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "free",
+      "effect": "Number of revenants assigned is increased to 100-150.",
+      "tasks": [
+        {
+          "taskId": "revenants",
+          "taskName": "Revenants",
+          "effect": "extend",
+          "masters": [
+            "krystilia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "more-eyes-than-sense",
+      "section": "extend",
+      "name": "More eyes than sense",
+      "points": 150,
+      "pointsHigh": 150,
+      "toggle": "paid",
+      "effect": "Number of araxytes assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "araxytes",
+          "taskName": "Araxytes",
+          "effect": "extend",
+          "masters": [
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-restraining-order",
+      "section": "extend",
+      "name": "Un-restraining Order",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of custodian stalkers assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "custodian-stalkers",
+          "taskName": "Custodian stalkers",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "nieve",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lets-stay-all-aquanite",
+      "section": "extend",
+      "name": "Let's Stay All Aquanite",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of aquanites assigned is increased to 150-200.",
+      "tasks": [
+        {
+          "taskId": "aquanites",
+          "taskName": "Aquanites",
+          "effect": "extend",
+          "masters": [
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "can-of-wyrms",
+      "section": "extend",
+      "name": "Can of Wyrms",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of wyrms assigned is increased to 200-250.",
+      "tasks": [
+        {
+          "taskId": "wyrms",
+          "taskName": "Wyrms",
+          "effect": "extend",
+          "masters": [
+            "chaeldar",
+            "konar-quo-maten",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gryphon-and-on",
+      "section": "extend",
+      "name": "Gryphon and on",
+      "points": 50,
+      "pointsHigh": 50,
+      "toggle": "paid",
+      "effect": "Number of gryphons assigned is increased by 80.",
+      "tasks": [
+        {
+          "taskId": "gryphons",
+          "taskName": "Gryphons",
+          "effect": "extend",
+          "masters": [
+            "vannaka",
+            "chaeldar",
+            "nieve",
+            "duradel",
+            "mortimer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-see-dragons",
+      "section": "extend",
+      "name": "I see Dragons",
+      "points": 100,
+      "pointsHigh": 100,
+      "toggle": "paid",
+      "effect": "Number of frost dragons assigned is increased to 180-240",
+      "tasks": [
+        {
+          "taskId": "frost-dragons",
+          "taskName": "Frost dragons",
+          "effect": "extend",
+          "masters": [
+            "nieve",
+            "duradel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slayer-ring-8",
+      "section": "buy",
+      "name": "Slayer ring (8)",
+      "points": 75,
+      "pointsHigh": 75,
+      "toggle": null,
+      "effect": "An equippable ring that provides all the functions of an Enchanted gem, and provides 8 charges for teleporting to useful Slayer sites.",
+      "tasks": []
+    },
+    {
+      "id": "broad-bolts",
+      "section": "buy",
+      "name": "Broad bolts (x250)",
+      "points": 35,
+      "pointsHigh": 35,
+      "toggle": null,
+      "effect": "Bolts that can damage Turoths and Kurask. Level 55 Slayer and 61 Ranged, alongside a suitable crossbow, are required to fire these bolts.",
+      "tasks": []
+    },
+    {
+      "id": "broad-arrows",
+      "section": "buy",
+      "name": "Broad arrows (x250)",
+      "points": 35,
+      "pointsHigh": 35,
+      "toggle": null,
+      "effect": "Arrows that can damage Turoths and Kurask. Level 55 Slayer and 50 Ranged, alongside a suitable bow, are required to fire these arrows.",
+      "tasks": []
+    },
+    {
+      "id": "herb-sack",
+      "section": "buy",
+      "name": "Herb sack",
+      "points": 750,
+      "pointsHigh": 750,
+      "toggle": null,
+      "effect": "Stores up to 30 of each type of grimy herb (for a total of 450 herbs). Level 58 Herblore is required to use it.",
+      "tasks": []
+    },
+    {
+      "id": "rune-pouch",
+      "section": "buy",
+      "name": "Rune pouch",
+      "points": 750,
+      "pointsHigh": 750,
+      "toggle": null,
+      "effect": "Stores up to 16,000 of three types of runes. Only one can be owned. Can also be obtained by exchanging a rune pouch note at a bank.",
+      "tasks": []
+    },
+    {
+      "id": "looting-bag",
+      "section": "buy",
+      "name": "Looting bag",
+      "points": 10,
+      "pointsHigh": 10,
+      "toggle": null,
+      "effect": "Within the Wilderness and certain other PvP areas, tradeable items can be stored in the looting bag, enabling you to carry more loot.",
+      "tasks": []
+    },
+    {
+      "id": "cancel-task",
+      "section": "tasks",
+      "name": "Cancel task",
+      "points": 30,
+      "pointsHigh": 100,
+      "toggle": null,
+      "effect": "Cancels the player's current assignment without penalties.",
+      "tasks": []
+    },
+    {
+      "id": "block-task",
+      "section": "tasks",
+      "name": "Block task",
+      "points": 40,
+      "pointsHigh": 120,
+      "toggle": null,
+      "effect": "Skips the player's current assignment without penalties and permanently removes the assignment from the player's list of possible assignments - the player will not be assigned that monster again, unless they cancel the block. The cost varies between each Slayer master, with each master also having their own block list.",
+      "tasks": []
+    },
+    {
+      "id": "store-task",
+      "section": "tasks",
+      "name": "Store task",
+      "points": 0,
+      "pointsHigh": 0,
+      "toggle": null,
+      "effect": "With Task Storage unlocked, you may store your current Slayer task for free to use at a later date. A task may not be stored if you already have an existing stored task. You can still be assigned creatures you have stored.",
+      "tasks": []
+    },
+    {
+      "id": "unstore-swap-task",
+      "section": "tasks",
+      "name": "Unstore/Swap task",
+      "points": 0,
+      "pointsHigh": 0,
+      "toggle": null,
+      "effect": "If you have a stored task, it can be unstored (if the player has no current active task) or swapped with their current task for free.",
+      "tasks": []
+    },
+    {
+      "id": "king-black-bonnet",
+      "section": "cosmetics",
+      "name": "King Black Bonnet",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine a KBD head with your Slayer helmet to colour it black.",
+      "tasks": []
+    },
+    {
+      "id": "kalphite-khat",
+      "section": "cosmetics",
+      "name": "Kalphite Khat",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine a Kalphite Queen head with your Slayer helmet to colour it green.",
+      "tasks": []
+    },
+    {
+      "id": "unholy-helmet",
+      "section": "cosmetics",
+      "name": "Unholy Helmet",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine an Abyssal Demon head with your Slayer helmet to colour it red.",
+      "tasks": []
+    },
+    {
+      "id": "dark-mantle",
+      "section": "cosmetics",
+      "name": "Dark Mantle",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine a Dark Claw with your Slayer helm to colour it purple.",
+      "tasks": []
+    },
+    {
+      "id": "undead-head",
+      "section": "cosmetics",
+      "name": "Undead Head",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine Vorkath's head with your Slayer helmet to colour it turquoise.",
+      "tasks": []
+    },
+    {
+      "id": "use-more-head",
+      "section": "cosmetics",
+      "name": "Use More Head",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine a Hydra head with your Slayer helmet to theme it like the Alchemical Hydra.",
+      "tasks": []
+    },
+    {
+      "id": "eye-see-you",
+      "section": "cosmetics",
+      "name": "Eye see you",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine an Araxyte head with your Slayer helmet to theme it like the Araxxor.",
+      "tasks": []
+    },
+    {
+      "id": "twisted-vision",
+      "section": "cosmetics",
+      "name": "Twisted Vision",
+      "points": 200,
+      "pointsHigh": 200,
+      "toggle": "permanent",
+      "effect": "Learn how to combine Twisted Horns with your Slayer helmet to theme it like the Great Olm.",
+      "tasks": []
+    },
+    {
+      "id": "absolutely-slayin",
+      "section": "cosmetics",
+      "name": "Absolutely Slayin'",
+      "points": 1000,
+      "pointsHigh": 1000,
+      "toggle": "permanent",
+      "effect": "Learn how to combine the Slayer skillcape hood (with level 99 Slayer) with your Slayer helmet to show your mastery while slaying. Does not work with cosmetic Slayer helm variants.",
+      "tasks": []
+    },
+    {
+      "id": "oath-breaker",
+      "section": "cosmetics",
+      "name": "Oath Breaker",
+      "points": 200,
+      "pointsHigh": 200,
+      "toggle": "permanent",
+      "effect": "Learn how to combine a Demonic quill with your Slayer helmet to theme it like Oathplate.",
+      "tasks": []
+    }
+  ]
+}

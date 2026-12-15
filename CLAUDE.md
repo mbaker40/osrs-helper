@@ -31,6 +31,7 @@ pnpm sync:ranged               # refresh Ranged's Ammunition tabs
 pnpm sync:prayer               # refresh Prayer's Bones and altars, Prayers and Ensouled heads tabs
 pnpm sync:magic                # refresh Magic's Spells and High alchemy tabs
 pnpm sync:hitpoints            # refresh Hitpoints's Combat XP planner and Healing and regeneration tabs
+pnpm sync:slayer               # refresh Slayer's Masters and tasks, Rewards and Points planner tabs
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

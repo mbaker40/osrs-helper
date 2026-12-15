@@ -73,6 +73,9 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadMagicAlchemy: () => null,
   loadHitpointsPlanner: () => null,
   loadHitpointsHealing: () => null,
+  loadSlayerMasters: () => null,
+  loadSlayerRewards: () => null,
+  loadSlayerPoints: () => null,
   listSnapshots: () => [],
   ...over,
 });

@@ -1838,3 +1838,133 @@ export interface HitpointsHealingSnapshot {
   overhealDecayPerMinute: number;
   rows: HitpointsHealingRow[];
 }
+
+/* ---------- Slayer unique tabs (written by `pnpm sync:slayer`, never by hand) ---------- */
+
+export interface SlayerLevelReq {
+  skill: SkillId;
+  level: number;
+}
+
+/** One quest requirement: any one of `anyOf` meets it. */
+export interface SlayerQuestReq {
+  anyOf: string[];
+  /** Only part of the quest is needed. Ticked quests cannot show that. */
+  partial: boolean;
+}
+
+/** One row of a Slayer Master's "Tasks" table. */
+export interface SlayerTaskRow {
+  /** Stable slug of the task's name in the Wiki's list of assignments. */
+  id: string;
+  name: string;
+  weight: number;
+  /** The weight with the `raisedBy` reward, e.g. Chance of Heavy Frost. */
+  raisedWeight: number | null;
+  raisedBy: string | null;
+  amountLow: number;
+  amountHigh: number;
+  /** The amount with the `extendedBy` reward. Null when the task cannot be extended. */
+  extendedLow: number | null;
+  extendedHigh: number | null;
+  slayerLevel: number | null;
+  combatLevel: number | null;
+  /** Levels in other skills. Each entry is met by any one of its levels. */
+  levelReqs: SlayerLevelReq[][];
+  questReqs: SlayerQuestReq[];
+  /** Ids of rewards: the one that turns the task on, extends it, or takes it off the list. */
+  unlockedBy: string | null;
+  extendedBy: string | null;
+  removedBy: string | null;
+  /** Where the task has to be done. Only Konar and Krystilia name places. */
+  locations: string[];
+  wikiPage: string;
+}
+
+export interface SlayerMasterRow {
+  /** Stable slug of the first name, e.g. "turael" for Turael/Aya. */
+  id: string;
+  name: string;
+  location: string;
+  combatLevel: number | null;
+  slayerLevel: number | null;
+  questReqs: SlayerQuestReq[];
+  /** Krystilia assigns tasks whatever the player's combat level. */
+  ignoresCombatLevel: boolean;
+  /** Points to block one task. */
+  blockCost: number;
+  /** The most tasks that can be blocked. */
+  blockSlots: number;
+  tasks: SlayerTaskRow[];
+  wikiPage: string;
+}
+
+export interface SlayerMastersSnapshot {
+  skill: 'slayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  masters: SlayerMasterRow[];
+}
+
+export type SlayerRewardSection = 'unlock' | 'extend' | 'buy' | 'tasks' | 'cosmetics';
+
+/** A task a reward changes. */
+export interface SlayerRewardTask {
+  taskId: string;
+  taskName: string;
+  effect: 'unlock' | 'extend' | 'weight' | 'remove';
+  /** Ids of the masters whose list has the task. */
+  masters: string[];
+}
+
+/** One line of the Slayer Rewards shop. */
+export interface SlayerRewardRow {
+  /** Stable slug of the Wiki name. The saved tick is `rewards-<id>`. */
+  id: string;
+  section: SlayerRewardSection;
+  name: string;
+  points: number;
+  /** Above `points` when the cost depends on the master. */
+  pointsHigh: number;
+  /** permanent; free to turn on and off; paid again after turning off; null when not an unlock. */
+  toggle: 'permanent' | 'free' | 'paid' | null;
+  effect: string;
+  tasks: SlayerRewardTask[];
+}
+
+export interface SlayerRewardsSnapshot {
+  skill: 'slayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  rewards: SlayerRewardRow[];
+}
+
+/** Every `every`th task in a row gives `multiplier` times the master's points. */
+export interface SlayerPointMilestone {
+  every: number;
+  multiplier: number;
+}
+
+export interface SlayerPointMasterRow {
+  id: string;
+  name: string;
+  /** Points per task. 0 for Mortimer, whose points come only from a task modifier. */
+  points: number;
+  /** The most one task can give through a modifier (Mortimer). */
+  modifierMax: number | null;
+  /** Points per task once `diary` is done. */
+  diaryPoints: number | null;
+  diary: { area: string; tier: string } | null;
+  /** shared with the other masters, the master's own (Krystilia), or none (Mortimer). */
+  streak: 'shared' | 'own' | 'none';
+}
+
+export interface SlayerPointsSnapshot {
+  skill: 'slayer';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Tasks at the start of a streak that give no points. */
+  tasksWithoutPoints: number;
+  milestones: SlayerPointMilestone[];
+  masters: SlayerPointMasterRow[];
+}

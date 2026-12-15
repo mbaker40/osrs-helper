@@ -1,0 +1,211 @@
+{
+  "skill": "slayer",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 40,
+        "method": "Highest master your combat allows",
+        "requirements": [],
+        "xpPerHourLow": 5000,
+        "xpPerHourHigh": 5000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man average over every task; Vannaka needs 40 combat, Chaeldar 70 and Lost City, Konar 75, Nieve 85.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 40,
+        "toLevel": 50,
+        "method": "Highest master, from level 40",
+        "requirements": [
+          "Combat 85 for Nieve"
+        ],
+        "xpPerHourLow": 12000,
+        "xpPerHourHigh": 12000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man average over every task; it does not name a master, and the wiki advises the highest one you can use.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 65,
+        "method": "Duradel with cannon tasks",
+        "requirements": [
+          "Shilo Village",
+          "Combat 100",
+          "Dwarf Cannon"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man average over every task; the wiki says to use the cannon wherever it is viable.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 80,
+        "method": "Duradel, barraging dust devils",
+        "requirements": [
+          "Shilo Village",
+          "Combat 100",
+          "Dwarf Cannon",
+          "Desert Treasure I",
+          "Magic 94"
+        ],
+        "xpPerHourLow": 74250,
+        "xpPerHourHigh": 74250,
+        "gpPerHour": null,
+        "notes": "Wise Old Man average over every task; block or skip the slow ones.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 93,
+        "method": "Duradel, adding nechryael",
+        "requirements": [
+          "Shilo Village",
+          "Combat 100",
+          "Dwarf Cannon",
+          "Desert Treasure I",
+          "Magic 94"
+        ],
+        "xpPerHourLow": 79000,
+        "xpPerHourHigh": 87000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man averages of 79,000 from level 80, 86,500 from 85 and 87,000 from 90, over every task.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 93,
+        "toLevel": 99,
+        "method": "Duradel, adding smoke devils",
+        "requirements": [
+          "Shilo Village",
+          "Combat 100",
+          "Dwarf Cannon",
+          "Desert Treasure I",
+          "Magic 94"
+        ],
+        "xpPerHourLow": 93000,
+        "xpPerHourHigh": 93000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man average over every task; smoke devils are the fastest single task.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 85,
+        "method": "Hellhounds in the Catacombs",
+        "requirements": [
+          "Combat 65",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 40000,
+        "xpPerHourHigh": 40000,
+        "gpPerHour": null,
+        "notes": "Reset aggression by leaving through the Giants' Den; 40,000 is the wiki's figure for regular hellhounds at any spot.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Abyssal demons, venator bow",
+        "requirements": [
+          "Ranged 80",
+          "Combat 85"
+        ],
+        "xpPerHourLow": 53000,
+        "xpPerHourHigh": 53000,
+        "gpPerHour": null,
+        "notes": "Catacombs of Kourend; the bow often tags new demons without your input.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 47,
+        "method": "Highest master your combat allows",
+        "requirements": [],
+        "xpPerHourLow": 5000,
+        "xpPerHourHigh": 5000,
+        "gpPerHour": null,
+        "notes": "The wiki has no Slayer money maker with an XP rate below level 47, so this repeats the fast track.",
+        "estimated": true,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 47,
+        "toLevel": 60,
+        "method": "Brine rats",
+        "requirements": [
+          "Olaf's Quest"
+        ],
+        "xpPerHourLow": 25000,
+        "xpPerHourHigh": 25000,
+        "gpPerHour": 746213,
+        "notes": "Assumes 500 kills an hour with 60 or more in melee stats.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_brine_rats"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 69,
+        "method": "Basilisk Knights",
+        "requirements": [
+          "The Fremennik Exiles",
+          "Mirror shield",
+          "Prayer 37"
+        ],
+        "xpPerHourLow": 25500,
+        "xpPerHourHigh": 25500,
+        "gpPerHour": 990951,
+        "notes": "Needs the Basilocked unlock or a Basilisk task; the figure assumes combat stats of 80 or more.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_basilisk_knights_(Slayer)"
+      },
+      {
+        "fromLevel": 69,
+        "toLevel": 92,
+        "method": "Demonic gorillas",
+        "requirements": [
+          "Monkey Madness II",
+          "Prayer 70",
+          "Ranged 85"
+        ],
+        "xpPerHourLow": 28595,
+        "xpPerHourHigh": 28595,
+        "gpPerHour": 4444486,
+        "notes": "Counts as a black demon task; the figure assumes 80 to 85 in melee stats.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_demonic_gorillas"
+      },
+      {
+        "fromLevel": 92,
+        "toLevel": 99,
+        "method": "Araxxor",
+        "requirements": [
+          "Priest in Peril",
+          "Prayer 70"
+        ],
+        "xpPerHourLow": 77161,
+        "xpPerHourHigh": 77161,
+        "gpPerHour": 4588695,
+        "notes": "Needs an araxyte task; the profit assumes 86 Crafting and 72 Smithing to finish the uniques.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Araxxor"
+      }
+    ]
+  }
+}

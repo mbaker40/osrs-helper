@@ -105,5 +105,10 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
       load: () => import('./hitpoints/HealingTab'),
     },
   ],
+  slayer: [
+    { id: 'masters', label: 'Masters and tasks', load: () => import('./slayer/MastersTab') },
+    { id: 'rewards', label: 'Rewards', load: () => import('./slayer/RewardsTab') },
+    { id: 'points', label: 'Points planner', load: () => import('./slayer/PointsTab') },
+  ],
   // hub-registry:insert
 };

@@ -53,6 +53,9 @@ import type {
   MagicSpellsSnapshot,
   HitpointsHealingSnapshot,
   HitpointsPlannerSnapshot,
+  SlayerMastersSnapshot,
+  SlayerRewardsSnapshot,
+  SlayerPointsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -117,6 +120,9 @@ export interface SnapshotLoaders {
   loadMagicAlchemy(): MaybePromise<MagicAlchemySnapshot | null>;
   loadHitpointsPlanner(): MaybePromise<HitpointsPlannerSnapshot | null>;
   loadHitpointsHealing(): MaybePromise<HitpointsHealingSnapshot | null>;
+  loadSlayerMasters(): MaybePromise<SlayerMastersSnapshot | null>;
+  loadSlayerRewards(): MaybePromise<SlayerRewardsSnapshot | null>;
+  loadSlayerPoints(): MaybePromise<SlayerPointsSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

@@ -1638,6 +1638,8 @@ export type Query = {
   skillHub: SkillHub;
   /** The 24 skills, in in-game skill-tab order, with whether a hub has been generated. */
   skills: Array<SkillInfo>;
+  /** Slayer unique tabs: masters and their task lists, the reward shop, and reward points. */
+  slayerHub: SlayerHub;
   /** Smithing unique tabs: Blast Furnace, Giants' Foundry and what each metal makes. */
   smithingHub: SmithingHub;
   /** Strength unique tab: the max hit calculator's numbers. */
@@ -2223,6 +2225,174 @@ export type SkillReq = {
   skill: Scalars['ID']['output'];
   /** XP granted in that skill (0 when it is only a requirement). */
   xp: Scalars['Float']['output'];
+};
+
+export type SlayerHub = {
+  __typename?: 'SlayerHub';
+  masters: SlayerMasters;
+  points: SlayerPoints;
+  rewards: SlayerRewards;
+};
+
+export type SlayerMaster = {
+  __typename?: 'SlayerMaster';
+  /** Points to block one task. */
+  blockCost: Scalars['Int']['output'];
+  /** The most tasks that can be blocked. */
+  blockSlots: Scalars['Int']['output'];
+  combatLevel?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  /** Assigns tasks whatever the player's combat level (Krystilia). */
+  ignoresCombatLevel: Scalars['Boolean']['output'];
+  location: Scalars['String']['output'];
+  /** Both names where a quest replaces the master, e.g. Turael/Aya. */
+  name: Scalars['String']['output'];
+  questReqs: Array<SlayerQuestReq>;
+  slayerLevel?: Maybe<Scalars['Int']['output']>;
+  tasks: Array<SlayerTask>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type SlayerMasters = {
+  __typename?: 'SlayerMasters';
+  masters: Array<SlayerMaster>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:slayer` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type SlayerPointDiary = {
+  __typename?: 'SlayerPointDiary';
+  /** Diary tier id, as in SkillHub.diaries. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+};
+
+export type SlayerPointMaster = {
+  __typename?: 'SlayerPointMaster';
+  diary?: Maybe<SlayerPointDiary>;
+  /** Points per task once the diary is done. */
+  diaryPoints?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  /** The most a task modifier can give (Mortimer). */
+  modifierMax?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  points: Scalars['Int']['output'];
+  streak: SlayerStreak;
+};
+
+/** Every `every`th task in a row gives `multiplier` times the master's points. */
+export type SlayerPointMilestone = {
+  __typename?: 'SlayerPointMilestone';
+  every: Scalars['Int']['output'];
+  multiplier: Scalars['Int']['output'];
+};
+
+export type SlayerPoints = {
+  __typename?: 'SlayerPoints';
+  masters: Array<SlayerPointMaster>;
+  milestones: Array<SlayerPointMilestone>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** Tasks at the start of a streak that give no points. Null until the snapshot has been synced. */
+  tasksWithoutPoints?: Maybe<Scalars['Int']['output']>;
+};
+
+/** One quest requirement, met by any one of the quests. */
+export type SlayerQuestReq = {
+  __typename?: 'SlayerQuestReq';
+  anyOf: Array<Scalars['String']['output']>;
+  /** Only part of the quest is needed. */
+  partial: Scalars['Boolean']['output'];
+};
+
+export type SlayerReward = {
+  __typename?: 'SlayerReward';
+  effect: Scalars['String']['output'];
+  /** Stable id from the Wiki name. The bought tick is rewards-<id>. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  points: Scalars['Int']['output'];
+  /** Above points when the cost depends on the master. */
+  pointsHigh: Scalars['Int']['output'];
+  section: SlayerRewardSection;
+  /** Tasks the reward changes. */
+  tasks: Array<SlayerRewardTask>;
+  /** Null for lines that are not unlocks. */
+  toggle?: Maybe<SlayerRewardToggle>;
+};
+
+export type SlayerRewardEffect =
+  | 'extend'
+  | 'remove'
+  | 'unlock'
+  | 'weight';
+
+export type SlayerRewardSection =
+  | 'buy'
+  | 'cosmetics'
+  | 'extend'
+  | 'tasks'
+  | 'unlock';
+
+export type SlayerRewardTask = {
+  __typename?: 'SlayerRewardTask';
+  effect: SlayerRewardEffect;
+  /** Ids of the masters whose list has the task. */
+  masters: Array<Scalars['ID']['output']>;
+  taskId: Scalars['ID']['output'];
+  taskName: Scalars['String']['output'];
+};
+
+export type SlayerRewardToggle =
+  /** Turned on and off for free. */
+  | 'free'
+  /** Costs the points again after it is turned off. */
+  | 'paid'
+  /** Cannot be turned off. */
+  | 'permanent';
+
+export type SlayerRewards = {
+  __typename?: 'SlayerRewards';
+  /** Every line of the reward shop, in the Wiki's order. */
+  rewards: Array<SlayerReward>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type SlayerStreak =
+  /** Tasks do not count (Mortimer). */
+  | 'none'
+  /** The master counts her own streak (Krystilia). */
+  | 'own'
+  | 'shared';
+
+export type SlayerTask = {
+  __typename?: 'SlayerTask';
+  amountHigh: Scalars['Int']['output'];
+  amountLow: Scalars['Int']['output'];
+  combatLevel?: Maybe<Scalars['Int']['output']>;
+  extendedBy?: Maybe<Scalars['ID']['output']>;
+  extendedHigh?: Maybe<Scalars['Int']['output']>;
+  /** Amount once the extendedBy reward is bought. */
+  extendedLow?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  /** Levels in other skills. Each entry is met by any one of its levels. */
+  levelReqs: Array<Array<LevelReq>>;
+  /** Where the task has to be done. Empty when anywhere counts. */
+  locations: Array<Scalars['String']['output']>;
+  name: Scalars['String']['output'];
+  questReqs: Array<SlayerQuestReq>;
+  raisedBy?: Maybe<Scalars['ID']['output']>;
+  /** Weight once the raisedBy reward is bought. */
+  raisedWeight?: Maybe<Scalars['Int']['output']>;
+  /** Id of the reward that takes the task off every list. */
+  removedBy?: Maybe<Scalars['ID']['output']>;
+  slayerLevel?: Maybe<Scalars['Int']['output']>;
+  /** Id of the reward that turns the task on. */
+  unlockedBy?: Maybe<Scalars['ID']['output']>;
+  weight: Scalars['Int']['output'];
+  wikiUrl: Scalars['String']['output'];
 };
 
 export type SmithingBlastFurnace = {
@@ -2859,6 +3029,22 @@ export type ResolversTypes = ResolversObject<{
   SkillInfo: ResolverTypeWrapper<SkillInfo>;
   SkillRates: ResolverTypeWrapper<SkillRates>;
   SkillReq: ResolverTypeWrapper<SkillReq>;
+  SlayerHub: ResolverTypeWrapper<SlayerHub>;
+  SlayerMaster: ResolverTypeWrapper<SlayerMaster>;
+  SlayerMasters: ResolverTypeWrapper<SlayerMasters>;
+  SlayerPointDiary: ResolverTypeWrapper<SlayerPointDiary>;
+  SlayerPointMaster: ResolverTypeWrapper<SlayerPointMaster>;
+  SlayerPointMilestone: ResolverTypeWrapper<SlayerPointMilestone>;
+  SlayerPoints: ResolverTypeWrapper<SlayerPoints>;
+  SlayerQuestReq: ResolverTypeWrapper<SlayerQuestReq>;
+  SlayerReward: ResolverTypeWrapper<SlayerReward>;
+  SlayerRewardEffect: SlayerRewardEffect;
+  SlayerRewardSection: SlayerRewardSection;
+  SlayerRewardTask: ResolverTypeWrapper<SlayerRewardTask>;
+  SlayerRewardToggle: SlayerRewardToggle;
+  SlayerRewards: ResolverTypeWrapper<SlayerRewards>;
+  SlayerStreak: SlayerStreak;
+  SlayerTask: ResolverTypeWrapper<SlayerTask>;
   SmithingBlastFurnace: ResolverTypeWrapper<SmithingBlastFurnace>;
   SmithingFoundry: ResolverTypeWrapper<SmithingFoundry>;
   SmithingFoundryReward: ResolverTypeWrapper<SmithingFoundryReward>;
@@ -3056,6 +3242,18 @@ export type ResolversParentTypes = ResolversObject<{
   SkillInfo: SkillInfo;
   SkillRates: SkillRates;
   SkillReq: SkillReq;
+  SlayerHub: SlayerHub;
+  SlayerMaster: SlayerMaster;
+  SlayerMasters: SlayerMasters;
+  SlayerPointDiary: SlayerPointDiary;
+  SlayerPointMaster: SlayerPointMaster;
+  SlayerPointMilestone: SlayerPointMilestone;
+  SlayerPoints: SlayerPoints;
+  SlayerQuestReq: SlayerQuestReq;
+  SlayerReward: SlayerReward;
+  SlayerRewardTask: SlayerRewardTask;
+  SlayerRewards: SlayerRewards;
+  SlayerTask: SlayerTask;
   SmithingBlastFurnace: SmithingBlastFurnace;
   SmithingFoundry: SmithingFoundry;
   SmithingFoundryReward: SmithingFoundryReward;
@@ -4177,6 +4375,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   sailingPlan?: Resolver<ResolversTypes['SailingPlan'], ParentType, ContextType, RequireFields<QuerySailingPlanArgs, 'input'>>;
   skillHub?: Resolver<ResolversTypes['SkillHub'], ParentType, ContextType, RequireFields<QuerySkillHubArgs, 'skill'>>;
   skills?: Resolver<Array<ResolversTypes['SkillInfo']>, ParentType, ContextType>;
+  slayerHub?: Resolver<ResolversTypes['SlayerHub'], ParentType, ContextType>;
   smithingHub?: Resolver<ResolversTypes['SmithingHub'], ParentType, ContextType>;
   strengthHub?: Resolver<ResolversTypes['StrengthHub'], ParentType, ContextType>;
   woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
@@ -4490,6 +4689,110 @@ export type SkillReqResolvers<ContextType = Context, ParentType extends Resolver
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   xp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type SlayerHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerHub'] = ResolversParentTypes['SlayerHub']> = ResolversObject<{
+  masters?: Resolver<ResolversTypes['SlayerMasters'], ParentType, ContextType>;
+  points?: Resolver<ResolversTypes['SlayerPoints'], ParentType, ContextType>;
+  rewards?: Resolver<ResolversTypes['SlayerRewards'], ParentType, ContextType>;
+}>;
+
+export type SlayerMasterResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerMaster'] = ResolversParentTypes['SlayerMaster']> = ResolversObject<{
+  blockCost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  blockSlots?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  combatLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  ignoresCombatLevel?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  location?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  questReqs?: Resolver<Array<ResolversTypes['SlayerQuestReq']>, ParentType, ContextType>;
+  slayerLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  tasks?: Resolver<Array<ResolversTypes['SlayerTask']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SlayerMastersResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerMasters'] = ResolversParentTypes['SlayerMasters']> = ResolversObject<{
+  masters?: Resolver<Array<ResolversTypes['SlayerMaster']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type SlayerPointDiaryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerPointDiary'] = ResolversParentTypes['SlayerPointDiary']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SlayerPointMasterResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerPointMaster'] = ResolversParentTypes['SlayerPointMaster']> = ResolversObject<{
+  diary?: Resolver<Maybe<ResolversTypes['SlayerPointDiary']>, ParentType, ContextType>;
+  diaryPoints?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  modifierMax?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  points?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  streak?: Resolver<ResolversTypes['SlayerStreak'], ParentType, ContextType>;
+}>;
+
+export type SlayerPointMilestoneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerPointMilestone'] = ResolversParentTypes['SlayerPointMilestone']> = ResolversObject<{
+  every?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  multiplier?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type SlayerPointsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerPoints'] = ResolversParentTypes['SlayerPoints']> = ResolversObject<{
+  masters?: Resolver<Array<ResolversTypes['SlayerPointMaster']>, ParentType, ContextType>;
+  milestones?: Resolver<Array<ResolversTypes['SlayerPointMilestone']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  tasksWithoutPoints?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+}>;
+
+export type SlayerQuestReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerQuestReq'] = ResolversParentTypes['SlayerQuestReq']> = ResolversObject<{
+  anyOf?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  partial?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type SlayerRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerReward'] = ResolversParentTypes['SlayerReward']> = ResolversObject<{
+  effect?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  points?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  pointsHigh?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  section?: Resolver<ResolversTypes['SlayerRewardSection'], ParentType, ContextType>;
+  tasks?: Resolver<Array<ResolversTypes['SlayerRewardTask']>, ParentType, ContextType>;
+  toggle?: Resolver<Maybe<ResolversTypes['SlayerRewardToggle']>, ParentType, ContextType>;
+}>;
+
+export type SlayerRewardTaskResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerRewardTask'] = ResolversParentTypes['SlayerRewardTask']> = ResolversObject<{
+  effect?: Resolver<ResolversTypes['SlayerRewardEffect'], ParentType, ContextType>;
+  masters?: Resolver<Array<ResolversTypes['ID']>, ParentType, ContextType>;
+  taskId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  taskName?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SlayerRewardsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerRewards'] = ResolversParentTypes['SlayerRewards']> = ResolversObject<{
+  rewards?: Resolver<Array<ResolversTypes['SlayerReward']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type SlayerTaskResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SlayerTask'] = ResolversParentTypes['SlayerTask']> = ResolversObject<{
+  amountHigh?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  amountLow?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  combatLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  extendedBy?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  extendedHigh?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  extendedLow?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  levelReqs?: Resolver<Array<Array<ResolversTypes['LevelReq']>>, ParentType, ContextType>;
+  locations?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  questReqs?: Resolver<Array<ResolversTypes['SlayerQuestReq']>, ParentType, ContextType>;
+  raisedBy?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  raisedWeight?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  removedBy?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  slayerLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  unlockedBy?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  weight?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type SmithingBlastFurnaceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SmithingBlastFurnace'] = ResolversParentTypes['SmithingBlastFurnace']> = ResolversObject<{
@@ -4928,6 +5231,18 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SkillInfo?: SkillInfoResolvers<ContextType>;
   SkillRates?: SkillRatesResolvers<ContextType>;
   SkillReq?: SkillReqResolvers<ContextType>;
+  SlayerHub?: SlayerHubResolvers<ContextType>;
+  SlayerMaster?: SlayerMasterResolvers<ContextType>;
+  SlayerMasters?: SlayerMastersResolvers<ContextType>;
+  SlayerPointDiary?: SlayerPointDiaryResolvers<ContextType>;
+  SlayerPointMaster?: SlayerPointMasterResolvers<ContextType>;
+  SlayerPointMilestone?: SlayerPointMilestoneResolvers<ContextType>;
+  SlayerPoints?: SlayerPointsResolvers<ContextType>;
+  SlayerQuestReq?: SlayerQuestReqResolvers<ContextType>;
+  SlayerReward?: SlayerRewardResolvers<ContextType>;
+  SlayerRewardTask?: SlayerRewardTaskResolvers<ContextType>;
+  SlayerRewards?: SlayerRewardsResolvers<ContextType>;
+  SlayerTask?: SlayerTaskResolvers<ContextType>;
   SmithingBlastFurnace?: SmithingBlastFurnaceResolvers<ContextType>;
   SmithingFoundry?: SmithingFoundryResolvers<ContextType>;
   SmithingFoundryReward?: SmithingFoundryRewardResolvers<ContextType>;

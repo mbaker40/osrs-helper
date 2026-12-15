@@ -64,6 +64,8 @@ type Query {
   magicHub: MagicHub!
   "Hitpoints unique tabs: the combat XP planner, and healing and regeneration."
   hitpointsHub: HitpointsHub!
+  "Slayer unique tabs: masters and their task lists, the reward shop, and reward points."
+  slayerHub: SlayerHub!
 }
 
 enum AccountType {
@@ -2298,4 +2300,164 @@ type HitpointsHealingSource {
 type HitpointsHealFormula {
   flat: Int!
   percent: Float!
+}
+
+type SlayerHub {
+  masters: SlayerMasters!
+  rewards: SlayerRewards!
+  points: SlayerPoints!
+}
+
+type SlayerMasters {
+  "When the snapshot was synced. Null until `pnpm sync:slayer` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  masters: [SlayerMaster!]!
+}
+
+type SlayerMaster {
+  id: ID!
+  "Both names where a quest replaces the master, e.g. Turael/Aya."
+  name: String!
+  location: String!
+  combatLevel: Int
+  slayerLevel: Int
+  questReqs: [SlayerQuestReq!]!
+  "Assigns tasks whatever the player's combat level (Krystilia)."
+  ignoresCombatLevel: Boolean!
+  "Points to block one task."
+  blockCost: Int!
+  "The most tasks that can be blocked."
+  blockSlots: Int!
+  tasks: [SlayerTask!]!
+  wikiUrl: String!
+}
+
+"One quest requirement, met by any one of the quests."
+type SlayerQuestReq {
+  anyOf: [String!]!
+  "Only part of the quest is needed."
+  partial: Boolean!
+}
+
+type SlayerTask {
+  id: ID!
+  name: String!
+  weight: Int!
+  "Weight once the raisedBy reward is bought."
+  raisedWeight: Int
+  raisedBy: ID
+  amountLow: Int!
+  amountHigh: Int!
+  "Amount once the extendedBy reward is bought."
+  extendedLow: Int
+  extendedHigh: Int
+  slayerLevel: Int
+  combatLevel: Int
+  "Levels in other skills. Each entry is met by any one of its levels."
+  levelReqs: [[LevelReq!]!]!
+  questReqs: [SlayerQuestReq!]!
+  "Id of the reward that turns the task on."
+  unlockedBy: ID
+  extendedBy: ID
+  "Id of the reward that takes the task off every list."
+  removedBy: ID
+  "Where the task has to be done. Empty when anywhere counts."
+  locations: [String!]!
+  wikiUrl: String!
+}
+
+type SlayerRewards {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Every line of the reward shop, in the Wiki's order."
+  rewards: [SlayerReward!]!
+}
+
+enum SlayerRewardSection {
+  unlock
+  extend
+  buy
+  tasks
+  cosmetics
+}
+
+enum SlayerRewardToggle {
+  "Cannot be turned off."
+  permanent
+  "Turned on and off for free."
+  free
+  "Costs the points again after it is turned off."
+  paid
+}
+
+type SlayerReward {
+  "Stable id from the Wiki name. The bought tick is rewards-<id>."
+  id: ID!
+  section: SlayerRewardSection!
+  name: String!
+  points: Int!
+  "Above points when the cost depends on the master."
+  pointsHigh: Int!
+  "Null for lines that are not unlocks."
+  toggle: SlayerRewardToggle
+  effect: String!
+  "Tasks the reward changes."
+  tasks: [SlayerRewardTask!]!
+}
+
+enum SlayerRewardEffect {
+  unlock
+  extend
+  weight
+  remove
+}
+
+type SlayerRewardTask {
+  taskId: ID!
+  taskName: String!
+  effect: SlayerRewardEffect!
+  "Ids of the masters whose list has the task."
+  masters: [ID!]!
+}
+
+type SlayerPoints {
+  syncedAt: String
+  sources: [DataSource!]!
+  "Tasks at the start of a streak that give no points. Null until the snapshot has been synced."
+  tasksWithoutPoints: Int
+  milestones: [SlayerPointMilestone!]!
+  masters: [SlayerPointMaster!]!
+}
+
+"Every `every`th task in a row gives `multiplier` times the master's points."
+type SlayerPointMilestone {
+  every: Int!
+  multiplier: Int!
+}
+
+enum SlayerStreak {
+  shared
+  "The master counts her own streak (Krystilia)."
+  own
+  "Tasks do not count (Mortimer)."
+  none
+}
+
+type SlayerPointMaster {
+  id: ID!
+  name: String!
+  points: Int!
+  "The most a task modifier can give (Mortimer)."
+  modifierMax: Int
+  "Points per task once the diary is done."
+  diaryPoints: Int
+  diary: SlayerPointDiary
+  streak: SlayerStreak!
+}
+
+type SlayerPointDiary {
+  "Diary tier id, as in SkillHub.diaries."
+  id: ID!
+  name: String!
 }

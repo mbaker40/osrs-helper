@@ -1,0 +1,131 @@
+{
+  "skill": "slayer",
+  "syncedAt": "2026-12-15T23:44:15.451Z",
+  "sources": [
+    {
+      "label": "Slayer reward point",
+      "url": "https://oldschool.runescape.wiki/w/Slayer_reward_point?action=raw"
+    }
+  ],
+  "tasksWithoutPoints": 4,
+  "milestones": [
+    {
+      "every": 10,
+      "multiplier": 5
+    },
+    {
+      "every": 50,
+      "multiplier": 15
+    },
+    {
+      "every": 100,
+      "multiplier": 25
+    },
+    {
+      "every": 250,
+      "multiplier": 35
+    },
+    {
+      "every": 1000,
+      "multiplier": 50
+    }
+  ],
+  "masters": [
+    {
+      "id": "turael",
+      "name": "Turael/Aya",
+      "points": 0,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "spria",
+      "name": "Spria",
+      "points": 0,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "mazchna",
+      "name": "Mazchna/Achtryn",
+      "points": 6,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "vannaka",
+      "name": "Vannaka",
+      "points": 8,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "chaeldar",
+      "name": "Chaeldar",
+      "points": 10,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "nieve",
+      "name": "Nieve/Steve",
+      "points": 12,
+      "modifierMax": null,
+      "diaryPoints": 15,
+      "diary": {
+        "tier": "Elite",
+        "area": "Western Provinces"
+      },
+      "streak": "shared"
+    },
+    {
+      "id": "duradel",
+      "name": "Duradel/Kuradal",
+      "points": 15,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "shared"
+    },
+    {
+      "id": "konar-quo-maten",
+      "name": "Konar quo Maten",
+      "points": 18,
+      "modifierMax": null,
+      "diaryPoints": 20,
+      "diary": {
+        "tier": "Elite",
+        "area": "Kourend & Kebos"
+      },
+      "streak": "shared"
+    },
+    {
+      "id": "krystilia",
+      "name": "Krystilia",
+      "points": 25,
+      "modifierMax": null,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "own"
+    },
+    {
+      "id": "mortimer",
+      "name": "Mortimer",
+      "points": 0,
+      "modifierMax": 40,
+      "diaryPoints": null,
+      "diary": null,
+      "streak": "none"
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "skill": "slayer",
+  "writtenAt": "2026-12-15",
+  "methods": [
+    {
+      "id": "best-master-1",
+      "name": "Highest master your combat allows",
+      "style": "Whole task list",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": 5000,
+      "xpPerHourHigh": 5000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Wise Old Man average over every task; Vannaka needs 40 combat, Chaeldar 70 and Lost City, Konar 75, Nieve 85.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "best-master-40",
+      "name": "Highest master, from level 40",
+      "style": "Whole task list",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 40,
+      "requirements": [
+        "Combat 85 for Nieve"
+      ],
+      "xpPerHourLow": 12000,
+      "xpPerHourHigh": 12000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Wise Old Man average over every task; it does not name a master, and the wiki advises the highest one you can use.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "duradel-50",
+      "name": "Duradel with cannon tasks",
+      "style": "Whole task list, cannon",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Shilo Village",
+        "Combat 100",
+        "Dwarf Cannon"
+      ],
+      "xpPerHourLow": 40000,
+      "xpPerHourHigh": 40000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Wise Old Man average over every task; the wiki says to use the cannon wherever it is viable.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "duradel-65",
+      "name": "Duradel, barraging dust devils",
+      "style": "Whole task list, cannon and barrage",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged",
+        "magic"
+      ],
+      "fromLevel": 65,
+      "requirements": [
+        "Shilo Village",
+        "Combat 100",
+        "Dwarf Cannon",
+        "Desert Treasure I",
+        "Magic 94"
+      ],
+      "xpPerHourLow": 74250,
+      "xpPerHourHigh": 74250,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Wise Old Man average over every task; block or skip the slow ones.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "duradel-80",
+      "name": "Duradel, adding nechryael",
+      "style": "Whole task list, cannon and barrage",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged",
+        "magic"
+      ],
+      "fromLevel": 80,
+      "requirements": [
+        "Shilo Village",
+        "Combat 100",
+        "Dwarf Cannon",
+        "Desert Treasure I",
+        "Magic 94"
+      ],
+      "xpPerHourLow": 79000,
+      "xpPerHourHigh": 87000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Wise Old Man averages of 79,000 from level 80, 86,500 from 85 and 87,000 from 90, over every task.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "duradel-93",
+      "name": "Duradel, adding smoke devils",
+      "style": "Whole task list, cannon and barrage",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged",
+        "magic"
+      ],
+      "fromLevel": 93,
+      "requirements": [
+        "Shilo Village",
+        "Combat 100",
+        "Dwarf Cannon",
+        "Desert Treasure I",
+        "Magic 94"
+      ],
+      "xpPerHourLow": 93000,
+      "xpPerHourHigh": 93000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Wise Old Man average over every task; smoke devils are the fastest single task.",
+      "estimated": true,
+      "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+    },
+    {
+      "id": "turael-boosting",
+      "name": "Turael boosting",
+      "style": "Point strategy",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Take quick tasks from Turael and every tenth from a better master; it earns points faster but XP slower.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "kalphites",
+      "name": "Kalphite soldiers",
+      "style": "Cannon, melee",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Dwarf Cannon"
+      ],
+      "xpPerHourLow": 75000,
+      "xpPerHourHigh": 75000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Cannon the soldiers in the Kalphite Cave; the cannon costs more than the drops bring in.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "dagannoth",
+      "name": "Dagannoth",
+      "style": "Cannon, melee",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Horror from the Deep",
+        "Combat 75",
+        "Dwarf Cannon"
+      ],
+      "xpPerHourLow": 85000,
+      "xpPerHourHigh": 85000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Cannon them in the Lighthouse basement or Jormungand's Prison, at a loss.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "tzhaar",
+      "name": "TzHaar-Ket",
+      "style": "Blood Barrage",
+      "trains": [
+        "slayer",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Hot Stuff unlock",
+        "Fire cape",
+        "Desert Treasure I",
+        "Magic 92",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Barrage them in the inner part of Mor Ul Rek; drops cover the runes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "dagannoth-afk",
+      "name": "Dagannoth in the Catacombs",
+      "style": "Melee, auto retaliate",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Horror from the Deep",
+        "Combat 75",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": null,
+      "xpPerHourHigh": null,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Only prayer and resetting aggression need attention; the wiki gives no rate for this spot.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_task/Dagannoth"
+    },
+    {
+      "id": "hellhounds",
+      "name": "Hellhounds in the Catacombs",
+      "style": "Melee, multicombat",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 1,
+      "requirements": [
+        "Combat 65",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 40000,
+      "xpPerHourHigh": 40000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Reset aggression by leaving through the Giants' Den; 40,000 is the wiki's figure for regular hellhounds at any spot.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "brine-rats",
+      "name": "Brine rats",
+      "style": "Melee",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 47,
+      "requirements": [
+        "Olaf's Quest"
+      ],
+      "xpPerHourLow": 25000,
+      "xpPerHourHigh": 25000,
+      "gpPerHour": 746213,
+      "attention": "medium",
+      "notes": "Assumes 500 kills an hour with 60 or more in melee stats.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_brine_rats"
+    },
+    {
+      "id": "bloodveld",
+      "name": "Mutated bloodvelds",
+      "style": "Cannon, melee or venator bow",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 50,
+      "requirements": [
+        "Sins of the Father (partial)",
+        "Dwarf Cannon",
+        "Combat 50",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 80000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Meiyerditch Laboratories; 80,000 with melee and 100,000 with a venator bow (80 Ranged).",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "basilisk-knights",
+      "name": "Basilisk Knights",
+      "style": "Melee or Ranged",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 60,
+      "requirements": [
+        "The Fremennik Exiles",
+        "Mirror shield",
+        "Prayer 37"
+      ],
+      "xpPerHourLow": 25500,
+      "xpPerHourHigh": 25500,
+      "gpPerHour": 990951,
+      "attention": "low",
+      "notes": "Needs the Basilocked unlock or a Basilisk task; the figure assumes combat stats of 80 or more.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_basilisk_knights_(Slayer)"
+    },
+    {
+      "id": "dust-devils",
+      "name": "Dust devils",
+      "style": "Ice Barrage",
+      "trains": [
+        "slayer",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 65,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 94",
+        "Prayer 43",
+        "Combat 70"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 110000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Stack them in the Catacombs of Kourend; drops cover the runes.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "dust-devils-venator",
+      "name": "Dust devils, venator bow",
+      "style": "Venator bow",
+      "trains": [
+        "slayer",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 65,
+      "requirements": [
+        "Desert Treasure I (partial)",
+        "Ranged 80",
+        "Combat 70"
+      ],
+      "xpPerHourLow": 60000,
+      "xpPerHourHigh": 60000,
+      "gpPerHour": null,
+      "attention": "low",
+      "notes": "Catacombs of Kourend; less intense than barraging.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "demonic-gorillas",
+      "name": "Demonic gorillas",
+      "style": "Melee and Ranged switching",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 69,
+      "requirements": [
+        "Monkey Madness II",
+        "Prayer 70",
+        "Ranged 85"
+      ],
+      "xpPerHourLow": 28595,
+      "xpPerHourHigh": 28595,
+      "gpPerHour": 4444486,
+      "attention": "high",
+      "notes": "Counts as a black demon task; the figure assumes 80 to 85 in melee stats.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_demonic_gorillas"
+    },
+    {
+      "id": "nechryael",
+      "name": "Greater Nechryael",
+      "style": "Ice Barrage",
+      "trains": [
+        "slayer",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 80,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 94",
+        "Prayer 43",
+        "Combat 85"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Stack them in the Catacombs of Kourend, which is often crowded.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "abyssal-demons",
+      "name": "Abyssal demons",
+      "style": "Barrage",
+      "trains": [
+        "slayer",
+        "magic",
+        "hitpoints"
+      ],
+      "fromLevel": 85,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 86",
+        "Combat 85",
+        "Prayer 43"
+      ],
+      "xpPerHourLow": 80000,
+      "xpPerHourHigh": 80000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Use Smoke Barrage in the Catacombs of Kourend, as frozen demons stop following you.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "abyssal-demons-venator",
+      "name": "Abyssal demons, venator bow",
+      "style": "Venator bow",
+      "trains": [
+        "slayer",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 85,
+      "requirements": [
+        "Ranged 80",
+        "Combat 85"
+      ],
+      "xpPerHourLow": 53000,
+      "xpPerHourHigh": 53000,
+      "gpPerHour": null,
+      "attention": "afk",
+      "notes": "Catacombs of Kourend; the bow often tags new demons without your input.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "araxxor",
+      "name": "Araxxor",
+      "style": "Melee boss",
+      "trains": [
+        "slayer",
+        "attack",
+        "strength",
+        "defence",
+        "hitpoints"
+      ],
+      "fromLevel": 92,
+      "requirements": [
+        "Priest in Peril",
+        "Prayer 70"
+      ],
+      "xpPerHourLow": 77161,
+      "xpPerHourHigh": 77161,
+      "gpPerHour": 4588695,
+      "attention": "high",
+      "notes": "Needs an araxyte task; the profit assumes 86 Crafting and 72 Smithing to finish the uniques.",
+      "estimated": true,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Killing_Araxxor"
+    },
+    {
+      "id": "araxytes",
+      "name": "Araxytes",
+      "style": "Cannon and venator bow",
+      "trains": [
+        "slayer",
+        "ranged",
+        "hitpoints"
+      ],
+      "fromLevel": 92,
+      "requirements": [
+        "Priest in Peril",
+        "Dwarf Cannon",
+        "Ranged 80"
+      ],
+      "xpPerHourLow": 100000,
+      "xpPerHourHigh": 100000,
+      "gpPerHour": null,
+      "attention": "medium",
+      "notes": "Venom protection is required, and the drops usually leave a profit.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Slayer_training"
+    },
+    {
+      "id": "smoke-devils",
+      "name": "Smoke devils",
+      "style": "Ice Barrage and cannon",
+      "trains": [
+        "slayer",
+        "magic",
+        "hitpoints",
+        "ranged"
+      ],
+      "fromLevel": 93,
+      "requirements": [
+        "Desert Treasure I",
+        "Magic 94",
+        "Prayer 43",
+        "Dwarf Cannon",
+        "Combat 85"
+      ],
+      "xpPerHourLow": 120000,
+      "xpPerHourHigh": 180000,
+      "gpPerHour": null,
+      "attention": "high",
+      "notes": "Smoke Devil Dungeon; the wiki calls 120,000 realistic and 180,000 the most possible.",
+      "estimated": false,
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Smoke_devil/Strategies"
+    }
+  ]
+}

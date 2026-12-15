@@ -20,6 +20,7 @@ import {
 } from './skills/construction/index.js';
 import { MAGIC_DATA_INFO, alchemyItems, magicHub } from './skills/magic/index.js';
 import { HITPOINTS_DATA_INFO, healingCost, hitpointsHub } from './skills/hitpoints/index.js';
+import { SLAYER_DATA_INFO, slayerHub } from './skills/slayer/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import {
   FIREMAKING_DATA_INFO,
@@ -86,6 +87,7 @@ export const resolvers: Resolvers = {
         ...PRAYER_DATA_INFO.notes,
         ...MAGIC_DATA_INFO.notes,
         ...HITPOINTS_DATA_INFO.notes,
+        ...SLAYER_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -105,6 +107,7 @@ export const resolvers: Resolvers = {
     prayerHub: (_p, _a, ctx) => prayerHub(ctx.snapshots),
     magicHub: (_p, _a, ctx) => magicHub(ctx.snapshots),
     hitpointsHub: (_p, _a, ctx) => hitpointsHub(ctx.snapshots),
+    slayerHub: (_p, _a, ctx) => slayerHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),

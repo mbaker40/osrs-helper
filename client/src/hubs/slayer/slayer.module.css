@@ -1,0 +1,45 @@
+/* Layout for Slayer's unique tabs (Masters and tasks, Rewards, Points planner). Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+
+/* A tick with its label: the whole label is the target. */
+.tick {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-weight: 600;
+}
+
+/* A link standing alone in a cell: tall enough to hit. */
+.cellLink a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  white-space: nowrap;
+}
+
+/* A group of ticks with a heading, wrapping on narrow screens. */
+.ticks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.ticks legend {
+  padding: 0;
+  color: var(--color-text-muted);
+}

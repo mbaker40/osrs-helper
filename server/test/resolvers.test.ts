@@ -1686,4 +1686,143 @@ describe('schema and resolvers', () => {
       },
     });
   });
+
+  it('serves the Slayer hub with Wiki links and diary ids', async () => {
+    const stamp = { skill: 'slayer' as const, syncedAt: '2026-12-15T00:00:00.000Z', sources: [] };
+    const r = await run(
+      `{ slayerHub {
+        masters { syncedAt masters { id wikiUrl tasks { id levelReqs { skill level } wikiUrl } } }
+        rewards { rewards { id section toggle tasks { taskId effect masters } } }
+        points { tasksWithoutPoints masters { id streak diary { id name } } }
+      } }`,
+      fixtureLoaders({
+        loadSlayerMasters: () => ({
+          ...stamp,
+          masters: [
+            {
+              id: 'konar-quo-maten',
+              name: 'Konar quo Maten',
+              location: 'Mount Karuulm',
+              combatLevel: 75,
+              slayerLevel: null,
+              questReqs: [],
+              ignoresCombatLevel: false,
+              blockCost: 80,
+              blockSlots: 7,
+              wikiPage: 'Konar quo Maten',
+              tasks: [
+                {
+                  id: 'aviansie',
+                  name: 'Aviansie',
+                  weight: 6,
+                  raisedWeight: null,
+                  raisedBy: null,
+                  amountLow: 120,
+                  amountHigh: 170,
+                  extendedLow: 200,
+                  extendedHigh: 250,
+                  slayerLevel: null,
+                  combatLevel: null,
+                  levelReqs: [
+                    [
+                      { skill: 'strength', level: 60 },
+                      { skill: 'agility', level: 60 },
+                    ],
+                  ],
+                  questReqs: [],
+                  unlockedBy: 'watch-the-birdie',
+                  extendedBy: 'birds-of-a-feather',
+                  removedBy: null,
+                  locations: ['God Wars Dungeon'],
+                  wikiPage: 'Slayer task/Aviansie',
+                },
+              ],
+            },
+          ],
+        }),
+        loadSlayerRewards: () => ({
+          ...stamp,
+          rewards: [
+            {
+              id: 'watch-the-birdie',
+              section: 'unlock',
+              name: 'Watch the Birdie',
+              points: 80,
+              pointsHigh: 80,
+              toggle: 'paid',
+              effect: 'Konar will be able to assign you Aviansie as your task.',
+              tasks: [
+                {
+                  taskId: 'aviansie',
+                  taskName: 'Aviansie',
+                  effect: 'unlock',
+                  masters: ['konar-quo-maten'],
+                },
+              ],
+            },
+          ],
+        }),
+        loadSlayerPoints: () => ({
+          ...stamp,
+          tasksWithoutPoints: 4,
+          milestones: [{ every: 10, multiplier: 5 }],
+          masters: [
+            {
+              id: 'konar-quo-maten',
+              name: 'Konar quo Maten',
+              points: 18,
+              modifierMax: null,
+              diaryPoints: 20,
+              diary: { area: 'Kourend & Kebos', tier: 'Elite' },
+              streak: 'shared',
+            },
+          ],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.slayerHub).toEqual({
+      masters: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        masters: [
+          {
+            id: 'konar-quo-maten',
+            wikiUrl: 'https://oldschool.runescape.wiki/w/Konar_quo_Maten',
+            tasks: [
+              {
+                id: 'aviansie',
+                levelReqs: [
+                  [
+                    { skill: 'strength', level: 60 },
+                    { skill: 'agility', level: 60 },
+                  ],
+                ],
+                wikiUrl: 'https://oldschool.runescape.wiki/w/Slayer_task/Aviansie',
+              },
+            ],
+          },
+        ],
+      },
+      rewards: {
+        rewards: [
+          {
+            id: 'watch-the-birdie',
+            section: 'unlock',
+            toggle: 'paid',
+            tasks: [{ taskId: 'aviansie', effect: 'unlock', masters: ['konar-quo-maten'] }],
+          },
+        ],
+      },
+      points: {
+        tasksWithoutPoints: 4,
+        masters: [
+          {
+            id: 'konar-quo-maten',
+            streak: 'shared',
+            diary: { id: 'kourend-kebos-elite', name: 'Elite Kourend & Kebos Diary' },
+          },
+        ],
+      },
+    });
+  });
 });

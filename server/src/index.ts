@@ -53,6 +53,9 @@ import {
   loadMagicAlchemy,
   loadHitpointsPlanner,
   loadHitpointsHealing,
+  loadSlayerMasters,
+  loadSlayerRewards,
+  loadSlayerPoints,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -105,6 +108,9 @@ const snapshots: SnapshotLoaders = {
   loadMagicAlchemy,
   loadHitpointsPlanner,
   loadHitpointsHealing,
+  loadSlayerMasters,
+  loadSlayerRewards,
+  loadSlayerPoints,
   listSnapshots,
 };
 

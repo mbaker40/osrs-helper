@@ -31,6 +31,9 @@ import {
   type MagicSpellsSnapshot,
   type HitpointsHealingSnapshot,
   type HitpointsPlannerSnapshot,
+  type SlayerMastersSnapshot,
+  type SlayerRewardsSnapshot,
+  type SlayerPointsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -256,6 +259,18 @@ export function loadHitpointsPlanner(): HitpointsPlannerSnapshot | null {
 
 export function loadHitpointsHealing(): HitpointsHealingSnapshot | null {
   return read<HitpointsHealingSnapshot>('skills/hitpoints/healing.json');
+}
+
+export function loadSlayerMasters(): SlayerMastersSnapshot | null {
+  return read<SlayerMastersSnapshot>('skills/slayer/masters.json');
+}
+
+export function loadSlayerRewards(): SlayerRewardsSnapshot | null {
+  return read<SlayerRewardsSnapshot>('skills/slayer/rewards.json');
+}
+
+export function loadSlayerPoints(): SlayerPointsSnapshot | null {
+  return read<SlayerPointsSnapshot>('skills/slayer/points.json');
 }
 
 export interface SnapshotInfo {
@@ -521,6 +536,27 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/hitpoints/healing',
       syncedAt: healing.syncedAt,
       rows: healing.rows.length,
+    });
+  const slayerMasters = loadSlayerMasters();
+  if (slayerMasters)
+    out.push({
+      name: 'skills/slayer/masters',
+      syncedAt: slayerMasters.syncedAt,
+      rows: slayerMasters.masters.reduce((n, m) => n + m.tasks.length, 0),
+    });
+  const slayerRewards = loadSlayerRewards();
+  if (slayerRewards)
+    out.push({
+      name: 'skills/slayer/rewards',
+      syncedAt: slayerRewards.syncedAt,
+      rows: slayerRewards.rewards.length,
+    });
+  const slayerPoints = loadSlayerPoints();
+  if (slayerPoints)
+    out.push({
+      name: 'skills/slayer/points',
+      syncedAt: slayerPoints.syncedAt,
+      rows: slayerPoints.masters.length,
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

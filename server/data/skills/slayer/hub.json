@@ -1,6 +1,19 @@
 {
   "skill": "slayer",
   "variant": "combat",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "masters",
+      "label": "Masters and tasks"
+    },
+    {
+      "id": "rewards",
+      "label": "Rewards"
+    },
+    {
+      "id": "points",
+      "label": "Points planner"
+    }
+  ],
   "wikiTrainingPage": "Slayer training"
 }
