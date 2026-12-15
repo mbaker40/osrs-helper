@@ -1,138 +1,385 @@
 """
 osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
 generates server resolver types and client operation types from it.
+
+Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+Hiscores, prices and Wise Old Man are fetched live and cached.
 """
 type Query {
-  "Levels and XP for every skill from the official OSRS Hiscores."
-  hiscores(username: String!): Hiscores!
-  "Latest Grand Exchange prices (OSRS Wiki prices API) for the given item names."
+  "The 24 skills, in in-game skill-tab order, with whether a hub has been generated."
+  skills: [SkillInfo!]!
+  "Levels, XP and activity scores from the official OSRS Hiscores for one account type."
+  hiscores(username: String!, accountType: AccountType = MAIN): Hiscores!
+  "Everything a skill hub shows that does not depend on the player."
+  skillHub(skill: ID!): SkillHub!
+  "Every quest with skill and quest requirements and XP rewards."
+  quests: [QuestInfo!]!
+  "Every achievement diary tier with its skill and quest requirements."
+  diaries: [DiaryTier!]!
+  "Wise Old Man efficiency rates: one meta method per XP bracket, for every skill."
+  efficiencyRates(accountType: AccountType = MAIN): [SkillRates!]!
+  "XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked."
+  xpHistory(username: String!, skill: ID!, period: HistoryPeriod = MONTH): XpHistory!
+  "Grand Exchange items whose name contains the query."
+  itemSearch(query: String!, limit: Int = 20): [Item!]!
+  "One Grand Exchange item with latest and averaged prices."
+  item(id: Int!): Item
+  "Price time series for one item."
+  itemSeries(id: Int!, lookback: Lookback = DAY): [PricePoint!]!
+  "Latest prices for the given item names."
   prices(itemNames: [String!]!): [ItemPrice!]!
-  "Everything the planner shows for one account at one Sailing level."
-  plan(input: PlanInput!): Plan!
-  "Levels where the recommended method, boats, crew slots or quests change."
-  breakpoints(input: PlanInput!): [Breakpoint!]!
-  "When the hand-maintained data was last checked, and where it came from."
+  "When each snapshot was synced, and where the data comes from."
   dataInfo: DataInfo!
-  "Sailing recipes found in the OSRS Wiki's structured data (for debugging the wiki source)."
-  wikiRecipes: [WikiRecipe!]!
+  "Sailing unique tabs: boats, crew and shopping for one account at one Sailing level."
+  sailingPlan(input: SailingPlanInput!): SailingPlan!
+}
+
+enum AccountType {
+  MAIN
+  IRONMAN
+  HARDCORE_IRONMAN
+  ULTIMATE_IRONMAN
+}
+
+enum SkillCategory {
+  COMBAT
+  GATHERING
+  ARTISAN
+  SUPPORT
+}
+
+enum HubVariant {
+  STANDARD
+  COMBAT
+}
+
+enum Attention {
+  AFK
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum HistoryPeriod {
+  WEEK
+  MONTH
+  YEAR
+}
+
+enum Lookback {
+  SIX_HOURS
+  DAY
+  WEEK
+  MONTH
+  YEAR
+}
+
+type SkillInfo {
+  "Lowercase id, e.g. mining. Matches the hub route and the Hiscores name lowercased."
+  id: ID!
+  name: String!
+  category: SkillCategory!
+  members: Boolean!
+  "Self-hosted icon path under the client's public directory."
+  icon: String!
+  "False until the new-skill-hub generator has been run for this skill."
+  hasHub: Boolean!
 }
 
 type Hiscores {
   username: String!
+  accountType: AccountType!
+  "The 24 skills plus Overall, in Hiscores order."
   skills: [Skill!]!
-  "Null if the Hiscores don't list Sailing for this player."
-  sailing: Skill
+  "Boss kill counts, clue scrolls, minigames and collections logged."
+  activities: [Activity!]!
   fetchedAt: String!
 }
 
 type Skill {
+  "Lowercase skill id, or overall."
+  id: ID!
   name: String!
   level: Int!
   "Float, not Int: Overall XP can pass GraphQL's 32-bit Int limit."
   xp: Float!
-  "Null when the player is unranked in this skill."
+  "Null when the player is unranked, in which case level and xp are unknown, not 1 and 0."
+  rank: Int
+}
+
+type Activity {
+  name: String!
+  "Null when unranked."
+  score: Int
   rank: Int
 }
 
 type ItemPrice {
   itemId: Int!
   name: String!
-  "Latest instant-buy price."
-  high: Int
+  "Latest instant-buy price. Float: prices can pass the 32-bit Int limit."
+  high: Float
   "Latest instant-sell price."
-  low: Int
+  low: Float
   "Unix seconds of the latest instant-buy trade."
   highTime: Int
+  "Unix seconds of the latest instant-sell trade."
+  lowTime: Int
 }
 
-"Quests, diaries and other non-Sailing unlocks that gate Sailing content."
+type Item {
+  id: Int!
+  name: String!
+  examine: String
+  members: Boolean!
+  "Grand Exchange buy limit per 4 hours."
+  limit: Int
+  highAlch: Int
+  "Wiki image file name for the inventory icon."
+  icon: String
+  latest: ItemPrice
+  fiveMinute: PriceAverage
+  oneHour: PriceAverage
+}
+
+type PriceAverage {
+  avgHigh: Float
+  avgLow: Float
+  highVolume: Float
+  lowVolume: Float
+}
+
+type PricePoint {
+  "Unix seconds."
+  timestamp: Int!
+  avgHigh: Float
+  avgLow: Float
+  highVolume: Float
+  lowVolume: Float
+}
+
+type SkillHub {
+  skill: SkillInfo!
+  variant: HubVariant!
+  uniqueTabs: [HubTab!]!
+  wikiTrainingUrl: String!
+  "Trainable actions from the wiki snapshot. Empty for combat hubs."
+  actions: [SkillAction!]!
+  "Researched training tracks. Editorial, never overwritten by a data sync."
+  guide: Guide
+  "Researched combat training methods. Empty for standard hubs."
+  combatMethods: [CombatMethod!]!
+  "Quests that require this skill or reward XP in it."
+  quests: [QuestInfo!]!
+  "Diary tiers that require this skill."
+  diaries: [DiaryTier!]!
+  "Wiki money-making guides that require this skill."
+  moneyMakers: [MoneyMaker!]!
+  "When the actions snapshot was synced. Null for combat hubs."
+  syncedAt: String
+  sources: [DataSource!]!
+}
+
+type HubTab {
+  id: ID!
+  label: String!
+}
+
+type DataSource {
+  label: String!
+  url: String!
+}
+
+type ItemQty {
+  item: String!
+  itemId: Int
+  quantity: Float!
+  price: ItemPrice
+}
+
+type SkillReq {
+  skill: ID!
+  level: Int!
+  "XP granted in that skill (0 when it is only a requirement)."
+  xp: Float!
+}
+
+type SkillAction {
+  id: ID!
+  name: String!
+  category: String!
+  level: Int!
+  "XP per action. Null when the wiki says it varies."
+  xp: Float
+  members: Boolean!
+  ticks: Int
+  inputs: [ItemQty!]!
+  outputs: [ItemQty!]!
+  tools: [String!]!
+  facilities: [String!]!
+  otherSkills: [SkillReq!]!
+  "Cost of inputs minus value of outputs at latest prices. Null if any tradeable price is missing."
+  netCost: Float
+  "netCost / xp. Positive costs GP, negative makes GP."
+  gpPerXp: Float
+  wikiUrl: String!
+}
+
+type Guide {
+  writtenAt: String!
+  fast: [GuideStep!]!
+  afk: [GuideStep!]!
+  profit: [GuideStep!]!
+}
+
+type GuideStep {
+  fromLevel: Int!
+  toLevel: Int!
+  method: String!
+  requirements: [String!]!
+  xpPerHourLow: Int
+  xpPerHourHigh: Int
+  gpPerHour: Float
+  notes: String!
+  estimated: Boolean!
+  sourceUrl: String!
+}
+
+type CombatMethod {
+  id: ID!
+  name: String!
+  style: String!
+  trains: [ID!]!
+  fromLevel: Int!
+  requirements: [String!]!
+  xpPerHourLow: Int
+  xpPerHourHigh: Int
+  gpPerHour: Float
+  attention: Attention!
+  notes: String!
+  estimated: Boolean!
+  sourceUrl: String!
+}
+
+type QuestInfo {
+  name: String!
+  wikiUrl: String!
+  difficulty: String
+  length: String
+  members: Boolean!
+  questPoints: Int
+  skillReqs: [QuestSkillReq!]!
+  questReqs: [String!]!
+  xpRewards: [XpReward!]!
+}
+
+type QuestSkillReq {
+  skill: ID!
+  level: Int!
+  boostable: Boolean!
+  ironmanOnly: Boolean!
+}
+
+type XpReward {
+  skill: ID!
+  xp: Float!
+}
+
+type DiaryTier {
+  "Stable id, e.g. ardougne-hard. Used for saved ticks."
+  id: ID!
+  area: String!
+  tier: String!
+  wikiUrl: String!
+  skillReqs: [LevelReq!]!
+  questReqs: [String!]!
+}
+
+type LevelReq {
+  skill: ID!
+  level: Int!
+}
+
+type MoneyMaker {
+  name: String!
+  wikiUrl: String!
+  category: String
+  intensity: String
+  members: Boolean!
+  skillReqs: [LevelReq!]!
+  inputs: [ItemQty!]!
+  outputs: [ItemQty!]!
+  "Recomputed from latest prices; falls back to the wiki's figure when prices are missing."
+  gpPerHour: Float
+  "True when gpPerHour came from live prices rather than the snapshot."
+  live: Boolean!
+}
+
+type SkillRates {
+  skill: ID!
+  methods: [RateMethod!]!
+}
+
+type RateMethod {
+  startXp: Float!
+  startLevel: Int!
+  "XP per hour."
+  rate: Float!
+  description: String!
+}
+
+type XpHistory {
+  "False when Wise Old Man has no record of this player."
+  tracked: Boolean!
+  points: [XpPoint!]!
+}
+
+type XpPoint {
+  "ISO date-time."
+  date: String!
+  xp: Float!
+}
+
+type DataInfo {
+  snapshots: [SnapshotInfo!]!
+  sources: [DataSource!]!
+  notes: [String!]!
+}
+
+type SnapshotInfo {
+  "e.g. skills/mining/actions or shared/quests."
+  name: String!
+  syncedAt: String!
+  rows: Int!
+}
+
+"Quests, a diary and a minigame count that decide which crewmates can be recruited."
 input AccountInput {
-  regicide: Boolean = false
   touristTrap: Boolean = false
   dragonSlayerI: Boolean = false
   restlessGhost: Boolean = false
-  songOfTheElves: Boolean = false
-  lunarDiplomacy: Boolean = false
   inAidOfTheMyreque: Boolean = false
-  fremennikTrials: Boolean = false
-  rfdPiratePete: Boolean = false
-  childrenOfTheSun: Boolean = false
   royalTrouble: Boolean = false
-  fremennikExiles: Boolean = false
-  makingFriendsWithMyArm: Boolean = false
-  animalMagnetism: Boolean = false
   hardFremennikDiary: Boolean = false
-  swanSong: Boolean = false
-  corsairCurse: Boolean = false
   temporossSubdues: Int = 0
 }
 
-input PlanInput {
+input SailingPlanInput {
   sailing: Int!
   construction: Int!
-  fishing: Int!
-  magic: Int = 1
-  "Exact Sailing XP, if known (from the Hiscores or typed in)."
-  sailingXp: Int
-  "Target level for the XP-to-goal estimate. Defaults to the next breakpoint."
-  goalLevel: Int
-  "Ids of everything ticked off in the browser (upgrades, quests, pickups, crew)."
+  "Ids of everything ticked off in the browser (built parts and facilities, recruited crew)."
   done: [String!]!
   account: AccountInput!
   "How many levels ahead the shopping list looks. Defaults to 10."
   lookahead: Int = 10
 }
 
-type Plan {
+type SailingPlan {
   level: Int!
-  active: Method!
-  semiAfk: Method!
-  fullAfk: Method!
-  "Charting, courier, bounty and trawling options at this level."
-  extras: [Method!]!
-  nextActions: [Action!]!
   boats: [Boat!]!
   boatSlots: Int!
   crew: CrewPlan!
-  waters: [Water!]!
-  loadouts: [Loadout!]!
-  unlocksNow: [String!]!
-  quests: [Quest!]!
-  checklist: [ChecklistGroup!]!
   shopping: ShoppingList!
-  xpGoal: XpGoal!
-  portTaskSlots: Int!
-}
-
-type Method {
-  kind: String!
-  title: String!
-  "Human-readable XP rate, for example \"~20–24k/hr\"."
-  rate: String!
-  "Low end of the XP/hr estimate, if numeric."
-  xpPerHourLow: Int
-  "High end of the XP/hr estimate, if numeric."
-  xpPerHourHigh: Int
-  detail: String!
-  "Why this method can't be done yet, if something is missing."
-  blockedBy: [String!]!
-  "The method to do instead while blocked."
-  fallback: String
-  "True when the rate is a rough estimate rather than a wiki figure."
-  estimated: Boolean!
-}
-
-type Action {
-  id: String!
-  kind: String!
-  title: String!
-  detail: String!
-  "Id to tick off when done (may differ from id)."
-  checkId: String
-  "Short bullets on how to do it and where to go."
-  steps: [String!]!
-  "OSRS Wiki search for this task."
-  wikiUrl: String
 }
 
 type Boat {
@@ -209,41 +456,6 @@ type Crewmate {
   recruited: Boolean!
 }
 
-type Water {
-  name: String!
-  where: String!
-  protection: String!
-  level: Int!
-  "Which of your boats can enter, from your ticks."
-  boatsProtected: [String!]!
-  unlockable: Boolean!
-}
-
-type Loadout {
-  activity: String!
-  items: [String!]!
-}
-
-type Quest {
-  level: Int!
-  name: String!
-  xp: Int!
-  notes: String!
-  status: String!
-}
-
-type ChecklistGroup {
-  title: String!
-  items: [CheckItem!]!
-}
-
-type CheckItem {
-  id: String!
-  label: String!
-  detail: String!
-  done: Boolean!
-}
-
 type ShoppingList {
   fromLevel: Int!
   toLevel: Int!
@@ -265,39 +477,4 @@ type ShoppingUpgrade {
   id: String!
   label: String!
   sailing: Int!
-}
-
-type XpGoal {
-  currentXp: Int!
-  currentLevel: Int!
-  goalLevel: Int!
-  goalXp: Int!
-  remaining: Int!
-  activeTitle: String!
-  activeHours: Float
-  semiAfkTitle: String!
-  semiAfkHours: Float
-  "True when currentXp is the minimum for the level rather than an exact figure."
-  xpIsEstimate: Boolean!
-}
-
-type Breakpoint {
-  level: Int!
-  changes: [String!]!
-}
-
-type DataInfo {
-  lastChecked: String!
-  sources: [String!]!
-  notes: [String!]!
-}
-
-type WikiRecipe {
-  pageName: String!
-  output: String
-  "raft, skiff or sloop when the wiki has a separate recipe per boat."
-  boat: String
-  sailingLevel: Int
-  constructionLevel: Int
-  materials: [Material!]!
 }

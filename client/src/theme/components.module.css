@@ -1,0 +1,140 @@
+/* Classes attached to Mantine components from theme.ts. */
+
+.button {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  line-height: var(--type-label-lh);
+  text-shadow: 1px 1px 0 #000;
+  min-width: var(--control-height);
+}
+.button:where([data-variant='default']) {
+  background: linear-gradient(180deg, var(--stone-6), var(--stone-7));
+  border-width: 1px;
+  border-color: var(--color-border);
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-light),
+    inset -1px -1px 0 var(--bevel-dark);
+}
+.button:where([data-variant='default']):hover:where(:not([data-disabled], :disabled)) {
+  background: linear-gradient(180deg, var(--stone-5), var(--stone-6));
+}
+.button:where([data-variant='default']):active:where(:not([data-disabled], :disabled)) {
+  box-shadow:
+    inset 1px 1px 0 var(--bevel-dark),
+    inset -1px -1px 0 var(--bevel-light);
+}
+.button:where([data-variant='filled']) {
+  text-shadow: none;
+}
+.button:where([data-disabled], :disabled) {
+  text-shadow: none;
+  box-shadow: none;
+  background: var(--color-surface-2);
+}
+
+.input {
+  background: var(--color-bg);
+  border-color: var(--color-border);
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+.input:focus,
+.input:focus-within {
+  border-color: var(--color-accent);
+}
+.input:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+/* Bare Paper is a first-layer surface; Panel (src/components) adds the title and bevel. */
+.paper {
+  background: var(--color-surface-1);
+  color: var(--color-text);
+}
+
+.tabList {
+  gap: var(--space-4);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabList::before {
+  border-color: var(--color-border);
+}
+.tab {
+  flex: none;
+  min-height: var(--control-height);
+  padding: var(--space-4) var(--space-12);
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-text-muted);
+  text-shadow: 1px 1px 0 #000;
+  border-radius: var(--radius-2) var(--radius-2) 0 0;
+}
+.tab:hover {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+}
+/* Selected is shown by a thicker gold underline and bolder gold text, not colour alone. */
+.tab:where([data-active]) {
+  color: var(--color-accent);
+  background: var(--color-surface-1);
+  border-color: var(--color-accent);
+  box-shadow: inset 0 -2px 0 var(--color-accent);
+}
+.tab:focus-visible {
+  outline-offset: -2px;
+}
+
+.badge {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.tooltip {
+  background: var(--color-surface-3);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+}
+
+.menuDropdown {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+}
+.menuItem {
+  min-height: var(--control-height);
+  color: var(--color-text);
+}
+.menuItem:where([data-hovered]) {
+  background: var(--color-surface-3);
+}
+.menuLabel {
+  color: var(--color-text-muted);
+}
+
+.overlayContent {
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border-subtle);
+}
+.overlayHeader {
+  background: var(--color-surface-1);
+}
+.overlayTitle {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.skeleton:where([data-visible])::before {
+  background: var(--color-surface-1);
+}
+.skeleton:where([data-visible])::after {
+  background: var(--color-surface-3);
+}

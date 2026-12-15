@@ -1,0 +1,49 @@
+.content {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-4);
+}
+.search {
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border-subtle);
+  font-size: var(--type-label-size);
+}
+.search:focus-visible {
+  outline-offset: -2px;
+}
+.group::before {
+  font-size: var(--type-small-size);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.action {
+  min-height: var(--control-height);
+  border-radius: var(--radius-2);
+  color: var(--color-text);
+}
+.action:hover {
+  background: var(--color-surface-3);
+}
+/* Keyboard selection: gold bar plus lifted surface. */
+.action[data-selected] {
+  background: var(--color-surface-3);
+  color: var(--color-accent);
+  box-shadow: inset var(--nav-active-bar) 0 0 var(--color-accent);
+}
+.actionLabel {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+}
+.actionDescription {
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+.empty {
+  color: var(--color-text-muted);
+}

@@ -13,6 +13,13 @@ const config: CodegenConfig = {
         useIndexSignature: true,
         useTypeImports: true,
         defaultScalarType: 'unknown',
+        // String unions, so resolvers return plain 'MAIN' / 'COMBAT' without importing enums.
+        enumsAsTypes: true,
+        // Parents that carry more than the schema exposes.
+        mappers: {
+          MoneyMaker: '../hub/hub.js#MoneyMakerModel',
+          SkillAction: '../hub/hub.js#SkillActionModel',
+        },
       },
     },
     'client/src/gql/': {

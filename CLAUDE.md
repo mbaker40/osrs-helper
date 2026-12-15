@@ -1,0 +1,82 @@
+# osrs-helper
+
+A local companion app for maxing an Old School RuneScape account: a hub per skill, player
+pages, and Grand Exchange pages. pnpm workspace, Node 22.
+
+- `server/`: Apollo Server (GraphQL). Serves committed snapshots plus live Hiscores, Wiki
+  prices and Wise Old Man data.
+- `client/`: Vite, React 19, Mantine 9, Apollo Client, react-router.
+
+## Commands
+
+```bash
+pnpm dev                       # server on :4000, client on :5173
+pnpm typecheck && pnpm lint && pnpm test
+pnpm codegen                   # after any change to schema.graphql or a client operation
+pnpm sync:skill <id>           # refresh one skill's Wiki snapshot
+pnpm sync:shared               # refresh quests, diaries, money makers
+pnpm validate:editorial [id]   # check guide.json / methods.json
+```
+
+To add or refresh a skill hub, use the `new-skill-hub` skill (`.claude/skills/new-skill-hub`).
+
+## The one rule: generated data vs editorial data
+
+| Kind      | Files                                                                                                 | Who writes it                                                                                                                |
+| --------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Generated | `server/data/skills/<id>/actions.json`, `hub.json`, `server/data/shared/*.json`, unique-tab snapshots | Scripts in `server/scripts/` only. Never edit by hand.                                                                       |
+| Editorial | `server/data/skills/<id>/guide.json`, `methods.json`                                                  | Researched and written by Claude or the owner. Never touched by a sync. Every row has a `sourceUrl` and an `estimated` flag. |
+| Live      | Hiscores, prices, Wise Old Man rates and history                                                      | Fetched by the server with a TTL cache. Never stored.                                                                        |
+
+Shapes for every snapshot are in `server/src/snapshots/types.ts`. If data cannot be sourced,
+show an empty state or a Wiki link. Do not invent numbers or filler copy.
+
+## Hubs
+
+- Skill ids are the lowercase names in `SKILL_IDS` (`runecraft`, not `runecrafting`), in
+  in-game skill-tab order.
+- A hub exists once `server/data/skills/<id>/hub.json` exists. `variant` is `standard`
+  (actions table and calculator) or `combat` (researched method table).
+- Standard tabs live in `client/src/hubs/tabs/`. Unique tabs live in
+  `client/src/hubs/<id>/<Name>Tab.tsx`, are registered at the `// hub-registry:insert` marker
+  in `client/src/hubs/registry.ts`, and are listed in `hub.json` `uniqueTabs`.
+- Every tab takes `HubTabProps` (`{ hub, profile }`) and has loading, empty and error states.
+
+## Player state
+
+All progress is in `localStorage` (`osrs-helper:v2`), per profile, in
+`client/src/state/store.ts`. Per-skill ticks are `profile.done.<skillId>[id]`.
+**Never rename a tick id that has shipped**; saved progress depends on it. When the store
+shape changes, bump the version and add a migration with a test.
+
+An unranked Hiscores row means the level is unknown, not level 1.
+
+## UI
+
+- Tokens only: colours, spacing, radii and type sizes come from
+  `client/src/theme/tokens.css`. Do not add raw values in components.
+- The OSRS pixel font is used only at 16, 32 and 48px, for headings, navigation, labels and
+  key numbers. Tables, body text and inputs use the 14px sans with tabular figures.
+- Build with the primitives in `client/src/components/` (`Panel`, `PageHeader`, `StatTile`,
+  `ProgressBar`, `DataTable`, `EmptyState`, `ErrorState`, `Gp`, `Level`, `WikiLink`,
+  `SkillIcon`).
+- Numbers right-aligned, units in the column header. Status is never colour alone. Text is at
+  least 4.5:1 (asserted in `client/src/theme/tokens.test.ts`). Targets are at least 24px.
+  Check new pages at 390px wide.
+
+## External data
+
+- Send a descriptive `User-Agent` on every Wiki, prices and Wise Old Man request (the helpers
+  do). Default library agents are blocked.
+- Never use WikiSync (`sync.runescape.wiki`); the Wiki forbids third-party use. Quest and
+  diary completion is ticked by hand.
+- Wise Old Man allows 20 requests a minute without a key. Cache; never fan out per skill.
+- Wiki text and data are CC BY-NC-SA 3.0; skill icons are Jagex's, used under fair use. Keep
+  the attribution in Settings.
+- Prices can exceed 32 bits: GraphQL price fields are `Float`.
+
+## Server notes
+
+- NodeNext modules: relative imports need a `.js` suffix.
+- `server/src/schema.graphql` is the source of truth; resolver and client types are generated.
+- Sailing's Boats, Crew and Shopping tabs are backed by `server/src/skills/sailing/`.

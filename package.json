@@ -15,7 +15,10 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "codegen": "graphql-codegen --config codegen.ts",
-    "check-data": "pnpm --filter server check-data"
+    "check-data": "pnpm --filter server check-data",
+    "sync:skill": "pnpm --filter server sync:skill",
+    "sync:shared": "pnpm --filter server sync:shared",
+    "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

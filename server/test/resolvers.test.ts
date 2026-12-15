@@ -1,0 +1,240 @@
+import { readFileSync } from 'node:fs';
+import { ApolloServer } from '@apollo/server';
+import { describe, expect, it } from 'vitest';
+import { createSources, type Context } from '../src/context.js';
+import type { SnapshotLoaders } from '../src/hub/hub.js';
+import { resolvers } from '../src/resolvers.js';
+import { fixtureLoaders, PRICE_LATEST, PRICE_MAPPING } from './fixtures.js';
+import { emptyLoaders, json, mockFetch } from './helpers.js';
+
+const typeDefs = readFileSync(new URL('../src/schema.graphql', import.meta.url), 'utf8');
+
+/** Every upstream the server talks to, answered from fixtures. */
+const upstream = () =>
+  mockFetch((url) => {
+    if (url.host === 'prices.runescape.wiki') {
+      if (url.pathname.endsWith('/mapping')) return PRICE_MAPPING;
+      if (url.pathname.endsWith('/latest')) return PRICE_LATEST;
+      if (url.pathname.endsWith('/5m') || url.pathname.endsWith('/1h'))
+        return {
+          data: {
+            139: { avgHighPrice: 8100.5, highPriceVolume: 4, avgLowPrice: null, lowPriceVolume: 0 },
+          },
+        };
+      if (url.pathname.endsWith('/timeseries'))
+        return {
+          data: [
+            {
+              timestamp: 5,
+              avgHighPrice: 1,
+              avgLowPrice: 2,
+              highPriceVolume: 3,
+              lowPriceVolume: 4,
+            },
+          ],
+        };
+    }
+    if (url.host === 'secure.runescape.com')
+      return {
+        skills: [{ id: 0, name: 'Overall', rank: 1, level: 2376, xp: 4_600_000_000 }],
+        activities: [{ id: 1, name: 'Zulrah', rank: -1, score: -1 }],
+      };
+    if (url.host === 'api.wiseoldman.net') {
+      if (url.pathname.endsWith('/efficiency/rates'))
+        return [
+          { skill: 'runecrafting', methods: [{ startExp: 0, rate: 8000, description: 'Quests' }] },
+        ];
+      return json({ message: 'Player not found.' }, 404);
+    }
+    if (url.host === 'oldschool.runescape.wiki') return { bucket: [] };
+    return undefined;
+  });
+
+async function run(query: string, snapshots: SnapshotLoaders = fixtureLoaders(), m = upstream()) {
+  const server = new ApolloServer<Context>({ typeDefs, resolvers });
+  const res = await server.executeOperation(
+    { query },
+    { contextValue: { sources: createSources(m.fetch), snapshots } },
+  );
+  if (res.body.kind !== 'single') throw new Error('expected a single result');
+  return { data: res.body.singleResult.data, errors: res.body.singleResult.errors, calls: m.calls };
+}
+
+describe('schema and resolvers', () => {
+  it('builds an executable schema: every resolver matches a schema field', () => {
+    expect(() => new ApolloServer<Context>({ typeDefs, resolvers })).not.toThrow();
+  });
+
+  it('prices a whole hub with one mapping call and one latest call', async () => {
+    const r = await run(`{
+      skillHub(skill: "herblore") {
+        skill { id hasHub }
+        variant
+        actions { id netCost gpPerXp wikiUrl inputs { item itemId quantity price { high low } } outputs { price { low } } }
+        moneyMakers { name gpPerHour live inputs { price { itemId } } }
+        quests { name }
+        diaries { id }
+      }
+    }`);
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.skillHub).toMatchObject({
+      skill: { id: 'herblore', hasHub: true },
+      variant: 'STANDARD',
+      actions: [
+        {
+          id: 'prayer-potion',
+          netCost: -700,
+          gpPerXp: -8,
+          inputs: [
+            {
+              item: 'Ranarr potion (unf)',
+              itemId: 99,
+              quantity: 1,
+              price: { high: 7000, low: 6900 },
+            },
+            { item: 'Snape grass', price: { high: 300 } },
+          ],
+          outputs: [{ price: { low: 8000 } }],
+        },
+        // Mystery herb has an id but has never traded; xp is null too.
+        { id: 'guam-tar', netCost: null, gpPerXp: null },
+      ],
+      moneyMakers: [
+        { name: 'Making prayer potions', gpPerHour: 1_400_000, live: true },
+        { name: 'Cleaning mystery herbs', gpPerHour: 222222, live: false },
+      ],
+      diaries: [{ id: 'kourend-kebos-elite' }],
+    });
+    expect(r.calls.map((u) => new URL(u).pathname).sort()).toEqual([
+      '/api/v2/osrs/latest',
+      '/api/v2/osrs/mapping',
+    ]);
+  });
+
+  it('answers an empty hub without touching the prices API', async () => {
+    const r = await run(
+      `{ skillHub(skill: "attack") { variant actions { id } guide { writtenAt } combatMethods { id } syncedAt sources { url } } }`,
+      emptyLoaders(),
+    );
+    expect(r.errors).toBeUndefined();
+    expect(r.data?.skillHub).toEqual({
+      variant: 'COMBAT',
+      actions: [],
+      guide: null,
+      combatMethods: [],
+      syncedAt: null,
+      sources: [{ url: 'https://oldschool.runescape.wiki/w/Attack_training' }],
+    });
+    expect(r.calls).toEqual([]);
+  });
+
+  it('returns BAD_USER_INPUT for an unknown skill', async () => {
+    for (const q of [
+      `{ skillHub(skill: "nope") { variant } }`,
+      `{ xpHistory(username: "Someone", skill: "nope") { tracked } }`,
+    ]) {
+      const r = await run(q);
+      expect(r.errors?.[0]?.extensions?.code).toBe('BAD_USER_INPUT');
+      expect(r.calls).toEqual([]);
+    }
+  });
+
+  it('serves skills, quests, diaries and dataInfo from the snapshots', async () => {
+    const r = await run(`{
+      skills { id name category members icon hasHub }
+      quests { name wikiUrl xpRewards { skill xp } }
+      diaries { id area tier skillReqs { skill level } }
+      dataInfo { snapshots { name syncedAt rows } sources { label url } notes }
+    }`);
+    expect(r.errors).toBeUndefined();
+    const d = r.data as {
+      skills: { id: string }[];
+      quests: unknown[];
+      diaries: unknown[];
+      dataInfo: { snapshots: { name: string }[]; sources: { label: string }[]; notes: string[] };
+    };
+    expect(d.skills).toHaveLength(24);
+    expect(d.skills[0]?.id).toBe('attack');
+    expect(d.quests).toHaveLength(4);
+    expect(d.diaries).toHaveLength(2);
+    expect(d.dataInfo.snapshots.map((s) => s.name)).toEqual([
+      'skills/herblore/actions',
+      'shared/quests',
+    ]);
+    const labels = d.dataInfo.sources.map((s) => s.label).join('\n');
+    for (const needle of ['CC BY-NC-SA 3.0', 'Hiscores', 'prices API', 'Wise Old Man'])
+      expect(labels).toContain(needle);
+    expect(d.dataInfo.notes.join('\n')).toContain('CC BY-NC-SA 3.0');
+  });
+
+  it('serves hiscores, rates, history, items and prices', async () => {
+    const r = await run(`{
+      hiscores(username: "Someone", accountType: HARDCORE_IRONMAN) {
+        username accountType skills { id xp rank } activities { name score rank }
+      }
+      efficiencyRates(accountType: ULTIMATE_IRONMAN) { skill methods { startXp startLevel rate description } }
+      xpHistory(username: "Someone", skill: "mining", period: WEEK) { tracked points { date xp } }
+      itemSearch(query: "potion") { id name members latest { high } }
+      item(id: 139) { id name examine members limit highAlch icon latest { high low highTime lowTime } fiveMinute { avgHigh avgLow highVolume lowVolume } oneHour { avgHigh } }
+      missing: item(id: 1) { id }
+      itemSeries(id: 139, lookback: WEEK) { timestamp avgHigh avgLow highVolume lowVolume }
+      prices(itemNames: ["snape grass", "Nothing"]) { itemId name high low }
+    }`);
+    expect(r.errors).toBeUndefined();
+    expect(r.data).toMatchObject({
+      hiscores: {
+        accountType: 'HARDCORE_IRONMAN',
+        skills: [{ id: 'overall', xp: 4_600_000_000, rank: 1 }],
+        activities: [{ name: 'Zulrah', score: null, rank: null }],
+      },
+      efficiencyRates: [
+        {
+          skill: 'runecraft',
+          methods: [{ startXp: 0, startLevel: 1, rate: 8000, description: 'Quests' }],
+        },
+      ],
+      xpHistory: { tracked: false, points: [] },
+      itemSearch: [
+        { id: 139, name: 'Prayer potion(3)', latest: { high: 8200 } },
+        { id: 99, name: 'Ranarr potion (unf)' },
+      ],
+      item: {
+        id: 139,
+        examine: null,
+        latest: { high: 8200, low: 8000, highTime: 10, lowTime: 11 },
+        fiveMinute: { avgHigh: 8100.5, avgLow: null, highVolume: 4, lowVolume: 0 },
+        oneHour: { avgHigh: 8100.5 },
+      },
+      missing: null,
+      itemSeries: [{ timestamp: 5, avgHigh: 1, avgLow: 2, highVolume: 3, lowVolume: 4 }],
+      prices: [{ itemId: 231, name: 'Snape grass', high: 300, low: 280 }],
+    });
+    expect(r.calls.some((u) => u.includes('/m=hiscore_oldschool_hardcore_ironman/'))).toBe(true);
+    expect(r.calls.some((u) => u.endsWith('type=ultimate'))).toBe(true);
+    expect(r.calls.some((u) => u.endsWith('lookback=7d&id=139'))).toBe(true);
+  });
+
+  it('serves the Sailing plan with schema defaults applied', async () => {
+    const input = `{ sailing: 34, construction: 80, done: [], account: { touristTrap: true } }`;
+    const r = await run(`{
+      sailingPlan(input: ${input}) {
+        level boatSlots
+        boats { id parts { key checkIds best { name materials { item quantity price { high } } } } }
+        crew { slots recruits { id available } }
+        shopping { fromLevel toLevel lines { item quantity total } }
+      }
+    }`);
+    expect(r.errors).toBeUndefined();
+    const d = r.data as {
+      sailingPlan: {
+        level: number;
+        boats: { id: string }[];
+        shopping: { fromLevel: number; toLevel: number };
+      };
+    };
+    expect(d.sailingPlan.level).toBe(34);
+    expect(d.sailingPlan.boats.map((b) => b.id)).toEqual(['raft', 'skiff']);
+    // lookahead defaults to 10 in the schema.
+    expect(d.sailingPlan.shopping).toMatchObject({ fromLevel: 34, toLevel: 44 });
+  });
+});

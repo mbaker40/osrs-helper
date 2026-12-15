@@ -1,0 +1,95 @@
+/* The in-game skill tab: always three columns, eight rows. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cell {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas:
+    'icon level'
+    'name name'
+    'sub sub'
+    'bar bar';
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  height: 100%;
+  padding: var(--space-8);
+  color: var(--color-text);
+  text-decoration: none;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-2);
+}
+.cell:hover {
+  background: var(--color-surface-3);
+  border-color: var(--color-border);
+}
+.cellIcon {
+  grid-area: icon;
+  display: flex;
+}
+.cellLevel {
+  grid-area: level;
+  justify-self: end;
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-accent);
+  text-shadow: 1px 1px 0 #000;
+}
+.cellLevel[data-unknown] {
+  color: var(--color-text-muted);
+}
+.cellName {
+  grid-area: name;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.cellSub {
+  grid-area: sub;
+  min-height: var(--type-small-lh);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+.cellBar {
+  grid-area: bar;
+  margin-top: var(--space-2);
+}
+@media (min-width: 640px) {
+  .grid {
+    gap: var(--space-8);
+  }
+  .cell {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'icon name level'
+      'icon sub level'
+      'bar bar bar';
+    column-gap: var(--space-8);
+    padding: var(--space-8) var(--space-12);
+  }
+}
+
+.onboard {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--space-12);
+  text-align: left;
+}
+.onboardField {
+  flex: 1 1 160px;
+  max-width: 240px;
+}

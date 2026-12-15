@@ -1,0 +1,101 @@
+.skip {
+  position: fixed;
+  top: var(--space-8);
+  left: var(--space-8);
+  z-index: 1000;
+  padding: var(--space-8) var(--space-12);
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-on-accent);
+  background: var(--color-accent-fill);
+  border-radius: var(--radius-2);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip:focus {
+  transform: none;
+}
+
+.sidebar {
+  position: fixed;
+  inset: var(--topbar-height) auto 0 0;
+  width: var(--sidebar-width);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  background: var(--color-surface-1);
+  border-right: 1px solid var(--color-border-subtle);
+}
+
+.drawerHeader {
+  min-height: var(--topbar-height);
+  padding: 0 var(--space-16);
+  border-bottom: 1px solid var(--color-border-subtle);
+  margin-bottom: var(--space-16);
+}
+
+.main {
+  min-height: 100vh;
+  padding: calc(var(--topbar-height) + var(--space-24)) var(--page-gutter) var(--space-64);
+}
+.main[data-wide] {
+  margin-left: var(--sidebar-width);
+}
+/* Focus is moved here on navigation; it is a landmark, not a control, so no ring. */
+.main:focus {
+  outline: none;
+}
+.content {
+  max-width: var(--content-max);
+  margin: 0 auto;
+}
+
+.notice {
+  /* Stays in view under the top bar, so a message is seen wherever the page is scrolled to. */
+  position: sticky;
+  top: calc(var(--topbar-height) + var(--space-8));
+  z-index: 50;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-8);
+  margin-bottom: var(--space-16);
+  padding: var(--space-8) var(--space-8) var(--space-8) var(--space-12);
+  border: 1px solid var(--color-info);
+  border-radius: var(--radius-2);
+  background: var(--color-info-muted);
+}
+.notice[data-tone='danger'] {
+  border-color: var(--color-danger);
+  background: var(--color-danger-muted);
+}
+.notice[data-tone='success'] {
+  border-color: var(--color-success);
+  background: var(--color-success-muted);
+}
+.noticeIcon {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: var(--type-body-lh);
+  color: var(--color-info-emphasis);
+}
+.notice[data-tone='danger'] .noticeIcon {
+  color: var(--color-danger-emphasis);
+}
+.notice[data-tone='success'] .noticeIcon {
+  color: var(--color-success-emphasis);
+}
+.noticeText {
+  flex: 1;
+  min-width: 0;
+  max-width: var(--prose-max);
+}
+.noticeClose {
+  flex: none;
+  width: var(--target-min);
+  min-width: var(--target-min);
+  height: var(--target-min);
+  padding: 0;
+  margin: -2px 0;
+  color: var(--color-text);
+}

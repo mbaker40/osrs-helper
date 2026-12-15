@@ -1,0 +1,361 @@
+{
+  "skill": "attack",
+  "syncedAt": "2026-12-15T06:11:24.778Z",
+  "sources": [
+    {
+      "label": "recipe bucket",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('recipe').select('page_name'%2C'uses_skill'%2C'uses_material'%2C'uses_tool'%2C'uses_facility'%2C'is_members_only'%2C'production_json').where('uses_skill'%2C'Attack').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "actions": [
+    {
+      "id": "alchemical-hydra-heads-mounted",
+      "name": "Alchemical hydra heads (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed hydra heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Alchemical hydra heads (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Alchemical hydra heads (mounted)"
+    },
+    {
+      "id": "dummy",
+      "name": "Dummy",
+      "category": "Other",
+      "level": 1,
+      "xp": 5,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dummy"
+    },
+    {
+      "id": "dummy--2",
+      "name": "Dummy",
+      "category": "Other",
+      "level": 1,
+      "xp": 50,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dummy"
+    },
+    {
+      "id": "dummy-warriors-guild",
+      "name": "Dummy (Warriors' Guild)",
+      "category": "Appropriate weapon for the required attack style",
+      "level": 1,
+      "xp": 15,
+      "members": true,
+      "ticks": null,
+      "inputs": [],
+      "outputs": [],
+      "tools": [
+        "Appropriate weapon for the required attack style"
+      ],
+      "facilities": [],
+      "otherSkills": [],
+      "source": "recipe",
+      "wikiPage": "Dummy (Warriors' Guild)"
+    },
+    {
+      "id": "kalphite-queen-head-mounted",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head (tattered)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kalphite-queen-head-mounted--2",
+      "name": "Kalphite Queen head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kq head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kalphite Queen head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kalphite Queen head (mounted)"
+    },
+    {
+      "id": "kbd-head-mounted",
+      "name": "Kbd head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Stuffed kbd heads",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Kbd head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Kbd head (mounted)"
+    },
+    {
+      "id": "vorkaths-head-mounted",
+      "name": "Vorkath's head (mounted)",
+      "category": "Other",
+      "level": 1,
+      "xp": 200,
+      "members": true,
+      "ticks": 5,
+      "inputs": [
+        {
+          "item": "Gilded display",
+          "itemId": null,
+          "quantity": 1
+        },
+        {
+          "item": "Vorkath's stuffed head",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Vorkath's head (mounted)",
+          "itemId": null,
+          "quantity": 1
+        }
+      ],
+      "tools": [],
+      "facilities": [],
+      "otherSkills": [
+        {
+          "skill": "strength",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "defence",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "ranged",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "magic",
+          "level": 1,
+          "xp": 200
+        },
+        {
+          "skill": "construction",
+          "level": 78,
+          "xp": 223
+        }
+      ],
+      "source": "recipe",
+      "wikiPage": "Vorkath's head (mounted)"
+    }
+  ]
+}

@@ -1,28 +1,49 @@
 import type { ReactNode } from 'react';
-import { Group, Paper, Title } from '@mantine/core';
+import classes from './Panel.module.css';
 
-interface Props {
+export interface PanelProps {
+  /** Rendered as a heading (h2 unless `headingLevel` says otherwise). */
   title?: ReactNode;
-  right?: ReactNode;
+  headingLevel?: 2 | 3 | 4;
+  /** Right-aligned slot in the title row: buttons, a count, a badge. */
+  actions?: ReactNode;
+  /** Gold edge for the one panel on a page that matters most. */
+  emphasis?: boolean;
+  /** Surface layer. A panel inside a panel should be one layer up (2 inside 1). */
+  layer?: 1 | 2 | 3;
+  /** Drop the body padding, e.g. around a DataTable that should touch the edges. */
+  flush?: boolean;
+  className?: string;
   children: ReactNode;
-  hot?: boolean;
-  inset?: boolean;
 }
 
-/** A bevelled stone panel with a gold title, the app's basic building block. */
-export function Panel({ title, right, children, hot, inset }: Props) {
+/** A titled surface: the app's basic container. Use it as a region of a page, not for layout. */
+export function Panel({
+  title,
+  headingLevel = 2,
+  actions,
+  emphasis,
+  layer = 1,
+  flush,
+  className,
+  children,
+}: PanelProps) {
+  const Heading = `h${headingLevel}` as 'h2';
   return (
-    <Paper
-      p="md"
-      className={['stone-panel', hot && 'hot', inset && 'inset'].filter(Boolean).join(' ')}
+    <section
+      className={[classes.panel, className].filter(Boolean).join(' ')}
+      data-layer={layer}
+      data-emphasis={emphasis || undefined}
     >
-      {(title || right) && (
-        <Group justify="space-between" mb="sm" wrap="wrap" gap="xs">
-          {title && <Title order={3}>{title}</Title>}
-          {right}
-        </Group>
+      {(title || actions) && (
+        <header className={classes.header}>
+          {title && <Heading className={classes.title}>{title}</Heading>}
+          {actions && <div className={classes.actions}>{actions}</div>}
+        </header>
       )}
-      {children}
-    </Paper>
+      <div className={classes.body} data-flush={flush || undefined}>
+        {children}
+      </div>
+    </section>
   );
 }

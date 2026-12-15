@@ -1,0 +1,186 @@
+{
+  "skill": "attack",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 45,
+        "method": "Early Attack quests",
+        "requirements": [
+          "Agility 25 for The Grand Tree"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Waterfall Quest, Fight Arena, Tree Gnome Village, The Grand Tree, Vampyre Slayer and Death Plateau reach 45 Attack with no training.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 55,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it moves about every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 75,
+        "method": "Sulphur Naguas",
+        "requirements": [
+          "Perilous Moons (partial)",
+          "Slayer 48",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 75000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "Use a glacial temotli or sulphur blades, then dual macuahuitl with Blood Moon armour at 70 Attack.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 99,
+        "method": "Maniacal monkeys with Hallowfell",
+        "requirements": [
+          "Monkey Madness II",
+          "Hallowfell",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 200000,
+        "xpPerHourHigh": 300000,
+        "gpPerHour": null,
+        "notes": "Stack monkeys in Kruk's Dungeon so Hallowfell hits three at once.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "Sand Crabs",
+        "requirements": [],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Hosidius south coast or the Avium Savannah; walk away to reset aggression every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Sand_Crab"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Gives 3.5 XP per damage instead of 4 but never dies; it moves about every 10 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 99,
+        "method": "Nightmare Zone with absorptions",
+        "requirements": [
+          "Five Nightmare Zone quests"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 105000,
+        "gpPerHour": null,
+        "notes": "Customisable normal rumble with absorption potions; click once every 20 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Nightmare_Zone/Strategies"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 45,
+        "method": "Early Attack quests",
+        "requirements": [
+          "Agility 25 for The Grand Tree"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The wiki advises against melee training for profit at low levels, so this repeats the quest route.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 50,
+        "method": "Gemstone Crab",
+        "requirements": [
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The 16 highest damage dealers mine three uncut gems from its shell each time it burrows.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Gemstone_Crab"
+      },
+      {
+        "fromLevel": 50,
+        "toLevel": 55,
+        "method": "Scurrius",
+        "requirements": [
+          "Prayer 40"
+        ],
+        "xpPerHourLow": 100000,
+        "xpPerHourHigh": 100000,
+        "gpPerHour": null,
+        "notes": "Drops cover the cost of supplies; the figure is for base 70 stats.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 80,
+        "method": "Sulphur Naguas",
+        "requirements": [
+          "Perilous Moons (partial)",
+          "Slayer 48",
+          "Prayer 43"
+        ],
+        "xpPerHourLow": 75000,
+        "xpPerHourHigh": 130000,
+        "gpPerHour": null,
+        "notes": "Decent profit from noted ores and runes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "Gargoyles",
+        "requirements": [
+          "Slayer 75",
+          "Rock hammer",
+          "Priest in Peril"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": 700000,
+        "notes": "Slower XP than the other options but profitable; Guthan's keeps you there indefinitely.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Melee_training"
+      }
+    ]
+  }
+}

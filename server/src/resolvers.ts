@@ -1,26 +1,66 @@
-import { DATA_INFO } from './data/meta.js';
 import type { Resolvers } from './__generated__/resolvers-types.js';
-import { breakpoints, buildPlan, type PlanInput } from './logic/plan.js';
-import { factOverrides } from './logic/wikiFacts.js';
-import type { Context } from './context.js';
-
-const toInput = (input: Record<string, unknown>): PlanInput => input as unknown as PlanInput;
-
-async function overrides(ctx: Context) {
-  return factOverrides(await ctx.sources.wiki.sailingRecipes());
-}
+import {
+  allDiaries,
+  allQuests,
+  buildSkillHub,
+  DATA_NOTES,
+  DATA_SOURCES,
+  listSkills,
+  requireSkill,
+} from './hub/hub.js';
+import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
+import { SAILING_DATA_INFO, sailingPlan } from './skills/sailing/index.js';
 
 export const resolvers: Resolvers = {
   Query: {
-    hiscores: (_p, { username }, ctx) => ctx.sources.hiscores.lookup(username),
+    skills: (_p, _a, ctx) => listSkills(ctx.snapshots),
+    hiscores: (_p, { username, accountType }, ctx) =>
+      ctx.sources.hiscores.lookup(username, accountType ?? 'MAIN'),
+    skillHub: (_p, { skill }, ctx) => buildSkillHub(skill, ctx.snapshots),
+    quests: (_p, _a, ctx) => allQuests(ctx.snapshots),
+    diaries: (_p, _a, ctx) => allDiaries(ctx.snapshots),
+    efficiencyRates: (_p, { accountType }, ctx) =>
+      ctx.sources.wom.efficiencyRates(accountType ?? 'MAIN'),
+    xpHistory: (_p, { username, skill, period }, ctx) =>
+      ctx.sources.wom.xpHistory(username, requireSkill(skill).id, period ?? 'MONTH'),
+    itemSearch: (_p, { query, limit }, ctx) => ctx.sources.prices.search(query, limit ?? 20),
+    item: (_p, { id }, ctx) => ctx.sources.prices.item(id),
+    itemSeries: (_p, { id, lookback }, ctx) => ctx.sources.prices.series(id, lookback ?? 'DAY'),
     prices: async (_p, { itemNames }, ctx) => {
-      const found = await Promise.all(itemNames.map((n) => ctx.sources.prices.byName(n)));
-      return found.filter((p): p is NonNullable<typeof p> => !!p);
+      const book = await ctx.sources.prices.book();
+      return itemNames.flatMap((name) => book.byName(name) ?? []);
     },
-    plan: async (_p, { input }, ctx) => buildPlan(toInput(input), await overrides(ctx)),
-    breakpoints: (_p, { input }) => breakpoints(toInput(input)),
-    dataInfo: () => DATA_INFO,
-    wikiRecipes: (_p, _a, ctx) => ctx.sources.wiki.sailingRecipes(),
+    dataInfo: async (_p, _a, ctx) => ({
+      // Loader order: per-skill actions in skill-tab order, then the shared snapshots.
+      snapshots: (await ctx.snapshots.listSnapshots()).map(({ name, syncedAt, rows }) => ({
+        name,
+        syncedAt,
+        rows,
+      })),
+      sources: [...DATA_SOURCES, ...SAILING_DATA_INFO.sources],
+      notes: [...DATA_NOTES, ...SAILING_DATA_INFO.notes],
+    }),
+    sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
+  },
+  Item: {
+    latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
+    fiveMinute: (item, _a, ctx) => ctx.sources.prices.average(item.id, '5m'),
+    oneHour: (item, _a, ctx) => ctx.sources.prices.average(item.id, '1h'),
+  },
+  ItemQty: {
+    price: async (q, _a, ctx) => (await ctx.sources.prices.book()).find(q.itemId, q.item),
+  },
+  // book() is cached and shares in-flight requests, so pricing every action of a hub is one
+  // upstream call however many of these run.
+  SkillAction: {
+    netCost: async (a, _a, ctx) => netCost(a.inputs, a.outputs, await ctx.sources.prices.book()),
+    gpPerXp: async (a, _a, ctx) =>
+      gpPerXp(netCost(a.inputs, a.outputs, await ctx.sources.prices.book()), a.xp),
+  },
+  MoneyMaker: {
+    gpPerHour: async (m, _a, ctx) =>
+      moneyMakerGpPerHour(m, await ctx.sources.prices.book()).gpPerHour,
+    live: async (m, _a, ctx) => moneyMakerGpPerHour(m, await ctx.sources.prices.book()).live,
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

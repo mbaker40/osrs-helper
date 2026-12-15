@@ -1,0 +1,110 @@
+.search {
+  max-width: 560px;
+}
+.hint {
+  margin-top: var(--space-4);
+}
+.members {
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+
+/* Item page */
+.averages {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.averages th,
+.averages td {
+  height: var(--table-row-height);
+  padding: var(--space-4) var(--space-12);
+  text-align: right;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.averages tr:last-child th,
+.averages tr:last-child td {
+  border-bottom: 0;
+}
+.averages th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+.averages td:last-child,
+.averages th:last-child {
+  padding-right: 0;
+}
+.averages thead th {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  font-weight: 400;
+  color: var(--color-heading-2);
+  white-space: nowrap;
+}
+.averages tbody th {
+  font-weight: 600;
+}
+.scroll {
+  overflow-x: auto;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  margin: 0 0 var(--space-8);
+  padding: 0;
+  list-style: none;
+  color: var(--color-text-muted);
+}
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+.chart {
+  --chart-text-color: var(--color-text-muted);
+  --chart-grid-color: var(--color-border-subtle);
+}
+.chartTitle {
+  margin: var(--space-16) 0 var(--space-8);
+}
+.summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12) var(--space-24);
+  margin: 0 0 var(--space-16);
+}
+@media (min-width: 640px) {
+  .summary {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.summary dt {
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.summary dd {
+  margin: 0;
+  font-weight: 600;
+}
+.change {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.change[data-direction='up'] {
+  color: var(--color-success-emphasis);
+}
+.change[data-direction='down'] {
+  color: var(--color-danger-emphasis);
+}
+.examine {
+  font-style: italic;
+}

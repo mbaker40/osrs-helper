@@ -1,0 +1,132 @@
+.wrap {
+  position: relative;
+  width: 100%;
+  overflow: auto;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-2);
+  background: var(--color-surface-1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-lh);
+  font-variant-numeric: tabular-nums;
+}
+
+.th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: var(--table-header-height);
+  padding: 0 var(--space-12);
+  text-align: left;
+  white-space: nowrap;
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  font-weight: 400;
+  color: var(--color-heading-2);
+  background: var(--color-surface-2);
+  border-bottom: 1px solid var(--color-border);
+}
+.th[data-numeric],
+.td[data-numeric] {
+  text-align: right;
+}
+
+.sort {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: var(--target-min);
+  margin: 0 calc(var(--space-4) * -1);
+  padding: 0 var(--space-4);
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: var(--radius-2);
+  cursor: pointer;
+}
+.th[data-numeric] .sort {
+  flex-direction: row-reverse;
+}
+.sort:hover,
+.sort[data-active] {
+  color: var(--color-accent);
+}
+.unsorted {
+  color: var(--color-text-muted);
+}
+
+.td {
+  height: var(--table-row-height);
+  padding: var(--space-4) var(--space-12);
+  vertical-align: middle;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.tr:last-child .td {
+  border-bottom: 0;
+}
+.tr:hover .td {
+  background: var(--color-surface-2);
+}
+
+/* Row link: the first cell's link stretches over the row, so the whole row is the target but
+ * there is still exactly one focusable link per row. */
+.tr[data-link] {
+  position: relative;
+}
+.rowLink {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 600;
+}
+.rowLink::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.tr[data-link]:hover .rowLink {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.rowLink:focus-visible {
+  outline: none;
+}
+.rowLink:focus-visible::after {
+  outline: var(--focus-ring);
+  outline-offset: -2px;
+}
+
+/* Row states (rowState): selected is a gold edge plus a lighter surface, never colour alone
+ * (aria-current carries it for assistive tech); muted dims rows that no longer matter. */
+.tr[data-clickable] {
+  cursor: pointer;
+}
+.tr[data-state='selected'] .td {
+  background: var(--color-surface-3);
+}
+.tr[data-state='selected'] .td:first-child {
+  box-shadow: inset var(--nav-active-bar) 0 0 var(--color-accent);
+}
+.tr[data-state='muted'] .td {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}
+
+/* "Show more" footer for pageSize. Sticks to the left so it stays in view when the table is wide. */
+.more {
+  position: sticky;
+  left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8) var(--space-12);
+  padding: var(--space-8) var(--space-12);
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border-subtle);
+}

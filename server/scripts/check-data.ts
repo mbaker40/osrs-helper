@@ -3,10 +3,14 @@
  * Run `pnpm check-data` after a game update (add --verbose to list every wiki recipe).
  * Exits non-zero when something differs, so it can run in CI.
  */
-import { FACILITIES, PARTS, type BoatType, type Mat } from '../src/data/parts.js';
-import { matchFacilities, matchRecipes, expandMaterial } from '../src/logic/wikiFacts.js';
+import { FACILITIES, PARTS, type BoatType, type Mat } from '../src/skills/sailing/data/parts.js';
+import {
+  matchFacilities,
+  matchRecipes,
+  expandMaterial,
+} from '../src/skills/sailing/logic/wikiFacts.js';
 import { PricesSource } from '../src/sources/prices.js';
-import { WikiSource } from '../src/sources/wiki.js';
+import { WikiSource } from '../src/skills/sailing/wiki.js';
 
 let problems = 0;
 const warn = (msg: string) => {
