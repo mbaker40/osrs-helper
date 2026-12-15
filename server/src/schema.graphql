@@ -129,6 +129,10 @@ type Action {
   detail: String!
   "Id to tick off when done (may differ from id)."
   checkId: String
+  "Short bullets on how to do it and where to go."
+  steps: [String!]!
+  "OSRS Wiki search for this task."
+  wikiUrl: String
 }
 
 type Boat {

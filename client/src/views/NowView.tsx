@@ -2,6 +2,7 @@ import { useState } from 'react';
 import {
   Anchor,
   Badge,
+  Collapse,
   Group,
   List,
   NumberInput,
@@ -14,7 +15,7 @@ import type { PlanQuery } from '../gql/graphql';
 import { CheckRow } from '../components/CheckRow';
 import { MethodCard } from '../components/MethodCard';
 import { Panel } from '../components/Panel';
-import { setState, useStore } from '../state/store';
+import { setDone, setState, useStore, type SavedAction } from '../state/store';
 
 type Plan = PlanQuery['plan'];
 
@@ -26,16 +27,96 @@ const KIND_LABEL: Record<string, string> = {
   crew: 'Crew',
 };
 
+type Action = Plan['nextActions'][number];
+
+function ActionRow({ a, order }: { a: Action; order: number }) {
+  const [open, setOpen] = useState(false);
+  const panelId = `steps-${a.id}`;
+  return (
+    <Group gap="xs" wrap="nowrap" align="flex-start">
+      <Badge color={a.kind === 'unblock' ? 'blood' : 'gold'} w={96} style={{ flex: 'none' }}>
+        {KIND_LABEL[a.kind] ?? a.kind}
+      </Badge>
+      <Stack gap={4} style={{ flex: 1, minWidth: 0 }}>
+        {a.checkId ? (
+          <CheckRow
+            id={a.checkId}
+            label={a.title}
+            detail={a.detail}
+            onToggle={(on) => {
+              // Keep a copy so the item stays on screen, struck through, and can be unticked.
+              if (on) setDone(a.checkId!, true, snapshot(a, order));
+            }}
+          />
+        ) : (
+          <Stack gap={0}>
+            <Text fw={600}>{a.title}</Text>
+            <Text size="sm" c="dark.2">
+              {a.detail}
+            </Text>
+          </Stack>
+        )}
+        {a.steps.length > 0 && (
+          <>
+            <Anchor
+              component="button"
+              type="button"
+              size="sm"
+              c="gold.4"
+              aria-expanded={open}
+              aria-controls={panelId}
+              onClick={() => setOpen(!open)}
+              style={{ alignSelf: 'flex-start' }}
+            >
+              {open ? '▾ Hide steps' : '▸ How to do this'}
+            </Anchor>
+            <Collapse expanded={open} id={panelId}>
+              <List size="sm" spacing={2} pl="sm" mb={4}>
+                {a.steps.map((st, i) => (
+                  <List.Item key={i}>{st}</List.Item>
+                ))}
+              </List>
+              {a.wikiUrl && (
+                <Anchor href={a.wikiUrl} target="_blank" rel="noreferrer" size="sm" c="gold.4">
+                  Look it up on the OSRS Wiki ↗
+                </Anchor>
+              )}
+            </Collapse>
+          </>
+        )}
+      </Stack>
+    </Group>
+  );
+}
+
+const snapshot = (a: Action, order: number): SavedAction => ({
+  id: a.id,
+  kind: a.kind,
+  title: a.title,
+  detail: a.detail,
+  checkId: a.checkId!,
+  steps: a.steps,
+  wikiUrl: a.wikiUrl ?? null,
+  order,
+});
+
 export function NextActions({ plan, limit }: { plan: Plan; limit: number }) {
   const [all, setAll] = useState(false);
-  const actions = all ? plan.nextActions : plan.nextActions.slice(0, limit);
+  const s = useStore();
+  const open = all ? plan.nextActions : plan.nextActions.slice(0, limit);
+  // Ticked items drop out of the server's list; put them back where they were, struck through.
+  const ticked = Object.values(s.doneActions)
+    .filter((d) => s.done[d.checkId] && !plan.nextActions.some((a) => a.checkId === d.checkId))
+    .sort((x, y) => x.order - y.order);
+  const actions: Action[] = [...open];
+  for (const d of ticked) actions.splice(Math.min(d.order, actions.length), 0, d);
   return (
     <Panel
       title="Do these next"
       hot
       right={
         <Text size="sm" c="dark.1">
-          {plan.nextActions.length} open
+          {plan.nextActions.length} open{ticked.length > 0 && ` · ${ticked.length} done`}
         </Text>
       }
     >
@@ -43,26 +124,8 @@ export function NextActions({ plan, limit }: { plan: Plan; limit: number }) {
         <Text>Nothing left to do at this level. Train on.</Text>
       ) : (
         <Stack gap="sm">
-          {actions.map((a) => (
-            <Group key={a.id} gap="xs" wrap="nowrap" align="flex-start">
-              <Badge
-                color={a.kind === 'unblock' ? 'blood' : 'gold'}
-                w={96}
-                style={{ flex: 'none' }}
-              >
-                {KIND_LABEL[a.kind] ?? a.kind}
-              </Badge>
-              {a.checkId ? (
-                <CheckRow id={a.checkId} label={a.title} detail={a.detail} />
-              ) : (
-                <Stack gap={0}>
-                  <Text fw={600}>{a.title}</Text>
-                  <Text size="sm" c="dark.2">
-                    {a.detail}
-                  </Text>
-                </Stack>
-              )}
-            </Group>
+          {actions.map((a, i) => (
+            <ActionRow key={a.id} a={a} order={i} />
           ))}
           {plan.nextActions.length > limit && (
             <Anchor component="button" c="gold.4" onClick={() => setAll(!all)}>

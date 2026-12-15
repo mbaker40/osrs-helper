@@ -47,10 +47,10 @@ export const theme = createTheme({
   primaryColor: 'gold',
   primaryShade: { dark: 5 },
   colors: { gold, dark, blood },
-  fontFamily: '"Source Sans 3", "Segoe UI", system-ui, sans-serif',
+  fontFamily: '"RuneScape UF", system-ui, sans-serif',
   fontFamilyMonospace: 'ui-monospace, Menlo, monospace',
   headings: {
-    fontFamily: '"Pixelify Sans", "Source Sans 3", system-ui, sans-serif',
+    fontFamily: '"RuneScape UF", system-ui, sans-serif',
     fontWeight: '600',
     sizes: {
       h1: { fontSize: '2.1rem', lineHeight: '1.1' },

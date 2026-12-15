@@ -32,6 +32,19 @@ export interface Levels {
   magic: number;
 }
 
+/** A "Do these next" item kept on screen (struck through) after it was ticked, so a misclick can be undone. */
+export interface SavedAction {
+  id: string;
+  kind: string;
+  title: string;
+  detail: string;
+  checkId: string;
+  steps: string[];
+  wikiUrl: string | null;
+  /** Position in the list when it was ticked. */
+  order: number;
+}
+
 export interface SavedState {
   version: 1;
   username: string;
@@ -41,6 +54,7 @@ export interface SavedState {
   lookahead: number;
   account: Account;
   done: Record<string, true>;
+  doneActions: Record<string, SavedAction>;
   compact: boolean;
   hiscoresFetchedAt: string | null;
 }
@@ -74,6 +88,7 @@ export const DEFAULT_STATE: SavedState = {
   },
   // Sailing quests up to level 34 were already done when this app was set up.
   done: { 'q-pandemonium': true, 'q-prying': true, 'q-current': true },
+  doneActions: {},
   compact: false,
   hiscoresFetchedAt: null,
 };
@@ -90,6 +105,7 @@ export function migrate(raw: unknown): SavedState {
     levels: { ...DEFAULT_STATE.levels, ...s.levels },
     account: { ...DEFAULT_STATE.account, ...s.account },
     done: { ...(s.done ?? {}) },
+    doneActions: { ...(s.doneActions ?? {}) },
   };
 }
 
@@ -128,12 +144,18 @@ export function useStore(): SavedState {
   );
 }
 
-export function setDone(id: string, on: boolean) {
+export function setDone(id: string, on: boolean, keep?: SavedAction) {
   setState((s) => {
     const done = { ...s.done };
-    if (on) done[id] = true;
-    else delete done[id];
-    return { done };
+    const doneActions = { ...s.doneActions };
+    if (on) {
+      done[id] = true;
+      if (keep) doneActions[id] = keep;
+    } else {
+      delete done[id];
+      delete doneActions[id];
+    }
+    return { done, doneActions };
   });
 }
 

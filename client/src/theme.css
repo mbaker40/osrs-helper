@@ -1,3 +1,15 @@
+@font-face {
+  font-family: 'RuneScape UF';
+  src: url('./fonts/RuneScape-Plain-12.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'RuneScape UF';
+  src: url('./fonts/RuneScape-Bold-12.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
 /* Carved stone ground: two soft noise layers made from gradients, no images. */
 :root {
   --stone-hi: #6b5a40;
@@ -30,7 +42,7 @@ h4,
 }
 /* Pixel digits are hard to tell apart (5 vs 8), so numbers inside headings use the plain face. */
 .num {
-  font-family: 'Source Sans 3', system-ui, sans-serif;
+  font-family: 'RuneScape UF', system-ui, sans-serif;
   font-weight: 700;
 }
 .orange {
@@ -56,7 +68,7 @@ h4,
 }
 
 .osrs-btn {
-  font-family: 'Pixelify Sans', system-ui, sans-serif;
+  font-family: 'RuneScape UF', system-ui, sans-serif;
   font-weight: 500;
   color: var(--gold-text) !important;
   text-shadow: 1px 1px 0 #000;
@@ -85,7 +97,7 @@ h4,
   flex-wrap: wrap;
 }
 .osrs-tab {
-  font-family: 'Pixelify Sans', system-ui, sans-serif;
+  font-family: 'RuneScape UF', system-ui, sans-serif;
   color: var(--orange-text) !important;
   text-shadow: 1px 1px 0 #000;
   background: linear-gradient(180deg, #3a2f21, #2a2218);
@@ -99,7 +111,7 @@ h4,
 }
 
 .mantine-Table-th {
-  font-family: 'Pixelify Sans', system-ui, sans-serif;
+  font-family: 'RuneScape UF', system-ui, sans-serif;
   color: var(--orange-text);
   font-weight: 500;
 }

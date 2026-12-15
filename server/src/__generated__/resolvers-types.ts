@@ -41,7 +41,11 @@ export type Action = {
   detail: Scalars['String']['output'];
   id: Scalars['String']['output'];
   kind: Scalars['String']['output'];
+  /** Short bullets on how to do it and where to go. */
+  steps: Array<Scalars['String']['output']>;
   title: Scalars['String']['output'];
+  /** OSRS Wiki search for this task. */
+  wikiUrl?: Maybe<Scalars['String']['output']>;
 };
 
 export type Boat = {
@@ -523,7 +527,9 @@ export type ActionResolvers<ContextType = Context, ParentType extends ResolversP
   detail?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   kind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  steps?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
   title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
 export type BoatResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Boat'] = ResolversParentTypes['Boat']> = ResolversObject<{

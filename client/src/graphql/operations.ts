@@ -59,6 +59,8 @@ export const PlanQuery = graphql(`
         title
         detail
         checkId
+        steps
+        wikiUrl
       }
       boats {
         id

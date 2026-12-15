@@ -7,6 +7,7 @@ import {
   portTaskSlots,
 } from '../data/boats.js';
 import type { BoatDef } from '../data/boats.js';
+import { CREW_HOWTO, PICKUP_STEPS, QUEST_STEPS } from '../data/guides.js';
 import { FACILITIES, PARTS, type BoatType, type Mat } from '../data/parts.js';
 import {
   ACTIVE,
@@ -27,6 +28,7 @@ import {
   HAZARDS,
   LOADOUTS,
   PICKUPS,
+  type PickupDef,
   QUESTS,
   UNLOCKS,
 } from '../data/world.js';
@@ -94,6 +96,9 @@ export interface Action {
   title: string;
   detail: string;
   checkId: string | null;
+  /** How to do it, one short bullet each. Built from the planner's own data. */
+  steps: string[];
+  wikiUrl: string | null;
 }
 
 /** A boat type can't use parts below the level you can own it at. */
@@ -415,6 +420,112 @@ function extras(L: number, C: number, F: number, ctx: ReqCtx): Method[] {
 
 /* ---------- next actions ---------- */
 
+const wikiSearch = (q: string) =>
+  `https://oldschool.runescape.wiki/?search=${encodeURIComponent(q)}`;
+const sentences = (t: string) =>
+  t
+    .split(/(?<=[.!?])\s+/)
+    .map((x) => x.trim())
+    .filter(Boolean);
+const TICK = 'Tick it off here when you are done.';
+
+/** Hull, helm, keel and mast are built from the schematics board; everything else on a hotspot. */
+const CORE_PARTS = new Set(['hull', 'helm', 'keel', 'mast']);
+
+/** Where a facility goes, from the OSRS Wiki's Facility hotspot page. */
+function hotspotHint(boat: BoatDef, key: string): string | null {
+  const base = splitPart(key).base;
+  if (boat.type === 'raft') return 'The raft has a single hotspot, so it shares that spot.';
+  if (base === 'hold') return 'Use the dedicated cargo hold slot at the front of the boat.';
+  if (base === 'inoc') return 'Use the dedicated inoculation station slot, second from the front.';
+  if (base === 'hook' || base === 'net')
+    return boat.type === 'skiff'
+      ? 'Use the right-side slot, third from the front. It takes a salvaging hook or a trawling net.'
+      : 'Use one of the two hook/net slots right behind the cargo hold and inoculation slots.';
+  return null;
+}
+
+/** How to fit a part or facility, from the OSRS Wiki's Shipyard and Boat pages. */
+function fitSteps(boat: BoatDef, key: string, name: string): string[] {
+  const boatName = boat.name.toLowerCase();
+  const dock = [
+    `Sail your ${boatName} to a port with a shipwright and dock it there (the boat has to be in the same port).`,
+    'Talk to the Shipwright and choose Customise-boat (enter your Bank PIN if you have one). That takes you to the Shipyard.',
+    'Crates of saws and hammers in the Shipyard give you the tools for free.',
+  ];
+  if (CORE_PARTS.has(splitPart(key).base))
+    return [
+      ...dock,
+      `In the Shipyard, use the Boat schematics board (next to Shipwright Seb) and choose ${name}.`,
+    ];
+  const hint = hotspotHint(boat, key);
+  return [
+    ...dock,
+    `Click the facility hotspot on your boat (a translucent square) and choose ${name} from the menu.`,
+    ...(hint ? [hint] : []),
+  ];
+}
+
+function matsLine(mats: Mat[], times = 1): string {
+  const list = mats
+    .flatMap(expandMaterial)
+    .map((x) => `${x.quantity * times}× ${x.item}`)
+    .join(', ');
+  return list ? `Gather: ${list}.` : '';
+}
+
+/** Steps for a boat part or facility named by its tick id (`boat-part-tier` or `boat-facility`). */
+function reqFitSteps(checkId: string | undefined): string[] | null {
+  const bits = checkId?.split('-') ?? [];
+  const boat = BOATS.find((b) => b.id === bits[0]);
+  if (!boat || bits.length < 2 || bits.length > 3) return null;
+  const key = bits[1]!;
+  const tier = bits.length === 3 ? Number(bits[2]) : 0;
+  const def = PARTS[key];
+  const fac = FACILITIES[key];
+  if (!def && !fac) return null;
+  const t = def ? tierOf(key, tier, boat.type) : facilityTier(key);
+  return [
+    matsLine(t.materials),
+    `Needs Sailing ${t.sailing} and Construction ${t.construction}.`,
+    ...fitSteps(boat, key, def && key !== 'mast' ? `${t.name} ${def.label.toLowerCase()}` : t.name),
+    ...(key === 'hook'
+      ? [
+          'Then assign a crewmate with enough Deckhandiness to run the hook, or run it yourself, near a shipwreck.',
+        ]
+      : []),
+  ].filter(Boolean);
+}
+
+function pickupSteps(p: PickupDef): string[] {
+  const m = /^(.*?)\s*\((.*)\)\s*$/.exec(p.label);
+  return [
+    `Unlock: ${m ? m[1] : p.label}.`,
+    ...(PICKUP_STEPS[p.id] ?? (m ? [`Hint: ${m[2]}.`] : [])),
+    ...(p.needs ?? []).map(([, label]) => `Needs: ${label}.`),
+    `Available from Sailing ${p.level}.`,
+    TICK,
+  ];
+}
+
+function upgradeSteps(def: BoatDef, p: BoatPart, pickup: string | undefined): string[] {
+  const best = p.best!;
+  const first = pickup ? PICKUPS.find((x) => x.id === pickup) : undefined;
+  return [
+    matsLine(best.materials, p.count),
+    `Needs Sailing ${best.sailing} and Construction ${best.construction}.`,
+    ...(first ? [`Unlock first: ${first.label}.`] : []),
+    ...(best.notes ? sentences(best.notes) : []),
+    ...fitSteps(
+      def,
+      p.key,
+      p.facility || p.key === 'mast' ? best.name : `${best.name} ${p.label.toLowerCase()}`,
+    ),
+    `What it does: ${p.info}`,
+    TICK,
+  ].filter(Boolean);
+}
+
 function nextActions(
   L: number,
   input: PlanInput,
@@ -441,6 +552,12 @@ function nextActions(
         title: r.label,
         detail: `Needed for ${active.title}.`,
         checkId: r.checkId ?? null,
+        steps: [
+          `You need it for ${active.title}.`,
+          ...(reqFitSteps(r.checkId) ?? [`Get: ${r.label}.`]),
+          TICK,
+        ],
+        wikiUrl: wikiSearch(r.label),
       });
 
   for (const q of QUESTS)
@@ -451,6 +568,14 @@ function nextActions(
         title: `Do ${q.name}`,
         detail: `${q.xp.toLocaleString('en-US')} Sailing XP. ${q.notes}`,
         checkId: q.id,
+        steps: [
+          `Quest: ${q.name} (Sailing ${q.level}).`,
+          ...(q.needs ?? []).map(([, label]) => `Also needs: ${label}.`),
+          ...(QUEST_STEPS[q.id] ?? sentences(q.notes)),
+          `Reward: ${q.xp.toLocaleString('en-US')} Sailing XP.`,
+          TICK,
+        ],
+        wikiUrl: wikiSearch(q.name),
       });
 
   const skipPickup = (id: string) =>
@@ -472,6 +597,8 @@ function nextActions(
         title: p.label,
         detail: `Available from Sailing ${p.level}.`,
         checkId: p.id,
+        steps: pickupSteps(p),
+        wikiUrl: wikiSearch(p.label.replace(/\s*\(.*$/, '')),
       });
 
   for (const r of semi.requires ?? [])
@@ -482,6 +609,12 @@ function nextActions(
         title: r.label,
         detail: `Needed for ${semi.title} (AFK).`,
         checkId: r.checkId ?? null,
+        steps: [
+          `You need it for ${semi.title} (AFK).`,
+          ...(reqFitSteps(r.checkId) ?? [`Get: ${r.label}.`]),
+          TICK,
+        ],
+        wikiUrl: wikiSearch(r.label),
       });
 
   for (const { def, parts } of boats)
@@ -496,6 +629,8 @@ function nextActions(
         title: `${def.name}: ${p.facility || p.key === 'mast' ? p.best.name : `${p.best.name} ${p.label.toLowerCase()}`}${p.count > 1 ? ' ×2' : ''}`,
         detail: p.info,
         checkId,
+        steps: upgradeSteps(def, p, pickup),
+        wikiUrl: wikiSearch(p.best.name),
       });
     }
 
@@ -507,6 +642,14 @@ function nextActions(
         title: `Recruit ${r.name}`,
         detail: r.location,
         checkId: `crew-${r.id}`,
+        steps: [
+          `Go to: ${r.location}.`,
+          `Requirements: ${r.requirements}.`,
+          `Stats (Helmsmanship/Privateering/Deckhandiness): ${r.stats}.`,
+          ...CREW_HOWTO,
+          TICK,
+        ],
+        wikiUrl: wikiSearch(r.name),
       });
 
   return out;
