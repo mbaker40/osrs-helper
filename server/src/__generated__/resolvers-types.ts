@@ -194,6 +194,17 @@ export type AxeGroup =
   | 'OTHER'
   | 'STANDARD';
 
+/** A dated, sourced ban wave or anti-bot change (researched editorial data). */
+export type BanWave = {
+  __typename?: 'BanWave';
+  /** YYYY-MM-DD. */
+  date: Scalars['String']['output'];
+  /** True when the claim rests on community reports rather than a Jagex statement. */
+  estimated: Scalars['Boolean']['output'];
+  sourceUrl: Scalars['String']['output'];
+  title: Scalars['String']['output'];
+};
+
 export type BirdhouseTier = {
   __typename?: 'BirdhouseTier';
   /** Crafting level to make the bird house. */
@@ -254,6 +265,245 @@ export type BoatPart = {
   source: Scalars['String']['output'];
   /** True when `built` is below `best`. */
   upgradeAvailable: Scalars['Boolean']['output'];
+};
+
+/** A documented price move after bot bans (researched editorial data). */
+export type BotCaseStudy = {
+  __typename?: 'BotCaseStudy';
+  /** The NPC or activity the bots farmed, if the source names one. */
+  activity?: Maybe<Scalars['String']['output']>;
+  /** YYYY-MM-DD, or YYYY-MM when the source gives only a month. */
+  date: Scalars['String']['output'];
+  /** True when the claim rests on community reports rather than a Jagex statement or price data. */
+  estimated: Scalars['Boolean']['output'];
+  /** Grand Exchange item names involved. */
+  items: Array<Scalars['String']['output']>;
+  /** reddit, news, jagex, wiki or forum. */
+  sourceKind: Scalars['String']['output'];
+  sourceUrl: Scalars['String']['output'];
+  title: Scalars['String']['output'];
+  whatHappened: Scalars['String']['output'];
+};
+
+/** A source saying an NPC or activity is farmed by bots (researched editorial data). */
+export type BotEvidence = {
+  __typename?: 'BotEvidence';
+  /** True when the claim rests on community reports rather than a Jagex statement. */
+  estimated: Scalars['Boolean']['output'];
+  /** What the source says, in one sentence. */
+  evidence: Scalars['String']['output'];
+  /** Items on the current Bot watch (after filters) this claim confirms. */
+  fallingItems: Scalars['Int']['output'];
+  /** Older than three years or undated: listed for context, but it confirms nothing. */
+  historical: Scalars['Boolean']['output'];
+  /** Items an activity claim names. Empty for NPC claims, which cover every common drop. */
+  itemNames: Array<Scalars['String']['output']>;
+  /** The gathering skill (lowercase id) for an activity claim. */
+  skill?: Maybe<Scalars['String']['output']>;
+  /** Publication date of the source (YYYY-MM-DD). */
+  sourceDate?: Maybe<Scalars['String']['output']>;
+  sourceUrl: Scalars['String']['output'];
+  /** The named NPCs or activity that are in the snapshot, for links. */
+  sources: Array<BotWatchSourceRef>;
+  /** The NPCs or activity named. */
+  title: Scalars['String']['output'];
+};
+
+/** Long-run signals for one item, from its own price and volume history. */
+export type BotHistorySignals = {
+  __typename?: 'BotHistorySignals';
+  /** Highest guide price in the last three years, in gp. */
+  high?: Maybe<Scalars['Float']['output']>;
+  itemId: Scalars['Int']['output'];
+  /** Lowest guide price in the last three years, in gp. */
+  low?: Maybe<Scalars['Float']['output']>;
+  /** Share of the last three years' guide prices at or below the latest one (0-1). Null with under two years of history. */
+  percentile?: Maybe<Scalars['Float']['output']>;
+  /** Only MULTI_YEAR_LOW, VOLUME_GLUT and SUPPLY_GONE. */
+  signals: Array<BotSignal>;
+  /** This week's average price against the week a month earlier (negative: falling). */
+  trend?: Maybe<Scalars['Float']['output']>;
+  /** This week's average daily volume / the median daily volume over the year before (Wiki data). */
+  volumeRatio?: Maybe<Scalars['Float']['output']>;
+};
+
+export type BotMarketHistory = {
+  __typename?: 'BotMarketHistory';
+  /** Oldest first. */
+  banWaves: Array<BanWave>;
+  /** Newest first. */
+  caseStudies: Array<BotCaseStudy>;
+  patterns: Array<Scalars['String']['output']>;
+  /** When the list was last researched. Null when there is none. */
+  writtenAt?: Maybe<Scalars['String']['output']>;
+};
+
+/** Why an item is on the Bot watch. Signals are hints, not proof. */
+export type BotSignal =
+  /** A source on the researched botted list gives it at 1/1,000 or better. */
+  | 'CONFIRMED_BOTTED_SOURCE'
+  /** Combat only: an NPC below combat level 100, with no Slayer requirement, drops it at 1/128 or better. */
+  | 'EASY_SOURCE'
+  /** Jagex's guide price is in the lowest 10% of its last three years (needs two years of history). */
+  | 'MULTI_YEAR_LOW'
+  /** The price is within 10% of high alchemy minus a nature rune, which limits further falls. */
+  | 'NEAR_ALCH_FLOOR'
+  /** The price is within 10% of what a shop pays for it: a flat-price shop (hard floor) or any shop's 10%-of-value minimum (soft floor). */
+  | 'NEAR_SHOP_FLOOR'
+  /** This week's daily volume is at most half its one-year median while the price rises: supply has dried up, as after a ban wave. */
+  | 'SUPPLY_GONE'
+  /** Average daily volume is up at least 25% on the baseline week while the price fell. */
+  | 'SUPPLY_RISING'
+  /** This week's daily volume is at least twice its one-year median while the price falls: a flood of supply. */
+  | 'VOLUME_GLUT';
+
+export type BotWatch = {
+  __typename?: 'BotWatch';
+  /** First day (YYYY-MM-DD, UTC) of the baseline window. */
+  baselineFrom: Scalars['String']['output'];
+  /** The researched botted list for this tab, one entry per source and claim. */
+  evidence: Array<BotEvidence>;
+  /** When the botted list was last researched. Null when there is no list. */
+  evidenceWrittenAt?: Maybe<Scalars['String']['output']>;
+  kind: BotWatchKind;
+  lookback: TrendLookback;
+  /** First day (YYYY-MM-DD, UTC) of this week's window. */
+  recentFrom: Scalars['String']['output'];
+  /** Bot signals first, then the steepest fall. */
+  rows: Array<BotWatchRow>;
+  sources: Array<DataSource>;
+  /** When the sources snapshot was synced. Null before the first sync:drops. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+/** Which Bot watch tab: NPC drops or gathering-skill products. */
+export type BotWatchKind =
+  | 'COMBAT'
+  | 'SKILLING';
+
+export type BotWatchRow = {
+  __typename?: 'BotWatchRow';
+  /** High alchemy value minus a nature rune, in gp. Null when the item has no high alchemy value. */
+  alchFloor?: Maybe<Scalars['Float']['output']>;
+  /** The same for the baseline week, in gp. */
+  baselinePrice: Scalars['Float']['output'];
+  /** price / baselinePrice - 1 (negative: falling). */
+  change: Scalars['Float']['output'];
+  /** Average units traded per day this week. */
+  dailyVolume: Scalars['Float']['output'];
+  /** price / alchFloor - 1. Null without an alch floor. */
+  floorGap?: Maybe<Scalars['Float']['output']>;
+  itemId: Scalars['Int']['output'];
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Volume-weighted average price this week, in gp. */
+  price: Scalars['Float']['output'];
+  /** The most a shop reliably pays, in gp: a flat-price shop, or any shop's 10%-of-value minimum. Null without a shop value. */
+  shopFloor?: Maybe<Scalars['Float']['output']>;
+  /** price / shopFloor - 1. */
+  shopFloorGap?: Maybe<Scalars['Float']['output']>;
+  /** True when shopFloor is a flat-price shop (sell any amount at that price). */
+  shopFloorHard: Scalars['Boolean']['output'];
+  /** The flat-price shop behind shopFloor; null when it is the any-shop minimum. */
+  shopFloorShop?: Maybe<Scalars['String']['output']>;
+  signals: Array<BotSignal>;
+  /** Every source of this tab's kind that gives it. */
+  sourceCount: Scalars['Int']['output'];
+  /** Up to five sources: botted ones that confirm it first, then the most frequent. */
+  sources: Array<BotWatchSource>;
+  /** Average daily volume against the baseline week (0.5 is 50% more). Null when the baseline week averaged under one trade a day. */
+  volumeChange?: Maybe<Scalars['Float']['output']>;
+};
+
+export type BotWatchSource = {
+  __typename?: 'BotWatchSource';
+  /** On the researched botted list for this item. */
+  botted: Scalars['Boolean']['output'];
+  id: Scalars['String']['output'];
+  kind: SourceKind;
+  /** Combat level for an NPC; the skill level needed for this item from an activity. */
+  level?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The wiki's quantity as written, e.g. 5–15. */
+  quantity: Scalars['String']['output'];
+  /** The wiki's rarity as written, e.g. 3/128, or Per action. */
+  rarity: Scalars['String']['output'];
+  skill?: Maybe<Scalars['String']['output']>;
+  slayerLevel?: Maybe<Scalars['Int']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** One NPC or gathering activity and everything tradeable it gives. */
+export type BotWatchSourceDetail = {
+  __typename?: 'BotWatchSourceDetail';
+  baselineFrom: Scalars['String']['output'];
+  /** Researched claims that this source is botted. */
+  evidence: Array<BotEvidence>;
+  id: Scalars['String']['output'];
+  /** Most gp per kill or action first; items without a known rate last. */
+  items: Array<BotWatchSourceItem>;
+  kind: SourceKind;
+  level?: Maybe<Scalars['Int']['output']>;
+  lookback: TrendLookback;
+  members?: Maybe<Scalars['Boolean']['output']>;
+  name: Scalars['String']['output'];
+  recentFrom: Scalars['String']['output'];
+  skill?: Maybe<Scalars['String']['output']>;
+  slayerLevel?: Maybe<Scalars['Int']['output']>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** One item an NPC drops or an activity produces, with its rates and this week's metrics. */
+export type BotWatchSourceItem = {
+  __typename?: 'BotWatchSourceItem';
+  alchFloor?: Maybe<Scalars['Float']['output']>;
+  baselinePrice?: Maybe<Scalars['Float']['output']>;
+  /** This source confirms the item (it is on the researched botted list for it). */
+  botted: Scalars['Boolean']['output'];
+  /** Chance per kill or action (0-1). Null for word rarities such as Common. */
+  chance?: Maybe<Scalars['Float']['output']>;
+  change?: Maybe<Scalars['Float']['output']>;
+  dailyVolume: Scalars['Float']['output'];
+  floorGap?: Maybe<Scalars['Float']['output']>;
+  /** perAction x this week's price, in gp. */
+  gpPerAction?: Maybe<Scalars['Float']['output']>;
+  itemId: Scalars['Int']['output'];
+  /** Level needed for this item from this activity. */
+  level?: Maybe<Scalars['Int']['output']>;
+  /** Grand Exchange buy limit per 4 hours. */
+  limit?: Maybe<Scalars['Int']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Average units per kill or action: chance x average quantity. */
+  perAction?: Maybe<Scalars['Float']['output']>;
+  /** This week's volume-weighted price, in gp. Null when untraded. */
+  price?: Maybe<Scalars['Float']['output']>;
+  quantity: Scalars['String']['output'];
+  rarity: Scalars['String']['output'];
+  shopFloor?: Maybe<Scalars['Float']['output']>;
+  shopFloorGap?: Maybe<Scalars['Float']['output']>;
+  shopFloorHard: Scalars['Boolean']['output'];
+  shopFloorShop?: Maybe<Scalars['String']['output']>;
+  signals: Array<BotSignal>;
+  /** NPCs or activities (of this kind) that give the item, this one included. */
+  sourceCount: Scalars['Int']['output'];
+  volumeChange?: Maybe<Scalars['Float']['output']>;
+};
+
+/** An NPC or gathering activity, as a link target. */
+export type BotWatchSourceRef = {
+  __typename?: 'BotWatchSourceRef';
+  /** Wiki page name; the id in Bot watch detail URLs. */
+  id: Scalars['String']['output'];
+  kind: SourceKind;
+  /** Combat level for an NPC; the skill level needed for an activity. */
+  level?: Maybe<Scalars['Int']['output']>;
+  name: Scalars['String']['output'];
+  /** The gathering skill (lowercase id) for an activity; null for an NPC. */
+  skill?: Maybe<Scalars['String']['output']>;
+  wikiUrl: Scalars['String']['output'];
 };
 
 export type CombatMethod = {
@@ -1599,6 +1849,16 @@ export type Guide = {
   writtenAt: Scalars['String']['output'];
 };
 
+/** Jagex's Grand Exchange guide price on one day (via Weird Gloop). */
+export type GuidePricePoint = {
+  __typename?: 'GuidePricePoint';
+  price: Scalars['Float']['output'];
+  /** Unix seconds. */
+  timestamp: Scalars['Int']['output'];
+  /** Units traded that day as Jagex reports it. Null before Jagex published volumes. */
+  volume?: Maybe<Scalars['Float']['output']>;
+};
+
 export type GuideStep = {
   __typename?: 'GuideStep';
   estimated: Scalars['Boolean']['output'];
@@ -2176,6 +2436,20 @@ export type Query = {
   __typename?: 'Query';
   /** Agility unique tabs: courses, shortcuts and the Hallowed Sepulchre's reward shop. */
   agilityHub: AgilityHub;
+  /** Researched ban waves (chart markers) and documented price moves after bans. */
+  botMarketHistory: BotMarketHistory;
+  /**
+   * Grand Exchange Bot watch: items NPCs drop (COMBAT) or gathering activities produce (SKILLING)
+   * whose price has fallen over the lookback, with the signals that bots may be behind it. Prices
+   * are weekly averages of daily data.
+   */
+  botWatch: BotWatch;
+  /** Long-run signals for up to 60 items (two cached history requests per item). */
+  botWatchHistory: Array<BotHistorySignals>;
+  /** NPCs and gathering activities whose name contains the query (two characters or more). */
+  botWatchSearch: Array<BotWatchSourceRef>;
+  /** One NPC or gathering activity and its tradeable items. Null when the id is unknown. */
+  botWatchSource?: Maybe<BotWatchSourceDetail>;
   /** Construction unique tabs: Mahogany Homes, house milestones, and planks and servants. */
   constructionHub: ConstructionHub;
   /** Cooking unique tabs: stop-burn levels and healing food. */
@@ -2208,6 +2482,8 @@ export type Query = {
   hunterHub: HunterHub;
   /** One Grand Exchange item with latest and averaged prices. */
   item?: Maybe<Item>;
+  /** Jagex's guide price for one item, about weekly, back to 2015 (Weird Gloop). */
+  itemGuideHistory: Array<GuidePricePoint>;
   /** Grand Exchange items whose name contains the query. */
   itemSearch: Array<Item>;
   /** Price time series for one item. */
@@ -2242,6 +2518,61 @@ export type Query = {
   woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
   xpHistory: XpHistory;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryBotWatchArgs = {
+  confirmedOnly?: InputMaybe<Scalars['Boolean']['input']>;
+  kind?: InputMaybe<BotWatchKind>;
+  lookback?: InputMaybe<TrendLookback>;
+  minDailyVolume?: InputMaybe<Scalars['Int']['input']>;
+  minDecline?: InputMaybe<Scalars['Float']['input']>;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryBotWatchHistoryArgs = {
+  itemIds: Array<Scalars['Int']['input']>;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryBotWatchSearchArgs = {
+  limit?: InputMaybe<Scalars['Int']['input']>;
+  query: Scalars['String']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryBotWatchSourceArgs = {
+  id: Scalars['String']['input'];
+  kind: SourceKind;
+  lookback?: InputMaybe<TrendLookback>;
 };
 
 
@@ -2290,6 +2621,18 @@ export type QueryHiscoresArgs = {
  * Hiscores, prices and Wise Old Man are fetched live and cached.
  */
 export type QueryItemArgs = {
+  id: Scalars['Int']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryItemGuideHistoryArgs = {
   id: Scalars['Int']['input'];
 };
 
@@ -3158,6 +3501,11 @@ export type SnapshotInfo = {
   syncedAt: Scalars['String']['output'];
 };
 
+/** Where an item comes from: an NPC's drops, or a gathering activity (a creature, rock, tree, spot or target). */
+export type SourceKind =
+  | 'ACTIVITY'
+  | 'NPC';
+
 /** Dragon battleaxe special: flat + floor(sum of floor(level × drainPercent / 100) × sharePercent / 100). */
 export type StrengthBattleaxe = {
   __typename?: 'StrengthBattleaxe';
@@ -3500,6 +3848,13 @@ export type Tier = {
   sailing: Scalars['Int']['output'];
 };
 
+/** How far back the Bot watch compares this week's prices. */
+export type TrendLookback =
+  /** The week starting 30 days ago. */
+  | 'MONTH'
+  /** The week starting 90 days ago. */
+  | 'QUARTER';
+
 /** One wood a totem can be made of: one log, plus decorations of the same wood. */
 export type ValeTotem = {
   __typename?: 'ValeTotem';
@@ -3703,10 +4058,23 @@ export type ResolversTypes = ResolversObject<{
   Attention: Attention;
   Axe: ResolverTypeWrapper<Axe>;
   AxeGroup: AxeGroup;
+  BanWave: ResolverTypeWrapper<BanWave>;
   BirdhouseTier: ResolverTypeWrapper<BirdhouseTierModel>;
   Boat: ResolverTypeWrapper<Boat>;
   BoatPart: ResolverTypeWrapper<BoatPart>;
   Boolean: ResolverTypeWrapper<Scalars['Boolean']['output']>;
+  BotCaseStudy: ResolverTypeWrapper<BotCaseStudy>;
+  BotEvidence: ResolverTypeWrapper<BotEvidence>;
+  BotHistorySignals: ResolverTypeWrapper<BotHistorySignals>;
+  BotMarketHistory: ResolverTypeWrapper<BotMarketHistory>;
+  BotSignal: BotSignal;
+  BotWatch: ResolverTypeWrapper<BotWatch>;
+  BotWatchKind: BotWatchKind;
+  BotWatchRow: ResolverTypeWrapper<BotWatchRow>;
+  BotWatchSource: ResolverTypeWrapper<BotWatchSource>;
+  BotWatchSourceDetail: ResolverTypeWrapper<BotWatchSourceDetail>;
+  BotWatchSourceItem: ResolverTypeWrapper<BotWatchSourceItem>;
+  BotWatchSourceRef: ResolverTypeWrapper<BotWatchSourceRef>;
   CombatMethod: ResolverTypeWrapper<CombatMethod>;
   ConstructionContractReward: ResolverTypeWrapper<ConstructionContractReward>;
   ConstructionContractTier: ResolverTypeWrapper<ContractTierModel>;
@@ -3820,6 +4188,7 @@ export type ResolversTypes = ResolversObject<{
   GearRequirements: ResolverTypeWrapper<GearRequirements>;
   GearTab: ResolverTypeWrapper<GearTab>;
   Guide: ResolverTypeWrapper<Guide>;
+  GuidePricePoint: ResolverTypeWrapper<GuidePricePoint>;
   GuideStep: ResolverTypeWrapper<GuideStep>;
   GuildHunter: ResolverTypeWrapper<GuildHunter>;
   Hiscores: ResolverTypeWrapper<Hiscores>;
@@ -3943,6 +4312,7 @@ export type ResolversTypes = ResolversObject<{
   SmithingRange: ResolverTypeWrapper<SmithingRange>;
   SmithingSmithables: ResolverTypeWrapper<SmithingSmithables>;
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
+  SourceKind: SourceKind;
   StrengthBattleaxe: ResolverTypeWrapper<StrengthBattleaxe>;
   StrengthBoost: ResolverTypeWrapper<StrengthBoost>;
   StrengthEffect: ResolverTypeWrapper<StrengthEffect>;
@@ -3972,6 +4342,7 @@ export type ResolversTypes = ResolversObject<{
   ThievingSuccessCurve: ResolverTypeWrapper<ThievingSuccessCurve>;
   ThievingTarget: ResolverTypeWrapper<ThievingTarget>;
   Tier: ResolverTypeWrapper<Tier>;
+  TrendLookback: TrendLookback;
   ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
   ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
   ValeTotemReward: ResolverTypeWrapper<ValeTotemReward>;
@@ -3997,10 +4368,21 @@ export type ResolversParentTypes = ResolversObject<{
   AgilityShortcuts: AgilityShortcuts;
   ArmourPiece: ArmourPiece;
   Axe: Axe;
+  BanWave: BanWave;
   BirdhouseTier: BirdhouseTierModel;
   Boat: Boat;
   BoatPart: BoatPart;
   Boolean: Scalars['Boolean']['output'];
+  BotCaseStudy: BotCaseStudy;
+  BotEvidence: BotEvidence;
+  BotHistorySignals: BotHistorySignals;
+  BotMarketHistory: BotMarketHistory;
+  BotWatch: BotWatch;
+  BotWatchRow: BotWatchRow;
+  BotWatchSource: BotWatchSource;
+  BotWatchSourceDetail: BotWatchSourceDetail;
+  BotWatchSourceItem: BotWatchSourceItem;
+  BotWatchSourceRef: BotWatchSourceRef;
   CombatMethod: CombatMethod;
   ConstructionContractReward: ConstructionContractReward;
   ConstructionContractTier: ContractTierModel;
@@ -4107,6 +4489,7 @@ export type ResolversParentTypes = ResolversObject<{
   GearRequirements: GearRequirements;
   GearTab: GearTab;
   Guide: Guide;
+  GuidePricePoint: GuidePricePoint;
   GuideStep: GuideStep;
   GuildHunter: GuildHunter;
   Hiscores: Hiscores;
@@ -4353,6 +4736,13 @@ export type AxeResolvers<ContextType = Context, ParentType extends ResolversPare
   woodcuttingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
+export type BanWaveResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BanWave'] = ResolversParentTypes['BanWave']> = ResolversObject<{
+  date?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  sourceUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type BirdhouseTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BirdhouseTier'] = ResolversParentTypes['BirdhouseTier']> = ResolversObject<{
   craftingLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   craftingXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
@@ -4395,6 +4785,146 @@ export type BoatPartResolvers<ContextType = Context, ParentType extends Resolver
   next?: Resolver<Maybe<ResolversTypes['Tier']>, ParentType, ContextType>;
   source?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   upgradeAvailable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type BotCaseStudyResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotCaseStudy'] = ResolversParentTypes['BotCaseStudy']> = ResolversObject<{
+  activity?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  date?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  items?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  sourceKind?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  sourceUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  whatHappened?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type BotEvidenceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotEvidence'] = ResolversParentTypes['BotEvidence']> = ResolversObject<{
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  evidence?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  fallingItems?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  historical?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  itemNames?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  sourceDate?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  sourceUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['BotWatchSourceRef']>, ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type BotHistorySignalsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotHistorySignals'] = ResolversParentTypes['BotHistorySignals']> = ResolversObject<{
+  high?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  low?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  percentile?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  signals?: Resolver<Array<ResolversTypes['BotSignal']>, ParentType, ContextType>;
+  trend?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  volumeRatio?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type BotMarketHistoryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotMarketHistory'] = ResolversParentTypes['BotMarketHistory']> = ResolversObject<{
+  banWaves?: Resolver<Array<ResolversTypes['BanWave']>, ParentType, ContextType>;
+  caseStudies?: Resolver<Array<ResolversTypes['BotCaseStudy']>, ParentType, ContextType>;
+  patterns?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  writtenAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type BotWatchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatch'] = ResolversParentTypes['BotWatch']> = ResolversObject<{
+  baselineFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  evidence?: Resolver<Array<ResolversTypes['BotEvidence']>, ParentType, ContextType>;
+  evidenceWrittenAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['BotWatchKind'], ParentType, ContextType>;
+  lookback?: Resolver<ResolversTypes['TrendLookback'], ParentType, ContextType>;
+  recentFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rows?: Resolver<Array<ResolversTypes['BotWatchRow']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type BotWatchRowResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatchRow'] = ResolversParentTypes['BotWatchRow']> = ResolversObject<{
+  alchFloor?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  baselinePrice?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  change?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  dailyVolume?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  floorGap?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  price?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  shopFloor?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  shopFloorGap?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  shopFloorHard?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  shopFloorShop?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  signals?: Resolver<Array<ResolversTypes['BotSignal']>, ParentType, ContextType>;
+  sourceCount?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['BotWatchSource']>, ParentType, ContextType>;
+  volumeChange?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type BotWatchSourceResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatchSource'] = ResolversParentTypes['BotWatchSource']> = ResolversObject<{
+  botted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['SourceKind'], ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  slayerLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type BotWatchSourceDetailResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatchSourceDetail'] = ResolversParentTypes['BotWatchSourceDetail']> = ResolversObject<{
+  baselineFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  evidence?: Resolver<Array<ResolversTypes['BotEvidence']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  items?: Resolver<Array<ResolversTypes['BotWatchSourceItem']>, ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['SourceKind'], ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  lookback?: Resolver<ResolversTypes['TrendLookback'], ParentType, ContextType>;
+  members?: Resolver<Maybe<ResolversTypes['Boolean']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  recentFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  slayerLevel?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type BotWatchSourceItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatchSourceItem'] = ResolversParentTypes['BotWatchSourceItem']> = ResolversObject<{
+  alchFloor?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  baselinePrice?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  botted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  chance?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  change?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  dailyVolume?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  floorGap?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  gpPerAction?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  limit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  perAction?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  rarity?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  shopFloor?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  shopFloorGap?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  shopFloorHard?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  shopFloorShop?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  signals?: Resolver<Array<ResolversTypes['BotSignal']>, ParentType, ContextType>;
+  sourceCount?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  volumeChange?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type BotWatchSourceRefResolvers<ContextType = Context, ParentType extends ResolversParentTypes['BotWatchSourceRef'] = ResolversParentTypes['BotWatchSourceRef']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['SourceKind'], ParentType, ContextType>;
+  level?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  skill?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type CombatMethodResolvers<ContextType = Context, ParentType extends ResolversParentTypes['CombatMethod'] = ResolversParentTypes['CombatMethod']> = ResolversObject<{
@@ -5353,6 +5883,12 @@ export type GuideResolvers<ContextType = Context, ParentType extends ResolversPa
   writtenAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type GuidePricePointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GuidePricePoint'] = ResolversParentTypes['GuidePricePoint']> = ResolversObject<{
+  price?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  timestamp?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  volume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
 export type GuideStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['GuideStep'] = ResolversParentTypes['GuideStep']> = ResolversObject<{
   estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
   fromLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -5753,6 +6289,11 @@ export type PricePointResolvers<ContextType = Context, ParentType extends Resolv
 
 export type QueryResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Query'] = ResolversParentTypes['Query']> = ResolversObject<{
   agilityHub?: Resolver<ResolversTypes['AgilityHub'], ParentType, ContextType>;
+  botMarketHistory?: Resolver<ResolversTypes['BotMarketHistory'], ParentType, ContextType>;
+  botWatch?: Resolver<ResolversTypes['BotWatch'], ParentType, ContextType, RequireFields<QueryBotWatchArgs, 'confirmedOnly' | 'kind' | 'lookback' | 'minDailyVolume' | 'minDecline'>>;
+  botWatchHistory?: Resolver<Array<ResolversTypes['BotHistorySignals']>, ParentType, ContextType, RequireFields<QueryBotWatchHistoryArgs, 'itemIds'>>;
+  botWatchSearch?: Resolver<Array<ResolversTypes['BotWatchSourceRef']>, ParentType, ContextType, RequireFields<QueryBotWatchSearchArgs, 'limit' | 'query'>>;
+  botWatchSource?: Resolver<Maybe<ResolversTypes['BotWatchSourceDetail']>, ParentType, ContextType, RequireFields<QueryBotWatchSourceArgs, 'id' | 'kind' | 'lookback'>>;
   constructionHub?: Resolver<ResolversTypes['ConstructionHub'], ParentType, ContextType>;
   cookingHub?: Resolver<ResolversTypes['CookingHub'], ParentType, ContextType>;
   craftingHub?: Resolver<ResolversTypes['CraftingHub'], ParentType, ContextType>;
@@ -5769,6 +6310,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   hitpointsHub?: Resolver<ResolversTypes['HitpointsHub'], ParentType, ContextType>;
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
+  itemGuideHistory?: Resolver<Array<ResolversTypes['GuidePricePoint']>, ParentType, ContextType, RequireFields<QueryItemGuideHistoryArgs, 'id'>>;
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   magicHub?: Resolver<ResolversTypes['MagicHub'], ParentType, ContextType>;
@@ -6669,9 +7211,20 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   AgilityShortcuts?: AgilityShortcutsResolvers<ContextType>;
   ArmourPiece?: ArmourPieceResolvers<ContextType>;
   Axe?: AxeResolvers<ContextType>;
+  BanWave?: BanWaveResolvers<ContextType>;
   BirdhouseTier?: BirdhouseTierResolvers<ContextType>;
   Boat?: BoatResolvers<ContextType>;
   BoatPart?: BoatPartResolvers<ContextType>;
+  BotCaseStudy?: BotCaseStudyResolvers<ContextType>;
+  BotEvidence?: BotEvidenceResolvers<ContextType>;
+  BotHistorySignals?: BotHistorySignalsResolvers<ContextType>;
+  BotMarketHistory?: BotMarketHistoryResolvers<ContextType>;
+  BotWatch?: BotWatchResolvers<ContextType>;
+  BotWatchRow?: BotWatchRowResolvers<ContextType>;
+  BotWatchSource?: BotWatchSourceResolvers<ContextType>;
+  BotWatchSourceDetail?: BotWatchSourceDetailResolvers<ContextType>;
+  BotWatchSourceItem?: BotWatchSourceItemResolvers<ContextType>;
+  BotWatchSourceRef?: BotWatchSourceRefResolvers<ContextType>;
   CombatMethod?: CombatMethodResolvers<ContextType>;
   ConstructionContractReward?: ConstructionContractRewardResolvers<ContextType>;
   ConstructionContractTier?: ConstructionContractTierResolvers<ContextType>;
@@ -6777,6 +7330,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   GearRequirements?: GearRequirementsResolvers<ContextType>;
   GearTab?: GearTabResolvers<ContextType>;
   Guide?: GuideResolvers<ContextType>;
+  GuidePricePoint?: GuidePricePointResolvers<ContextType>;
   GuideStep?: GuideStepResolvers<ContextType>;
   GuildHunter?: GuildHunterResolvers<ContextType>;
   Hiscores?: HiscoresResolvers<ContextType>;

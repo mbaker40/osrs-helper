@@ -36,3 +36,10 @@ export function formatDate(iso: string): string {
   if (Number.isNaN(d.getTime())) return iso;
   return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' });
 }
+
+/** 0.123 → "12.3%"; signed: −0.2 → "−20.0%", 0.05 → "+5.0%". */
+export function formatPercent(fraction: number, signed = false): string {
+  const pct = Math.abs(fraction * 100).toFixed(1);
+  if (!signed || Number(pct) === 0) return `${pct}%`;
+  return `${fraction > 0 ? '+' : '−'}${pct}%`;
+}

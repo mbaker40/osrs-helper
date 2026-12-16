@@ -1,0 +1,174 @@
+{
+  "writtenAt": "2026-12-15",
+  "activities": [
+    {
+      "name": "Black chinchompa hunting",
+      "skill": "hunter",
+      "wikiPage": "Black chinchompa (Hunter)",
+      "itemIds": [
+        11959
+      ],
+      "evidence": "Names the Wilderness black chinchompa grounds as a bot-farming hotspot that emptied after Jagex's 2026 ban waves.",
+      "sourceUrl": "https://www.notebookcheck.net/Old-School-RuneScape-finally-feels-fair-again-as-Jagex-bans-6-2-Million-bots.1313053.0.html",
+      "sourceDate": "2026-06-02",
+      "estimated": true
+    },
+    {
+      "name": "Red chinchompa hunting",
+      "skill": "hunter",
+      "wikiPage": "Carnivorous chinchompa",
+      "itemIds": [
+        10034
+      ],
+      "evidence": "Jagex said macroing reports for red chinchompas stayed steady after its 2018 changes, and judged many to be hand-played gold farmers.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-integrity-changes-dragonfire?oldschool=1",
+      "sourceDate": "2018-07-05",
+      "estimated": false
+    },
+    {
+      "name": "Red chinchompa hunting",
+      "skill": "hunter",
+      "wikiPage": "Carnivorous chinchompa",
+      "itemIds": [
+        10034
+      ],
+      "evidence": "A Jagex dev blog said players hunting red chinchompas or chopping yew and magic trees are competing with bots.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Update:Dev_Blog:_Bots",
+      "sourceDate": "2014-02-25",
+      "estimated": false
+    },
+    {
+      "name": "Chinchompa hunting",
+      "skill": "hunter",
+      "wikiPage": "Chinchompa (Hunter)",
+      "itemIds": [
+        10033
+      ],
+      "evidence": "The Wiki says box traps were locked behind Eagles' Peak because chinchompas are frequently botted.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Game_Integrity_updates",
+      "sourceDate": null,
+      "estimated": true
+    },
+    {
+      "name": "Master Farmer pickpocketing",
+      "skill": "thieving",
+      "wikiPage": "Master Farmer",
+      "itemIds": [
+        5291,
+        5292,
+        5293,
+        5294,
+        5295,
+        5296,
+        5297,
+        5298,
+        5299,
+        5300,
+        5301,
+        5302,
+        5303,
+        5304
+      ],
+      "evidence": "Jagex made Master Farmers' herb seed drops scale with Farming level to stop bots pickpocketing them on very low-stat accounts.",
+      "sourceUrl": "https://secure.runescape.com/m=news/fishing-skill-boss-and-easter-event?oldschool=1",
+      "sourceDate": "2021-03-24",
+      "estimated": false
+    },
+    {
+      "name": "Yew woodcutting",
+      "skill": "woodcutting",
+      "wikiPage": "Yew tree",
+      "itemIds": [
+        1515
+      ],
+      "evidence": "The Wiki's free-to-play yew guide warns that bots crowd yew spots and advises picking low-bot worlds.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cutting_yew_logs_(free-to-play)",
+      "sourceDate": null,
+      "estimated": true
+    },
+    {
+      "name": "Yew and magic woodcutting",
+      "skill": "woodcutting",
+      "wikiPage": "Magic tree",
+      "itemIds": [
+        1513,
+        1515
+      ],
+      "evidence": "A Jagex dev blog said players hunting red chinchompas or chopping yew and magic trees are competing with bots.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Update:Dev_Blog:_Bots",
+      "sourceDate": "2014-02-25",
+      "estimated": false
+    },
+    {
+      "name": "Free-to-play woodcutting",
+      "skill": "woodcutting",
+      "wikiPage": null,
+      "itemIds": [
+        1521,
+        1519,
+        1515
+      ],
+      "evidence": "Mod Ash, quoted on the Wiki, lists oak, willow and yew logs among items commonly botted in free-to-play, so new accounts cannot sell them.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Account",
+      "sourceDate": "2018-10-17",
+      "estimated": false
+    },
+    {
+      "name": "Free-to-play fishing",
+      "skill": "fishing",
+      "wikiPage": null,
+      "itemIds": [
+        317,
+        321,
+        377
+      ],
+      "evidence": "Mod Ash, quoted on the Wiki, lists shrimps, anchovies and lobsters among items commonly botted in free-to-play, so new accounts cannot sell them.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Account",
+      "sourceDate": "2018-10-17",
+      "estimated": false
+    },
+    {
+      "name": "Shark fishing",
+      "skill": "fishing",
+      "wikiPage": null,
+      "itemIds": [
+        383
+      ],
+      "evidence": "Jagex said its 2014 anti-bot action brought prices back to healthy levels, naming sharks returning to 1k gp each.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Update:Free_to_play_and_Old_School",
+      "sourceDate": "2014-05-15",
+      "estimated": false
+    },
+    {
+      "name": "Free-to-play mining",
+      "skill": "mining",
+      "wikiPage": null,
+      "itemIds": [
+        436,
+        438,
+        440,
+        442,
+        444,
+        453,
+        447,
+        449
+      ],
+      "evidence": "Mod Ash, quoted on the Wiki, lists most ores among items commonly botted in free-to-play, so new accounts cannot sell them.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Account",
+      "sourceDate": "2018-10-17",
+      "estimated": false
+    },
+    {
+      "name": "Runite mining",
+      "skill": "mining",
+      "wikiPage": "Runite rocks",
+      "itemIds": [
+        451
+      ],
+      "evidence": "The Wiki says mining runite at popular rocks means competing with players and bots.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Runite_rocks",
+      "sourceDate": null,
+      "estimated": true
+    }
+  ]
+}

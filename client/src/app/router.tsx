@@ -22,6 +22,8 @@ const QuestsPage = page(() => import('../pages/QuestsPage'), 'QuestsPage');
 const ActivitiesPage = page(() => import('../pages/ActivitiesPage'), 'ActivitiesPage');
 const SkillHubPage = page(() => import('../hubs/SkillHubPage'), 'SkillHubPage');
 const GePage = page(() => import('../pages/GePage'), 'GePage');
+const BotWatchPage = page(() => import('../pages/BotWatchPage'), 'BotWatchPage');
+const BotWatchSourcePage = page(() => import('../pages/BotWatchSourcePage'), 'BotWatchSourcePage');
 const GeItemPage = page(() => import('../pages/GeItemPage'), 'GeItemPage');
 const SettingsPage = page(() => import('../pages/SettingsPage'), 'SettingsPage');
 
@@ -41,6 +43,8 @@ export const router = createBrowserRouter([
           { path: 'player/activities', element: <ActivitiesPage /> },
           { path: 'skills/:skillId/:tab?', element: <SkillHubPage /> },
           { path: 'ge', element: <GePage /> },
+          { path: 'ge/bot-watch', element: <BotWatchPage /> },
+          { path: 'ge/bot-watch/:kind/:id', element: <BotWatchSourcePage /> },
           { path: 'ge/item/:itemId', element: <GeItemPage /> },
           { path: 'settings', element: <SettingsPage /> },
           { path: '*', element: <NotFoundPage /> },

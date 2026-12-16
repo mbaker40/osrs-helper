@@ -123,6 +123,7 @@ describe('PricesSource (v2)', () => {
       members: true,
       limit: 70,
       highAlch: 72000,
+      value: 120001,
       icon: 'Abyssal whip.png',
     });
     expect(await src.item(4178)).toMatchObject({

@@ -67,6 +67,16 @@ export interface RecentItem {
 }
 export const MAX_RECENT_ITEMS = 12;
 
+/** An NPC or gathering activity starred on the Bot watch, in `Profile.watchlist`. */
+export interface WatchedSource {
+  kind: 'NPC' | 'ACTIVITY';
+  /** Wiki page name, the id the `botWatchSource` query takes. */
+  id: string;
+  name: string;
+}
+export const MAX_WATCHED_SOURCES = 50;
+const WATCH_KINDS: readonly WatchedSource['kind'][] = ['NPC', 'ACTIVITY'];
+
 export interface Profile {
   id: string;
   username: string;
@@ -95,6 +105,8 @@ export interface Profile {
   };
   /** Recently viewed Grand Exchange items, newest first. Optional: saves from before it lack it. */
   recentItems?: RecentItem[];
+  /** Starred Bot watch sources, in the order they were starred. Optional: older saves lack it. */
+  watchlist?: WatchedSource[];
 }
 
 export interface SavedState {
@@ -168,6 +180,7 @@ export function emptyProfile(id: string = newId()): Profile {
     done: {},
     sailing: { account: { ...EMPTY_ACCOUNT }, lookahead: 10 },
     recentItems: [],
+    watchlist: [],
   };
 }
 
@@ -182,6 +195,23 @@ function normalizeRecentItems(raw: unknown): RecentItem[] {
     seen.add(id);
     out.push({ id, name: v.name });
     if (out.length === MAX_RECENT_ITEMS) break;
+  }
+  return out;
+}
+
+function normalizeWatchlist(raw: unknown): WatchedSource[] {
+  if (!Array.isArray(raw)) return [];
+  const seen = new Set<string>();
+  const out: WatchedSource[] = [];
+  for (const v of raw) {
+    if (!isObject(v) || typeof v.id !== 'string' || !v.id || typeof v.name !== 'string') continue;
+    const kind = v.kind as WatchedSource['kind'];
+    if (!WATCH_KINDS.includes(kind)) continue;
+    const key = `${kind}:${v.id}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ kind, id: v.id, name: v.name });
+    if (out.length === MAX_WATCHED_SOURCES) break;
   }
   return out;
 }
@@ -260,6 +290,7 @@ function normalizeProfileShape(raw: unknown, id: string): Profile {
       lookahead: typeof sailing.lookahead === 'number' ? sailing.lookahead : 10,
     },
     recentItems: normalizeRecentItems(r.recentItems),
+    watchlist: normalizeWatchlist(r.watchlist),
   };
 }
 
@@ -497,6 +528,23 @@ export function addRecentItem(item: RecentItem) {
       ...(p.recentItems ?? []).filter((r) => r.id !== item.id),
     ].slice(0, MAX_RECENT_ITEMS),
   }));
+}
+
+export const isWatched = (p: Profile, kind: WatchedSource['kind'], id: string) =>
+  (p.watchlist ?? []).some((w) => w.kind === kind && w.id === id);
+
+/** Stars or unstars a Bot watch source for the active profile. */
+export function setWatched(source: WatchedSource, on: boolean) {
+  updateProfile((p) => {
+    const rest = (p.watchlist ?? []).filter((w) => !(w.kind === source.kind && w.id === source.id));
+    return {
+      watchlist: on
+        ? [...rest, { kind: source.kind, id: source.id, name: source.name }].slice(
+            -MAX_WATCHED_SOURCES,
+          )
+        : rest,
+    };
+  });
 }
 
 export function clearRecentItems() {

@@ -58,6 +58,12 @@ import {
   type HubConfig,
   type MethodsSnapshot,
   type MoneyMakersSnapshot,
+  type NpcDropsSnapshot,
+  type SkillingSnapshot,
+  type BottedActivitiesSnapshot,
+  type BotMarketHistorySnapshot,
+  type ShopFloorsSnapshot,
+  type BottedNpcsSnapshot,
   type HunterAreasSnapshot,
   type HunterBirdhousesSnapshot,
   type HunterRumoursSnapshot,
@@ -238,6 +244,36 @@ export function loadStrengthMaxHit(): StrengthMaxHitSnapshot | null {
 }
 
 /** Shared by the Strength, Ranged and Magic hubs. */
+/** Tradeable combat drops per NPC, written by `pnpm sync:drops`. */
+export function loadNpcDrops(): NpcDropsSnapshot | null {
+  return read<NpcDropsSnapshot>('shared/drops.json');
+}
+
+/** Researched list of botted NPCs (editorial; never written by a sync). */
+export function loadBottedNpcs(): BottedNpcsSnapshot | null {
+  return read<BottedNpcsSnapshot>('ge/botted-npcs.json');
+}
+
+/** Gathering-skill activities and products, written by `pnpm sync:drops`. */
+export function loadSkilling(): SkillingSnapshot | null {
+  return read<SkillingSnapshot>('shared/skilling.json');
+}
+
+/** Researched list of botted gathering activities (editorial; never written by a sync). */
+export function loadBottedActivities(): BottedActivitiesSnapshot | null {
+  return read<BottedActivitiesSnapshot>('ge/botted-activities.json');
+}
+
+/** Researched ban waves and price case studies (editorial; never written by a sync). */
+export function loadBotMarketHistory(): BotMarketHistorySnapshot | null {
+  return read<BotMarketHistorySnapshot>('ge/bot-market-history.json');
+}
+
+/** Shop buy prices per item, written by `pnpm sync:drops`. */
+export function loadShopFloors(): ShopFloorsSnapshot | null {
+  return read<ShopFloorsSnapshot>('shared/shops.json');
+}
+
 export function loadGear(): GearSnapshot | null {
   return read<GearSnapshot>('shared/gear.json');
 }
@@ -721,6 +757,18 @@ export function listSnapshots(): SnapshotInfo[] {
   const money = read<MoneyMakersSnapshot>('shared/moneymakers.json');
   if (money)
     out.push({ name: 'shared/moneymakers', syncedAt: money.syncedAt, rows: money.guides.length });
+  const drops = loadNpcDrops();
+  if (drops) out.push({ name: 'shared/drops', syncedAt: drops.syncedAt, rows: drops.drops.length });
+  const skilling = loadSkilling();
+  if (skilling)
+    out.push({
+      name: 'shared/skilling',
+      syncedAt: skilling.syncedAt,
+      rows: skilling.products.length,
+    });
+  const shops = loadShopFloors();
+  if (shops)
+    out.push({ name: 'shared/shops', syncedAt: shops.syncedAt, rows: shops.floors.length });
   const gear = loadGear();
   if (gear) out.push({ name: 'shared/gear', syncedAt: gear.syncedAt, rows: gear.items.length });
   return out;

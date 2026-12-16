@@ -12,6 +12,8 @@ export interface MappingItem {
   /** Grand Exchange buy limit per 4 hours. */
   limit: number | null;
   highAlch: number | null;
+  /** Shop value in coins (high alchemy is 60% of it). Optional: older fixtures lack it. */
+  value?: number | null;
   /** Wiki image file name. */
   icon: string | null;
 }
@@ -49,6 +51,8 @@ export interface MarketItem {
   /** Bought plus sold in the last full hour; 0 when none were. Null when that is not known. */
   volume: number | null;
 }
+
+export const DAY_SECONDS = 86_400;
 
 export type Lookback = 'SIX_HOURS' | 'DAY' | 'WEEK' | 'MONTH' | 'YEAR';
 export type Window = '5m' | '1h';
@@ -102,6 +106,7 @@ export function parseMapping(raw: unknown): MappingItem[] {
       members: row.members === true,
       limit: numOrNull(row.limit),
       highAlch: numOrNull(row.highalch),
+      value: numOrNull(row.value),
       icon: strOrNull(row.icon),
     });
   }
@@ -182,6 +187,9 @@ export class PricesSource {
   private latest = new TtlCache<Map<number, LatestEntry>>(60_000);
   private averages = new TtlCache<Map<number, PriceAverage>>(60_000);
   private timeseries = new TtlCache<PricePoint[]>(5 * 60_000);
+  /** A year of daily points changes once a day; long-run signals read many of them. */
+  private yearly = new TtlCache<PricePoint[]>(6 * 60 * 60_000);
+  private days = new TtlCache<Map<number, PriceAverage>>(30 * DAY_SECONDS * 1000);
 
   constructor(private fetchImpl: Fetch = fetch) {}
 
@@ -291,6 +299,19 @@ export class PricesSource {
     }
   }
 
+  /**
+   * Every item's average over the 24 hours starting at `dayStart` (unix seconds, a multiple of
+   * 86400). A day that has ended never changes, so it is kept for a month. Items that did not
+   * trade that day are missing. Throws when the API is down.
+   */
+  async daily(dayStart: number): Promise<Map<number, PriceAverage>> {
+    if (!Number.isInteger(dayStart) || dayStart % DAY_SECONDS !== 0)
+      throw new Error(`daily(): ${dayStart} is not the start of a UTC day`);
+    return this.days.get(String(dayStart), async () =>
+      parseAverages(await getJson(this.fetchImpl, `${PRICES_API}/24h?timestamp=${dayStart}`)),
+    );
+  }
+
   /** Price history for one item, oldest first. */
   async series(id: number, lookback: Lookback = 'DAY'): Promise<PricePoint[]> {
     if (!Number.isInteger(id) || id < 0) {
@@ -299,8 +320,9 @@ export class PricesSource {
       });
     }
     const param = LOOKBACK_PARAM[lookback];
+    const cache = lookback === 'YEAR' ? this.yearly : this.timeseries;
     try {
-      return await this.timeseries.get(`${id}:${param}`, async () =>
+      return await cache.get(`${id}:${param}`, async () =>
         parseSeries(
           await getJson(this.fetchImpl, `${PRICES_API}/timeseries?lookback=${param}&id=${id}`),
         ),

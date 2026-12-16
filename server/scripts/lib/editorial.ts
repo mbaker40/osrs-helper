@@ -4,6 +4,10 @@
  */
 import {
   SKILL_IDS,
+  type BottedActivitiesSnapshot,
+  type BotMarketHistorySnapshot,
+  type BottedNpcsSnapshot,
+  GATHERING_SKILLS,
   type CombatMethod,
   type GuideSnapshot,
   type GuideStep,
@@ -132,5 +136,121 @@ export function validateMethods(snapshot: MethodsSnapshot, skill: SkillId): stri
       errors.push(`${where}: attention must be one of ${ATTENTION.join(', ')}`);
     checkRates(where, m, errors);
   });
+  return errors;
+}
+
+export const MAX_EVIDENCE_WORDS = 30;
+
+/**
+ * Checks ge/botted-npcs.json. `npcPages` is the set of NPC pages in the drops snapshot; an NPC
+ * that drops nothing tradeable would never show on the Bot watch page, so it is an error.
+ */
+export function validateBottedNpcs(snap: BottedNpcsSnapshot, npcPages: Set<string>): string[] {
+  const errors: string[] = [];
+  if (!isDate(snap.writtenAt)) errors.push('writtenAt must be an ISO date');
+  if (!Array.isArray(snap.npcs) || snap.npcs.length === 0) return [...errors, 'npcs is empty'];
+  const seen = new Set<string>();
+  for (const [i, n] of snap.npcs.entries()) {
+    const where = `npcs[${i}] ${n.wikiPage}`;
+    if (typeof n.wikiPage !== 'string' || !n.wikiPage.trim())
+      errors.push(`${where}: wikiPage is empty`);
+    else if (npcPages.size && !npcPages.has(n.wikiPage))
+      errors.push(`${where}: not an NPC in shared/drops.json (check the wiki page name)`);
+    if (seen.has(n.wikiPage)) errors.push(`${where}: listed twice`);
+    seen.add(n.wikiPage);
+    if (typeof n.evidence !== 'string' || !n.evidence.trim())
+      errors.push(`${where}: evidence is empty`);
+    else if (words(n.evidence) > MAX_EVIDENCE_WORDS)
+      errors.push(`${where}: evidence is over ${MAX_EVIDENCE_WORDS} words`);
+    if (!isUrl(n.sourceUrl)) errors.push(`${where}: sourceUrl must be an https URL`);
+    if (n.sourceDate !== null && !/^\d{4}-\d{2}-\d{2}$/.test(String(n.sourceDate)))
+      errors.push(`${where}: sourceDate must be YYYY-MM-DD or null`);
+    if (typeof n.estimated !== 'boolean') errors.push(`${where}: estimated must be true or false`);
+  }
+  return errors;
+}
+
+/**
+ * Checks ge/botted-activities.json against shared/skilling.json: `activities` maps each activity
+ * page to its skill, `products` holds every "page\u0000itemId" and `itemIds` every product id.
+ */
+export function validateBottedActivities(
+  snap: BottedActivitiesSnapshot,
+  skilling: { activities: Map<string, string>; itemIds: Set<number> } | null,
+): string[] {
+  const errors: string[] = [];
+  if (!isDate(snap.writtenAt)) errors.push('writtenAt must be an ISO date');
+  if (!Array.isArray(snap.activities) || snap.activities.length === 0)
+    return [...errors, 'activities is empty'];
+  for (const [i, a] of snap.activities.entries()) {
+    const where = `activities[${i}] ${a.name}`;
+    if (typeof a.name !== 'string' || !a.name.trim()) errors.push(`${where}: name is empty`);
+    if (!(GATHERING_SKILLS as readonly string[]).includes(a.skill))
+      errors.push(`${where}: skill must be one of ${GATHERING_SKILLS.join(', ')}`);
+    if (a.wikiPage !== null && (typeof a.wikiPage !== 'string' || !a.wikiPage.trim()))
+      errors.push(`${where}: wikiPage must be a page name or null`);
+    else if (a.wikiPage && skilling) {
+      const skill = skilling.activities.get(a.wikiPage);
+      if (!skill) errors.push(`${where}: ${a.wikiPage} is not an activity in shared/skilling.json`);
+      else if (skill !== a.skill) errors.push(`${where}: ${a.wikiPage} is a ${skill} activity`);
+    }
+    if (!Array.isArray(a.itemIds) || a.itemIds.length === 0)
+      errors.push(`${where}: itemIds is empty`);
+    else if (skilling)
+      for (const id of a.itemIds)
+        if (!skilling.itemIds.has(id))
+          errors.push(`${where}: item ${id} is not a skilling product`);
+    if (typeof a.evidence !== 'string' || !a.evidence.trim())
+      errors.push(`${where}: evidence is empty`);
+    else if (words(a.evidence) > MAX_EVIDENCE_WORDS)
+      errors.push(`${where}: evidence is over ${MAX_EVIDENCE_WORDS} words`);
+    if (!isUrl(a.sourceUrl)) errors.push(`${where}: sourceUrl must be an https URL`);
+    if (a.sourceDate !== null && !/^\d{4}-\d{2}-\d{2}$/.test(String(a.sourceDate)))
+      errors.push(`${where}: sourceDate must be YYYY-MM-DD or null`);
+    if (typeof a.estimated !== 'boolean') errors.push(`${where}: estimated must be true or false`);
+  }
+  return errors;
+}
+
+const MAX_CASE_WORDS = 60;
+
+/** Checks ge/bot-market-history.json: sourced, dated ban waves and case studies. */
+export function validateBotMarketHistory(snap: BotMarketHistorySnapshot): string[] {
+  const errors: string[] = [];
+  if (!isDate(snap.writtenAt)) errors.push('writtenAt must be an ISO date');
+  if (!Array.isArray(snap.banWaves)) errors.push('banWaves must be a list');
+  if (!Array.isArray(snap.caseStudies)) errors.push('caseStudies must be a list');
+  if (!Array.isArray(snap.patterns)) errors.push('patterns must be a list');
+  if (errors.length) return errors;
+  for (const [i, w] of snap.banWaves.entries()) {
+    const where = `banWaves[${i}] ${w.title}`;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(w.date)))
+      errors.push(`${where}: date must be YYYY-MM-DD`);
+    if (typeof w.title !== 'string' || !w.title.trim()) errors.push(`${where}: title is empty`);
+    else if (words(w.title) > 8) errors.push(`${where}: title is over 8 words`);
+    if (!isUrl(w.sourceUrl)) errors.push(`${where}: sourceUrl must be an https URL`);
+    if (typeof w.estimated !== 'boolean') errors.push(`${where}: estimated must be true or false`);
+  }
+  for (const [i, c] of snap.caseStudies.entries()) {
+    const where = `caseStudies[${i}] ${c.title}`;
+    if (typeof c.title !== 'string' || !c.title.trim()) errors.push(`${where}: title is empty`);
+    if (!/^\d{4}-\d{2}(-\d{2})?$/.test(String(c.date)))
+      errors.push(`${where}: date must be YYYY-MM-DD or YYYY-MM`);
+    if (!Array.isArray(c.items) || c.items.some((x) => typeof x !== 'string' || !x.trim()))
+      errors.push(`${where}: items must be item names`);
+    if (c.activity !== null && typeof c.activity !== 'string')
+      errors.push(`${where}: activity must be a name or null`);
+    if (typeof c.whatHappened !== 'string' || !c.whatHappened.trim())
+      errors.push(`${where}: whatHappened is empty`);
+    else if (words(c.whatHappened) > MAX_CASE_WORDS)
+      errors.push(`${where}: whatHappened is over ${MAX_CASE_WORDS} words`);
+    if (!isUrl(c.sourceUrl)) errors.push(`${where}: sourceUrl must be an https URL`);
+    if (!['reddit', 'news', 'jagex', 'wiki', 'forum'].includes(c.sourceKind))
+      errors.push(`${where}: sourceKind must be reddit, news, jagex, wiki or forum`);
+    if (typeof c.estimated !== 'boolean') errors.push(`${where}: estimated must be true or false`);
+  }
+  for (const [i, p] of snap.patterns.entries())
+    if (typeof p !== 'string' || !p.trim() || words(p) > 40)
+      errors.push(`patterns[${i}]: must be one sentence of 40 words or fewer`);
   return errors;
 }

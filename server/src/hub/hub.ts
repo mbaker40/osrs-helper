@@ -14,6 +14,12 @@ import type {
   MethodsSnapshot,
   MoneyMakerRow,
   MoneyMakersSnapshot,
+  NpcDropsSnapshot,
+  BottedNpcsSnapshot,
+  SkillingSnapshot,
+  BottedActivitiesSnapshot,
+  BotMarketHistorySnapshot,
+  ShopFloorsSnapshot,
   QuestSnapshotRow,
   QuestsSnapshot,
   RunecraftPouchesSnapshot,
@@ -95,6 +101,12 @@ export interface SnapshotLoaders {
   loadQuests(): MaybePromise<QuestsSnapshot | null>;
   loadDiaries(): MaybePromise<DiariesSnapshot | null>;
   loadMoneyMakers(): MaybePromise<MoneyMakersSnapshot | null>;
+  loadNpcDrops(): MaybePromise<NpcDropsSnapshot | null>;
+  loadBottedNpcs(): MaybePromise<BottedNpcsSnapshot | null>;
+  loadSkilling(): MaybePromise<SkillingSnapshot | null>;
+  loadBottedActivities(): MaybePromise<BottedActivitiesSnapshot | null>;
+  loadBotMarketHistory(): MaybePromise<BotMarketHistorySnapshot | null>;
+  loadShopFloors(): MaybePromise<ShopFloorsSnapshot | null>;
   loadDefenceArmour(): MaybePromise<DefenceArmourSnapshot | null>;
   loadDefenceMilestones(): MaybePromise<DefenceMilestonesSnapshot | null>;
   loadRunecraftRunes(): MaybePromise<RunecraftRunesSnapshot | null>;
@@ -435,6 +447,10 @@ export const DATA_SOURCES: DataSource[] = [
     url: 'https://oldschool.runescape.wiki/w/RuneScape:Real-time_Prices',
   },
   { label: 'Wise Old Man (efficiency rates and XP history)', url: 'https://wiseoldman.net/' },
+  {
+    label: 'Weird Gloop exchange API (Grand Exchange guide-price history)',
+    url: 'https://api.weirdgloop.org/#/exchange',
+  },
 ];
 
 export const DATA_NOTES: string[] = [

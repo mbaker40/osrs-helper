@@ -1,9 +1,10 @@
-import { NavLink } from 'react-router';
+import { Link, NavLink, useLocation } from 'react-router';
 import { Skeleton } from '@mantine/core';
 import { ErrorState, describeLoadError, SkillIcon } from '../components';
 import { useActiveProfile } from '../state/store';
 import {
   GE_SECTION,
+  isCurrentPage,
   PLAYER_SECTION,
   SKILL_CATEGORIES,
   skillPath,
@@ -14,6 +15,7 @@ import { useSkills } from './useSkills';
 import classes from './Sidebar.module.css';
 
 function PageSection({ section }: { section: NavSection }) {
+  const { pathname } = useLocation();
   const id = `nav-${section.title.toLowerCase().replace(/\W+/g, '-')}`;
   return (
     <div className={classes.section}>
@@ -23,9 +25,13 @@ function PageSection({ section }: { section: NavSection }) {
       <ul className={classes.list} aria-labelledby={id}>
         {section.pages.map((p) => (
           <li key={p.to}>
-            <NavLink to={p.to} end={p.end} className={classes.item}>
+            <Link
+              to={p.to}
+              className={classes.item}
+              aria-current={isCurrentPage(p, pathname) ? 'page' : undefined}
+            >
               <span className={classes.label}>{p.label}</span>
-            </NavLink>
+            </Link>
           </li>
         ))}
       </ul>
