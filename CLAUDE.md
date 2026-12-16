@@ -27,10 +27,10 @@ pnpm sync:firemaking           # refresh Firemaking's Wintertodt, Shades of Mort
 pnpm sync:construction         # refresh Construction's Mahogany Homes, House milestones and Planks and servants tabs
 pnpm sync:strength             # refresh Strength's Max hit tab
 pnpm sync:gear                 # refresh the gear tab shared by Strength, Ranged and Magic
-pnpm sync:ranged               # refresh Ranged's Ammunition tabs
+pnpm sync:ranged               # refresh Ranged's Ammunition tab
 pnpm sync:prayer               # refresh Prayer's Bones and altars, Prayers and Ensouled heads tabs
 pnpm sync:magic                # refresh Magic's Spells and High alchemy tabs
-pnpm sync:hitpoints            # refresh Hitpoints's Combat XP planner and Healing and regeneration tabs
+pnpm sync:hitpoints            # refresh Hitpoints' Combat XP planner and Healing and regeneration tabs
 pnpm sync:slayer               # refresh Slayer's Masters and tasks, Rewards and Points planner tabs
 pnpm sync:crafting             # refresh Crafting's Jewellery, Hides and leather and Gems tabs
 pnpm sync:fletching            # refresh Fletching's Bows, Projectiles and Vale Totems tabs
