@@ -17,6 +17,7 @@ function page<M, K extends keyof M>(load: () => Promise<M>, name: K) {
 }
 
 const OverviewPage = page(() => import('../pages/OverviewPage'), 'OverviewPage');
+const WhatNextPage = page(() => import('../pages/WhatNextPage'), 'WhatNextPage');
 const PathToMaxPage = page(() => import('../pages/PathToMaxPage'), 'PathToMaxPage');
 const QuestsPage = page(() => import('../pages/QuestsPage'), 'QuestsPage');
 const ActivitiesPage = page(() => import('../pages/ActivitiesPage'), 'ActivitiesPage');
@@ -38,6 +39,7 @@ export const router = createBrowserRouter([
         errorElement: <RouteError />,
         children: [
           { index: true, element: <OverviewPage /> },
+          { path: 'player/next/:tab?', element: <WhatNextPage /> },
           { path: 'player/max', element: <PathToMaxPage /> },
           { path: 'player/quests', element: <QuestsPage /> },
           { path: 'player/activities', element: <ActivitiesPage /> },

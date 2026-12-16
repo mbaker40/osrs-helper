@@ -1,0 +1,123 @@
+/* What next page. Tokens only. */
+.panel {
+  padding-top: var(--space-24);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-8) var(--space-16);
+}
+.controlLabel {
+  font-weight: 600;
+}
+
+/* The top pick: one emphasised panel per tab section. */
+.pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+}
+@media (min-width: 640px) {
+  .pick {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+}
+.pickHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+.pickSkill {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-heading-2);
+}
+.pickMethod {
+  margin: var(--space-4) 0 0;
+  font-size: var(--type-body-size);
+  font-weight: 600;
+  color: var(--color-text);
+}
+.figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-8) var(--space-16);
+  margin: 0;
+}
+@media (min-width: 640px) {
+  .figures {
+    grid-template-columns: repeat(2, minmax(112px, auto));
+    text-align: right;
+  }
+}
+.figures dt {
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+.figures dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Run cards. */
+.runs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+}
+@media (min-width: 768px) {
+  .runs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.runBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+.runActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-8);
+}
+.runSelect {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+.countdown {
+  font-family: var(--font-pixel);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-lh);
+  color: var(--color-accent);
+}
+
+.runState {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.runState[data-state='ready'] {
+  color: var(--color-success-emphasis);
+}
+.runState[data-state='growing'] {
+  color: var(--color-info-emphasis);
+}
+.runState[data-state='idle'] {
+  color: var(--color-text-muted);
+}

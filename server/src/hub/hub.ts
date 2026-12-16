@@ -270,6 +270,11 @@ const ATTENTION: Record<CombatMethod['attention'], Attention> = {
   high: 'HIGH',
 };
 
+export const toCombatMethod = (m: CombatMethod): CombatMethodModel => ({
+  ...m,
+  attention: ATTENTION[m.attention] ?? 'MEDIUM',
+});
+
 const toAction = (a: SkillAction): SkillActionModel => ({
   id: a.id,
   name: a.name,
@@ -300,12 +305,12 @@ const toDiary = (d: DiaryTierRow): DiaryTierModel => ({
   questReqs: d.questReqs,
 });
 
-const toMoneyMaker = ({ wikiPage, ...m }: MoneyMakerRow): MoneyMakerModel => ({
+export const toMoneyMaker = ({ wikiPage, ...m }: MoneyMakerRow): MoneyMakerModel => ({
   ...m,
   wikiUrl: wikiUrl(wikiPage),
 });
 
-const toGuide = (g: GuideSnapshot): GuideModel => ({
+export const toGuide = (g: GuideSnapshot): GuideModel => ({
   writtenAt: g.writtenAt,
   fast: g.tracks.fast ?? [],
   afk: g.tracks.afk ?? [],
@@ -327,7 +332,7 @@ export function requireSkill(id: string): SkillDef {
   return def;
 }
 
-const info = (def: SkillDef, hasHub: boolean): SkillInfo => ({
+export const info = (def: SkillDef, hasHub: boolean): SkillInfo => ({
   id: def.id,
   name: def.name,
   category: def.category,
@@ -409,10 +414,7 @@ export async function buildSkillHub(skillId: string, loaders: SnapshotLoaders): 
     wikiTrainingUrl: wikiUrl(trainingPage),
     actions: (actionRows?.actions ?? []).map(toAction),
     guide: guide ? toGuide(guide) : null,
-    combatMethods: (methods?.methods ?? []).map((m) => ({
-      ...m,
-      attention: ATTENTION[m.attention] ?? 'MEDIUM',
-    })),
+    combatMethods: (methods?.methods ?? []).map(toCombatMethod),
     quests: hubQuests.map(toQuest),
     diaries: hubDiaries.map(toDiary),
     moneyMakers: hubMakers.map(toMoneyMaker),

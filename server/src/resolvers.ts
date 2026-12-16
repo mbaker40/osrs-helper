@@ -10,6 +10,7 @@ import {
 } from './hub/hub.js';
 import { BOT_WATCH_DATA_INFO, botWatch, botWatchSource, searchSources } from './ge/botWatch.js';
 import { botWatchHistory } from './ge/history.js';
+import { buildPlanner } from './hub/planner.js';
 import { GEAR_DATA_INFO, gearFor } from './hub/gear.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
@@ -55,6 +56,7 @@ export const resolvers: Resolvers = {
     skillHub: (_p, { skill }, ctx) => buildSkillHub(skill, ctx.snapshots),
     quests: (_p, _a, ctx) => allQuests(ctx.snapshots),
     diaries: (_p, _a, ctx) => allDiaries(ctx.snapshots),
+    planner: (_p, _a, ctx) => buildPlanner(ctx.snapshots),
     efficiencyRates: (_p, { accountType }, ctx) =>
       ctx.sources.wom.efficiencyRates(accountType ?? 'MAIN'),
     xpHistory: (_p, { username, skill, period }, ctx) =>

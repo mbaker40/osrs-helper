@@ -102,5 +102,8 @@ An unranked Hiscores row means the level is unknown, not level 1.
 - NodeNext modules: relative imports need a `.js` suffix.
 - `server/src/schema.graphql` is the source of truth; resolver and client types are generated.
 - Sailing's Boats, Crew and Shopping tabs are backed by `server/src/skills/sailing/`.
+- The What next page (`/player/next`) reads the `planner` query (`server/src/hub/planner.ts`) and
+  ranks it in `client/src/lib/whatNext.ts`. Run ids (`herb`, `birdhouse`, …) key saved timers in
+  `profile.runs`: never rename one.
 - `server/src/httpServer.ts` serves `/graphql` and, when `client/dist` exists, the built client
   from the same origin. Railway (Railpack) runs the root `build` and `start` scripts; deploy with `railway up`.

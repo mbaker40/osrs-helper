@@ -77,6 +77,27 @@ export interface WatchedSource {
 export const MAX_WATCHED_SOURCES = 50;
 const WATCH_KINDS: readonly WatchedSource['kind'][] = ['NPC', 'ACTIVITY'];
 
+/** How the What next page picks a skill. */
+export type WhatNextStrategy = 'goals' | 'milestone' | 'lowest' | 'xphr';
+export const WHAT_NEXT_STRATEGIES: readonly WhatNextStrategy[] = [
+  'goals',
+  'milestone',
+  'lowest',
+  'xphr',
+];
+
+/** A timed run (Farming patches, bird houses) the player started, in `Profile.runs`. */
+export interface RunTimer {
+  /** ISO time the run was done (planted or set). */
+  startedAt: string;
+  /** Id of the crop or bird house tier chosen, from the `planner` query's run options. */
+  option: string;
+  /** ISO time it is ready: `startedAt` plus the option's minutes, fixed when started. */
+  readyAt: string;
+  /** What to call it in an alert, e.g. "Herb run (Ranarr)". */
+  label: string;
+}
+
 export interface Profile {
   id: string;
   username: string;
@@ -107,6 +128,13 @@ export interface Profile {
   recentItems?: RecentItem[];
   /** Starred Bot watch sources, in the order they were starred. Optional: older saves lack it. */
   watchlist?: WatchedSource[];
+  /**
+   * Run timers keyed by run id (`herb`, `birdhouse`, …, from the `planner` query). These ids are
+   * saved in people's browsers: never rename them. Optional: older saves lack it.
+   */
+  runs?: Record<string, RunTimer>;
+  /** What next page preferences. Optional: older saves lack it. */
+  whatNext?: { strategy: WhatNextStrategy };
 }
 
 export interface SavedState {
@@ -181,7 +209,31 @@ export function emptyProfile(id: string = newId()): Profile {
     sailing: { account: { ...EMPTY_ACCOUNT }, lookahead: 10 },
     recentItems: [],
     watchlist: [],
+    runs: {},
+    whatNext: { strategy: 'goals' },
   };
+}
+
+function normalizeRuns(raw: unknown): Record<string, RunTimer> {
+  if (!isObject(raw)) return {};
+  const out: Record<string, RunTimer> = {};
+  for (const [id, v] of Object.entries(raw)) {
+    if (!isObject(v) || typeof v.option !== 'string') continue;
+    if (typeof v.startedAt !== 'string' || Number.isNaN(Date.parse(v.startedAt))) continue;
+    if (typeof v.readyAt !== 'string' || Number.isNaN(Date.parse(v.readyAt))) continue;
+    out[id] = {
+      startedAt: v.startedAt,
+      option: v.option,
+      readyAt: v.readyAt,
+      label: typeof v.label === 'string' ? v.label : id,
+    };
+  }
+  return out;
+}
+
+function normalizeWhatNext(raw: unknown): { strategy: WhatNextStrategy } {
+  const strategy = isObject(raw) ? (raw.strategy as WhatNextStrategy) : undefined;
+  return { strategy: strategy && WHAT_NEXT_STRATEGIES.includes(strategy) ? strategy : 'goals' };
 }
 
 function normalizeRecentItems(raw: unknown): RecentItem[] {
@@ -291,6 +343,8 @@ function normalizeProfileShape(raw: unknown, id: string): Profile {
     },
     recentItems: normalizeRecentItems(r.recentItems),
     watchlist: normalizeWatchlist(r.watchlist),
+    runs: normalizeRuns(r.runs),
+    whatNext: normalizeWhatNext(r.whatNext),
   };
 }
 
@@ -545,6 +599,34 @@ export function setWatched(source: WatchedSource, on: boolean) {
         : rest,
     };
   });
+}
+
+/** Starts (or restarts) a run's timer for the active profile: ready `minutes` after `at`. */
+export function startRun(
+  runId: string,
+  option: { id: string; minutes: number; label: string },
+  at: Date = new Date(),
+) {
+  const timer: RunTimer = {
+    startedAt: at.toISOString(),
+    option: option.id,
+    readyAt: new Date(at.getTime() + option.minutes * 60_000).toISOString(),
+    label: option.label,
+  };
+  updateProfile((p) => ({ runs: { ...(p.runs ?? {}), [runId]: timer } }));
+}
+
+/** Clears a run's timer. */
+export function clearRun(runId: string) {
+  updateProfile((p) => {
+    const runs = { ...(p.runs ?? {}) };
+    delete runs[runId];
+    return { runs };
+  });
+}
+
+export function setWhatNextStrategy(strategy: WhatNextStrategy) {
+  updateProfile({ whatNext: { strategy } });
 }
 
 export function clearRecentItems() {

@@ -19,6 +19,11 @@ export const PLAYER_SECTION: NavSection = {
   title: 'Player',
   pages: [
     { to: '/', label: 'Overview', end: true, keywords: ['home', 'levels', 'stats'] },
+    {
+      to: '/player/next',
+      label: 'What next',
+      keywords: ['afk', 'active', 'money making', 'farm run', 'bird houses', 'recommend', 'timers'],
+    },
     { to: '/player/max', label: 'Path to max', keywords: ['99', 'maxing', 'goals'] },
     { to: '/player/quests', label: 'Quests & diaries', keywords: ['achievement', 'quest cape'] },
     {

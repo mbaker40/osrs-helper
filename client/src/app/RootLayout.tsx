@@ -8,6 +8,7 @@ import { PageSkeleton } from './PageSkeleton';
 import { Sidebar } from './Sidebar';
 import { TopBar } from './TopBar';
 import { useFetchLevels } from './useFetchLevels';
+import { useRunAlerts } from './useRunAlerts';
 import classes from './RootLayout.module.css';
 
 /**
@@ -26,6 +27,7 @@ export function RootLayout() {
   const [menuOpen, setMenuOpen] = useState(false);
   const main = useRef<HTMLElement>(null);
   const fetch = useFetchLevels();
+  useRunAlerts();
 
   // On a new page, close the drawer, go to the top and move focus to the content so keyboard
   // and screen-reader users start where the new page starts.

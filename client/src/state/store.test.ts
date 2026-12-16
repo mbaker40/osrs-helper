@@ -3,6 +3,9 @@ import { SKILL_IDS } from '../lib/skills';
 import {
   addProfile,
   addRecentItem,
+  clearRun,
+  setWhatNextStrategy,
+  startRun,
   isWatched,
   setWatched,
   clearRecentItems,
@@ -336,6 +339,72 @@ describe('Bot watch watchlist', () => {
     const first = getState().activeProfileId;
     addProfile();
     expect(getActiveProfile().watchlist).toEqual([]);
+    setActiveProfile(first);
+  });
+});
+
+describe('What next: run timers and strategy', () => {
+  const HERB = {
+    startedAt: '2026-12-15T10:00:00.000Z',
+    option: 'ranarr',
+    readyAt: '2026-12-15T11:20:00.000Z',
+    label: 'Herb run (Ranarr)',
+  };
+
+  it('loads a save from before the fields existed, and drops malformed timers', () => {
+    const s = defaultState();
+    const id = s.activeProfileId;
+    const raw = JSON.parse(JSON.stringify(s)) as {
+      profiles: Record<string, { runs?: unknown; whatNext?: unknown }>;
+    };
+    delete raw.profiles[id]!.runs;
+    delete raw.profiles[id]!.whatNext;
+    expect(normalize(raw).profiles[id]).toMatchObject({
+      runs: {},
+      whatNext: { strategy: 'goals' },
+    });
+    raw.profiles[id]!.runs = {
+      herb: HERB,
+      tree: { ...HERB, startedAt: 'not a date' },
+      hops: { ...HERB, readyAt: undefined },
+      birdhouse: { option: 'yew' },
+      bush: null,
+    };
+    raw.profiles[id]!.whatNext = { strategy: 'fastest' };
+    const p = normalize(raw).profiles[id]!;
+    expect(p.runs).toEqual({ herb: HERB });
+    expect(p.whatNext).toEqual({ strategy: 'goals' });
+  });
+
+  it('starts, restarts and clears timers per profile, and survives a backup code', () => {
+    const ranarr = { id: 'ranarr', minutes: 80, label: 'Herb run (Ranarr)' };
+    startRun('herb', ranarr, new Date('2026-12-15T09:00:00.000Z'));
+    startRun('herb', ranarr, new Date('2026-12-15T10:00:00.000Z'));
+    startRun(
+      'birdhouse',
+      { id: 'yew', minutes: 50, label: 'Bird house run' },
+      new Date('2026-12-15T12:05:00.000Z'),
+    );
+    expect(getActiveProfile().runs).toEqual({
+      herb: HERB,
+      birdhouse: {
+        startedAt: '2026-12-15T12:05:00.000Z',
+        option: 'yew',
+        readyAt: '2026-12-15T12:55:00.000Z',
+        label: 'Bird house run',
+      },
+    });
+    setWhatNextStrategy('milestone');
+    const restored = importCode(exportCode());
+    expect(restored.profiles[restored.activeProfileId]).toMatchObject({
+      runs: { herb: HERB },
+      whatNext: { strategy: 'milestone' },
+    });
+    clearRun('herb');
+    expect(Object.keys(getActiveProfile().runs!)).toEqual(['birdhouse']);
+    const first = getState().activeProfileId;
+    addProfile();
+    expect(getActiveProfile().runs).toEqual({});
     setActiveProfile(first);
   });
 });

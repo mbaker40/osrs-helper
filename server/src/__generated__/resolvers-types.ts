@@ -2247,6 +2247,16 @@ export type MoneyMaker = {
   wikiUrl: Scalars['String']['output'];
 };
 
+export type Planner = {
+  __typename?: 'Planner';
+  /** Every Wiki money-making guide. */
+  moneyMakers: Array<MoneyMaker>;
+  /** Farming patch runs and bird houses, each with how long every option takes. */
+  runs: Array<TimedRun>;
+  /** One entry per skill, in skill-tab order, with whatever editorial data it has. */
+  skills: Array<SkillPlan>;
+};
+
 export type PouchCapacityStep = {
   __typename?: 'PouchCapacityStep';
   capacity: Scalars['Int']['output'];
@@ -2490,6 +2500,8 @@ export type Query = {
   itemSeries: Array<PricePoint>;
   /** Magic unique tabs: every spell, and live High Level Alchemy profits. */
   magicHub: MagicHub;
+  /** Everything the What next page ranks: every skill's tracks and methods, money makers and timed runs. */
+  planner: Planner;
   /** Prayer unique tabs: bones and altars, prayers, and ensouled heads. */
   prayerHub: PrayerHub;
   /** Latest prices for the given item names. */
@@ -2936,6 +2948,19 @@ export type RumourTier = {
   quest?: Maybe<Scalars['String']['output']>;
 };
 
+export type RunOption = {
+  __typename?: 'RunOption';
+  id: Scalars['ID']['output'];
+  /** Farming level to plant, or Hunter level to set the bird house. */
+  level: Scalars['Int']['output'];
+  /** Minutes from planting or setting until it is ready, from the Wiki. */
+  minutes: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+  /** XP per patch or per run from the Wiki's figures. Null when the Wiki gives no complete figure. */
+  xp?: Maybe<Scalars['Float']['output']>;
+};
+
 /** One row of the Wiki's rune table. */
 export type Rune = {
   __typename?: 'Rune';
@@ -3148,6 +3173,15 @@ export type SkillInfo = {
   id: Scalars['ID']['output'];
   members: Scalars['Boolean']['output'];
   name: Scalars['String']['output'];
+};
+
+export type SkillPlan = {
+  __typename?: 'SkillPlan';
+  /** Researched combat training methods. Empty for non-combat skills. */
+  combatMethods: Array<CombatMethod>;
+  /** Researched training tracks. Null when the skill has none yet. */
+  guide?: Maybe<Guide>;
+  skill: SkillInfo;
 };
 
 export type SkillRates = {
@@ -3848,6 +3882,20 @@ export type Tier = {
   sailing: Scalars['Int']['output'];
 };
 
+/** A run that is done, then waited on: a Farming patch type, or a set of bird houses. */
+export type TimedRun = {
+  __typename?: 'TimedRun';
+  /** Stable id, saved with the player's timers: herb, tree, fruit-tree, allotment, hops, bush, cactus, hardwood, birdhouse. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  /** Crops or bird house tiers, lowest level first. */
+  options: Array<RunOption>;
+  skill: Scalars['ID']['output'];
+  wikiUrl: Scalars['String']['output'];
+  /** What an option's xp is per: patch (Farming) or run (four bird houses). */
+  xpPer: Scalars['String']['output'];
+};
+
 /** How far back the Bot watch compares this week's prices. */
 export type TrendLookback =
   /** The week starting 30 days ago. */
@@ -4228,6 +4276,7 @@ export type ResolversTypes = ResolversObject<{
   MarksRate: ResolverTypeWrapper<MarksRate>;
   Material: ResolverTypeWrapper<Material>;
   MoneyMaker: ResolverTypeWrapper<MoneyMakerModel>;
+  Planner: ResolverTypeWrapper<Omit<Planner, 'moneyMakers'> & { moneyMakers: Array<ResolversTypes['MoneyMaker']> }>;
   PouchCapacityStep: ResolverTypeWrapper<PouchCapacityStep>;
   PrayerBones: ResolverTypeWrapper<Omit<PrayerBones, 'remains'> & { remains: Array<ResolversTypes['PrayerRemains']> }>;
   PrayerBook: ResolverTypeWrapper<PrayerBook>;
@@ -4262,6 +4311,7 @@ export type ResolversTypes = ResolversObject<{
   RumourDropRate: ResolverTypeWrapper<RumourDropRate>;
   RumourLocation: ResolverTypeWrapper<RumourLocation>;
   RumourTier: ResolverTypeWrapper<RumourTier>;
+  RunOption: ResolverTypeWrapper<RunOption>;
   Rune: ResolverTypeWrapper<Rune>;
   RuneEssence: ResolverTypeWrapper<RuneEssence>;
   RunecraftHub: ResolverTypeWrapper<RunecraftHub>;
@@ -4280,6 +4330,7 @@ export type ResolversTypes = ResolversObject<{
   SkillCategory: SkillCategory;
   SkillHub: ResolverTypeWrapper<Omit<SkillHub, 'actions' | 'moneyMakers'> & { actions: Array<ResolversTypes['SkillAction']>, moneyMakers: Array<ResolversTypes['MoneyMaker']> }>;
   SkillInfo: ResolverTypeWrapper<SkillInfo>;
+  SkillPlan: ResolverTypeWrapper<SkillPlan>;
   SkillRates: ResolverTypeWrapper<SkillRates>;
   SkillReq: ResolverTypeWrapper<SkillReq>;
   SlayerHub: ResolverTypeWrapper<SlayerHub>;
@@ -4342,6 +4393,7 @@ export type ResolversTypes = ResolversObject<{
   ThievingSuccessCurve: ResolverTypeWrapper<ThievingSuccessCurve>;
   ThievingTarget: ResolverTypeWrapper<ThievingTarget>;
   Tier: ResolverTypeWrapper<Tier>;
+  TimedRun: ResolverTypeWrapper<TimedRun>;
   TrendLookback: TrendLookback;
   ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
   ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
@@ -4524,6 +4576,7 @@ export type ResolversParentTypes = ResolversObject<{
   MarksRate: MarksRate;
   Material: Material;
   MoneyMaker: MoneyMakerModel;
+  Planner: Omit<Planner, 'moneyMakers'> & { moneyMakers: Array<ResolversParentTypes['MoneyMaker']> };
   PouchCapacityStep: PouchCapacityStep;
   PrayerBones: Omit<PrayerBones, 'remains'> & { remains: Array<ResolversParentTypes['PrayerRemains']> };
   PrayerBook: PrayerBook;
@@ -4556,6 +4609,7 @@ export type ResolversParentTypes = ResolversObject<{
   RumourDropRate: RumourDropRate;
   RumourLocation: RumourLocation;
   RumourTier: RumourTier;
+  RunOption: RunOption;
   Rune: Rune;
   RuneEssence: RuneEssence;
   RunecraftHub: RunecraftHub;
@@ -4573,6 +4627,7 @@ export type ResolversParentTypes = ResolversObject<{
   SkillAction: SkillActionModel;
   SkillHub: Omit<SkillHub, 'actions' | 'moneyMakers'> & { actions: Array<ResolversParentTypes['SkillAction']>, moneyMakers: Array<ResolversParentTypes['MoneyMaker']> };
   SkillInfo: SkillInfo;
+  SkillPlan: SkillPlan;
   SkillRates: SkillRates;
   SkillReq: SkillReq;
   SlayerHub: SlayerHub;
@@ -4630,6 +4685,7 @@ export type ResolversParentTypes = ResolversObject<{
   ThievingSuccessCurve: ThievingSuccessCurve;
   ThievingTarget: ThievingTarget;
   Tier: Tier;
+  TimedRun: TimedRun;
   ValeTotem: ValeTotemModel;
   ValeTotemDecoration: ValeTotemDecoration;
   ValeTotemReward: ValeTotemReward;
@@ -6156,6 +6212,12 @@ export type MoneyMakerResolvers<ContextType = Context, ParentType extends Resolv
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type PlannerResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Planner'] = ResolversParentTypes['Planner']> = ResolversObject<{
+  moneyMakers?: Resolver<Array<ResolversTypes['MoneyMaker']>, ParentType, ContextType>;
+  runs?: Resolver<Array<ResolversTypes['TimedRun']>, ParentType, ContextType>;
+  skills?: Resolver<Array<ResolversTypes['SkillPlan']>, ParentType, ContextType>;
+}>;
+
 export type PouchCapacityStepResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PouchCapacityStep'] = ResolversParentTypes['PouchCapacityStep']> = ResolversObject<{
   capacity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
@@ -6314,6 +6376,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   magicHub?: Resolver<ResolversTypes['MagicHub'], ParentType, ContextType>;
+  planner?: Resolver<ResolversTypes['Planner'], ParentType, ContextType>;
   prayerHub?: Resolver<ResolversTypes['PrayerHub'], ParentType, ContextType>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
   quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
@@ -6484,6 +6547,15 @@ export type RumourTierResolvers<ContextType = Context, ParentType extends Resolv
   quest?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
 }>;
 
+export type RunOptionResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RunOption'] = ResolversParentTypes['RunOption']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  minutes?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
 export type RuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Rune'] = ResolversParentTypes['Rune']> = ResolversObject<{
   alsoUses?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
   altars?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
@@ -6626,6 +6698,12 @@ export type SkillInfoResolvers<ContextType = Context, ParentType extends Resolve
   id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SkillPlanResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillPlan'] = ResolversParentTypes['SkillPlan']> = ResolversObject<{
+  combatMethods?: Resolver<Array<ResolversTypes['CombatMethod']>, ParentType, ContextType>;
+  guide?: Resolver<Maybe<ResolversTypes['Guide']>, ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['SkillInfo'], ParentType, ContextType>;
 }>;
 
 export type SkillRatesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SkillRates'] = ResolversParentTypes['SkillRates']> = ResolversObject<{
@@ -7118,6 +7196,15 @@ export type TierResolvers<ContextType = Context, ParentType extends ResolversPar
   sailing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
+export type TimedRunResolvers<ContextType = Context, ParentType extends ResolversParentTypes['TimedRun'] = ResolversParentTypes['TimedRun']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  options?: Resolver<Array<ResolversTypes['RunOption']>, ParentType, ContextType>;
+  skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPer?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type ValeTotemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ValeTotem'] = ResolversParentTypes['ValeTotem']> = ResolversObject<{
   buildXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
   decorationXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
@@ -7363,6 +7450,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   MarksRate?: MarksRateResolvers<ContextType>;
   Material?: MaterialResolvers<ContextType>;
   MoneyMaker?: MoneyMakerResolvers<ContextType>;
+  Planner?: PlannerResolvers<ContextType>;
   PouchCapacityStep?: PouchCapacityStepResolvers<ContextType>;
   PrayerBones?: PrayerBonesResolvers<ContextType>;
   PrayerBook?: PrayerBookResolvers<ContextType>;
@@ -7395,6 +7483,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   RumourDropRate?: RumourDropRateResolvers<ContextType>;
   RumourLocation?: RumourLocationResolvers<ContextType>;
   RumourTier?: RumourTierResolvers<ContextType>;
+  RunOption?: RunOptionResolvers<ContextType>;
   Rune?: RuneResolvers<ContextType>;
   RuneEssence?: RuneEssenceResolvers<ContextType>;
   RunecraftHub?: RunecraftHubResolvers<ContextType>;
@@ -7411,6 +7500,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SkillAction?: SkillActionResolvers<ContextType>;
   SkillHub?: SkillHubResolvers<ContextType>;
   SkillInfo?: SkillInfoResolvers<ContextType>;
+  SkillPlan?: SkillPlanResolvers<ContextType>;
   SkillRates?: SkillRatesResolvers<ContextType>;
   SkillReq?: SkillReqResolvers<ContextType>;
   SlayerHub?: SlayerHubResolvers<ContextType>;
@@ -7467,6 +7557,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   ThievingSuccessCurve?: ThievingSuccessCurveResolvers<ContextType>;
   ThievingTarget?: ThievingTargetResolvers<ContextType>;
   Tier?: TierResolvers<ContextType>;
+  TimedRun?: TimedRunResolvers<ContextType>;
   ValeTotem?: ValeTotemResolvers<ContextType>;
   ValeTotemDecoration?: ValeTotemDecorationResolvers<ContextType>;
   ValeTotemReward?: ValeTotemRewardResolvers<ContextType>;

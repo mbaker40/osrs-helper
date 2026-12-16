@@ -16,6 +16,8 @@ type Query {
   quests: [QuestInfo!]!
   "Every achievement diary tier with its skill and quest requirements."
   diaries: [DiaryTier!]!
+  "Everything the What next page ranks: every skill's tracks and methods, money makers and timed runs."
+  planner: Planner!
   "Wise Old Man efficiency rates: one meta method per XP bracket, for every skill."
   efficiencyRates(accountType: AccountType = MAIN): [SkillRates!]!
   "XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked."
@@ -384,6 +386,48 @@ type MoneyMaker {
   gpPerHour: Float
   "True when gpPerHour came from live prices rather than the snapshot."
   live: Boolean!
+}
+
+type Planner {
+  "One entry per skill, in skill-tab order, with whatever editorial data it has."
+  skills: [SkillPlan!]!
+  "Every Wiki money-making guide."
+  moneyMakers: [MoneyMaker!]!
+  "Farming patch runs and bird houses, each with how long every option takes."
+  runs: [TimedRun!]!
+}
+
+type SkillPlan {
+  skill: SkillInfo!
+  "Researched training tracks. Null when the skill has none yet."
+  guide: Guide
+  "Researched combat training methods. Empty for non-combat skills."
+  combatMethods: [CombatMethod!]!
+}
+
+"A run that is done, then waited on: a Farming patch type, or a set of bird houses."
+type TimedRun {
+  "Stable id, saved with the player's timers: herb, tree, fruit-tree, allotment, hops, bush, cactus, hardwood, birdhouse."
+  id: ID!
+  name: String!
+  skill: ID!
+  "What an option's xp is per: patch (Farming) or run (four bird houses)."
+  xpPer: String!
+  "Crops or bird house tiers, lowest level first."
+  options: [RunOption!]!
+  wikiUrl: String!
+}
+
+type RunOption {
+  id: ID!
+  name: String!
+  "Farming level to plant, or Hunter level to set the bird house."
+  level: Int!
+  "Minutes from planting or setting until it is ready, from the Wiki."
+  minutes: Int!
+  "XP per patch or per run from the Wiki's figures. Null when the Wiki gives no complete figure."
+  xp: Float
+  wikiUrl: String!
 }
 
 type SkillRates {
