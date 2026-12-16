@@ -2,8 +2,8 @@
 import './env.js';
 import { readFileSync } from 'node:fs';
 import { ApolloServer } from '@apollo/server';
-import { startStandaloneServer } from '@apollo/server/standalone';
 import { createSources, type Context } from './context.js';
+import { startHttpServer } from './httpServer.js';
 import type { SnapshotLoaders } from './hub/hub.js';
 import { resolvers } from './resolvers.js';
 import {
@@ -140,9 +140,13 @@ const snapshots: SnapshotLoaders = {
   listSnapshots,
 };
 
-const { url } = await startStandaloneServer(server, {
-  listen: { port: Number(process.env.PORT ?? 4000) },
+const port = Number(process.env.PORT ?? 4000);
+const { servesClient } = await startHttpServer(server, {
+  port,
   context: async () => ({ sources, snapshots }),
 });
 
-console.log(`osrs-helper GraphQL server ready at ${url}`);
+console.log(
+  `osrs-helper GraphQL server ready at http://localhost:${port}/graphql` +
+    (servesClient ? ', serving the built client at /' : ''),
+);

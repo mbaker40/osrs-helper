@@ -37,12 +37,12 @@
   },
   "dependencies": {
     "@apollo/server": "^6.0.0",
-    "graphql": "^17.1.0"
+    "graphql": "^17.1.0",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "fengari": "^0.1.5",
-    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
   }

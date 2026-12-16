@@ -120,6 +120,9 @@ importers:
       graphql:
         specifier: ^17.1.0
         version: 17.1.0
+      tsx:
+        specifier: ^4.23.16
+        version: 4.23.16
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -127,9 +130,6 @@ importers:
       fengari:
         specifier: ^0.1.5
         version: 0.1.5
-      tsx:
-        specifier: ^4.23.16
-        version: 4.23.16
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
