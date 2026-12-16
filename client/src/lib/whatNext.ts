@@ -195,7 +195,14 @@ export interface MethodOption {
   name: string;
   /** Combat style, when the option is a combat method. */
   style: string | null;
+  /**
+   * Where it comes from: the guide band for the player's level, an earlier band of the same
+   * track, a band of the profit track, or a combat method.
+   */
+  source: 'current' | 'earlier' | 'profit' | 'combat';
   fromLevel: number;
+  /** Last level of the guide band; null for combat methods. */
+  toLevel: number | null;
   xpPerHourLow: number | null;
   xpPerHourHigh: number | null;
   gpPerHour: number | null;
@@ -216,9 +223,11 @@ export function rateOf(o: { xpPerHourLow: number | null; xpPerHourHigh: number |
 }
 
 /**
- * The options a skill offers at a level in a mode: the band of the guide's fast (active) or AFK
- * track the level falls in, every earlier band of it (still doable), for an active session the
- * profit track's bands too, and the combat methods of the right attention. Current band first.
+ * The options a skill offers at a level in a mode.
+ * - primary: the band of the guide's fast (active) or AFK track the level falls in, and the
+ *   combat methods of the right attention. These compete on XP/hr.
+ * - fallbacks: earlier bands of that track, and for an active session the profit track. Only
+ *   used when nothing primary is open: an earlier band's rate and notes are for lower levels.
  */
 export function optionsAt(
   plan: SkillPlanLike,
@@ -226,7 +235,7 @@ export function optionsAt(
   mode: Mode,
   player: Player,
   diaryIds: ReadonlySet<string>,
-): { current: MethodOption | null; all: MethodOption[] } {
+): { current: MethodOption | null; primary: MethodOption[]; fallbacks: MethodOption[] } {
   const bands = (track: readonly StepLike[] | undefined, name: string) =>
     [...(track ?? [])]
       .filter((s) => s.fromLevel <= level)
@@ -235,7 +244,9 @@ export function optionsAt(
         key: `${name}-${s.fromLevel}-${i}`,
         name: s.method,
         style: null,
+        source: name === 'profit' ? 'profit' : i === 0 ? 'current' : 'earlier',
         fromLevel: s.fromLevel,
+        toLevel: s.toLevel,
         xpPerHourLow: s.xpPerHourLow ?? null,
         xpPerHourHigh: s.xpPerHourHigh ?? null,
         gpPerHour: s.gpPerHour ?? null,
@@ -244,18 +255,20 @@ export function optionsAt(
         sourceUrl: s.sourceUrl,
         check: checkRequirements(s.requirements, player, diaryIds),
       }));
-  const fromSteps =
+  const [current = null, ...earlier] =
     mode === 'active' ? bands(plan.guide?.fast, 'fast') : bands(plan.guide?.afk, 'afk');
   // The profit track is hands-on too, so an active session can fall back to it.
-  const fromProfit = mode === 'active' ? bands(plan.guide?.profit, 'profit') : [];
+  const profit = mode === 'active' ? bands(plan.guide?.profit, 'profit') : [];
   const attention = mode === 'active' ? ACTIVE : AFK;
-  const fromMethods = plan.combatMethods
+  const combat = plan.combatMethods
     .filter((m) => m.fromLevel <= level && attention.has(m.attention))
     .map((m): MethodOption => ({
       key: `combat-${m.id}`,
       name: m.name,
       style: m.style,
+      source: 'combat',
       fromLevel: m.fromLevel,
+      toLevel: null,
       xpPerHourLow: m.xpPerHourLow ?? null,
       xpPerHourHigh: m.xpPerHourHigh ?? null,
       gpPerHour: m.gpPerHour ?? null,
@@ -264,10 +277,14 @@ export function optionsAt(
       sourceUrl: m.sourceUrl,
       check: checkRequirements(m.requirements, player, diaryIds),
     }));
-  return { current: fromSteps[0] ?? null, all: [...fromSteps, ...fromProfit, ...fromMethods] };
+  return {
+    current,
+    primary: current ? [current, ...combat] : combat,
+    fallbacks: [...earlier, ...profit],
+  };
 }
 
-/** The doable option with the best XP/hr; the current band wins ties and unknown rates. */
+/** The doable option with the best XP/hr; earlier options win ties and unknown rates. */
 export function bestOption(options: readonly MethodOption[]): MethodOption | null {
   let best: MethodOption | null = null;
   for (const o of options) {
@@ -281,6 +298,22 @@ export function bestOption(options: readonly MethodOption[]): MethodOption | nul
     if (a != null && (b == null || a > b)) best = o;
   }
   return best;
+}
+
+/**
+ * What to recommend: the best open primary option; failing that, the nearest open earlier band
+ * of the track or the nearest open profit band, whichever is faster.
+ */
+export function chooseMethod(options: {
+  primary: readonly MethodOption[];
+  fallbacks: readonly MethodOption[];
+}): MethodOption | null {
+  const primary = bestOption(options.primary);
+  if (primary) return primary;
+  // Fallbacks are nearest band first within each track; take the first open one of each.
+  const nearest = (src: MethodOption['source']) =>
+    options.fallbacks.find((o) => o.source === src && o.check.met);
+  return bestOption([nearest('earlier'), nearest('profit')].filter((o) => o != null));
 }
 
 /* ---------- skill picks ---------- */
@@ -408,11 +441,12 @@ export function rankSkills(
     if (s.level >= target) continue;
     const skill = { ...s, level: s.level };
     const plan = byId.get(s.id);
-    const { current, all } = plan
+    const options = plan
       ? optionsAt(plan, s.level, mode, player, diaryIds)
-      : { current: null, all: [] };
+      : { current: null, primary: [], fallbacks: [] };
+    const { current } = options;
     if (current && !current.check.met) blocked.push({ skill, method: current });
-    const method = bestOption(all);
+    const method = chooseMethod(options);
     if (!method) {
       noMethod.push(s);
       continue;

@@ -166,6 +166,42 @@ describe('rankSkills', () => {
     expect(done.blocked).toEqual([]);
   });
 
+  it('keeps the open band for the level over a faster earlier band', () => {
+    const sailing: SkillPlanLike = {
+      skill: { id: 'sailing', name: 'Sailing' },
+      guide: {
+        fast: [],
+        afk: [
+          step(1, 15, 'Sea charting', { xpPerHourLow: 10_000, xpPerHourHigh: 10_000 }),
+          step(15, 26, 'Small shipwrecks', {
+            requirements: ['Salvaging hook'],
+            xpPerHourLow: 2_000,
+          }),
+          step(26, 35, "Fisherman's shipwrecks", {
+            requirements: ['Salvaging hook'],
+            xpPerHourLow: 4_160,
+            xpPerHourHigh: 5_800,
+          }),
+          step(35, 53, 'Barracuda shipwrecks', { requirements: ['Priest in Peril'] }),
+        ],
+        profit: [],
+      },
+      combatMethods: [],
+    };
+    const at34 = rankSkills([sailing], only({ sailing: 34 }), 'afk', 'lowest', extra).picks[0]!;
+    expect(at34.method).toMatchObject({ name: "Fisherman's shipwrecks", source: 'current' });
+    expect(at34.fallback).toBe(false);
+    // Blocked at 40: fall back to the nearest open earlier band, not the fastest one.
+    const at40 = rankSkills([sailing], only({ sailing: 40 }), 'afk', 'lowest', extra).picks[0]!;
+    expect(at40.method).toMatchObject({
+      name: "Fisherman's shipwrecks",
+      source: 'earlier',
+      fromLevel: 26,
+      toLevel: 35,
+    });
+    expect(at40.fallback).toBe(true);
+  });
+
   it('falls back to the profit track for an active session only', () => {
     const rc: SkillPlanLike = {
       skill: { id: 'runecraft', name: 'Runecraft' },

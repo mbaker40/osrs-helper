@@ -46,6 +46,13 @@ const STRATEGY_HELP: Record<WhatNextStrategy, string> = {
   xphr: 'The fastest XP per hour at your levels. Rates across skills are not like for like, so read it as a rough order.',
 };
 
+/** Where a fallback method comes from in the guide, so its rate and notes read in context. */
+export function bandLabel(m: Pick<MethodOption, 'source' | 'fromLevel' | 'toLevel'>) {
+  if (m.source === 'earlier') return `From the guide’s level ${m.fromLevel}–${m.toLevel} band`;
+  if (m.source === 'profit') return `From the profit track, levels ${m.fromLevel}–${m.toLevel}`;
+  return null;
+}
+
 export function xpRange(o: Pick<MethodOption, 'xpPerHourLow' | 'xpPerHourHigh' | 'estimated'>) {
   const { xpPerHourLow: lo, xpPerHourHigh: hi } = o;
   if (lo == null && hi == null) return '—';
@@ -100,6 +107,7 @@ function TopPick({ pick, strategy }: { pick: SkillPick; strategy: WhatNextStrate
           <p className={classes.pickMethod}>
             {m.name}
             {m.style && <span className={shared.marker}> · {m.style}</span>}
+            {bandLabel(m) && <span className={shared.marker}> · {bandLabel(m)}</span>}
           </p>
           <p className={shared.note}>{pick.reason}</p>
           {m.notes && <p className={shared.small}>{m.notes}</p>}
@@ -189,6 +197,7 @@ export function SkillTab({
       render: (p) => (
         <span>
           <WikiLink href={p.method.sourceUrl}>{p.method.name}</WikiLink>
+          {bandLabel(p.method) && <span className={shared.marker}> · {bandLabel(p.method)}</span>}
           <br />
           <span className={shared.small}>{p.reason}</span>
         </span>
