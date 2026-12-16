@@ -1,13 +1,6 @@
+import { lazy, type ComponentType } from 'react';
 import { createBrowserRouter } from 'react-router';
-import { SkillHubPage } from '../hubs/SkillHubPage';
-import { ActivitiesPage } from '../pages/ActivitiesPage';
-import { GeItemPage } from '../pages/GeItemPage';
-import { GePage } from '../pages/GePage';
 import { NotFoundPage } from '../pages/NotFoundPage';
-import { OverviewPage } from '../pages/OverviewPage';
-import { PathToMaxPage } from '../pages/PathToMaxPage';
-import { QuestsPage } from '../pages/QuestsPage';
-import { SettingsPage } from '../pages/SettingsPage';
 import { RootLayout } from './RootLayout';
 import { RouteError } from './RouteError';
 
@@ -15,7 +8,23 @@ import { RouteError } from './RouteError';
  * Routes. To add a page: create it in src/pages (start with a PageHeader, which sets the h1 and
  * the document title), add it here, and list it in navigation.ts so the sidebar and the command
  * palette pick it up.
+ *
+ * Pages load on demand, so the entry chunk holds only the shell; RootLayout's Suspense boundary
+ * shows PageSkeleton while a page's chunk downloads. NotFoundPage is tiny and stays eager.
  */
+function page<M, K extends keyof M>(load: () => Promise<M>, name: K) {
+  return lazy(async () => ({ default: (await load())[name] as ComponentType }));
+}
+
+const OverviewPage = page(() => import('../pages/OverviewPage'), 'OverviewPage');
+const PathToMaxPage = page(() => import('../pages/PathToMaxPage'), 'PathToMaxPage');
+const QuestsPage = page(() => import('../pages/QuestsPage'), 'QuestsPage');
+const ActivitiesPage = page(() => import('../pages/ActivitiesPage'), 'ActivitiesPage');
+const SkillHubPage = page(() => import('../hubs/SkillHubPage'), 'SkillHubPage');
+const GePage = page(() => import('../pages/GePage'), 'GePage');
+const GeItemPage = page(() => import('../pages/GeItemPage'), 'GeItemPage');
+const SettingsPage = page(() => import('../pages/SettingsPage'), 'SettingsPage');
+
 export const router = createBrowserRouter([
   {
     path: '/',
