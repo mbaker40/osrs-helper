@@ -80,8 +80,8 @@ export default function MoneyTab({ hub, profile }: HubTabProps) {
   if (hub.moneyMakers.length === 0) {
     return (
       <EmptyState
-        title={`No money makers need ${name}`}
-        description="The wiki's money-making guides list nothing with a requirement in this skill."
+        title={`No hourly money makers for ${name}`}
+        description="The wiki files no hourly money-making guide under this skill. Guides paid by the run, such as herb runs, are not listed here."
       />
     );
   }
