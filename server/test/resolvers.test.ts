@@ -2223,4 +2223,132 @@ describe('schema and resolvers', () => {
       },
     });
   });
+  it('serves the Farming hub with live crop prices and named diaries', async () => {
+    const stamp = {
+      skill: 'farming' as const,
+      syncedAt: '2026-12-15T00:00:00.000Z',
+      sources: [],
+    };
+    const none = { skills: [], quests: [], diaries: [], other: [] };
+    const crop = {
+      id: 'snape-grass',
+      name: 'Snape grass',
+      type: 'allotment' as const,
+      level: 61,
+      seed: 'Unpriced seed',
+      seedItemId: null as number | null,
+      seedsPerPatch: 3,
+      sapling: null as string | null,
+      saplingItemId: null as number | null,
+      // Item ids 231 (300 gp), 451 (11,000 gp) and 1939 (4 gp) are in the fixture price book.
+      payment: [{ item: 'Swamp tar', itemId: 1939, quantity: 5 }],
+      protectionNote: '',
+      protectedBy: ['White lily'],
+      plantXp: 82,
+      checkXp: null,
+      harvestXp: 82,
+      harvestCount: null,
+      growthStages: 7,
+      stageMinutes: 10,
+      produce: 'Snape grass',
+      produceItemId: 231,
+      wikiPage: 'Snape grass plant',
+    };
+    const r = await run(
+      `{ farmingHub {
+        runSetup { syncedAt rules { clearCost compost { item price { high } } } }
+        crops { crops {
+          id wikiUrl seedPrice { high } saplingPrice { high } producePrice { low }
+          payment { quantity price { high } }
+        } }
+        patches { patches { id requirements { diaries { id name } } transport { text } } }
+        rewards { rewards { id } pointsPerHour }
+      } }`,
+      fixtureLoaders({
+        loadFarmingRunSetup: () => ({
+          ...stamp,
+          runs: [],
+          notedPayments: true,
+          clearCost: 200,
+          leprechaunStores: [],
+          compost: { item: 'Runite ore', itemId: 451, bucket: 'Bucket', usesPerBucket: 2 },
+          outfitBonus: 2.5,
+          herbsForXp: 8,
+          herbsForProfit: 8.8,
+          fairyRingStaff: 'Dramen staff',
+          noStaffDiary: 'lumbridge-draynor-elite',
+          unlocks: [],
+        }),
+        loadFarmingCrops: () => ({
+          ...stamp,
+          crops: [
+            crop,
+            { ...crop, id: 'tree', sapling: 'Runite ore', saplingItemId: 451, produce: null },
+          ],
+        }),
+        loadFarmingPatches: () => ({
+          ...stamp,
+          patches: [
+            {
+              id: 'herb-harmony-island',
+              type: 'herb',
+              typeName: 'Herb',
+              location: 'Harmony Island',
+              count: 1,
+              gardener: null,
+              plantLevel: 9,
+              requirements: { ...none, diaries: ['morytania-unknown'] },
+              transport: [
+                { text: 'Walk', items: [], spell: null, networks: [], requirements: none },
+              ],
+              bonuses: [],
+              wikiPage: 'Herb patch',
+            },
+          ],
+          spells: [],
+          carried: [],
+        }),
+      }),
+    );
+    expect(r.errors).toBeUndefined();
+    const wikiUrl = 'https://oldschool.runescape.wiki/w/Snape_grass_plant';
+    const payment = [{ quantity: 5, price: { high: 4 } }];
+    expect(r.data?.farmingHub).toEqual({
+      runSetup: {
+        syncedAt: '2026-12-15T00:00:00.000Z',
+        rules: { clearCost: 200, compost: { item: 'Runite ore', price: { high: 11000 } } },
+      },
+      crops: {
+        crops: [
+          {
+            id: 'snape-grass',
+            wikiUrl,
+            seedPrice: null,
+            saplingPrice: null,
+            producePrice: { low: 280 },
+            payment,
+          },
+          {
+            id: 'tree',
+            wikiUrl,
+            seedPrice: null,
+            saplingPrice: { high: 11000 },
+            producePrice: null,
+            payment,
+          },
+        ],
+      },
+      patches: {
+        patches: [
+          {
+            id: 'herb-harmony-island',
+            // A tier the diary snapshot does not have keeps its id as its name.
+            requirements: { diaries: [{ id: 'morytania-unknown', name: 'morytania-unknown' }] },
+            transport: [{ text: 'Walk' }],
+          },
+        ],
+      },
+      rewards: { rewards: [], pointsPerHour: null },
+    });
+  });
 });

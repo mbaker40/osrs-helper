@@ -65,6 +65,10 @@ import type {
   ThievingPickpocketingSnapshot,
   ThievingPlunderSnapshot,
   ThievingStallsSnapshot,
+  FarmingRunSetupSnapshot,
+  FarmingCropsSnapshot,
+  FarmingPatchesSnapshot,
+  FarmingRewardsSnapshot,
   WoodcuttingAxesSnapshot,
   WoodcuttingForestrySnapshot,
   WoodcuttingTreesSnapshot,
@@ -141,6 +145,10 @@ export interface SnapshotLoaders {
   loadThievingPickpocketing(): MaybePromise<ThievingPickpocketingSnapshot | null>;
   loadThievingStalls(): MaybePromise<ThievingStallsSnapshot | null>;
   loadThievingPlunder(): MaybePromise<ThievingPlunderSnapshot | null>;
+  loadFarmingRunSetup(): MaybePromise<FarmingRunSetupSnapshot | null>;
+  loadFarmingCrops(): MaybePromise<FarmingCropsSnapshot | null>;
+  loadFarmingPatches(): MaybePromise<FarmingPatchesSnapshot | null>;
+  loadFarmingRewards(): MaybePromise<FarmingRewardsSnapshot | null>;
   listSnapshots(): MaybePromise<SnapshotListing[]>;
 }
 

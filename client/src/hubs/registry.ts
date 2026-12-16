@@ -133,5 +133,15 @@ export const uniqueTabs: Record<string /* skillId */, HubTabDefinition[]> = {
       load: () => import('./thieving/PyramidPlunderTab'),
     },
   ],
+  farming: [
+    { id: 'run-setup', label: 'Run setup', load: () => import('./farming/RunSetupTab') },
+    { id: 'crops', label: 'Crops', load: () => import('./farming/CropsTab') },
+    { id: 'patches', label: 'Patches', load: () => import('./farming/PatchesTab') },
+    {
+      id: 'rewards',
+      label: 'Tithe Farm and contracts',
+      load: () => import('./farming/RewardsTab'),
+    },
+  ],
   // hub-registry:insert
 };

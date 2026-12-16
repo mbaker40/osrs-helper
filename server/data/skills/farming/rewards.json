@@ -1,0 +1,654 @@
+{
+  "skill": "farming",
+  "syncedAt": "2026-12-15T23:49:02.402Z",
+  "sources": [
+    {
+      "label": "Tithe Farm",
+      "url": "https://oldschool.runescape.wiki/w/Tithe_Farm?action=raw"
+    },
+    {
+      "label": "Tithe Farm/Strategies",
+      "url": "https://oldschool.runescape.wiki/w/Tithe_Farm/Strategies?action=raw"
+    },
+    {
+      "label": "Farming contracts",
+      "url": "https://oldschool.runescape.wiki/w/Farming_contracts?action=raw"
+    },
+    {
+      "label": "Seed pack",
+      "url": "https://oldschool.runescape.wiki/w/Seed_pack?action=raw"
+    }
+  ],
+  "plants": [
+    {
+      "id": "golovanova",
+      "name": "Golovanova",
+      "level": 34,
+      "harvestXp": 6,
+      "bonusXp": 1500,
+      "xpPerHour": 28273,
+      "xpPerHourWithOutfit": 28980
+    },
+    {
+      "id": "bologano",
+      "name": "Bologano",
+      "level": 54,
+      "harvestXp": 14,
+      "bonusXp": 3500,
+      "xpPerHour": 65970,
+      "xpPerHourWithOutfit": 67619
+    },
+    {
+      "id": "logavano",
+      "name": "Logavano",
+      "level": 74,
+      "harvestXp": 23,
+      "bonusXp": 5750,
+      "xpPerHour": 108380,
+      "xpPerHourWithOutfit": 111090
+    }
+  ],
+  "rewards": [
+    {
+      "id": "farmers-strawhat",
+      "name": "Farmer's strawhat",
+      "cost": 75,
+      "permanent": true,
+      "description": "A piece of the farmer's outfit. Appearance differs between body types.",
+      "wikiPage": "Farmer's strawhat"
+    },
+    {
+      "id": "farmers-jacket",
+      "name": "Farmer's jacket",
+      "cost": 150,
+      "permanent": true,
+      "description": "A piece of the farmer's outfit. Jacket is obtained if body type A; shirt if body type B.",
+      "wikiPage": "Farmer's jacket"
+    },
+    {
+      "id": "farmers-boro-trousers",
+      "name": "Farmer's boro trousers",
+      "cost": 125,
+      "permanent": true,
+      "description": "A piece of the farmer's outfit. Appearance differs between body types.",
+      "wikiPage": "Farmer's boro trousers"
+    },
+    {
+      "id": "farmers-boots",
+      "name": "Farmer's boots",
+      "cost": 50,
+      "permanent": true,
+      "description": "A piece of the farmer's outfit. Appearance slightly differs between body types.",
+      "wikiPage": "Farmer's boots"
+    },
+    {
+      "id": "compost",
+      "name": "Compost",
+      "cost": 1,
+      "permanent": false,
+      "description": "Reduces chance of crops becoming diseased while growing throughout the plant cycle and increasing the minimum and maximum number of crops received upon harvest. The supercompost version is more potent.",
+      "wikiPage": "Compost"
+    },
+    {
+      "id": "supercompost",
+      "name": "Supercompost",
+      "cost": 5,
+      "permanent": false,
+      "description": "Reduces chance of crops becoming diseased while growing throughout the plant cycle and increasing the minimum and maximum number of crops received upon harvest. The supercompost version is more potent.",
+      "wikiPage": "Supercompost"
+    },
+    {
+      "id": "grape-seed",
+      "name": "Grape seed",
+      "cost": 2,
+      "permanent": false,
+      "description": "A tradeable seed that can be planted in the vinery to harvest grapes.",
+      "wikiPage": "Grape seed"
+    },
+    {
+      "id": "bologas-blessing",
+      "name": "Bologa's blessing",
+      "cost": 1,
+      "permanent": false,
+      "description": "Converts 1 grapes into 1 Zamorak's grapes per scroll when harvesting them from the vinery or a grapevine. Purchasing this requires level 50 Prayer and a one-time payment to Bologa for 75,000 coins while wearing an item affiliated with Zamorak. 1 point grants 20 blessings.",
+      "wikiPage": "Bologa's blessing"
+    },
+    {
+      "id": "herb-box",
+      "name": "Herb box",
+      "cost": 30,
+      "permanent": false,
+      "description": "A box that contains an assortment of seven random grimy herbs.",
+      "wikiPage": "Herb box"
+    },
+    {
+      "id": "seed-pack",
+      "name": "Seed pack",
+      "cost": 30,
+      "permanent": false,
+      "description": "A pack containing an assortment of random seeds, equivalent to a tier 3 Farming contract seed pack.",
+      "wikiPage": "Seed pack"
+    },
+    {
+      "id": "seed-box",
+      "name": "Seed box",
+      "cost": 250,
+      "permanent": true,
+      "description": "Stores any amount of six types of seeds.",
+      "wikiPage": "Seed box"
+    },
+    {
+      "id": "herb-sack",
+      "name": "Herb sack",
+      "cost": 250,
+      "permanent": true,
+      "description": "Stores 30 of each type of grimy herb. Requires 58 Herblore to buy and use.",
+      "wikiPage": "Herb sack"
+    },
+    {
+      "id": "gricollers-can",
+      "name": "Gricoller's can",
+      "cost": 200,
+      "permanent": true,
+      "description": "Acts as a watering can but holds 1,000 doses of water. This effectively lasts 333 plants within tithe farm before it needs refilling. Filled by using it on a water source.",
+      "wikiPage": "Gricoller's can"
+    },
+    {
+      "id": "auto-weed",
+      "name": "Auto-weed",
+      "cost": 50,
+      "permanent": true,
+      "description": "When enabled, weeds no longer grow in your Farming patches. This doesn't remove weeds that have already grown there, but it stops them from growing back. Once purchased, the ability can be turned on and off freely using the \"Buy-1\" button: green is active; grey is not. Note: This doesn't affect farming patches involved in Managing Miscellania.",
+      "wikiPage": "Auto-weed"
+    }
+  ],
+  "sackFruit": 100,
+  "sackPoints": 35,
+  "pointsPerHour": 107,
+  "contracts": [
+    {
+      "id": "easy",
+      "name": "Easy",
+      "level": 45,
+      "tasks": [
+        {
+          "name": "Potatoes",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Marigold",
+          "level": 45,
+          "patchType": "Flower",
+          "packTier": 1
+        },
+        {
+          "name": "Onions",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Cabbages",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Redberries",
+          "level": 45,
+          "patchType": "Bush",
+          "packTier": 2
+        },
+        {
+          "name": "Rosemary",
+          "level": 45,
+          "patchType": "Flower",
+          "packTier": 1
+        },
+        {
+          "name": "Tomatoes",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Sweetcorn",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Cadavaberries",
+          "level": 45,
+          "patchType": "Bush",
+          "packTier": 2
+        },
+        {
+          "name": "Nasturtium",
+          "level": 45,
+          "patchType": "Flower",
+          "packTier": 1
+        },
+        {
+          "name": "Woad",
+          "level": 45,
+          "patchType": "Flower",
+          "packTier": 1
+        },
+        {
+          "name": "Limpwurt",
+          "level": 45,
+          "patchType": "Flower",
+          "packTier": 1
+        },
+        {
+          "name": "Strawberries",
+          "level": 45,
+          "patchType": "Allotment",
+          "packTier": 1
+        },
+        {
+          "name": "Dwellberries",
+          "level": 45,
+          "patchType": "Bush",
+          "packTier": 2
+        },
+        {
+          "name": "Jangerberries",
+          "level": 48,
+          "patchType": "Bush",
+          "packTier": 2
+        },
+        {
+          "name": "Cactus",
+          "level": 55,
+          "patchType": "Cactus",
+          "packTier": 3
+        },
+        {
+          "name": "Guam",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Marrentill",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Oak tree",
+          "level": 65,
+          "patchType": "Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Tarromin",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Harralander",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Willow tree",
+          "level": 65,
+          "patchType": "Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Ranarr",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Toadflax",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Irit",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Maple tree",
+          "level": 65,
+          "patchType": "Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Avantoe",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 2
+        },
+        {
+          "name": "Apple tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Banana tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Orange tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 3
+        },
+        {
+          "name": "Curry tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 3
+        }
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "level": 65,
+      "tasks": [
+        {
+          "name": "Strawberries",
+          "level": 65,
+          "patchType": "Allotment",
+          "packTier": 2
+        },
+        {
+          "name": "Irit",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "Maple tree",
+          "level": 65,
+          "patchType": "Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Watermelons",
+          "level": 65,
+          "patchType": "Allotment",
+          "packTier": 3
+        },
+        {
+          "name": "Jangerberries",
+          "level": 65,
+          "patchType": "Bush",
+          "packTier": 3
+        },
+        {
+          "name": "Avantoe",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "Cactus",
+          "level": 65,
+          "patchType": "Cactus",
+          "packTier": 4
+        },
+        {
+          "name": "Kwuarm",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "White lily",
+          "level": 65,
+          "patchType": "Flower",
+          "packTier": 2
+        },
+        {
+          "name": "Whiteberries",
+          "level": 65,
+          "patchType": "Bush",
+          "packTier": 3
+        },
+        {
+          "name": "Yew tree",
+          "level": 65,
+          "patchType": "Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Snape grass",
+          "level": 65,
+          "patchType": "Allotment",
+          "packTier": 2
+        },
+        {
+          "name": "Snapdragon",
+          "level": 65,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "Potato cactus",
+          "level": 65,
+          "patchType": "Cactus",
+          "packTier": 2
+        },
+        {
+          "name": "Cadantine",
+          "level": 67,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "Poison ivy",
+          "level": 70,
+          "patchType": "Bush",
+          "packTier": 3
+        },
+        {
+          "name": "Lantadyme",
+          "level": 73,
+          "patchType": "Herb",
+          "packTier": 3
+        },
+        {
+          "name": "Magic tree",
+          "level": 75,
+          "patchType": "Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Curry tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Pineapple plant",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Papaya tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 4
+        },
+        {
+          "name": "Palm tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 4
+        }
+      ]
+    },
+    {
+      "id": "hard",
+      "name": "Hard",
+      "level": 85,
+      "tasks": [
+        {
+          "name": "Maple tree",
+          "level": 85,
+          "patchType": "Tree",
+          "packTier": 5
+        },
+        {
+          "name": "Watermelons",
+          "level": 85,
+          "patchType": "Allotment",
+          "packTier": 4
+        },
+        {
+          "name": "White lily",
+          "level": 85,
+          "patchType": "Flower",
+          "packTier": 3
+        },
+        {
+          "name": "Whiteberries",
+          "level": 85,
+          "patchType": "Bush",
+          "packTier": 4
+        },
+        {
+          "name": "Yew tree",
+          "level": 85,
+          "patchType": "Tree",
+          "packTier": 5
+        },
+        {
+          "name": "Snape grass",
+          "level": 85,
+          "patchType": "Allotment",
+          "packTier": 3
+        },
+        {
+          "name": "Snapdragon",
+          "level": 85,
+          "patchType": "Herb",
+          "packTier": 4
+        },
+        {
+          "name": "Potato cactus",
+          "level": 85,
+          "patchType": "Cactus",
+          "packTier": 3
+        },
+        {
+          "name": "Cadantine",
+          "level": 85,
+          "patchType": "Herb",
+          "packTier": 4
+        },
+        {
+          "name": "Palm tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 5
+        },
+        {
+          "name": "Poison ivy",
+          "level": 85,
+          "patchType": "Bush",
+          "packTier": 4
+        },
+        {
+          "name": "Lantadyme",
+          "level": 85,
+          "patchType": "Herb",
+          "packTier": 4
+        },
+        {
+          "name": "Magic tree",
+          "level": 85,
+          "patchType": "Tree",
+          "packTier": 5
+        },
+        {
+          "name": "Dwarf weed",
+          "level": 85,
+          "patchType": "Herb",
+          "packTier": 4
+        },
+        {
+          "name": "Dragonfruit tree",
+          "level": 85,
+          "patchType": "Fruit Tree",
+          "packTier": 5
+        },
+        {
+          "name": "Celastrus tree",
+          "level": 85,
+          "patchType": "Special",
+          "packTier": 5
+        },
+        {
+          "name": "Torstol",
+          "level": 85,
+          "patchType": "Herb",
+          "packTier": 4
+        },
+        {
+          "name": "Redwood tree",
+          "level": 90,
+          "patchType": "Redwood",
+          "packTier": 5
+        }
+      ]
+    }
+  ],
+  "seedPacks": [
+    {
+      "tier": 1,
+      "low": "3-5",
+      "medium": "1-3",
+      "high": "0",
+      "total": "6"
+    },
+    {
+      "tier": 2,
+      "low": "3-5",
+      "medium": "2-3",
+      "high": "1/11 chance of 1",
+      "total": "7"
+    },
+    {
+      "tier": 3,
+      "low": "3-6",
+      "medium": "2-4",
+      "high": "0-1",
+      "total": "8"
+    },
+    {
+      "tier": 4,
+      "low": "2-5",
+      "medium": "3-5",
+      "high": "1-2",
+      "total": "9"
+    },
+    {
+      "tier": 5,
+      "low": "1-5",
+      "medium": "4-6",
+      "high": "1-3",
+      "total": "10"
+    }
+  ]
+}

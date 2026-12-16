@@ -849,6 +849,285 @@ export type EssencePouch = {
   wikiUrl: Scalars['String']['output'];
 };
 
+export type FarmingCarriedItem = {
+  __typename?: 'FarmingCarriedItem';
+  name: Scalars['String']['output'];
+  requirements: FarmingRequirements;
+  /** One slot however many are brought. */
+  stackable: Scalars['Boolean']['output'];
+  tradeable: Scalars['Boolean']['output'];
+};
+
+export type FarmingCompost = {
+  __typename?: 'FarmingCompost';
+  /** The bucket that holds it, and the patches one bucketful then treats. */
+  bucket: Scalars['String']['output'];
+  item: Scalars['String']['output'];
+  itemId?: Maybe<Scalars['Int']['output']>;
+  price?: Maybe<ItemPrice>;
+  usesPerBucket: Scalars['Int']['output'];
+};
+
+export type FarmingContractTask = {
+  __typename?: 'FarmingContractTask';
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** The seed pack tier it pays. */
+  packTier: Scalars['Int']['output'];
+  patchType: Scalars['String']['output'];
+};
+
+export type FarmingContractTier = {
+  __typename?: 'FarmingContractTier';
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  tasks: Array<FarmingContractTask>;
+};
+
+export type FarmingCrop = {
+  __typename?: 'FarmingCrop';
+  checkXp?: Maybe<Scalars['Float']['output']>;
+  growthStages: Scalars['Int']['output'];
+  /** Items the Wiki's totals assume are harvested. Null when it gives no figure. */
+  harvestCount?: Maybe<Scalars['Float']['output']>;
+  /** XP for each item harvested. */
+  harvestXp?: Maybe<Scalars['Float']['output']>;
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  /** What a gardener takes to protect one patch. Empty when nobody protects it. */
+  payment: Array<ItemQty>;
+  plantXp: Scalars['Float']['output'];
+  produce?: Maybe<Scalars['String']['output']>;
+  produceItemId?: Maybe<Scalars['Int']['output']>;
+  producePrice?: Maybe<ItemPrice>;
+  /** Plants that protect an allotment crop. */
+  protectedBy: Array<Scalars['String']['output']>;
+  /** The Wiki's words when there is no payment. */
+  protectionNote: Scalars['String']['output'];
+  /** What is planted instead of the seed, for trees. */
+  sapling?: Maybe<Scalars['String']['output']>;
+  saplingItemId?: Maybe<Scalars['Int']['output']>;
+  saplingPrice?: Maybe<ItemPrice>;
+  seed: Scalars['String']['output'];
+  seedItemId?: Maybe<Scalars['Int']['output']>;
+  seedPrice?: Maybe<ItemPrice>;
+  /** Null when the Wiki's tables do not say. */
+  seedsPerPatch?: Maybe<Scalars['Int']['output']>;
+  stageMinutes: Scalars['Int']['output'];
+  /** Which of the Wiki's seed tables it is in, e.g. fruit-tree. */
+  type: Scalars['ID']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FarmingCrops = {
+  __typename?: 'FarmingCrops';
+  crops: Array<FarmingCrop>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FarmingDiaryReq = {
+  __typename?: 'FarmingDiaryReq';
+  /** The diary tier id that a profile's diary ticks use. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+};
+
+export type FarmingGear = {
+  __typename?: 'FarmingGear';
+  effect: Scalars['String']['output'];
+  item: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FarmingHub = {
+  __typename?: 'FarmingHub';
+  crops: FarmingCrops;
+  patches: FarmingPatches;
+  rewards: FarmingRewards;
+  runSetup: FarmingRunSetup;
+};
+
+/** All patches of one type at one location. */
+export type FarmingPatch = {
+  __typename?: 'FarmingPatch';
+  bonuses: Array<FarmingPatchBonus>;
+  count: Scalars['Int']['output'];
+  gardener?: Maybe<Scalars['String']['output']>;
+  id: Scalars['ID']['output'];
+  location: Scalars['String']['output'];
+  /** The lowest Farming level of any crop for this patch. */
+  plantLevel: Scalars['Int']['output'];
+  requirements: FarmingRequirements;
+  transport: Array<FarmingTransport>;
+  type: Scalars['ID']['output'];
+  typeName: Scalars['String']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+export type FarmingPatchBonus = {
+  __typename?: 'FarmingPatchBonus';
+  diseaseFree: Scalars['Boolean']['output'];
+  requirements: FarmingRequirements;
+  text: Scalars['String']['output'];
+};
+
+export type FarmingPatches = {
+  __typename?: 'FarmingPatches';
+  /** Teleport items named in the patch tables. */
+  carried: Array<FarmingCarriedItem>;
+  patches: Array<FarmingPatch>;
+  sources: Array<DataSource>;
+  /** Teleport spells named in the patch tables. */
+  spells: Array<FarmingSpell>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FarmingQuestReq = {
+  __typename?: 'FarmingQuestReq';
+  name: Scalars['String']['output'];
+  /** The quest only has to be started or part done. */
+  partial: Scalars['Boolean']['output'];
+};
+
+/** What has to be done first. Everything listed is needed. */
+export type FarmingRequirements = {
+  __typename?: 'FarmingRequirements';
+  diaries: Array<FarmingDiaryReq>;
+  /** Things the app cannot check, in the Wiki's words. */
+  other: Array<Scalars['String']['output']>;
+  quests: Array<FarmingQuestReq>;
+  skills: Array<LevelReq>;
+};
+
+export type FarmingRewards = {
+  __typename?: 'FarmingRewards';
+  contracts: Array<FarmingContractTier>;
+  plants: Array<FarmingTithePlant>;
+  pointsPerHour?: Maybe<Scalars['Int']['output']>;
+  /** The Tithe Farm reward shop, in the Wiki's order. */
+  rewards: Array<FarmingTitheReward>;
+  /** Fruit in one full sack, and the points for depositing it. */
+  sackFruit?: Maybe<Scalars['Int']['output']>;
+  sackPoints?: Maybe<Scalars['Int']['output']>;
+  seedPacks: Array<FarmingSeedPack>;
+  sources: Array<DataSource>;
+  syncedAt?: Maybe<Scalars['String']['output']>;
+};
+
+export type FarmingRun = {
+  __typename?: 'FarmingRun';
+  gear: Array<FarmingGear>;
+  id: Scalars['ID']['output'];
+  /** Teleport items and networks the Wiki's guide to this run uses. */
+  kit: Array<Scalars['String']['output']>;
+  name: Scalars['String']['output'];
+  tools: Array<Scalars['String']['output']>;
+};
+
+export type FarmingRunRules = {
+  __typename?: 'FarmingRunRules';
+  /** Coins a gardener takes to clear one tree or fruit tree. */
+  clearCost: Scalars['Int']['output'];
+  compost: FarmingCompost;
+  /** Held to use a fairy ring. */
+  fairyRingStaff: Scalars['String']['output'];
+  /** Herbs per patch that the Wiki's profit figures assume. */
+  herbsForProfit: Scalars['Float']['output'];
+  /** Herbs per patch that the Wiki's XP totals assume. */
+  herbsForXp: Scalars['Float']['output'];
+  leprechaunStores: Array<Scalars['String']['output']>;
+  /** The diary tier id that does away with the staff. */
+  noStaffDiary: Scalars['ID']['output'];
+  /** The Wiki's inventories carry payments as bank notes. */
+  notedPayments: Scalars['Boolean']['output'];
+  /** Farmer's outfit bonus, in percent. */
+  outfitBonus: Scalars['Float']['output'];
+};
+
+export type FarmingRunSetup = {
+  __typename?: 'FarmingRunSetup';
+  /** Null until the snapshot has been synced. */
+  rules?: Maybe<FarmingRunRules>;
+  runs: Array<FarmingRun>;
+  sources: Array<DataSource>;
+  /** When the snapshot was synced. Null until `pnpm sync:farming` has been run. */
+  syncedAt?: Maybe<Scalars['String']['output']>;
+  /** What a transport network, or an item without its own page, needs first. */
+  unlocks: Array<FarmingUnlock>;
+};
+
+/** Rolls on each seed table, as the Wiki words them. */
+export type FarmingSeedPack = {
+  __typename?: 'FarmingSeedPack';
+  high: Scalars['String']['output'];
+  low: Scalars['String']['output'];
+  medium: Scalars['String']['output'];
+  tier: Scalars['Int']['output'];
+  total: Scalars['String']['output'];
+};
+
+export type FarmingSpell = {
+  __typename?: 'FarmingSpell';
+  magicLevel: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  quests: Array<Scalars['String']['output']>;
+  runes: Array<FarmingSpellRune>;
+  spellbook: Scalars['String']['output'];
+  /** The tablet that does the same teleport. */
+  tablet?: Maybe<Scalars['String']['output']>;
+};
+
+export type FarmingSpellRune = {
+  __typename?: 'FarmingSpellRune';
+  item: Scalars['String']['output'];
+  quantity: Scalars['Int']['output'];
+};
+
+export type FarmingTithePlant = {
+  __typename?: 'FarmingTithePlant';
+  /** Bonus XP for the 75th fruit put in a sack. */
+  bonusXp: Scalars['Float']['output'];
+  harvestXp: Scalars['Float']['output'];
+  id: Scalars['ID']['output'];
+  level: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
+  xpPerHour: Scalars['Float']['output'];
+  /** With the full farmer's outfit. */
+  xpPerHourWithOutfit: Scalars['Float']['output'];
+};
+
+export type FarmingTitheReward = {
+  __typename?: 'FarmingTitheReward';
+  /** Tithe Farm points. */
+  cost: Scalars['Int']['output'];
+  description: Scalars['String']['output'];
+  /** Stable id from the Wiki item name. The owned tick is rewards-<id>. */
+  id: Scalars['ID']['output'];
+  name: Scalars['String']['output'];
+  /** A one-off unlock, not something bought again and again. */
+  permanent: Scalars['Boolean']['output'];
+  wikiUrl: Scalars['String']['output'];
+};
+
+/** One way to the patch: every network listed and, if there are items or a spell, any one of those. */
+export type FarmingTransport = {
+  __typename?: 'FarmingTransport';
+  items: Array<Scalars['String']['output']>;
+  networks: Array<Scalars['String']['output']>;
+  requirements: FarmingRequirements;
+  spell?: Maybe<Scalars['String']['output']>;
+  text: Scalars['String']['output'];
+};
+
+export type FarmingUnlock = {
+  __typename?: 'FarmingUnlock';
+  name: Scalars['String']['output'];
+  requirements: FarmingRequirements;
+};
+
 export type FiremakingCremation = {
   __typename?: 'FiremakingCremation';
   logId: Scalars['ID']['output'];
@@ -1911,6 +2190,8 @@ export type Query = {
   diaries: Array<DiaryTier>;
   /** Wise Old Man efficiency rates: one meta method per XP bracket, for every skill. */
   efficiencyRates: Array<SkillRates>;
+  /** Farming unique tabs: run setup, crops, patches, and the Tithe Farm and contracts. */
+  farmingHub: FarmingHub;
   /** Firemaking unique tabs: the Wintertodt, Shades of Mort'ton and log burning costs. */
   firemakingHub: FiremakingHub;
   /** Fishing unique tabs: fishing spots, Tempoross and the fish table. */
@@ -3476,6 +3757,31 @@ export type ResolversTypes = ResolversObject<{
   DiaryTier: ResolverTypeWrapper<DiaryTier>;
   DropRate: ResolverTypeWrapper<DropRate>;
   EssencePouch: ResolverTypeWrapper<EssencePouch>;
+  FarmingCarriedItem: ResolverTypeWrapper<FarmingCarriedItem>;
+  FarmingCompost: ResolverTypeWrapper<FarmingCompost>;
+  FarmingContractTask: ResolverTypeWrapper<FarmingContractTask>;
+  FarmingContractTier: ResolverTypeWrapper<FarmingContractTier>;
+  FarmingCrop: ResolverTypeWrapper<FarmingCrop>;
+  FarmingCrops: ResolverTypeWrapper<FarmingCrops>;
+  FarmingDiaryReq: ResolverTypeWrapper<FarmingDiaryReq>;
+  FarmingGear: ResolverTypeWrapper<FarmingGear>;
+  FarmingHub: ResolverTypeWrapper<FarmingHub>;
+  FarmingPatch: ResolverTypeWrapper<FarmingPatch>;
+  FarmingPatchBonus: ResolverTypeWrapper<FarmingPatchBonus>;
+  FarmingPatches: ResolverTypeWrapper<FarmingPatches>;
+  FarmingQuestReq: ResolverTypeWrapper<FarmingQuestReq>;
+  FarmingRequirements: ResolverTypeWrapper<FarmingRequirements>;
+  FarmingRewards: ResolverTypeWrapper<FarmingRewards>;
+  FarmingRun: ResolverTypeWrapper<FarmingRun>;
+  FarmingRunRules: ResolverTypeWrapper<FarmingRunRules>;
+  FarmingRunSetup: ResolverTypeWrapper<FarmingRunSetup>;
+  FarmingSeedPack: ResolverTypeWrapper<FarmingSeedPack>;
+  FarmingSpell: ResolverTypeWrapper<FarmingSpell>;
+  FarmingSpellRune: ResolverTypeWrapper<FarmingSpellRune>;
+  FarmingTithePlant: ResolverTypeWrapper<FarmingTithePlant>;
+  FarmingTitheReward: ResolverTypeWrapper<FarmingTitheReward>;
+  FarmingTransport: ResolverTypeWrapper<FarmingTransport>;
+  FarmingUnlock: ResolverTypeWrapper<FarmingUnlock>;
   FiremakingCremation: ResolverTypeWrapper<FiremakingCremation>;
   FiremakingHub: ResolverTypeWrapper<FiremakingHub>;
   FiremakingLog: ResolverTypeWrapper<FiremakingLog>;
@@ -3741,6 +4047,31 @@ export type ResolversParentTypes = ResolversObject<{
   DiaryTier: DiaryTier;
   DropRate: DropRate;
   EssencePouch: EssencePouch;
+  FarmingCarriedItem: FarmingCarriedItem;
+  FarmingCompost: FarmingCompost;
+  FarmingContractTask: FarmingContractTask;
+  FarmingContractTier: FarmingContractTier;
+  FarmingCrop: FarmingCrop;
+  FarmingCrops: FarmingCrops;
+  FarmingDiaryReq: FarmingDiaryReq;
+  FarmingGear: FarmingGear;
+  FarmingHub: FarmingHub;
+  FarmingPatch: FarmingPatch;
+  FarmingPatchBonus: FarmingPatchBonus;
+  FarmingPatches: FarmingPatches;
+  FarmingQuestReq: FarmingQuestReq;
+  FarmingRequirements: FarmingRequirements;
+  FarmingRewards: FarmingRewards;
+  FarmingRun: FarmingRun;
+  FarmingRunRules: FarmingRunRules;
+  FarmingRunSetup: FarmingRunSetup;
+  FarmingSeedPack: FarmingSeedPack;
+  FarmingSpell: FarmingSpell;
+  FarmingSpellRune: FarmingSpellRune;
+  FarmingTithePlant: FarmingTithePlant;
+  FarmingTitheReward: FarmingTitheReward;
+  FarmingTransport: FarmingTransport;
+  FarmingUnlock: FarmingUnlock;
   FiremakingCremation: FiremakingCremation;
   FiremakingHub: FiremakingHub;
   FiremakingLog: FiremakingLog;
@@ -4485,6 +4816,220 @@ export type EssencePouchResolvers<ContextType = Context, ParentType extends Reso
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type FarmingCarriedItemResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingCarriedItem'] = ResolversParentTypes['FarmingCarriedItem']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['FarmingRequirements'], ParentType, ContextType>;
+  stackable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  tradeable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type FarmingCompostResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingCompost'] = ResolversParentTypes['FarmingCompost']> = ResolversObject<{
+  bucket?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  itemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  price?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  usesPerBucket?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type FarmingContractTaskResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingContractTask'] = ResolversParentTypes['FarmingContractTask']> = ResolversObject<{
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  packTier?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  patchType?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingContractTierResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingContractTier'] = ResolversParentTypes['FarmingContractTier']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tasks?: Resolver<Array<ResolversTypes['FarmingContractTask']>, ParentType, ContextType>;
+}>;
+
+export type FarmingCropResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingCrop'] = ResolversParentTypes['FarmingCrop']> = ResolversObject<{
+  checkXp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  growthStages?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  harvestCount?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  harvestXp?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  payment?: Resolver<Array<ResolversTypes['ItemQty']>, ParentType, ContextType>;
+  plantXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  produce?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  produceItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  producePrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  protectedBy?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  protectionNote?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  sapling?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  saplingItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  saplingPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  seed?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  seedItemId?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  seedPrice?: Resolver<Maybe<ResolversTypes['ItemPrice']>, ParentType, ContextType>;
+  seedsPerPatch?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  stageMinutes?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  type?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingCropsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingCrops'] = ResolversParentTypes['FarmingCrops']> = ResolversObject<{
+  crops?: Resolver<Array<ResolversTypes['FarmingCrop']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FarmingDiaryReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingDiaryReq'] = ResolversParentTypes['FarmingDiaryReq']> = ResolversObject<{
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingGearResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingGear'] = ResolversParentTypes['FarmingGear']> = ResolversObject<{
+  effect?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingHubResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingHub'] = ResolversParentTypes['FarmingHub']> = ResolversObject<{
+  crops?: Resolver<ResolversTypes['FarmingCrops'], ParentType, ContextType>;
+  patches?: Resolver<ResolversTypes['FarmingPatches'], ParentType, ContextType>;
+  rewards?: Resolver<ResolversTypes['FarmingRewards'], ParentType, ContextType>;
+  runSetup?: Resolver<ResolversTypes['FarmingRunSetup'], ParentType, ContextType>;
+}>;
+
+export type FarmingPatchResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingPatch'] = ResolversParentTypes['FarmingPatch']> = ResolversObject<{
+  bonuses?: Resolver<Array<ResolversTypes['FarmingPatchBonus']>, ParentType, ContextType>;
+  count?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  gardener?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  location?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  plantLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['FarmingRequirements'], ParentType, ContextType>;
+  transport?: Resolver<Array<ResolversTypes['FarmingTransport']>, ParentType, ContextType>;
+  type?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  typeName?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingPatchBonusResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingPatchBonus'] = ResolversParentTypes['FarmingPatchBonus']> = ResolversObject<{
+  diseaseFree?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['FarmingRequirements'], ParentType, ContextType>;
+  text?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingPatchesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingPatches'] = ResolversParentTypes['FarmingPatches']> = ResolversObject<{
+  carried?: Resolver<Array<ResolversTypes['FarmingCarriedItem']>, ParentType, ContextType>;
+  patches?: Resolver<Array<ResolversTypes['FarmingPatch']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  spells?: Resolver<Array<ResolversTypes['FarmingSpell']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FarmingQuestReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingQuestReq'] = ResolversParentTypes['FarmingQuestReq']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  partial?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+}>;
+
+export type FarmingRequirementsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingRequirements'] = ResolversParentTypes['FarmingRequirements']> = ResolversObject<{
+  diaries?: Resolver<Array<ResolversTypes['FarmingDiaryReq']>, ParentType, ContextType>;
+  other?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['FarmingQuestReq']>, ParentType, ContextType>;
+  skills?: Resolver<Array<ResolversTypes['LevelReq']>, ParentType, ContextType>;
+}>;
+
+export type FarmingRewardsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingRewards'] = ResolversParentTypes['FarmingRewards']> = ResolversObject<{
+  contracts?: Resolver<Array<ResolversTypes['FarmingContractTier']>, ParentType, ContextType>;
+  plants?: Resolver<Array<ResolversTypes['FarmingTithePlant']>, ParentType, ContextType>;
+  pointsPerHour?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  rewards?: Resolver<Array<ResolversTypes['FarmingTitheReward']>, ParentType, ContextType>;
+  sackFruit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  sackPoints?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  seedPacks?: Resolver<Array<ResolversTypes['FarmingSeedPack']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FarmingRunResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingRun'] = ResolversParentTypes['FarmingRun']> = ResolversObject<{
+  gear?: Resolver<Array<ResolversTypes['FarmingGear']>, ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  kit?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tools?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FarmingRunRulesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingRunRules'] = ResolversParentTypes['FarmingRunRules']> = ResolversObject<{
+  clearCost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  compost?: Resolver<ResolversTypes['FarmingCompost'], ParentType, ContextType>;
+  fairyRingStaff?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  herbsForProfit?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  herbsForXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  leprechaunStores?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  noStaffDiary?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  notedPayments?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  outfitBonus?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FarmingRunSetupResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingRunSetup'] = ResolversParentTypes['FarmingRunSetup']> = ResolversObject<{
+  rules?: Resolver<Maybe<ResolversTypes['FarmingRunRules']>, ParentType, ContextType>;
+  runs?: Resolver<Array<ResolversTypes['FarmingRun']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  syncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  unlocks?: Resolver<Array<ResolversTypes['FarmingUnlock']>, ParentType, ContextType>;
+}>;
+
+export type FarmingSeedPackResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingSeedPack'] = ResolversParentTypes['FarmingSeedPack']> = ResolversObject<{
+  high?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  low?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  medium?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tier?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  total?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingSpellResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingSpell'] = ResolversParentTypes['FarmingSpell']> = ResolversObject<{
+  magicLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quests?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  runes?: Resolver<Array<ResolversTypes['FarmingSpellRune']>, ParentType, ContextType>;
+  spellbook?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  tablet?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+}>;
+
+export type FarmingSpellRuneResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingSpellRune'] = ResolversParentTypes['FarmingSpellRune']> = ResolversObject<{
+  item?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  quantity?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type FarmingTithePlantResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingTithePlant'] = ResolversParentTypes['FarmingTithePlant']> = ResolversObject<{
+  bonusXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  harvestXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  xpPerHour?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  xpPerHourWithOutfit?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type FarmingTitheRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingTitheReward'] = ResolversParentTypes['FarmingTitheReward']> = ResolversObject<{
+  cost?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  description?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  id?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  permanent?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingTransportResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingTransport'] = ResolversParentTypes['FarmingTransport']> = ResolversObject<{
+  items?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  networks?: Resolver<Array<ResolversTypes['String']>, ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['FarmingRequirements'], ParentType, ContextType>;
+  spell?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  text?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type FarmingUnlockResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FarmingUnlock'] = ResolversParentTypes['FarmingUnlock']> = ResolversObject<{
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  requirements?: Resolver<ResolversTypes['FarmingRequirements'], ParentType, ContextType>;
+}>;
+
 export type FiremakingCremationResolvers<ContextType = Context, ParentType extends ResolversParentTypes['FiremakingCremation'] = ResolversParentTypes['FiremakingCremation']> = ResolversObject<{
   logId?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
   prayerXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
@@ -5215,6 +5760,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   defenceHub?: Resolver<ResolversTypes['DefenceHub'], ParentType, ContextType>;
   diaries?: Resolver<Array<ResolversTypes['DiaryTier']>, ParentType, ContextType>;
   efficiencyRates?: Resolver<Array<ResolversTypes['SkillRates']>, ParentType, ContextType, RequireFields<QueryEfficiencyRatesArgs, 'accountType'>>;
+  farmingHub?: Resolver<ResolversTypes['FarmingHub'], ParentType, ContextType>;
   firemakingHub?: Resolver<ResolversTypes['FiremakingHub'], ParentType, ContextType>;
   fishingHub?: Resolver<ResolversTypes['FishingHub'], ParentType, ContextType>;
   fletchingHub?: Resolver<ResolversTypes['FletchingHub'], ParentType, ContextType>;
@@ -6172,6 +6718,31 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   DiaryTier?: DiaryTierResolvers<ContextType>;
   DropRate?: DropRateResolvers<ContextType>;
   EssencePouch?: EssencePouchResolvers<ContextType>;
+  FarmingCarriedItem?: FarmingCarriedItemResolvers<ContextType>;
+  FarmingCompost?: FarmingCompostResolvers<ContextType>;
+  FarmingContractTask?: FarmingContractTaskResolvers<ContextType>;
+  FarmingContractTier?: FarmingContractTierResolvers<ContextType>;
+  FarmingCrop?: FarmingCropResolvers<ContextType>;
+  FarmingCrops?: FarmingCropsResolvers<ContextType>;
+  FarmingDiaryReq?: FarmingDiaryReqResolvers<ContextType>;
+  FarmingGear?: FarmingGearResolvers<ContextType>;
+  FarmingHub?: FarmingHubResolvers<ContextType>;
+  FarmingPatch?: FarmingPatchResolvers<ContextType>;
+  FarmingPatchBonus?: FarmingPatchBonusResolvers<ContextType>;
+  FarmingPatches?: FarmingPatchesResolvers<ContextType>;
+  FarmingQuestReq?: FarmingQuestReqResolvers<ContextType>;
+  FarmingRequirements?: FarmingRequirementsResolvers<ContextType>;
+  FarmingRewards?: FarmingRewardsResolvers<ContextType>;
+  FarmingRun?: FarmingRunResolvers<ContextType>;
+  FarmingRunRules?: FarmingRunRulesResolvers<ContextType>;
+  FarmingRunSetup?: FarmingRunSetupResolvers<ContextType>;
+  FarmingSeedPack?: FarmingSeedPackResolvers<ContextType>;
+  FarmingSpell?: FarmingSpellResolvers<ContextType>;
+  FarmingSpellRune?: FarmingSpellRuneResolvers<ContextType>;
+  FarmingTithePlant?: FarmingTithePlantResolvers<ContextType>;
+  FarmingTitheReward?: FarmingTitheRewardResolvers<ContextType>;
+  FarmingTransport?: FarmingTransportResolvers<ContextType>;
+  FarmingUnlock?: FarmingUnlockResolvers<ContextType>;
   FiremakingCremation?: FiremakingCremationResolvers<ContextType>;
   FiremakingHub?: FiremakingHubResolvers<ContextType>;
   FiremakingLog?: FiremakingLogResolvers<ContextType>;

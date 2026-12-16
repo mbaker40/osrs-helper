@@ -38,6 +38,7 @@
     "sync:crafting": "pnpm --filter server sync:crafting",
     "sync:fletching": "pnpm --filter server sync:fletching",
     "sync:thieving": "pnpm --filter server sync:thieving",
+    "sync:farming": "pnpm --filter server sync:farming",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

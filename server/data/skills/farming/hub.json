@@ -1,6 +1,23 @@
 {
   "skill": "farming",
   "variant": "standard",
-  "uniqueTabs": [],
+  "uniqueTabs": [
+    {
+      "id": "run-setup",
+      "label": "Run setup"
+    },
+    {
+      "id": "crops",
+      "label": "Crops"
+    },
+    {
+      "id": "patches",
+      "label": "Patches"
+    },
+    {
+      "id": "rewards",
+      "label": "Tithe Farm and contracts"
+    }
+  ],
   "wikiTrainingPage": "Farming training"
 }

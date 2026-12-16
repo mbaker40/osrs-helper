@@ -23,6 +23,7 @@ import { HITPOINTS_DATA_INFO, healingCost, hitpointsHub } from './skills/hitpoin
 import { SLAYER_DATA_INFO, slayerHub } from './skills/slayer/index.js';
 import { CRAFTING_DATA_INFO, craftingHub } from './skills/crafting/index.js';
 import { FLETCHING_DATA_INFO, fletchingHub } from './skills/fletching/index.js';
+import { FARMING_DATA_INFO, farmingHub } from './skills/farming/index.js';
 import { DEFENCE_DATA_INFO, defenceHub } from './skills/defence/index.js';
 import { THIEVING_DATA_INFO, thievingHub } from './skills/thieving/index.js';
 import {
@@ -94,6 +95,7 @@ export const resolvers: Resolvers = {
         ...CRAFTING_DATA_INFO.notes,
         ...FLETCHING_DATA_INFO.notes,
         ...THIEVING_DATA_INFO.notes,
+        ...FARMING_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),
@@ -117,6 +119,7 @@ export const resolvers: Resolvers = {
     craftingHub: (_p, _a, ctx) => craftingHub(ctx.snapshots),
     fletchingHub: (_p, _a, ctx) => fletchingHub(ctx.snapshots),
     thievingHub: (_p, _a, ctx) => thievingHub(ctx.snapshots),
+    farmingHub: (_p, _a, ctx) => farmingHub(ctx.snapshots),
   },
   Item: {
     latest: (item, _a, ctx) => ctx.sources.prices.byId(item.id),
@@ -350,6 +353,16 @@ export const resolvers: Resolvers = {
   ThievingPlunderUnique: {
     price: async (u, _a, ctx) =>
       u.itemId == null ? null : (await ctx.sources.prices.book()).byId(u.itemId),
+  },
+  FarmingCrop: {
+    seedPrice: async (c, _a, ctx) => (await ctx.sources.prices.book()).find(c.seedItemId, c.seed),
+    saplingPrice: async (c, _a, ctx) =>
+      c.sapling == null ? null : (await ctx.sources.prices.book()).find(c.saplingItemId, c.sapling),
+    producePrice: async (c, _a, ctx) =>
+      c.produce == null ? null : (await ctx.sources.prices.book()).find(c.produceItemId, c.produce),
+  },
+  FarmingCompost: {
+    price: async (c, _a, ctx) => (await ctx.sources.prices.book()).find(c.itemId, c.item),
   },
   Material: {
     price: (m, _a, ctx) => ctx.sources.prices.byName(m.item),

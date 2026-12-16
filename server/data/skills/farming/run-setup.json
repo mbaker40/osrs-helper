@@ -1,0 +1,311 @@
+{
+  "skill": "farming",
+  "syncedAt": "2026-12-16T00:04:07.627Z",
+  "sources": [
+    {
+      "label": "Farming runs",
+      "url": "https://oldschool.runescape.wiki/w/Farming_runs?action=raw"
+    },
+    {
+      "label": "Farming training",
+      "url": "https://oldschool.runescape.wiki/w/Farming_training?action=raw"
+    },
+    {
+      "label": "Gnome glider",
+      "url": "https://oldschool.runescape.wiki/w/Gnome_glider?action=raw"
+    },
+    {
+      "label": "Balloon transport system",
+      "url": "https://oldschool.runescape.wiki/w/Balloon_transport_system?action=raw"
+    },
+    {
+      "label": "Herb patch/Seeds",
+      "url": "https://oldschool.runescape.wiki/w/Herb_patch/Seeds?action=raw"
+    },
+    {
+      "label": "Tool Leprechaun",
+      "url": "https://oldschool.runescape.wiki/w/Tool_Leprechaun?action=raw"
+    },
+    {
+      "label": "Bottomless compost bucket",
+      "url": "https://oldschool.runescape.wiki/w/Bottomless_compost_bucket?action=raw"
+    },
+    {
+      "label": "Amulet of Nature",
+      "url": "https://oldschool.runescape.wiki/w/Amulet_of_Nature?action=raw"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "runs": [
+    {
+      "id": "tree",
+      "name": "Trees",
+      "kit": [
+        "Amulet of glory",
+        "Balloon transport system",
+        "Fairy ring",
+        "Farming cape",
+        "Logs",
+        "Lovakengj Minecart Network",
+        "Lumbridge teleport (tablet)",
+        "Magic logs",
+        "Necklace of passage",
+        "Pendant of Ates",
+        "Quetzal Transport System",
+        "Ring of dueling",
+        "Ring of wealth",
+        "Royal seed pod",
+        "Skills necklace",
+        "Slayer ring",
+        "Spirit tree",
+        "Taverley teleport",
+        "Varrock teleport (tablet)"
+      ],
+      "tools": [
+        "Rake",
+        "Spade"
+      ],
+      "gear": [
+        {
+          "item": "Farmer's outfit",
+          "effect": "2.5% extra Farming XP",
+          "wikiPage": "Farmer's outfit"
+        },
+        {
+          "item": "Graceful outfit",
+          "effect": "Run for longer; instead of the farmer’s outfit",
+          "wikiPage": "Graceful outfit"
+        }
+      ]
+    },
+    {
+      "id": "fruit-tree",
+      "name": "Fruit trees",
+      "kit": [
+        "Brimhaven teleport",
+        "Camelot teleport (tablet)",
+        "Fairy ring",
+        "Farming cape",
+        "Pendant of Ates",
+        "Quetzal Transport System",
+        "Skills necklace",
+        "Spirit tree",
+        "Tai bwo wannai teleport",
+        "Teleport crystal",
+        "Teleport to house (tablet)"
+      ],
+      "tools": [
+        "Rake",
+        "Spade"
+      ],
+      "gear": [
+        {
+          "item": "Farmer's outfit",
+          "effect": "2.5% extra Farming XP",
+          "wikiPage": "Farmer's outfit"
+        },
+        {
+          "item": "Graceful outfit",
+          "effect": "Run for longer; instead of the farmer’s outfit",
+          "wikiPage": "Graceful outfit"
+        }
+      ]
+    },
+    {
+      "id": "herb",
+      "name": "Herbs",
+      "kit": [
+        "Amulet of glory",
+        "Ardougne cloak 2",
+        "Camelot teleport (tablet)",
+        "Catherby teleport (tablet)",
+        "Combat bracelet",
+        "Draynor manor teleport (tablet)",
+        "Ectophial",
+        "Explorer's ring 2",
+        "Fairy ring",
+        "Farming cape",
+        "Harmony island teleport (tablet)",
+        "Hunter cape",
+        "Icy basalt",
+        "Kharedst's memoirs",
+        "Lovakengj Minecart Network",
+        "Mos le'harmless teleport",
+        "Quest point cape",
+        "Quetzal Transport System",
+        "Quetzal whistle",
+        "Ring of the elements",
+        "Skills necklace",
+        "Spirit tree",
+        "Stony basalt",
+        "Teleport to house (tablet)",
+        "Xeric's talisman"
+      ],
+      "tools": [
+        "Rake",
+        "Spade",
+        "Seed dibber"
+      ],
+      "gear": [
+        {
+          "item": "Magic secateurs",
+          "effect": "10% more herbs",
+          "wikiPage": "Magic secateurs"
+        },
+        {
+          "item": "Farming cape",
+          "effect": "5% more herbs",
+          "wikiPage": "Farming cape"
+        },
+        {
+          "item": "Amulet of Nature",
+          "effect": "Tells you when one patch is diseased, dead or grown",
+          "wikiPage": "Amulet of Nature"
+        },
+        {
+          "item": "Farmer's outfit",
+          "effect": "2.5% extra Farming XP",
+          "wikiPage": "Farmer's outfit"
+        },
+        {
+          "item": "Graceful outfit",
+          "effect": "Run for longer; instead of the farmer’s outfit",
+          "wikiPage": "Graceful outfit"
+        }
+      ]
+    }
+  ],
+  "outfitBonus": 2.5,
+  "notedPayments": true,
+  "clearCost": 200,
+  "leprechaunStores": [
+    "Rake",
+    "Spade",
+    "Seed dibber",
+    "Secateurs",
+    "Magic secateurs",
+    "Gardening trowel",
+    "Watering can",
+    "Gricoller's can",
+    "Bottomless compost bucket",
+    "Plant cure",
+    "Bucket",
+    "Compost",
+    "Supercompost",
+    "Ultracompost"
+  ],
+  "compost": {
+    "item": "Ultracompost",
+    "itemId": 21483,
+    "bucket": "Bottomless compost bucket",
+    "usesPerBucket": 2
+  },
+  "herbsForXp": 8,
+  "herbsForProfit": 8.8,
+  "fairyRingStaff": "Dramen staff",
+  "noStaffDiary": "lumbridge-draynor-elite",
+  "unlocks": [
+    {
+      "name": "Magic secateurs",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Fairytale I - Growing Pains",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Quetzal whistle",
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Completing 10 Hunters' Rumours"
+        ]
+      }
+    },
+    {
+      "name": "Spirit tree",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Tree Gnome Village",
+            "partial": false
+          },
+          {
+            "name": "The Grand Tree",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fairy ring",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Fairytale II - Cure a Queen",
+            "partial": true
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Quetzal Transport System",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Twilight's Promise",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Gnome glider",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Grand Tree",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Balloon transport system",
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Enlightened Journey",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    }
+  ]
+}

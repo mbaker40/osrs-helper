@@ -1,0 +1,54 @@
+/* Layout for Farming's unique tabs (Run setup, Crops, Patches, Tithe Farm and contracts). Tokens only. */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--sidebar-width) * 0.625), 1fr));
+  gap: var(--space-12);
+}
+.tileSkeleton {
+  height: calc(var(--space-64) + var(--space-24));
+}
+
+.lead {
+  max-width: var(--prose-max);
+  color: var(--color-text-muted);
+}
+
+/* A tick with its label: the whole label is the target. */
+.tick {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-weight: 600;
+}
+
+/* A link standing alone in a cell: tall enough to hit. */
+.cellLink a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  white-space: nowrap;
+}
+
+/* Checkboxes in a row; each keeps its own target and wraps on a phone. */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-24);
+}
+
+/* The teleport picker in the patch table: wide enough to read, long lines wrap below it. */
+.way {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: calc(var(--sidebar-width) * 1.25);
+  padding-block: var(--space-4);
+  white-space: normal;
+}
+
+.subhead {
+  margin: 0;
+  font-size: var(--type-body-size);
+  font-weight: 600;
+}

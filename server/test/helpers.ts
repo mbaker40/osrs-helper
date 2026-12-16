@@ -85,6 +85,10 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadThievingPickpocketing: () => null,
   loadThievingStalls: () => null,
   loadThievingPlunder: () => null,
+  loadFarmingRunSetup: () => null,
+  loadFarmingCrops: () => null,
+  loadFarmingPatches: () => null,
+  loadFarmingRewards: () => null,
   listSnapshots: () => [],
   ...over,
 });

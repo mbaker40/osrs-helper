@@ -43,6 +43,10 @@ import {
   type ThievingPickpocketingSnapshot,
   type ThievingPlunderSnapshot,
   type ThievingStallsSnapshot,
+  type FarmingRunSetupSnapshot,
+  type FarmingCropsSnapshot,
+  type FarmingPatchesSnapshot,
+  type FarmingRewardsSnapshot,
   SKILL_IDS,
   type ActionsSnapshot,
   type CookingBurnLevelsSnapshot,
@@ -316,6 +320,22 @@ export function loadThievingStalls(): ThievingStallsSnapshot | null {
 
 export function loadThievingPlunder(): ThievingPlunderSnapshot | null {
   return read<ThievingPlunderSnapshot>('skills/thieving/pyramid-plunder.json');
+}
+
+export function loadFarmingRunSetup(): FarmingRunSetupSnapshot | null {
+  return read<FarmingRunSetupSnapshot>('skills/farming/run-setup.json');
+}
+
+export function loadFarmingCrops(): FarmingCropsSnapshot | null {
+  return read<FarmingCropsSnapshot>('skills/farming/crops.json');
+}
+
+export function loadFarmingPatches(): FarmingPatchesSnapshot | null {
+  return read<FarmingPatchesSnapshot>('skills/farming/patches.json');
+}
+
+export function loadFarmingRewards(): FarmingRewardsSnapshot | null {
+  return read<FarmingRewardsSnapshot>('skills/farming/rewards.json');
 }
 
 export interface SnapshotInfo {
@@ -661,6 +681,36 @@ export function listSnapshots(): SnapshotInfo[] {
       name: 'skills/thieving/pyramid-plunder',
       syncedAt: plunder.syncedAt,
       rows: plunder.rooms.length + plunder.artefacts.length,
+    });
+  const farmingRuns = loadFarmingRunSetup();
+  if (farmingRuns)
+    out.push({
+      name: 'skills/farming/run-setup',
+      syncedAt: farmingRuns.syncedAt,
+      rows: farmingRuns.runs.length,
+    });
+  const farmingCrops = loadFarmingCrops();
+  if (farmingCrops)
+    out.push({
+      name: 'skills/farming/crops',
+      syncedAt: farmingCrops.syncedAt,
+      rows: farmingCrops.crops.length,
+    });
+  const farmingPatches = loadFarmingPatches();
+  if (farmingPatches)
+    out.push({
+      name: 'skills/farming/patches',
+      syncedAt: farmingPatches.syncedAt,
+      rows: farmingPatches.patches.length,
+    });
+  const farmingRewards = loadFarmingRewards();
+  if (farmingRewards)
+    out.push({
+      name: 'skills/farming/rewards',
+      syncedAt: farmingRewards.syncedAt,
+      rows:
+        farmingRewards.rewards.length +
+        farmingRewards.contracts.reduce((n, c) => n + c.tasks.length, 0),
     });
   const quests = read<QuestsSnapshot>('shared/quests.json');
   if (quests)

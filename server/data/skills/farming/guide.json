@@ -1,0 +1,266 @@
+{
+  "skill": "farming",
+  "writtenAt": "2026-12-15",
+  "tracks": {
+    "fast": [
+      {
+        "fromLevel": 1,
+        "toLevel": 38,
+        "method": "Do the seven Farming XP quests",
+        "requirements": [
+          "Recipe for Disaster/Freeing the Goblin generals",
+          "Fairytale I - Growing Pains",
+          "Forgettable Tale...",
+          "The Garden of Death",
+          "Garden of Tranquillity",
+          "Enlightened Journey",
+          "My Arm's Big Adventure"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 32,500 XP, and four of them need 17 to 30 Farming along the way.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      },
+      {
+        "fromLevel": 38,
+        "toLevel": 45,
+        "method": "Willow, fruit tree and teak runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 304000,
+        "xpPerHourHigh": 304000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play: a run takes minutes and you do one or two a day.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 45,
+        "toLevel": 55,
+        "method": "Maple, fruit tree and teak runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 506000,
+        "xpPerHourHigh": 506000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play; pay the gardeners so no tree dies.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 55,
+        "toLevel": 60,
+        "method": "Maple, fruit tree and mahogany runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 719000,
+        "xpPerHourHigh": 719000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play; mahogany takes about 85 hours to grow.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 68,
+        "method": "Yew, fruit tree and mahogany runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 1083000,
+        "xpPerHourHigh": 1083000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play; the Farming Guild tree patch opens at level 65.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 68,
+        "toLevel": 75,
+        "method": "Yew, palm and mahogany runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 1362000,
+        "xpPerHourHigh": 1362000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play; add a calquat from level 72.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 75,
+        "toLevel": 81,
+        "method": "Magic, palm, calquat and mahogany runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 1896000,
+        "xpPerHourHigh": 1896000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play; the Tithe Farm fills the wait at 90,000 to 100,000 XP an hour.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 81,
+        "toLevel": 85,
+        "method": "Magic, dragonfruit, calquat and mahogany runs",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 2314000,
+        "xpPerHourHigh": 2314000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play, with the gardeners paid to protect and clear each tree.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 90,
+        "method": "Add the celastrus and Guild fruit tree",
+        "requirements": [
+          "Bone Voyage",
+          "Children of the Sun or Mourning's End Part I (partial)"
+        ],
+        "xpPerHourLow": 2400000,
+        "xpPerHourHigh": 2475000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play: a run of 14 trees takes about 5 minutes and gives 215,761 XP.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      },
+      {
+        "fromLevel": 90,
+        "toLevel": 99,
+        "method": "Add a redwood tree",
+        "requirements": [
+          "Bone Voyage",
+          "Children of the Sun or Mourning's End Part I (partial)"
+        ],
+        "xpPerHourLow": 2500000,
+        "xpPerHourHigh": 2500000,
+        "gpPerHour": null,
+        "notes": "This is per hour of active play, with mahogany every 4 days and the redwood every 5.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      }
+    ],
+    "afk": [
+      {
+        "fromLevel": 1,
+        "toLevel": 38,
+        "method": "Do the seven Farming XP quests",
+        "requirements": [
+          "Recipe for Disaster/Freeing the Goblin generals",
+          "Fairytale I - Growing Pains",
+          "Forgettable Tale...",
+          "The Garden of Death",
+          "Garden of Tranquillity",
+          "Enlightened Journey",
+          "My Arm's Big Adventure"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 32,500 XP, and four of them need 17 to 30 Farming along the way.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      },
+      {
+        "fromLevel": 38,
+        "toLevel": 72,
+        "method": "Daily fruit tree run, plus hardwoods",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Fruit trees take 16 hours, so one short run a day is enough and you skip the dearer regular trees.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      },
+      {
+        "fromLevel": 72,
+        "toLevel": 99,
+        "method": "Daily fruit, calquat and hardwood run",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "The Wiki advises skipping regular trees when you are in no rush, as they usually cost more.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      }
+    ],
+    "profit": [
+      {
+        "fromLevel": 1,
+        "toLevel": 38,
+        "method": "Do the seven Farming XP quests",
+        "requirements": [
+          "Recipe for Disaster/Freeing the Goblin generals",
+          "Fairytale I - Growing Pains",
+          "Forgettable Tale...",
+          "The Garden of Death",
+          "Garden of Tranquillity",
+          "Enlightened Journey",
+          "My Arm's Big Adventure"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": null,
+        "notes": "Together they give 32,500 XP, and four of them need 17 to 30 Farming along the way.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Farming_training"
+      },
+      {
+        "fromLevel": 38,
+        "toLevel": 65,
+        "method": "Ranarr herb runs",
+        "requirements": [
+          "Fairytale I - Growing Pains",
+          "Priest in Peril",
+          "My Arm's Big Adventure",
+          "Making Friends with My Arm",
+          "Children of the Sun",
+          "Morytania Elite Diary"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": 1821120,
+        "notes": "This is per hour of active play over 10 patches, one of which needs level 65: one run takes 6 minutes and pays about 182,000.",
+        "estimated": true,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Farming_ranarr_weed"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 99,
+        "method": "Ranarr herb runs with the Farming Guild",
+        "requirements": [
+          "Fairytale I - Growing Pains",
+          "Priest in Peril",
+          "My Arm's Big Adventure",
+          "Making Friends with My Arm",
+          "Children of the Sun",
+          "Morytania Elite Diary"
+        ],
+        "xpPerHourLow": null,
+        "xpPerHourHigh": null,
+        "gpPerHour": 1821120,
+        "notes": "This is per hour of active play over 10 patches: one run takes 6 minutes, pays about 182,000 and can repeat after 90 minutes.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Farming_ranarr_weed"
+      }
+    ]
+  }
+}

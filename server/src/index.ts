@@ -65,6 +65,10 @@ import {
   loadThievingPickpocketing,
   loadThievingStalls,
   loadThievingPlunder,
+  loadFarmingRunSetup,
+  loadFarmingCrops,
+  loadFarmingPatches,
+  loadFarmingRewards,
 } from './snapshots/load.js';
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
@@ -129,6 +133,10 @@ const snapshots: SnapshotLoaders = {
   loadThievingPickpocketing,
   loadThievingStalls,
   loadThievingPlunder,
+  loadFarmingRunSetup,
+  loadFarmingCrops,
+  loadFarmingPatches,
+  loadFarmingRewards,
   listSnapshots,
 };
 

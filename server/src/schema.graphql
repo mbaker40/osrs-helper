@@ -72,6 +72,8 @@ type Query {
   fletchingHub: FletchingHub!
   "Thieving unique tabs: pickpocket targets, stalls and chests, and Pyramid Plunder."
   thievingHub: ThievingHub!
+  "Farming unique tabs: run setup, crops, patches, and the Tithe Farm and contracts."
+  farmingHub: FarmingHub!
 }
 
 enum AccountType {
@@ -2972,4 +2974,258 @@ type ThievingPlunderUnique {
   itemId: Int
   wikiUrl: String!
   price: ItemPrice
+}
+
+type FarmingHub {
+  runSetup: FarmingRunSetup!
+  crops: FarmingCrops!
+  patches: FarmingPatches!
+  rewards: FarmingRewards!
+}
+
+"What has to be done first. Everything listed is needed."
+type FarmingRequirements {
+  skills: [LevelReq!]!
+  quests: [FarmingQuestReq!]!
+  diaries: [FarmingDiaryReq!]!
+  "Things the app cannot check, in the Wiki's words."
+  other: [String!]!
+}
+
+type FarmingQuestReq {
+  name: String!
+  "The quest only has to be started or part done."
+  partial: Boolean!
+}
+
+type FarmingDiaryReq {
+  "The diary tier id that a profile's diary ticks use."
+  id: ID!
+  name: String!
+}
+
+type FarmingRunSetup {
+  "When the snapshot was synced. Null until `pnpm sync:farming` has been run."
+  syncedAt: String
+  sources: [DataSource!]!
+  runs: [FarmingRun!]!
+  "Null until the snapshot has been synced."
+  rules: FarmingRunRules
+  "What a transport network, or an item without its own page, needs first."
+  unlocks: [FarmingUnlock!]!
+}
+
+type FarmingRun {
+  id: ID!
+  name: String!
+  "Teleport items and networks the Wiki's guide to this run uses."
+  kit: [String!]!
+  tools: [String!]!
+  gear: [FarmingGear!]!
+}
+
+type FarmingGear {
+  item: String!
+  effect: String!
+  wikiUrl: String!
+}
+
+type FarmingRunRules {
+  "The Wiki's inventories carry payments as bank notes."
+  notedPayments: Boolean!
+  "Coins a gardener takes to clear one tree or fruit tree."
+  clearCost: Int!
+  leprechaunStores: [String!]!
+  compost: FarmingCompost!
+  "Farmer's outfit bonus, in percent."
+  outfitBonus: Float!
+  "Herbs per patch that the Wiki's XP totals assume."
+  herbsForXp: Float!
+  "Herbs per patch that the Wiki's profit figures assume."
+  herbsForProfit: Float!
+  "Held to use a fairy ring."
+  fairyRingStaff: String!
+  "The diary tier id that does away with the staff."
+  noStaffDiary: ID!
+}
+
+type FarmingCompost {
+  item: String!
+  itemId: Int
+  "The bucket that holds it, and the patches one bucketful then treats."
+  bucket: String!
+  usesPerBucket: Int!
+  price: ItemPrice
+}
+
+type FarmingUnlock {
+  name: String!
+  requirements: FarmingRequirements!
+}
+
+type FarmingCrops {
+  syncedAt: String
+  sources: [DataSource!]!
+  crops: [FarmingCrop!]!
+}
+
+type FarmingCrop {
+  id: ID!
+  name: String!
+  "Which of the Wiki's seed tables it is in, e.g. fruit-tree."
+  type: ID!
+  level: Int!
+  seed: String!
+  seedItemId: Int
+  "Null when the Wiki's tables do not say."
+  seedsPerPatch: Int
+  "What is planted instead of the seed, for trees."
+  sapling: String
+  saplingItemId: Int
+  "What a gardener takes to protect one patch. Empty when nobody protects it."
+  payment: [ItemQty!]!
+  "The Wiki's words when there is no payment."
+  protectionNote: String!
+  "Plants that protect an allotment crop."
+  protectedBy: [String!]!
+  plantXp: Float!
+  checkXp: Float
+  "XP for each item harvested."
+  harvestXp: Float
+  "Items the Wiki's totals assume are harvested. Null when it gives no figure."
+  harvestCount: Float
+  growthStages: Int!
+  stageMinutes: Int!
+  produce: String
+  produceItemId: Int
+  wikiUrl: String!
+  seedPrice: ItemPrice
+  saplingPrice: ItemPrice
+  producePrice: ItemPrice
+}
+
+type FarmingPatches {
+  syncedAt: String
+  sources: [DataSource!]!
+  patches: [FarmingPatch!]!
+  "Teleport spells named in the patch tables."
+  spells: [FarmingSpell!]!
+  "Teleport items named in the patch tables."
+  carried: [FarmingCarriedItem!]!
+}
+
+"All patches of one type at one location."
+type FarmingPatch {
+  id: ID!
+  type: ID!
+  typeName: String!
+  location: String!
+  count: Int!
+  gardener: String
+  "The lowest Farming level of any crop for this patch."
+  plantLevel: Int!
+  requirements: FarmingRequirements!
+  transport: [FarmingTransport!]!
+  bonuses: [FarmingPatchBonus!]!
+  wikiUrl: String!
+}
+
+"One way to the patch: every network listed and, if there are items or a spell, any one of those."
+type FarmingTransport {
+  text: String!
+  items: [String!]!
+  spell: String
+  networks: [String!]!
+  requirements: FarmingRequirements!
+}
+
+type FarmingPatchBonus {
+  text: String!
+  diseaseFree: Boolean!
+  requirements: FarmingRequirements!
+}
+
+type FarmingSpell {
+  name: String!
+  magicLevel: Int!
+  spellbook: String!
+  runes: [FarmingSpellRune!]!
+  quests: [String!]!
+  "The tablet that does the same teleport."
+  tablet: String
+}
+
+type FarmingSpellRune {
+  item: String!
+  quantity: Int!
+}
+
+type FarmingCarriedItem {
+  name: String!
+  tradeable: Boolean!
+  "One slot however many are brought."
+  stackable: Boolean!
+  requirements: FarmingRequirements!
+}
+
+type FarmingRewards {
+  syncedAt: String
+  sources: [DataSource!]!
+  plants: [FarmingTithePlant!]!
+  "The Tithe Farm reward shop, in the Wiki's order."
+  rewards: [FarmingTitheReward!]!
+  "Fruit in one full sack, and the points for depositing it."
+  sackFruit: Int
+  sackPoints: Int
+  pointsPerHour: Int
+  contracts: [FarmingContractTier!]!
+  seedPacks: [FarmingSeedPack!]!
+}
+
+type FarmingTithePlant {
+  id: ID!
+  name: String!
+  level: Int!
+  harvestXp: Float!
+  "Bonus XP for the 75th fruit put in a sack."
+  bonusXp: Float!
+  xpPerHour: Float!
+  "With the full farmer's outfit."
+  xpPerHourWithOutfit: Float!
+}
+
+type FarmingTitheReward {
+  "Stable id from the Wiki item name. The owned tick is rewards-<id>."
+  id: ID!
+  name: String!
+  "Tithe Farm points."
+  cost: Int!
+  "A one-off unlock, not something bought again and again."
+  permanent: Boolean!
+  description: String!
+  wikiUrl: String!
+}
+
+type FarmingContractTier {
+  id: ID!
+  name: String!
+  level: Int!
+  tasks: [FarmingContractTask!]!
+}
+
+type FarmingContractTask {
+  name: String!
+  level: Int!
+  patchType: String!
+  "The seed pack tier it pays."
+  packTier: Int!
+}
+
+"Rolls on each seed table, as the Wiki words them."
+type FarmingSeedPack {
+  tier: Int!
+  low: String!
+  medium: String!
+  high: String!
+  total: String!
 }

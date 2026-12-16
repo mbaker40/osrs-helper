@@ -2395,3 +2395,227 @@ export interface ThievingPlunderSnapshot {
   /** The collection log item. The tick saved in players' browsers is `pyramid-plunder-<id>`. */
   unique: { id: string; name: string; itemId: number | null; wikiPage: string };
 }
+
+/* ---------- Farming unique tabs (written by `pnpm sync:farming`, never by hand) ---------- */
+
+/** Which "Seeds" table of the Wiki a crop is listed in. */
+export type FarmingCropType =
+  | 'allotment'
+  | 'flower'
+  | 'herb'
+  | 'hops'
+  | 'bush'
+  | 'tree'
+  | 'fruit-tree'
+  | 'hardwood'
+  | 'special-tree'
+  | 'cactus'
+  | 'special'
+  | 'coral'
+  | 'anima';
+
+/** One crop from a `<type> patch/Seeds` table. */
+export interface FarmingCropRow {
+  id: string;
+  name: string;
+  type: FarmingCropType;
+  level: number;
+  seed: string;
+  seedItemId: number | null;
+  /** Seeds for one patch. Null when no source gives it. */
+  seedsPerPatch: number | null;
+  /** What is planted instead of the seed, for trees. */
+  sapling: string | null;
+  saplingItemId: number | null;
+  /** What the gardener takes to protect one patch. Empty when nobody protects it. */
+  payment: ItemQty[];
+  /** The Wiki's words when there is no payment, e.g. "Immune to disease". */
+  protectionNote: string;
+  /** Flowers (or a scarecrow) that protect an allotment crop. */
+  protectedBy: string[];
+  plantXp: number;
+  /** XP for checking the health of a tree, bush or cactus. */
+  checkXp: number | null;
+  /** XP for each item harvested. */
+  harvestXp: number | null;
+  /** Items the Wiki's own totals assume are harvested. Null when it gives no figure. */
+  harvestCount: number | null;
+  growthStages: number;
+  stageMinutes: number;
+  produce: string | null;
+  produceItemId: number | null;
+  wikiPage: string;
+}
+
+export interface FarmingCropsSnapshot {
+  skill: 'farming';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  crops: FarmingCropRow[];
+}
+
+/** Everything in a set is needed. */
+export interface FarmingRequirements {
+  skills: { skill: SkillId; level: number }[];
+  /** `partial`: the quest only has to be started or part done. */
+  quests: { name: string; partial: boolean }[];
+  /** Diary tier ids, e.g. "morytania-elite". */
+  diaries: string[];
+  /** Things the app cannot check, in the Wiki's words. */
+  other: string[];
+}
+
+/**
+ * One "Closest teleport" bullet. It takes every network listed and, when there are items or a
+ * spell, any one of those.
+ */
+export interface FarmingTransportRow {
+  text: string;
+  /** Items that make the trip; any one is enough. */
+  items: string[];
+  /** A teleport spell, listed in the snapshot's `spells`. */
+  spell: string | null;
+  /** Transport networks it uses, e.g. "Fairy ring". */
+  networks: string[];
+  requirements: FarmingRequirements;
+}
+
+export interface FarmingPatchBonus {
+  text: string;
+  diseaseFree: boolean;
+  requirements: FarmingRequirements;
+}
+
+export interface FarmingPatchRow {
+  id: string;
+  /** Patch type slug, e.g. "fruit-tree". */
+  type: string;
+  typeName: string;
+  location: string;
+  /** Patches of this type at the location. */
+  count: number;
+  gardener: string | null;
+  /** The lowest Farming level of any crop for this patch. */
+  plantLevel: number;
+  requirements: FarmingRequirements;
+  transport: FarmingTransportRow[];
+  bonuses: FarmingPatchBonus[];
+  wikiPage: string;
+}
+
+export interface FarmingSpellRow {
+  name: string;
+  magicLevel: number;
+  spellbook: string;
+  runes: { item: string; quantity: number }[];
+  /** Quests that unlock the spell. */
+  quests: string[];
+  /** The tablet that does the same teleport, when the Wiki has a page for one. */
+  tablet: string | null;
+}
+
+/** A teleport item named in the patch tables. */
+export interface FarmingCarriedRow {
+  name: string;
+  tradeable: boolean;
+  /** One slot however many are brought: tablets, scrolls and basalts. */
+  stackable: boolean;
+  /** For an untradeable item: the diary, quest or level that gives it, when its page says. */
+  requirements: FarmingRequirements;
+}
+
+export interface FarmingPatchesSnapshot {
+  skill: 'farming';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  patches: FarmingPatchRow[];
+  spells: FarmingSpellRow[];
+  carried: FarmingCarriedRow[];
+}
+
+export type FarmingRunId = 'tree' | 'fruit-tree' | 'herb';
+
+export interface FarmingRunRow {
+  id: FarmingRunId;
+  name: string;
+  /** Items and networks the Wiki's guide to this run uses, to choose a default teleport. */
+  kit: string[];
+  tools: string[];
+  gear: { item: string; effect: string; wikiPage: string }[];
+}
+
+export interface FarmingRunSetupSnapshot {
+  skill: 'farming';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  runs: FarmingRunRow[];
+  /** The Wiki's inventories carry gardeners' payments as bank notes. */
+  notedPayments: boolean;
+  /** Coins a gardener takes to clear one tree or fruit tree. */
+  clearCost: number;
+  /** Tools and compost the Tool Leprechaun stores. */
+  leprechaunStores: string[];
+  compost: { item: string; itemId: number | null; bucket: string; usesPerBucket: number };
+  /** Farmer's outfit bonus, in percent. */
+  outfitBonus: number;
+  /** Herbs per patch: what the Wiki's XP totals assume, and what its profit figures assume. */
+  herbsForXp: number;
+  herbsForProfit: number;
+  /** What the fairy rings need in hand. */
+  fairyRingStaff: string;
+  /** The diary tier id that does away with the staff. */
+  noStaffDiary: string;
+  /** What has to be done before a network, or an item without its own page, can be used. */
+  unlocks: { name: string; requirements: FarmingRequirements }[];
+}
+
+export interface FarmingTithePlantRow {
+  id: string;
+  name: string;
+  level: number;
+  harvestXp: number;
+  /** Bonus XP for the 75th fruit put in a sack. */
+  bonusXp: number;
+  /** The combo method's rates, without and with the farmer's outfit. */
+  xpPerHour: number;
+  xpPerHourWithOutfit: number;
+}
+
+export interface FarmingTitheRewardRow {
+  id: string;
+  name: string;
+  cost: number;
+  /** A one-off unlock, not something bought again and again. */
+  permanent: boolean;
+  description: string;
+  wikiPage: string;
+}
+
+export interface FarmingContractTierRow {
+  id: string;
+  name: string;
+  level: number;
+  tasks: { name: string; level: number; patchType: string; packTier: number }[];
+}
+
+export interface FarmingSeedPackRow {
+  tier: number;
+  low: string;
+  medium: string;
+  high: string;
+  total: string;
+}
+
+export interface FarmingRewardsSnapshot {
+  skill: 'farming';
+  syncedAt: string;
+  sources: SnapshotSource[];
+  plants: FarmingTithePlantRow[];
+  rewards: FarmingTitheRewardRow[];
+  /** One sack: fruit it holds and the points for filling it. */
+  sackFruit: number;
+  sackPoints: number;
+  pointsPerHour: number;
+  contracts: FarmingContractTierRow[];
+  seedPacks: FarmingSeedPackRow[];
+}

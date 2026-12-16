@@ -1,0 +1,7800 @@
+{
+  "skill": "farming",
+  "syncedAt": "2026-12-16T00:04:34.050Z",
+  "sources": [
+    {
+      "label": "Allotment patch/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Allotment_patch/Patches?action=raw"
+    },
+    {
+      "label": "Hops patch/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Hops_patch/Patches?action=raw"
+    },
+    {
+      "label": "Bush patch/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Bush_patch/Patches?action=raw"
+    },
+    {
+      "label": "Tree patch/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Tree_patch/Patches?action=raw"
+    },
+    {
+      "label": "Fruit tree patch/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Fruit_tree_patch/Patches?action=raw"
+    },
+    {
+      "label": "Spirit Tree (Farming)/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Spirit_Tree_(Farming)/Patches?action=raw"
+    },
+    {
+      "label": "Special patches/Patches",
+      "url": "https://oldschool.runescape.wiki/w/Special_patches/Patches?action=raw"
+    },
+    {
+      "label": "Farming training",
+      "url": "https://oldschool.runescape.wiki/w/Farming_training?action=raw"
+    },
+    {
+      "label": "Farming runs",
+      "url": "https://oldschool.runescape.wiki/w/Farming_runs?action=raw"
+    },
+    {
+      "label": "Balloon transport system",
+      "url": "https://oldschool.runescape.wiki/w/Balloon_transport_system?action=raw"
+    }
+  ],
+  "patches": [
+    {
+      "id": "allotment-south-of-falador",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "South of Falador",
+      "count": 2,
+      "gardener": "Elstan",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Explorer's ring 2 or higher",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of the elements to Air Altar",
+          "items": [
+            "Ring of the elements"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Port Sarim",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Port Sarim"
+            ]
+          }
+        },
+        {
+          "text": "Draynor Manor Teleport",
+          "items": [],
+          "spell": "Draynor Manor Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Mining Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of wealth to Falador Park",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "10% increased experience after completing the Medium Falador diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "falador-medium"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-south-of-falador",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "South of Falador",
+      "count": 1,
+      "gardener": "Elstan",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Explorer's ring 2 or higher",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of the elements to Air Altar",
+          "items": [
+            "Ring of the elements"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Port Sarim",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Port Sarim"
+            ]
+          }
+        },
+        {
+          "text": "Draynor Manor Teleport",
+          "items": [],
+          "spell": "Draynor Manor Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Mining Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of wealth to Falador Park",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "10% increased experience after completing the Medium Falador diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "falador-medium"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-south-of-falador",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "South of Falador",
+      "count": 1,
+      "gardener": "Elstan",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Explorer's ring 2 or higher",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of the elements to Air Altar",
+          "items": [
+            "Ring of the elements"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Port Sarim",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Port Sarim"
+            ]
+          }
+        },
+        {
+          "text": "Draynor Manor Teleport",
+          "items": [],
+          "spell": "Draynor Manor Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Mining Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of wealth to Falador Park",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "10% increased experience after completing the Medium Falador diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "falador-medium"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-morytania-west-of-port-phasmatys",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "Morytania, West of Port Phasmatys",
+      "count": 2,
+      "gardener": "Lyra",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Priest in Peril",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ectophial",
+          "items": [
+            "Ectophial"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code ALQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fenkenstrain's Castle Teleport",
+          "items": [],
+          "spell": "Fenkenstrain's Castle Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharyrll Teleport",
+          "items": [],
+          "spell": "Kharyrll Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Port Phasmatys",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-morytania-west-of-port-phasmatys",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "Morytania, West of Port Phasmatys",
+      "count": 1,
+      "gardener": "Lyra",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Priest in Peril",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ectophial",
+          "items": [
+            "Ectophial"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code ALQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fenkenstrain's Castle Teleport",
+          "items": [],
+          "spell": "Fenkenstrain's Castle Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharyrll Teleport",
+          "items": [],
+          "spell": "Kharyrll Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Port Phasmatys",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-morytania-west-of-port-phasmatys",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Morytania, West of Port Phasmatys",
+      "count": 1,
+      "gardener": "Lyra",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Priest in Peril",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ectophial",
+          "items": [
+            "Ectophial"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code ALQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fenkenstrain's Castle Teleport",
+          "items": [],
+          "spell": "Fenkenstrain's Castle Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharyrll Teleport",
+          "items": [],
+          "spell": "Kharyrll Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Port Phasmatys",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-north-of-catherby",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "North of Catherby",
+      "count": 2,
+      "gardener": "Dantaera",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Catherby Teleport",
+          "items": [],
+          "spell": "Catherby Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Camelot Teleport then run east",
+          "items": [],
+          "spell": "Camelot Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Catherby (costs between 480 and 3560 coins)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-north-of-catherby",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "North of Catherby",
+      "count": 1,
+      "gardener": "Dantaera",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Catherby Teleport",
+          "items": [],
+          "spell": "Catherby Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Camelot Teleport then run east",
+          "items": [],
+          "spell": "Camelot Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Catherby (costs between 480 and 3560 coins)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-north-of-catherby",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "North of Catherby",
+      "count": 1,
+      "gardener": "Dantaera",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Catherby Teleport",
+          "items": [],
+          "spell": "Catherby Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Camelot Teleport then run east",
+          "items": [],
+          "spell": "Camelot Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship to Catherby (costs between 480 and 3560 coins)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "5% extra herb yield after completing the Medium Kandarin diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kandarin-medium"
+            ],
+            "other": []
+          }
+        },
+        {
+          "text": "10% extra herb yield after completing the Hard Kandarin diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kandarin-hard"
+            ],
+            "other": []
+          }
+        },
+        {
+          "text": "15% extra herb yield after completing the Elite Kandarin diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kandarin-elite"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-north-of-ardougne",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "North of Ardougne",
+      "count": 2,
+      "gardener": "Kragen",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ardougne cloak 2 or higher",
+          "items": [
+            "Ardougne cloak 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Fishing Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fishing Guild Teleport",
+          "items": [],
+          "spell": "Fishing Guild Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Combat bracelet to Ranging Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quest point cape teleport",
+          "items": [
+            "Quest point cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code BLR",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ardougne Teleport",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-north-of-ardougne",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "North of Ardougne",
+      "count": 1,
+      "gardener": "Kragen",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ardougne cloak 2 or higher",
+          "items": [
+            "Ardougne cloak 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Fishing Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fishing Guild Teleport",
+          "items": [],
+          "spell": "Fishing Guild Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Combat bracelet to Ranging Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quest point cape teleport",
+          "items": [
+            "Quest point cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code BLR",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ardougne Teleport",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-north-of-ardougne",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "North of Ardougne",
+      "count": 1,
+      "gardener": "Kragen",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ardougne cloak 2 or higher",
+          "items": [
+            "Ardougne cloak 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Fishing Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fishing Guild Teleport",
+          "items": [],
+          "spell": "Fishing Guild Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Combat bracelet to Ranging Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quest point cape teleport",
+          "items": [
+            "Quest point cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code BLR",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ardougne Teleport",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-south-west-corner-of-hosidius",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "South-west corner of Hosidius",
+      "count": 2,
+      "gardener": "Marisi",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Visit Kourend at least once"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Xeric's talisman to Xeric's Glade",
+          "items": [
+            "Xeric's talisman"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Hosidius portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Hosidius teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharedst's memoirs to Lunch by the Lancalliums",
+          "items": [
+            "Kharedst's memoirs"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Tithe Farm minigame teleport",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Hosidius (with 45 Agility for the river jump shortcut)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Hosidius"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code AKR to Hosidius Vinery, then run west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills Necklace to Woodcutting Guild, then run east (45 Agility for the Hosidius river jump shortcut)",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "All patches become disease-free after completing the Easy Kourend & Kebos Diary.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kourend-kebos-easy"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-south-west-corner-of-hosidius",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "South-west corner of Hosidius",
+      "count": 1,
+      "gardener": "Marisi",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Visit Kourend at least once"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Xeric's talisman to Xeric's Glade",
+          "items": [
+            "Xeric's talisman"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Hosidius portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Hosidius teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharedst's memoirs to Lunch by the Lancalliums",
+          "items": [
+            "Kharedst's memoirs"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Tithe Farm minigame teleport",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Hosidius (with 45 Agility for the river jump shortcut)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Hosidius"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code AKR to Hosidius Vinery, then run west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills Necklace to Woodcutting Guild, then run east (45 Agility for the Hosidius river jump shortcut)",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "All patches become disease-free after completing the Easy Kourend & Kebos Diary.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kourend-kebos-easy"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-south-west-corner-of-hosidius",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "South-west corner of Hosidius",
+      "count": 1,
+      "gardener": "Marisi",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Visit Kourend at least once"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Xeric's talisman to Xeric's Glade",
+          "items": [
+            "Xeric's talisman"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Hosidius portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Hosidius teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharedst's memoirs to Lunch by the Lancalliums",
+          "items": [
+            "Kharedst's memoirs"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Tithe Farm minigame teleport",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Hosidius (with 45 Agility for the river jump shortcut)",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Hosidius"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code AKR to Hosidius Vinery, then run west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills Necklace to Woodcutting Guild, then run east (45 Agility for the Hosidius river jump shortcut)",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 45
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "All patches become disease-free after completing the Easy Kourend & Kebos Diary.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kourend-kebos-easy"
+            ],
+            "other": []
+          }
+        },
+        {
+          "text": "5% extra herb yield after completing the Hard Kourend & Kebos diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kourend-kebos-hard"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-harmony-island",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "Harmony Island",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Great Brain Robbery",
+            "partial": true
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Harmony Island Teleport",
+          "items": [],
+          "spell": "Harmony Island Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Mos le'harmless teleport scroll then talk to Brother Tranquility",
+          "items": [
+            "Mos le'harmless teleport"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ectophial, run to Port Phasmatys docks and take a boat ride to Mos Le'Harmless via Bill Teach, then talk to Brother Tranquility",
+          "items": [
+            "Ectophial"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Minigame teleport to Trouble Brewing then run west to Mos le'harmless and talk to Brother Tranquility",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "allotment-farming-guild",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "Farming Guild",
+      "count": 2,
+      "gardener": "Alan",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "The allotment patches becomes disease-free upon completing the quest A New Leaf",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "A New Leaf",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-farming-guild",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Alan",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "allotment-prifddinas",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "Prifddinas",
+      "count": 2,
+      "gardener": "Oswallt",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Song of the Elves",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree located north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Teleport crystal to Prifddinas",
+          "items": [
+            "Teleport crystal"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Prifddinas house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Prifddinas teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-prifddinas",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "Prifddinas",
+      "count": 1,
+      "gardener": "Oswallt",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Song of the Elves",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree located north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Teleport crystal to Prifddinas",
+          "items": [
+            "Teleport crystal"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Prifddinas house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Prifddinas teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-roof-of-the-troll-stronghold",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Roof of the Troll Stronghold",
+      "count": 1,
+      "gardener": "My Arm or Drunken Dwarf's Leg",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "My Arm's Big Adventure",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Stony basalt teleport (requires completion of Making Friends with My Arm, can be accessed via a Portal Chamber or Portal Nexus)",
+          "items": [
+            "Stony basalt"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "Making Friends with My Arm",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Trollheim Teleport, then west. The agility shortcut requires Agility 73. Otherwise, the patch can be accessed from a ladder inside the Troll Stronghold.",
+          "items": [],
+          "spell": "Trollheim Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Redirected house tab",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "A redirected house tablet"
+            ]
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "Disease-free unlocked with My Arm's Big Adventure.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "My Arm's Big Adventure",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "herb-harmony-island",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Harmony Island",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "morytania-elite"
+        ],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Harmony Island Teleport",
+          "items": [],
+          "spell": "Harmony Island Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Mos le'harmless teleport scroll then talk to Brother Tranquility",
+          "items": [
+            "Mos le'harmless teleport"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ectophial, run to Port Phasmatys docks and take a boat ride to Mos Le'Harmless via Bill Teach. Talk to Brother Tranquility to arrive at Harmony Island",
+          "items": [
+            "Ectophial"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Minigame teleport to Trouble Brewing then run west then south to Brother Tranquility",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "The Patch is Disease-free and only unlocked with completion of the Elite Morytania Diary.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "morytania-elite"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "herb-weiss",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Weiss",
+      "count": 1,
+      "gardener": "Boulder",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Making Friends with My Arm",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": [
+          "The Fire of Nourishment must be built"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Icy basalt (Can be accessed via a Portal Chamber or Portal Nexus)",
+          "items": [
+            "Icy basalt"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code DKS, then travel on Larry's boat on the coast north-west, then run to the patch on the west side of Weiss.",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of shadows to Ghorrock Dungeon (requires completion of Desert Treasure II - The Fallen Empire and having obtained a frozen tablet from Duke Sucellus)",
+          "items": [
+            "Ring of shadows"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "Desert Treasure II - The Fallen Empire",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "Disease-free unlocked with Making Friends with My Arm.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "Making Friends with My Arm",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "herb-farming-guild",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 65
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree planted in the Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "5% extra yield after completing the Hard Kourend & Kebos diary.",
+          "diseaseFree": false,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kourend-kebos-hard"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "allotment-ortus-farm",
+      "type": "allotment",
+      "typeName": "Allotment",
+      "location": "Ortus Farm",
+      "count": 2,
+      "gardener": "Harminia",
+      "plantLevel": 1,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal whistle or Hunter skillcape teleport to the Hunter Guild, then run north",
+          "items": [
+            "Quetzal whistle",
+            "Hunter cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Civitas illa Fortis Teleport, then take the Quetzal Transport System teleport to the Hunter Guild, then run north",
+          "items": [],
+          "spell": "Civitas illa Fortis Teleport",
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code AJP, then run north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Allotment patch"
+    },
+    {
+      "id": "flower-ortus-farm",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "Ortus Farm",
+      "count": 1,
+      "gardener": "Harminia",
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal whistle or Hunter skillcape teleport to the Hunter Guild, then run north",
+          "items": [
+            "Quetzal whistle",
+            "Hunter cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Civitas illa Fortis Teleport, then take the Quetzal Transport System teleport to the Hunter Guild, then run north",
+          "items": [],
+          "spell": "Civitas illa Fortis Teleport",
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code AJP, then run north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "herb-ortus-farm",
+      "type": "herb",
+      "typeName": "Herb",
+      "location": "Ortus Farm",
+      "count": 1,
+      "gardener": "Harminia",
+      "plantLevel": 9,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal whistle or Hunter skillcape teleport to the Hunter Guild, then run north",
+          "items": [
+            "Quetzal whistle",
+            "Hunter cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Civitas illa Fortis Teleport, then take the Quetzal Transport System teleport to the Hunter Guild, then run north",
+          "items": [],
+          "spell": "Civitas illa Fortis Teleport",
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code AJP, then run north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "The herb patch becomes disease-free upon reaching Champion rank at the Fortis Colosseum.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Reaching Champion rank at the Fortis Colosseum"
+            ]
+          }
+        }
+      ],
+      "wikiPage": "Herb patch"
+    },
+    {
+      "id": "flower-kastori",
+      "type": "flower",
+      "typeName": "Flower",
+      "location": "Kastori",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 2,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Civitas illa Fortis Teleport, then take the Quetzal Transport System teleport to Kastori",
+          "items": [],
+          "spell": "Civitas illa Fortis Teleport",
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Pendant of Ates to Kastori, then run south",
+          "items": [
+            "Pendant of Ates"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Flower patch"
+    },
+    {
+      "id": "hops-north-of-lumbridge-farm",
+      "type": "hops",
+      "typeName": "Hops",
+      "location": "North of Lumbridge farm",
+      "count": 1,
+      "gardener": "Vasquen",
+      "plantLevel": 3,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Canoe",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Canoe"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Chronicle teleport",
+          "items": [
+            "Chronicle"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Combat bracelet to Champions' Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Cowbell amulet teleport",
+          "items": [
+            "Cowbell amulet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Lumbridge Teleport",
+          "items": [],
+          "spell": "Lumbridge Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hops patch"
+    },
+    {
+      "id": "hops-north-of-mcgrubors-wood",
+      "type": "hops",
+      "typeName": "Hops",
+      "location": "North of McGrubor's Wood",
+      "count": 1,
+      "gardener": "Rhonen",
+      "plantLevel": 3,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Music cape teleport",
+          "items": [
+            "Music cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Camelot Teleport to Seers' Village (after Kandarin Hard Diary)",
+          "items": [],
+          "spell": "Camelot Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "kandarin-hard"
+            ],
+            "other": []
+          }
+        },
+        {
+          "text": "Combat bracelet to Ranging Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code ALS to McGrubor's Wood",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hops patch"
+    },
+    {
+      "id": "hops-yanille",
+      "type": "hops",
+      "typeName": "Hops",
+      "location": "Yanille",
+      "count": 1,
+      "gardener": "Selena",
+      "plantLevel": 3,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Watchtower Teleport to Yanille (after hard Ardougne Diary)",
+          "items": [],
+          "spell": "Watchtower Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "ardougne-hard"
+            ],
+            "other": []
+          }
+        },
+        {
+          "text": "Yanille house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Yanille teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Minigame teleport to Nightmare Zone",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hops patch"
+    },
+    {
+      "id": "hops-entrana",
+      "type": "hops",
+      "typeName": "Hops",
+      "location": "Entrana",
+      "count": 1,
+      "gardener": "Francis",
+      "plantLevel": 3,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Balloon transport system",
+          "items": [
+            "Logs"
+          ],
+          "spell": null,
+          "networks": [
+            "Balloon transport system"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "firemaking",
+                "level": 20
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Minigame teleport to Rat Pits (Port Sarim)",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Explorer's ring 2 or higher, then run south to Port Sarim",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village, then run to Port Sarim",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree (if grown, requires 83 Farming) to Port Sarim",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "farming",
+                "level": 83
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Port Sarim"
+            ]
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hops patch"
+    },
+    {
+      "id": "hops-aldarin",
+      "type": "hops",
+      "typeName": "Hops",
+      "location": "Aldarin",
+      "count": 1,
+      "gardener": "Ercos",
+      "plantLevel": 3,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Fairy ring code CKQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quetzal Transport System to Aldarin",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Aldarin house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Aldarin teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "North Aldarin teleport via the Pendant of Ates (Requires completion of Death on the Isle and subsequent activation of the North Aldarin statue)",
+          "items": [
+            "Pendant of Ates"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [
+              {
+                "name": "Death on the Isle",
+                "partial": false
+              }
+            ],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hops patch"
+    },
+    {
+      "id": "bush-west-of-champions-guild",
+      "type": "bush",
+      "typeName": "Bush",
+      "location": "West of Champions' Guild",
+      "count": 1,
+      "gardener": "Dreven",
+      "plantLevel": 10,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Combat bracelet to Champions' Guild",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Chronicle",
+          "items": [
+            "Chronicle"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Canoe",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Canoe"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Varrock Teleport",
+          "items": [],
+          "spell": "Varrock Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bush patch"
+    },
+    {
+      "id": "bush-rimmington",
+      "type": "bush",
+      "typeName": "Bush",
+      "location": "Rimmington",
+      "count": 1,
+      "gardener": "Taria",
+      "plantLevel": 10,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Rimmington house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Rimmington teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charged Ring of the elements to Air Altar, run South West",
+          "items": [
+            "Ring of the elements"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace or Crafting cape teleport to Crafting Guild",
+          "items": [
+            "Skills necklace",
+            "Crafting cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Balloon transport system to Crafting Guild",
+          "items": [
+            "Oak logs"
+          ],
+          "spell": null,
+          "networks": [
+            "Balloon transport system"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "firemaking",
+                "level": 30
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Balloon route to Crafting Guild unlocked"
+            ]
+          }
+        },
+        {
+          "text": "Captain Barnaby's Boat from Ardougne for 30 coins",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bush patch"
+    },
+    {
+      "id": "bush-south-of-ardougne",
+      "type": "bush",
+      "typeName": "Bush",
+      "location": "South of Ardougne",
+      "count": 1,
+      "gardener": "Torrell",
+      "plantLevel": 10,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ardougne cloak 1 to Ardougne Monastery",
+          "items": [
+            "Ardougne cloak 1"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code DJP",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Khazard Battlefield",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ardougne Teleport",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bush patch"
+    },
+    {
+      "id": "bush-south-west-etceteria",
+      "type": "bush",
+      "typeName": "Bush",
+      "location": "South-west Etceteria",
+      "count": 1,
+      "gardener": "Rhazien",
+      "plantLevel": 10,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree if planted in Etceteria",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Etceteria"
+            ]
+          }
+        },
+        {
+          "text": "Ring of wealth teleport to Miscellania",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIP",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Enchanted lyre/Fremennik sea boots teleport",
+          "items": [
+            "Enchanted lyre",
+            "Fremennik sea boots"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Rellekka house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Rellekka teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bush patch"
+    },
+    {
+      "id": "bush-farming-guild",
+      "type": "bush",
+      "typeName": "Bush",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Alan",
+      "plantLevel": 10,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bush patch"
+    },
+    {
+      "id": "tree-west-of-lumbridge-castle",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "West of Lumbridge Castle",
+      "count": 1,
+      "gardener": "Fayeth",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Lumbridge Teleport",
+          "items": [],
+          "spell": "Lumbridge Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Achievement Diary Cape to Mikasi",
+          "items": [
+            "Achievement diary cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-varrock-castle-courtyard",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Varrock Castle courtyard",
+      "count": 1,
+      "gardener": "Treznor",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Varrock Teleport",
+          "items": [],
+          "spell": "Varrock Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Achievement Diary Cape to Toby",
+          "items": [
+            "Achievement diary cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Grand Exchange",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Ring of wealth to Grand Exchange",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to the Cooking Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-falador-park",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Falador Park",
+      "count": 1,
+      "gardener": "Heskel",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ring of wealth to Falador Park",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to the Mining Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [
+        {
+          "text": "Patch will become disease-free upon completion of the Elite tier of the Falador Diary.",
+          "diseaseFree": true,
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [
+              "falador-elite"
+            ],
+            "other": []
+          }
+        }
+      ],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-taverley",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Taverley",
+      "count": 1,
+      "gardener": "Alain",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Balloon transport system to Taverley",
+          "items": [
+            "Logs"
+          ],
+          "spell": null,
+          "networks": [
+            "Balloon transport system"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "firemaking",
+                "level": 20
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Taverley house portal via Teleport to House spell if house located in Taverley",
+          "items": [],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "A house in Taverley"
+            ]
+          }
+        },
+        {
+          "text": "Taverley teleport",
+          "items": [
+            "Taverley teleport"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport via shortcut (66 Agility)",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "agility",
+                "level": 66
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Games necklace to Burthorpe",
+          "items": [
+            "Games necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Minigame teleport to Burthorpe games room",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Goblin village sphere to Goblin Village and travel south-west to Taverley.",
+          "items": [
+            "Goblin village sphere"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Falador Teleport",
+          "items": [],
+          "spell": "Falador Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Warriors' Guild teleport via the combat bracelet",
+          "items": [
+            "Combat bracelet"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Catherby Teleport then cross the grapple rocks near Catherby's fruit tree patch",
+          "items": [],
+          "spell": "Catherby Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-gnome-stronghold",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Gnome Stronghold",
+      "count": 1,
+      "gardener": "Prissy Scilla",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Slayer ring to Stronghold Slayer Cave",
+          "items": [
+            "Slayer ring"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree to Gnome Stronghold",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Balloon transport system",
+          "items": [
+            "Magic logs"
+          ],
+          "spell": null,
+          "networks": [
+            "Balloon transport system"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "firemaking",
+                "level": 60
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Balloon route to Grand Tree unlocked"
+            ]
+          }
+        },
+        {
+          "text": "Grand/Royal seed pod",
+          "items": [
+            "Grand seed pod",
+            "Royal seed pod"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Gnome glider",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Gnome glider"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Necklace of passage to the Outpost, run north-east to the Gnome Stronghold",
+          "items": [
+            "Necklace of passage"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-farming-guild",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Rosie",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 65
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree planted in the Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "tree-nemus-retreat",
+      "type": "tree",
+      "typeName": "Tree",
+      "location": "Nemus Retreat",
+      "count": 1,
+      "gardener": "Aub",
+      "plantLevel": 15,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal Transport System to Quetzacalli Gorge, then follow the Mountain Guide",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Pendant of Ates to Nemus Retreat, then run north",
+          "items": [
+            "Pendant of Ates"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quetzal Transport System to Auburnvale, then run south-west to Nemus Retreat",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code AIS, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Tree patch"
+    },
+    {
+      "id": "fruit-tree-tree-gnome-stronghold",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "Tree Gnome Stronghold",
+      "count": 1,
+      "gardener": "Bolongo",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Balloon transport system",
+          "items": [
+            "Magic logs"
+          ],
+          "spell": null,
+          "networks": [
+            "Balloon transport system"
+          ],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "firemaking",
+                "level": 60
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Balloon route to Grand Tree unlocked"
+            ]
+          }
+        },
+        {
+          "text": "Spirit tree to Tree Gnome Stronghold",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Achievement diary cape teleport to Elder gnome child",
+          "items": [
+            "Achievement diary cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Grand/Royal seed pod",
+          "items": [
+            "Grand seed pod",
+            "Royal seed pod"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Slayer ring to Stronghold Slayer Cave",
+          "items": [
+            "Slayer ring"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Gnome glider",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Gnome glider"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Necklace of passage to The Outpost",
+          "items": [
+            "Necklace of passage"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-east-of-catherby",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "East of Catherby",
+      "count": 1,
+      "gardener": "Ellena",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Catherby Teleport",
+          "items": [],
+          "spell": "Catherby Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Gnome glider to White Wolf Mountain",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Gnome glider"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter Ship to Catherby",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Camelot Teleport",
+          "items": [],
+          "spell": "Camelot Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-west-of-tree-gnome-maze",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "West of Tree Gnome maze",
+      "count": 1,
+      "gardener": "Gileth",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree to Tree Gnome Village, then follow Elkoy out of the maze",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Canoe on River Dougne to Tree Gnome Village",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Canoe"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-north-of-brimhaven",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "North of Brimhaven",
+      "count": 1,
+      "gardener": "Garth",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Brimhaven house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Brimhaven teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Brimhaven",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Brimhaven"
+            ]
+          }
+        },
+        {
+          "text": "Teleport to Ardougne, then take the boat to Brimhaven",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Karamja gloves 3/4 to Shilo Village, then take the cart",
+          "items": [
+            "Karamja gloves 3",
+            "Karamja gloves 4"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Charter ship",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Charter ship"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code BJR, then magic whistle teleport",
+          "items": [
+            "Magic whistle"
+          ],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Teleport to Karamja (amulet of glory), then walk west to Brimhaven",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-lletya",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "Lletya",
+      "count": 1,
+      "gardener": "Liliwen",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Mourning's End Part I",
+            "partial": true
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Teleport crystal",
+          "items": [
+            "Teleport crystal"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-farming-guild",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Nikkie",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 85
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree planted in the Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "fruit-tree-kastori",
+      "type": "fruit-tree",
+      "typeName": "Fruit tree",
+      "location": "Kastori",
+      "count": 1,
+      "gardener": "Ehecatl",
+      "plantLevel": 27,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Pendant of Ates to Kastori, then run south-west",
+          "items": [
+            "Pendant of Ates"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quetzal Transport System to Kastori, then run north",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quetzal Transport System to Tal Teklan, run north-east and take Achilka to Kastori, then run west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Fruit tree patch"
+    },
+    {
+      "id": "spirit-tree-south-east-etceteria",
+      "type": "spirit-tree",
+      "typeName": "Spirit tree",
+      "location": "South-east Etceteria",
+      "count": 1,
+      "gardener": "Yulf Squecks",
+      "plantLevel": 83,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ring of wealth to Miscellania",
+          "items": [
+            "Ring of wealth"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIP",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Enchanted lyre/Fremennik sea boots teleport, then run north to the boat",
+          "items": [
+            "Enchanted lyre",
+            "Fremennik sea boots"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Rellekka house portal: Teleport to House spell or redirected house tab, then run north to the boat",
+          "items": [
+            "Rellekka teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Spirit Tree (Farming)"
+    },
+    {
+      "id": "spirit-tree-east-of-port-sarim",
+      "type": "spirit-tree",
+      "typeName": "Spirit tree",
+      "location": "East of Port Sarim",
+      "count": 1,
+      "gardener": "Frizzy Skernip",
+      "plantLevel": 83,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Explorer's ring 2 or higher",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Rat Pits Port Sarim Minigame Teleport",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Rimmington house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Rimmington teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Spirit Tree (Farming)"
+    },
+    {
+      "id": "spirit-tree-north-of-brimhaven",
+      "type": "spirit-tree",
+      "typeName": "Spirit tree",
+      "location": "North of Brimhaven",
+      "count": 1,
+      "gardener": "Praistan Ebola",
+      "plantLevel": 83,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Brimhaven house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Brimhaven teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Karamja gloves 3/4 to Shilo Village, then take the cart",
+          "items": [
+            "Karamja gloves 3",
+            "Karamja gloves 4"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Teleport to Ardougne and take a boat ride to Brimhaven",
+          "items": [],
+          "spell": "Ardougne Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Spirit Tree (Farming)"
+    },
+    {
+      "id": "spirit-tree-south-west-of-hosidius",
+      "type": "spirit-tree",
+      "typeName": "Spirit tree",
+      "location": "South-west of Hosidius",
+      "count": 1,
+      "gardener": "Lammy Langle",
+      "plantLevel": 83,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Visit Kourend at least once"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Woodcutting Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Hosidius portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Hosidius teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Xeric's talisman to Xeric's Glade",
+          "items": [
+            "Xeric's talisman"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Tithe Farm Minigame Teleport",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Spirit Tree (Farming)"
+    },
+    {
+      "id": "spirit-tree-northern-section-of-the-farming-guild",
+      "type": "spirit-tree",
+      "typeName": "Spirit tree",
+      "location": "Northern section of the Farming Guild",
+      "count": 1,
+      "gardener": "Latlink Fastbell",
+      "plantLevel": 83,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 85
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Spirit Tree (Farming)"
+    },
+    {
+      "id": "seaweed-underwater",
+      "type": "seaweed",
+      "typeName": "Seaweed",
+      "location": "Underwater",
+      "count": 2,
+      "gardener": "Mernia",
+      "plantLevel": 23,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Bone Voyage",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Digsite pendant to Fossil Island then take the level-74 zipline agility shortcut.",
+          "items": [
+            "Digsite pendant"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Digsite pendant to Digsite, take the Digsite barge, then travel by rowboat from the Museum camp.",
+          "items": [
+            "Digsite pendant"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Gnome glider to Digsite, then same as above.",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Gnome glider"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Seaweed (Farming)"
+    },
+    {
+      "id": "coral-nursery-coral-nurseries",
+      "type": "coral-nursery",
+      "typeName": "Coral nursery",
+      "location": "Coral Nurseries",
+      "count": 2,
+      "gardener": "Chet",
+      "plantLevel": 28,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Troubled Tortugans",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Fairy ring code CJQ",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Coral nursery (patch)"
+    },
+    {
+      "id": "vine-hosidius-vinery",
+      "type": "vine",
+      "typeName": "Vine",
+      "location": "Hosidius Vinery",
+      "count": 12,
+      "gardener": "Gallow",
+      "plantLevel": 36,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": [
+          "Visit Kourend at least once"
+        ]
+      },
+      "transport": [
+        {
+          "text": "Fairy ring code AKR",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Tithe Farm Minigame Teleport (requires having entered the minigame area at least once)",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Xeric's talisman to Xeric's Glade",
+          "items": [
+            "Xeric's talisman"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Hosidius house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Hosidius teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Grape vine"
+    },
+    {
+      "id": "mushroom-west-of-canifis",
+      "type": "mushroom",
+      "typeName": "Mushroom",
+      "location": "West of Canifis",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 53,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Priest in Peril",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Fairy ring code CKS",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Achievement diary cape teleport to Le-sabrè",
+          "items": [
+            "Achievement diary cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Salve Graveyard Teleport",
+          "items": [],
+          "spell": "Salve Graveyard Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Kharyrll Teleport",
+          "items": [],
+          "spell": "Kharyrll Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fenkenstrain's Castle Teleport",
+          "items": [],
+          "spell": "Fenkenstrain's Castle Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Slayer ring to Morytania Slayer Tower",
+          "items": [
+            "Slayer ring"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Bittercap Mushrooms"
+    },
+    {
+      "id": "hespori-farming-guild",
+      "type": "hespori",
+      "typeName": "Hespori",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Arno",
+      "plantLevel": 65,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Hespori"
+    },
+    {
+      "id": "anima-farming-guild",
+      "type": "anima",
+      "typeName": "Anima",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Felfiz Yaryus",
+      "plantLevel": 76,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Anima seed"
+    },
+    {
+      "id": "hardwood-tree-fossil-island-mushroom-forest",
+      "type": "hardwood-tree",
+      "typeName": "Hardwood tree",
+      "location": "Fossil Island Mushroom Forest",
+      "count": 3,
+      "gardener": "Squirrels",
+      "plantLevel": 35,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Bone Voyage",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Digsite pendant to Digsite, then take the barge",
+          "items": [
+            "Digsite pendant"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Digsite pendant to House on the Hill, then cross the bridge and along the path.",
+          "items": [
+            "Digsite pendant"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Special patches"
+    },
+    {
+      "id": "hardwood-tree-locus-oasis",
+      "type": "hardwood-tree",
+      "typeName": "Hardwood tree",
+      "location": "Locus Oasis",
+      "count": 1,
+      "gardener": "Marcellus",
+      "plantLevel": 35,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+            "partial": false
+          },
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal whistle to the Colossal Wyrm Remains, then run north",
+          "items": [
+            "Quetzal whistle"
+          ],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code AJP, then run south-east",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Special patches"
+    },
+    {
+      "id": "hardwood-tree-anglers-retreat",
+      "type": "hardwood-tree",
+      "typeName": "Hardwood tree",
+      "location": "Anglers' Retreat",
+      "count": 1,
+      "gardener": "Argo",
+      "plantLevel": 35,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "sailing",
+            "level": 51
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Rowboat from Corsair Cove (requires Construction 50 Construction, 10 Swamp Paste, 8 Camphor Plank, Hammer, Saw)",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [
+              {
+                "skill": "construction",
+                "level": 50
+              }
+            ],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Sail south-west from Corsair Cove",
+          "items": [],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Special patches"
+    },
+    {
+      "id": "calquat-tree-north-of-tai-bwo-wannai",
+      "type": "calquat-tree",
+      "typeName": "Calquat tree",
+      "location": "North of Tai Bwo Wannai",
+      "count": 1,
+      "gardener": "Imiago",
+      "plantLevel": 72,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Tai bwo wannai teleport",
+          "items": [
+            "Tai bwo wannai teleport"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Brimhaven house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Brimhaven teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CKR",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Calquat tree"
+    },
+    {
+      "id": "calquat-tree-the-summer-shore",
+      "type": "calquat-tree",
+      "typeName": "Calquat tree",
+      "location": "The Summer Shore",
+      "count": 1,
+      "gardener": "Guppa",
+      "plantLevel": 72,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Troubled Tortugans",
+            "partial": true
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Fairy Ring CJQ then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Calquat tree"
+    },
+    {
+      "id": "calquat-tree-kastori",
+      "type": "calquat-tree",
+      "typeName": "Calquat tree",
+      "location": "Kastori",
+      "count": 1,
+      "gardener": "Tziuhtla",
+      "plantLevel": 72,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Quetzal whistle to Kastori, then run north-east",
+          "items": [
+            "Quetzal whistle"
+          ],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Pendant of Ates to Kastori, then run south",
+          "items": [
+            "Pendant of Ates"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Calquat tree"
+    },
+    {
+      "id": "crystal-tree-prifddinas",
+      "type": "crystal-tree",
+      "typeName": "Crystal tree",
+      "location": "Prifddinas",
+      "count": 1,
+      "gardener": "Pennant",
+      "plantLevel": 74,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Song of the Elves",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree located north-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Teleport crystal to Prifddinas",
+          "items": [
+            "Teleport crystal"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Prifddinas house portal: Teleport to House spell or redirected house tab",
+          "items": [
+            "Prifddinas teleport"
+          ],
+          "spell": "Teleport to House",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Crystal tree"
+    },
+    {
+      "id": "celastrus-tree-farming-guild",
+      "type": "celastrus-tree",
+      "typeName": "Celastrus tree",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Taylor",
+      "plantLevel": 85,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 85
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Celastrus tree"
+    },
+    {
+      "id": "redwood-tree-farming-guild",
+      "type": "redwood-tree",
+      "typeName": "Redwood tree",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Alexandra",
+      "plantLevel": 90,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Lovakengj Minecart Network to Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Lovakengj Minecart Network"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Redwood tree (Farming)"
+    },
+    {
+      "id": "cactus-al-kharid",
+      "type": "cactus",
+      "typeName": "Cactus",
+      "location": "Al Kharid",
+      "count": 1,
+      "gardener": "Ayesha",
+      "plantLevel": 55,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Ring of dueling to the Emir's Arena",
+          "items": [
+            "Ring of dueling"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Gnome glider to Al Kharid",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Gnome glider"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Al Kharid",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Cactus (Farming)"
+    },
+    {
+      "id": "cactus-farming-guild",
+      "type": "cactus",
+      "typeName": "Cactus",
+      "location": "Farming Guild",
+      "count": 1,
+      "gardener": "Alan",
+      "plantLevel": 55,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 45
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Skills necklace to Farming Guild",
+          "items": [
+            "Skills necklace"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Farming cape teleport",
+          "items": [
+            "Farming cape"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Spirit tree if planted in Farming Guild",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Spirit tree"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": [
+              "Your own spirit tree: Farming Guild"
+            ]
+          }
+        },
+        {
+          "text": "Fairy ring code CIR, then run south-west",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Battlefront Teleport to Battlefront, then run west",
+          "items": [],
+          "spell": "Battlefront Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Cactus (Farming)"
+    },
+    {
+      "id": "belladonna-draynor-manor",
+      "type": "belladonna",
+      "typeName": "Belladonna",
+      "location": "Draynor Manor",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 63,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Draynor Manor Teleport",
+          "items": [],
+          "spell": "Draynor Manor Teleport",
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Amulet of glory to Draynor Village",
+          "items": [
+            "Amulet of glory"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Explorer's ring 2 or higher",
+          "items": [
+            "Explorer's ring 2"
+          ],
+          "spell": null,
+          "networks": [],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Belladonna"
+    },
+    {
+      "id": "belladonna-auburnvale",
+      "type": "belladonna",
+      "typeName": "Belladonna",
+      "location": "Auburnvale",
+      "count": 1,
+      "gardener": null,
+      "plantLevel": 63,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Children of the Sun",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      },
+      "transport": [
+        {
+          "text": "Fairy ring code AIS, then run north",
+          "items": [],
+          "spell": null,
+          "networks": [
+            "Fairy ring"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        },
+        {
+          "text": "Quetzal whistle to Auburnvale, then run east",
+          "items": [
+            "Quetzal whistle"
+          ],
+          "spell": null,
+          "networks": [
+            "Quetzal Transport System"
+          ],
+          "requirements": {
+            "skills": [],
+            "quests": [],
+            "diaries": [],
+            "other": []
+          }
+        }
+      ],
+      "bonuses": [],
+      "wikiPage": "Belladonna"
+    }
+  ],
+  "spells": [
+    {
+      "name": "Ardougne Teleport",
+      "magicLevel": 51,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 2
+        },
+        {
+          "item": "Water rune",
+          "quantity": 2
+        }
+      ],
+      "quests": [
+        "Plague City"
+      ],
+      "tablet": "Ardougne teleport (tablet)"
+    },
+    {
+      "name": "Battlefront Teleport",
+      "magicLevel": 23,
+      "spellbook": "Arceuus",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [],
+      "tablet": "Battlefront teleport (tablet)"
+    },
+    {
+      "name": "Camelot Teleport",
+      "magicLevel": 45,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "quantity": 5
+        }
+      ],
+      "quests": [],
+      "tablet": "Camelot teleport (tablet)"
+    },
+    {
+      "name": "Catherby Teleport",
+      "magicLevel": 87,
+      "spellbook": "Lunar",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "quantity": 10
+        },
+        {
+          "item": "Astral rune",
+          "quantity": 3
+        }
+      ],
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "tablet": "Catherby teleport (tablet)"
+    },
+    {
+      "name": "Civitas illa Fortis Teleport",
+      "magicLevel": 54,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 2
+        },
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        },
+        {
+          "item": "Fire rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [
+        "Twilight's Promise"
+      ],
+      "tablet": "Civitas illa fortis teleport (tablet)"
+    },
+    {
+      "name": "Draynor Manor Teleport",
+      "magicLevel": 17,
+      "spellbook": "Arceuus",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [],
+      "tablet": "Draynor manor teleport (tablet)"
+    },
+    {
+      "name": "Falador Teleport",
+      "magicLevel": 37,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Water rune",
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "quantity": 3
+        }
+      ],
+      "quests": [],
+      "tablet": "Falador teleport (tablet)"
+    },
+    {
+      "name": "Fenkenstrain's Castle Teleport",
+      "magicLevel": 48,
+      "spellbook": "Arceuus",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "quantity": 1
+        },
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [
+        "Priest in Peril"
+      ],
+      "tablet": "Fenkenstrain's castle teleport (tablet)"
+    },
+    {
+      "name": "Fishing Guild Teleport",
+      "magicLevel": 85,
+      "spellbook": "Lunar",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 3
+        },
+        {
+          "item": "Water rune",
+          "quantity": 10
+        },
+        {
+          "item": "Astral rune",
+          "quantity": 3
+        }
+      ],
+      "quests": [
+        "Lunar Diplomacy"
+      ],
+      "tablet": "Fishing guild teleport (tablet)"
+    },
+    {
+      "name": "Harmony Island Teleport",
+      "magicLevel": 65,
+      "spellbook": "Arceuus",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "quantity": 1
+        },
+        {
+          "item": "Nature rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [
+        "The Great Brain Robbery"
+      ],
+      "tablet": "Harmony island teleport (tablet)"
+    },
+    {
+      "name": "Kharyrll Teleport",
+      "magicLevel": 66,
+      "spellbook": "Ancient",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 2
+        },
+        {
+          "item": "Blood rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [
+        "Desert Treasure I"
+      ],
+      "tablet": "Kharyrll teleport (tablet)"
+    },
+    {
+      "name": "Lumbridge Teleport",
+      "magicLevel": 31,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "quantity": 3
+        },
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [],
+      "tablet": "Lumbridge teleport (tablet)"
+    },
+    {
+      "name": "Salve Graveyard Teleport",
+      "magicLevel": 40,
+      "spellbook": "Arceuus",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Soul rune",
+          "quantity": 2
+        }
+      ],
+      "quests": [
+        "Priest in Peril"
+      ],
+      "tablet": "Salve graveyard teleport (tablet)"
+    },
+    {
+      "name": "Teleport to House",
+      "magicLevel": 40,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Earth rune",
+          "quantity": 1
+        },
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [],
+      "tablet": "Teleport to house (tablet)"
+    },
+    {
+      "name": "Trollheim Teleport",
+      "magicLevel": 61,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 2
+        },
+        {
+          "item": "Fire rune",
+          "quantity": 2
+        }
+      ],
+      "quests": [
+        "Eadgar's Ruse"
+      ],
+      "tablet": "Trollheim teleport (tablet)"
+    },
+    {
+      "name": "Varrock Teleport",
+      "magicLevel": 25,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Law rune",
+          "quantity": 1
+        },
+        {
+          "item": "Air rune",
+          "quantity": 3
+        },
+        {
+          "item": "Fire rune",
+          "quantity": 1
+        }
+      ],
+      "quests": [],
+      "tablet": "Varrock teleport (tablet)"
+    },
+    {
+      "name": "Watchtower Teleport",
+      "magicLevel": 58,
+      "spellbook": "Normal",
+      "runes": [
+        {
+          "item": "Earth rune",
+          "quantity": 2
+        },
+        {
+          "item": "Law rune",
+          "quantity": 2
+        }
+      ],
+      "quests": [
+        "Watchtower"
+      ],
+      "tablet": "Watchtower teleport (tablet)"
+    }
+  ],
+  "carried": [
+    {
+      "name": "Achievement diary cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Aldarin teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Amulet of glory",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ardougne cloak 1",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "ardougne-easy"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "Ardougne cloak 2",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "ardougne-medium"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "Ardougne teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Battlefront teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Brimhaven teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Camelot teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Catherby teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Chronicle",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Civitas illa fortis teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Combat bracelet",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Cowbell amulet",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Ides of Milk",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Crafting cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "crafting",
+            "level": 99
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Digsite pendant",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Dig Site",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Draynor manor teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ectophial",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Ghosts Ahoy",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Enchanted lyre",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "The Fremennik Trials",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Explorer's ring 2",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "lumbridge-draynor-medium"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "Falador teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Farming cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "farming",
+            "level": 99
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fenkenstrain's castle teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fishing guild teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Fremennik sea boots",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Games necklace",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Goblin village sphere",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Another Slice of H.A.M.",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Grand seed pod",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Harmony island teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Hosidius teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Hunter cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [
+          {
+            "skill": "hunter",
+            "level": 99
+          }
+        ],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Icy basalt",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Karamja gloves 3",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "karamja-hard"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "Karamja gloves 4",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [
+          "karamja-elite"
+        ],
+        "other": []
+      }
+    },
+    {
+      "name": "Kharedst's memoirs",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Client of Kourend",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Kharyrll teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Logs",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Lumbridge teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Magic logs",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Magic whistle",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Holy Grail",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Mos le'harmless teleport",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Music cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Necklace of passage",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Oak logs",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Pendant of Ates",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Prifddinas teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Song of the Elves",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Quest point cape",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Quetzal whistle",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rellekka teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Rimmington teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ring of dueling",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ring of shadows",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ring of the elements",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Ring of wealth",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Royal seed pod",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Monkey Madness II",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Salve graveyard teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Skills necklace",
+      "tradeable": true,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Slayer ring",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Stony basalt",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Tai bwo wannai teleport",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Taverley teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Teleport crystal",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Teleport to house (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Trollheim teleport (tablet)",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [
+          {
+            "name": "Eadgar's Ruse",
+            "partial": false
+          }
+        ],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Varrock teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Watchtower teleport (tablet)",
+      "tradeable": true,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Xeric's talisman",
+      "tradeable": false,
+      "stackable": false,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    },
+    {
+      "name": "Yanille teleport",
+      "tradeable": false,
+      "stackable": true,
+      "requirements": {
+        "skills": [],
+        "quests": [],
+        "diaries": [],
+        "other": []
+      }
+    }
+  ]
+}
