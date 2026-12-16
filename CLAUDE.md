@@ -1,7 +1,7 @@
 # osrs-helper
 
 A local companion app for maxing an Old School RuneScape account: a hub per skill, player
-pages, and Grand Exchange pages. pnpm workspace, Node 22.
+pages, and Grand Exchange pages. pnpm workspace, Node 26.
 
 - `server/`: Apollo Server (GraphQL). Serves committed snapshots plus live Hiscores, Wiki
   prices and Wise Old Man data.

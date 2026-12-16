@@ -7,7 +7,7 @@ A personal Old School RuneScape helper. The first tool is a **Sailing planner**:
 
 ## Getting started
 
-Needs Node 22+ and pnpm 10.
+Needs Node 26+ and pnpm 10.
 
 ```bash
 pnpm install
