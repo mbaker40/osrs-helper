@@ -8,6 +8,8 @@ import {
   listSkills,
   requireSkill,
 } from './hub/hub.js';
+import { BOT_WATCH_DATA_INFO, botWatch, botWatchSource, searchSources } from './ge/botWatch.js';
+import { botWatchHistory } from './ge/history.js';
 import { GEAR_DATA_INFO, gearFor } from './hub/gear.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
 import { AGILITY_DATA_INFO, agilityHub } from './skills/agility/index.js';
@@ -64,6 +66,33 @@ export const resolvers: Resolvers = {
       const book = await ctx.sources.prices.book();
       return itemNames.flatMap((name) => book.byName(name) ?? []);
     },
+    itemGuideHistory: (_p, { id }, ctx) => ctx.sources.exchange.history(id),
+    botWatch: (_p, { kind, lookback, minDecline, minDailyVolume, confirmedOnly }, ctx) =>
+      botWatch(
+        {
+          kind: kind ?? 'COMBAT',
+          lookback: lookback ?? 'MONTH',
+          minDecline: Math.max(0, Math.min(1, minDecline ?? 0.1)),
+          minDailyVolume: Math.max(0, minDailyVolume ?? 50),
+          confirmedOnly: confirmedOnly ?? false,
+        },
+        ctx.snapshots,
+        ctx.sources.prices,
+      ),
+    botWatchSource: (_p, { kind, id, lookback }, ctx) =>
+      botWatchSource(kind, id, lookback ?? 'MONTH', ctx.snapshots, ctx.sources.prices),
+    botWatchHistory: (_p, { itemIds }, ctx) =>
+      botWatchHistory(itemIds, ctx.sources.prices, ctx.sources.exchange),
+    botMarketHistory: async (_p, _a, ctx) => {
+      const h = await ctx.snapshots.loadBotMarketHistory();
+      return {
+        writtenAt: h?.writtenAt ?? null,
+        banWaves: [...(h?.banWaves ?? [])].sort((a, b) => a.date.localeCompare(b.date)),
+        caseStudies: [...(h?.caseStudies ?? [])].sort((a, b) => b.date.localeCompare(a.date)),
+        patterns: h?.patterns ?? [],
+      };
+    },
+    botWatchSearch: (_p, { query, limit }, ctx) => searchSources(query, limit ?? 20, ctx.snapshots),
     dataInfo: async (_p, _a, ctx) => ({
       // Loader order: per-skill actions in skill-tab order, then the shared snapshots.
       snapshots: (await ctx.snapshots.listSnapshots()).map(({ name, syncedAt, rows }) => ({
@@ -96,6 +125,7 @@ export const resolvers: Resolvers = {
         ...FLETCHING_DATA_INFO.notes,
         ...THIEVING_DATA_INFO.notes,
         ...FARMING_DATA_INFO.notes,
+        ...BOT_WATCH_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),

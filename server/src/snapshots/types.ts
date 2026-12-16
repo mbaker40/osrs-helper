@@ -2619,3 +2619,189 @@ export interface FarmingRewardsSnapshot {
   contracts: FarmingContractTierRow[];
   seedPacks: FarmingSeedPackRow[];
 }
+
+/* ---------- Grand Exchange: NPC drops (written by `pnpm sync:drops`, never by hand) ---------- */
+
+/** An NPC page on the wiki with at least one tradeable combat drop in the snapshot. */
+export interface DropNpc {
+  /** Wiki page name, also shown as the NPC's name. */
+  wikiPage: string;
+  /** Lowest combat level across the page's versions. Null when no infobox gives one. */
+  combatLevel: number | null;
+  /** False when any version is free-to-play. Null when the page has no monster infobox. */
+  members: boolean | null;
+  /** Lowest Slayer level needed across the page's versions. Null when none is needed. */
+  slayerLevel: number | null;
+}
+
+/** One tradeable item an NPC drops in combat, from the wiki's drops tables. */
+export interface NpcDrop {
+  /** `DropNpc.wikiPage`. */
+  npc: string;
+  itemId: number;
+  /** The wiki's rarity as written, e.g. "Always", "3/128", "1/5,461.33". */
+  rarity: string;
+  /**
+   * Chance per kill, from the rarity and the number of rolls. Null when the wiki gives words
+   * ("Common", "Varies"). When a page lists the item more than once, the best chance is kept.
+   */
+  chance: number | null;
+  /** The wiki's quantity as written, e.g. "1", "5–15", "100 (noted)". */
+  quantity: string;
+}
+
+export interface NpcDropsSnapshot {
+  syncedAt: string;
+  sources: SnapshotSource[];
+  npcs: DropNpc[];
+  drops: NpcDrop[];
+}
+
+/* ---------- Grand Exchange: skilling sources (written by `pnpm sync:drops`, never by hand) ---------- */
+
+/** The skills whose products the Bot watch's Skilling tab tracks. */
+export const GATHERING_SKILLS = [
+  'hunter',
+  'fishing',
+  'mining',
+  'woodcutting',
+  'thieving',
+  'farming',
+] as const satisfies readonly SkillId[];
+export type GatheringSkill = (typeof GATHERING_SKILLS)[number];
+
+/** Something a gathering skill trains on: a creature, rock, tree, fishing spot, target or patch. */
+export interface SkillingActivity {
+  /** Wiki page of the activity. Unique. */
+  wikiPage: string;
+  name: string;
+  skill: GatheringSkill;
+  /** Level needed, lowest across the wiki's rows. Null when it gives none. */
+  level: number | null;
+  /** `drops`: the wiki's drop tables. `actions`: the skill's actions snapshot. */
+  origin: 'drops' | 'actions';
+}
+
+/** One tradeable item an activity produces. Same fields as `NpcDrop`. */
+export interface SkillingProduct {
+  /** `SkillingActivity.wikiPage`. */
+  activity: string;
+  itemId: number;
+  /** The wiki's rarity as written, or "Per action" for an actions-snapshot product. */
+  rarity: string;
+  chance: number | null;
+  quantity: string;
+  /** Level needed for this product (a spot's sharks need more than its mackerel). */
+  level: number | null;
+}
+
+export interface SkillingSnapshot {
+  syncedAt: string;
+  sources: SnapshotSource[];
+  activities: SkillingActivity[];
+  products: SkillingProduct[];
+}
+
+/* ---------- Grand Exchange: botted NPCs (editorial; researched, never touched by a sync) ---------- */
+
+/** An NPC a source says is farmed by bots. Read by the Bot watch page as a confirmed signal. */
+export interface BottedNpc {
+  /** Wiki page name of the NPC, matching `NpcDrop.npc`. */
+  wikiPage: string;
+  /** What the source says, in one sentence. */
+  evidence: string;
+  sourceUrl: string;
+  /** Publication date of the source (YYYY-MM-DD). Null when the source carries none. */
+  sourceDate: string | null;
+  /** True when the claim rests on community reports rather than a Jagex statement. */
+  estimated: boolean;
+}
+
+export interface BottedNpcsSnapshot {
+  /** When the list was last researched (YYYY-MM-DD). */
+  writtenAt: string;
+  npcs: BottedNpc[];
+}
+
+/** A gathering activity a source says is botted. Read by the Bot watch's Skilling tab. */
+export interface BottedActivity {
+  /** Short name, e.g. "Black chinchompa hunting". */
+  name: string;
+  skill: GatheringSkill;
+  /**
+   * `SkillingActivity.wikiPage` the claim is about. Null when the source names products rather
+   * than one place (Mod Ash's F2P list), in which case `itemIds` alone confirm.
+   */
+  wikiPage: string | null;
+  /** GE items the source says are botted; each must be a product in shared/skilling.json. */
+  itemIds: number[];
+  evidence: string;
+  sourceUrl: string;
+  sourceDate: string | null;
+  /** True when the claim rests on community reports rather than a Jagex statement. */
+  estimated: boolean;
+}
+
+export interface BottedActivitiesSnapshot {
+  writtenAt: string;
+  activities: BottedActivity[];
+}
+
+/** A dated, sourced ban wave or anti-bot change, drawn as a marker on Bot watch charts. */
+export interface BanWave {
+  /** YYYY-MM-DD: the day the source gives for the bans or change. */
+  date: string;
+  /** Short label for the chart, e.g. "6.2 million bots banned". */
+  title: string;
+  sourceUrl: string;
+  /** True when the claim rests on community reports rather than a Jagex statement. */
+  estimated: boolean;
+}
+
+/** A documented price move after bot bans, for the Bot watch's case-studies panel. */
+export interface BotCaseStudy {
+  title: string;
+  /** YYYY-MM-DD, or YYYY-MM when the source gives only a month. */
+  date: string;
+  /** GE item names involved. */
+  items: string[];
+  /** The NPC or activity the bots farmed, if the source names one. */
+  activity: string | null;
+  /** What happened to prices, in one or two sentences. */
+  whatHappened: string;
+  sourceUrl: string;
+  /** reddit, news, jagex, wiki or forum. */
+  sourceKind: string;
+  /** True when the claim rests on community reports rather than a Jagex statement or price data. */
+  estimated: boolean;
+}
+
+export interface BotMarketHistorySnapshot {
+  writtenAt: string;
+  banWaves: BanWave[];
+  caseStudies: BotCaseStudy[];
+  /** Patterns drawn from the case studies, one sentence each. */
+  patterns: string[];
+}
+
+/* ---------- Grand Exchange: shop buy prices (written by `pnpm sync:drops`, never by hand) ---------- */
+
+/** The best price a shop pays players for one tradeable item, at the shop's normal stock. */
+export interface ShopFloor {
+  itemId: number;
+  shop: string;
+  /** Coins the shop pays per item at normal stock. */
+  buyPrice: number;
+  /**
+   * True when the shop's price does not drop as it fills up (e.g. Ali Morrisane's runes): a hard
+   * floor anyone can sell into without limit. False for the usual shop, whose price falls per item.
+   */
+  flat: boolean;
+}
+
+export interface ShopFloorsSnapshot {
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** At most two rows per item: the best flat shop and the best shop overall, if different. */
+  floors: ShopFloor[];
+}

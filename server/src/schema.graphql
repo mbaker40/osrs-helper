@@ -28,6 +28,35 @@ type Query {
   itemSeries(id: Int!, lookback: Lookback = DAY): [PricePoint!]!
   "Latest prices for the given item names."
   prices(itemNames: [String!]!): [ItemPrice!]!
+  "Jagex's guide price for one item, about weekly, back to 2015 (Weird Gloop)."
+  itemGuideHistory(id: Int!): [GuidePricePoint!]!
+  """
+  Grand Exchange Bot watch: items NPCs drop (COMBAT) or gathering activities produce (SKILLING)
+  whose price has fallen over the lookback, with the signals that bots may be behind it. Prices
+  are weekly averages of daily data.
+  """
+  botWatch(
+    kind: BotWatchKind = COMBAT
+    lookback: TrendLookback = MONTH
+    "Minimum fall in price over the lookback, as a fraction (0.1 is 10%)."
+    minDecline: Float = 0.1
+    "Minimum average units traded per day in the last week."
+    minDailyVolume: Int = 50
+    "Only items from a source on the researched botted list."
+    confirmedOnly: Boolean = false
+  ): BotWatch!
+  "One NPC or gathering activity and its tradeable items. Null when the id is unknown."
+  botWatchSource(
+    kind: SourceKind!
+    id: String!
+    lookback: TrendLookback = MONTH
+  ): BotWatchSourceDetail
+  "Long-run signals for up to 60 items (two cached history requests per item)."
+  botWatchHistory(itemIds: [Int!]!): [BotHistorySignals!]!
+  "Researched ban waves (chart markers) and documented price moves after bans."
+  botMarketHistory: BotMarketHistory!
+  "NPCs and gathering activities whose name contains the query (two characters or more)."
+  botWatchSearch(query: String!, limit: Int = 20): [BotWatchSourceRef!]!
   "When each snapshot was synced, and where the data comes from."
   dataInfo: DataInfo!
   "Sailing unique tabs: boats, crew and shopping for one account at one Sailing level."
@@ -3228,4 +3257,268 @@ type FarmingSeedPack {
   medium: String!
   high: String!
   total: String!
+}
+
+"How far back the Bot watch compares this week's prices."
+enum TrendLookback {
+  "The week starting 30 days ago."
+  MONTH
+  "The week starting 90 days ago."
+  QUARTER
+}
+
+"Which Bot watch tab: NPC drops or gathering-skill products."
+enum BotWatchKind {
+  COMBAT
+  SKILLING
+}
+
+"Where an item comes from: an NPC's drops, or a gathering activity (a creature, rock, tree, spot or target)."
+enum SourceKind {
+  NPC
+  ACTIVITY
+}
+
+"Why an item is on the Bot watch. Signals are hints, not proof."
+enum BotSignal {
+  "A source on the researched botted list gives it at 1/1,000 or better."
+  CONFIRMED_BOTTED_SOURCE
+  "Average daily volume is up at least 25% on the baseline week while the price fell."
+  SUPPLY_RISING
+  "Combat only: an NPC below combat level 100, with no Slayer requirement, drops it at 1/128 or better."
+  EASY_SOURCE
+  "The price is within 10% of high alchemy minus a nature rune, which limits further falls."
+  NEAR_ALCH_FLOOR
+  "The price is within 10% of what a shop pays for it: a flat-price shop (hard floor) or any shop's 10%-of-value minimum (soft floor)."
+  NEAR_SHOP_FLOOR
+  "Jagex's guide price is in the lowest 10% of its last three years (needs two years of history)."
+  MULTI_YEAR_LOW
+  "This week's daily volume is at least twice its one-year median while the price falls: a flood of supply."
+  VOLUME_GLUT
+  "This week's daily volume is at most half its one-year median while the price rises: supply has dried up, as after a ban wave."
+  SUPPLY_GONE
+}
+
+type BotWatch {
+  kind: BotWatchKind!
+  lookback: TrendLookback!
+  "First day (YYYY-MM-DD, UTC) of this week's window."
+  recentFrom: String!
+  "First day (YYYY-MM-DD, UTC) of the baseline window."
+  baselineFrom: String!
+  "Bot signals first, then the steepest fall."
+  rows: [BotWatchRow!]!
+  "The researched botted list for this tab, one entry per source and claim."
+  evidence: [BotEvidence!]!
+  "When the botted list was last researched. Null when there is no list."
+  evidenceWrittenAt: String
+  "When the sources snapshot was synced. Null before the first sync:drops."
+  syncedAt: String
+  sources: [DataSource!]!
+}
+
+type BotWatchRow {
+  itemId: Int!
+  name: String!
+  members: Boolean!
+  "Volume-weighted average price this week, in gp."
+  price: Float!
+  "The same for the baseline week, in gp."
+  baselinePrice: Float!
+  "price / baselinePrice - 1 (negative: falling)."
+  change: Float!
+  "Average units traded per day this week."
+  dailyVolume: Float!
+  "Average daily volume against the baseline week (0.5 is 50% more). Null when the baseline week averaged under one trade a day."
+  volumeChange: Float
+  "High alchemy value minus a nature rune, in gp. Null when the item has no high alchemy value."
+  alchFloor: Float
+  "price / alchFloor - 1. Null without an alch floor."
+  floorGap: Float
+  "The most a shop reliably pays, in gp: a flat-price shop, or any shop's 10%-of-value minimum. Null without a shop value."
+  shopFloor: Float
+  "The flat-price shop behind shopFloor; null when it is the any-shop minimum."
+  shopFloorShop: String
+  "True when shopFloor is a flat-price shop (sell any amount at that price)."
+  shopFloorHard: Boolean!
+  "price / shopFloor - 1."
+  shopFloorGap: Float
+  signals: [BotSignal!]!
+  "Up to five sources: botted ones that confirm it first, then the most frequent."
+  sources: [BotWatchSource!]!
+  "Every source of this tab's kind that gives it."
+  sourceCount: Int!
+}
+
+"An NPC or gathering activity, as a link target."
+type BotWatchSourceRef {
+  kind: SourceKind!
+  "Wiki page name; the id in Bot watch detail URLs."
+  id: String!
+  name: String!
+  wikiUrl: String!
+  "Combat level for an NPC; the skill level needed for an activity."
+  level: Int
+  "The gathering skill (lowercase id) for an activity; null for an NPC."
+  skill: String
+}
+
+type BotWatchSource {
+  kind: SourceKind!
+  id: String!
+  name: String!
+  wikiUrl: String!
+  "Combat level for an NPC; the skill level needed for this item from an activity."
+  level: Int
+  skill: String
+  "The wiki's rarity as written, e.g. 3/128, or Per action."
+  rarity: String!
+  "The wiki's quantity as written, e.g. 5–15."
+  quantity: String!
+  slayerLevel: Int
+  "On the researched botted list for this item."
+  botted: Boolean!
+}
+
+"A source saying an NPC or activity is farmed by bots (researched editorial data)."
+type BotEvidence {
+  "The NPCs or activity named."
+  title: String!
+  "The gathering skill (lowercase id) for an activity claim."
+  skill: String
+  "The named NPCs or activity that are in the snapshot, for links."
+  sources: [BotWatchSourceRef!]!
+  "Items an activity claim names. Empty for NPC claims, which cover every common drop."
+  itemNames: [String!]!
+  "What the source says, in one sentence."
+  evidence: String!
+  sourceUrl: String!
+  "Publication date of the source (YYYY-MM-DD)."
+  sourceDate: String
+  "True when the claim rests on community reports rather than a Jagex statement."
+  estimated: Boolean!
+  "Older than three years or undated: listed for context, but it confirms nothing."
+  historical: Boolean!
+  "Items on the current Bot watch (after filters) this claim confirms."
+  fallingItems: Int!
+}
+
+"One item an NPC drops or an activity produces, with its rates and this week's metrics."
+type BotWatchSourceItem {
+  itemId: Int!
+  name: String!
+  members: Boolean!
+  "Grand Exchange buy limit per 4 hours."
+  limit: Int
+  rarity: String!
+  quantity: String!
+  "Chance per kill or action (0-1). Null for word rarities such as Common."
+  chance: Float
+  "Level needed for this item from this activity."
+  level: Int
+  "Average units per kill or action: chance x average quantity."
+  perAction: Float
+  "perAction x this week's price, in gp."
+  gpPerAction: Float
+  "This week's volume-weighted price, in gp. Null when untraded."
+  price: Float
+  baselinePrice: Float
+  change: Float
+  dailyVolume: Float!
+  volumeChange: Float
+  alchFloor: Float
+  floorGap: Float
+  shopFloor: Float
+  shopFloorShop: String
+  shopFloorHard: Boolean!
+  shopFloorGap: Float
+  signals: [BotSignal!]!
+  "NPCs or activities (of this kind) that give the item, this one included."
+  sourceCount: Int!
+  "This source confirms the item (it is on the researched botted list for it)."
+  botted: Boolean!
+}
+
+"One NPC or gathering activity and everything tradeable it gives."
+type BotWatchSourceDetail {
+  kind: SourceKind!
+  id: String!
+  name: String!
+  wikiUrl: String!
+  level: Int
+  skill: String
+  slayerLevel: Int
+  members: Boolean
+  lookback: TrendLookback!
+  recentFrom: String!
+  baselineFrom: String!
+  "Most gp per kill or action first; items without a known rate last."
+  items: [BotWatchSourceItem!]!
+  "Researched claims that this source is botted."
+  evidence: [BotEvidence!]!
+  syncedAt: String
+  sources: [DataSource!]!
+}
+
+"A dated, sourced ban wave or anti-bot change (researched editorial data)."
+type BanWave {
+  "YYYY-MM-DD."
+  date: String!
+  title: String!
+  sourceUrl: String!
+  "True when the claim rests on community reports rather than a Jagex statement."
+  estimated: Boolean!
+}
+
+"A documented price move after bot bans (researched editorial data)."
+type BotCaseStudy {
+  title: String!
+  "YYYY-MM-DD, or YYYY-MM when the source gives only a month."
+  date: String!
+  "Grand Exchange item names involved."
+  items: [String!]!
+  "The NPC or activity the bots farmed, if the source names one."
+  activity: String
+  whatHappened: String!
+  sourceUrl: String!
+  "reddit, news, jagex, wiki or forum."
+  sourceKind: String!
+  "True when the claim rests on community reports rather than a Jagex statement or price data."
+  estimated: Boolean!
+}
+
+type BotMarketHistory {
+  "When the list was last researched. Null when there is none."
+  writtenAt: String
+  "Oldest first."
+  banWaves: [BanWave!]!
+  "Newest first."
+  caseStudies: [BotCaseStudy!]!
+  patterns: [String!]!
+}
+
+"Long-run signals for one item, from its own price and volume history."
+type BotHistorySignals {
+  itemId: Int!
+  "Share of the last three years' guide prices at or below the latest one (0-1). Null with under two years of history."
+  percentile: Float
+  "Lowest guide price in the last three years, in gp."
+  low: Float
+  "Highest guide price in the last three years, in gp."
+  high: Float
+  "This week's average daily volume / the median daily volume over the year before (Wiki data)."
+  volumeRatio: Float
+  "This week's average price against the week a month earlier (negative: falling)."
+  trend: Float
+  "Only MULTI_YEAR_LOW, VOLUME_GLUT and SUPPLY_GONE."
+  signals: [BotSignal!]!
+}
+
+"Jagex's Grand Exchange guide price on one day (via Weird Gloop)."
+type GuidePricePoint {
+  "Unix seconds."
+  timestamp: Int!
+  price: Float!
+  "Units traded that day as Jagex reports it. Null before Jagex published volumes."
+  volume: Float
 }

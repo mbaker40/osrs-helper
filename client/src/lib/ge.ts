@@ -109,7 +109,7 @@ export interface SeriesSummary {
   volume: number;
 }
 
-const mid = (p: SeriesPoint): number | null =>
+export const mid = (p: SeriesPoint): number | null =>
   p.avgHigh != null && p.avgLow != null
     ? (p.avgHigh + p.avgLow) / 2
     : (p.avgHigh ?? p.avgLow ?? null);

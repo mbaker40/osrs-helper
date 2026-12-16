@@ -1,6 +1,8 @@
 import { createBrowserRouter } from 'react-router';
 import { SkillHubPage } from '../hubs/SkillHubPage';
 import { ActivitiesPage } from '../pages/ActivitiesPage';
+import { BotWatchPage } from '../pages/BotWatchPage';
+import { BotWatchSourcePage } from '../pages/BotWatchSourcePage';
 import { GeItemPage } from '../pages/GeItemPage';
 import { GePage } from '../pages/GePage';
 import { NotFoundPage } from '../pages/NotFoundPage';
@@ -32,6 +34,8 @@ export const router = createBrowserRouter([
           { path: 'player/activities', element: <ActivitiesPage /> },
           { path: 'skills/:skillId/:tab?', element: <SkillHubPage /> },
           { path: 'ge', element: <GePage /> },
+          { path: 'ge/bot-watch', element: <BotWatchPage /> },
+          { path: 'ge/bot-watch/:kind/:id', element: <BotWatchSourcePage /> },
           { path: 'ge/item/:itemId', element: <GeItemPage /> },
           { path: 'settings', element: <SettingsPage /> },
           { path: '*', element: <NotFoundPage /> },

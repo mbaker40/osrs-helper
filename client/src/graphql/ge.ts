@@ -59,3 +59,197 @@ export const ItemSeriesQuery = graphql(`
     }
   }
 `);
+
+export const BotWatchQuery = graphql(`
+  query BotWatch(
+    $kind: BotWatchKind
+    $lookback: TrendLookback
+    $minDecline: Float
+    $minDailyVolume: Int
+    $confirmedOnly: Boolean
+  ) {
+    botWatch(
+      kind: $kind
+      lookback: $lookback
+      minDecline: $minDecline
+      minDailyVolume: $minDailyVolume
+      confirmedOnly: $confirmedOnly
+    ) {
+      kind
+      lookback
+      recentFrom
+      baselineFrom
+      evidenceWrittenAt
+      syncedAt
+      rows {
+        itemId
+        name
+        members
+        price
+        baselinePrice
+        change
+        dailyVolume
+        volumeChange
+        alchFloor
+        floorGap
+        shopFloor
+        shopFloorShop
+        shopFloorHard
+        shopFloorGap
+        signals
+        sourceCount
+        sources {
+          kind
+          id
+          name
+          wikiUrl
+          level
+          skill
+          rarity
+          quantity
+          slayerLevel
+          botted
+        }
+      }
+      evidence {
+        ...BotEvidenceFields
+      }
+      sources {
+        label
+        url
+      }
+    }
+  }
+`);
+
+export const BotEvidenceFragment = graphql(`
+  fragment BotEvidenceFields on BotEvidence {
+    title
+    skill
+    sources {
+      kind
+      id
+      name
+    }
+    itemNames
+    evidence
+    sourceUrl
+    sourceDate
+    estimated
+    historical
+    fallingItems
+  }
+`);
+
+export const BotWatchSourceQuery = graphql(`
+  query BotWatchSource($kind: SourceKind!, $id: String!, $lookback: TrendLookback) {
+    botWatchSource(kind: $kind, id: $id, lookback: $lookback) {
+      kind
+      id
+      name
+      wikiUrl
+      level
+      skill
+      slayerLevel
+      members
+      lookback
+      recentFrom
+      baselineFrom
+      syncedAt
+      items {
+        itemId
+        name
+        members
+        limit
+        rarity
+        quantity
+        chance
+        level
+        perAction
+        gpPerAction
+        price
+        baselinePrice
+        change
+        dailyVolume
+        volumeChange
+        alchFloor
+        floorGap
+        shopFloor
+        shopFloorShop
+        shopFloorHard
+        shopFloorGap
+        signals
+        sourceCount
+        botted
+      }
+      evidence {
+        ...BotEvidenceFields
+      }
+      sources {
+        label
+        url
+      }
+    }
+  }
+`);
+
+export const BotWatchHistoryQuery = graphql(`
+  query BotWatchHistory($itemIds: [Int!]!) {
+    botWatchHistory(itemIds: $itemIds) {
+      itemId
+      percentile
+      low
+      high
+      volumeRatio
+      trend
+      signals
+    }
+  }
+`);
+
+export const BotWatchSearchQuery = graphql(`
+  query BotWatchSearch($query: String!) {
+    botWatchSearch(query: $query, limit: 20) {
+      kind
+      id
+      name
+      level
+      skill
+    }
+  }
+`);
+
+export const ItemGuideHistoryQuery = graphql(`
+  query ItemGuideHistory($id: Int!) {
+    itemGuideHistory(id: $id) {
+      timestamp
+      price
+      volume
+    }
+  }
+`);
+
+export const BotMarketHistoryQuery = graphql(`
+  query BotMarketHistory {
+    botMarketHistory {
+      writtenAt
+      banWaves {
+        date
+        title
+        sourceUrl
+        estimated
+      }
+      caseStudies {
+        title
+        date
+        items
+        activity
+        whatHappened
+        sourceUrl
+        sourceKind
+        estimated
+      }
+      patterns
+    }
+  }
+`);

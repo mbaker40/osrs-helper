@@ -1,0 +1,5931 @@
+{
+  "syncedAt": "2026-12-16T03:49:18.240Z",
+  "sources": [
+    {
+      "label": "storeline bucket (shop buy prices)",
+      "url": "https://oldschool.runescape.wiki/api.php?action=bucket&format=json&query=bucket('storeline').select('sold_by'%2C'sold_item'%2C'store_buy_price'%2C'store_currency'%2C'store_delta').limit(5000).run()"
+    },
+    {
+      "label": "GE item mapping",
+      "url": "https://prices.runescape.wiki/api/v2/osrs/mapping"
+    }
+  ],
+  "floors": [
+    {
+      "itemId": 2,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 6,
+      "shop": "Multicannon parts for sale",
+      "buyPrice": 75000,
+      "flat": false
+    },
+    {
+      "itemId": 8,
+      "shop": "Multicannon parts for sale",
+      "buyPrice": 75000,
+      "flat": false
+    },
+    {
+      "itemId": 10,
+      "shop": "Multicannon parts for sale",
+      "buyPrice": 75000,
+      "flat": false
+    },
+    {
+      "itemId": 12,
+      "shop": "Multicannon parts for sale",
+      "buyPrice": 75000,
+      "flat": false
+    },
+    {
+      "itemId": 36,
+      "shop": "Candle Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 40,
+      "shop": "Armoury",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 41,
+      "shop": "Armoury",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 42,
+      "shop": "Void Knight Archery Store",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 43,
+      "shop": "Void Knight Archery Store",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 44,
+      "shop": "Void Knight Archery Store",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 115,
+      "shop": "Warrior Guild Potion Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 121,
+      "shop": "Legends Guild General Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 133,
+      "shop": "Warrior Guild Potion Shop",
+      "buyPrice": 18,
+      "flat": false
+    },
+    {
+      "itemId": 175,
+      "shop": "Jiminua's Jungle Store",
+      "buyPrice": 158,
+      "flat": false
+    },
+    {
+      "itemId": 221,
+      "shop": "Elder Raley's Herblore Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 227,
+      "shop": "Elder Raley's Herblore Stall",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 229,
+      "shop": "Elder Raley's Herblore Stall",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 233,
+      "shop": "Elder Raley's Herblore Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 243,
+      "shop": "Durrik's Goods",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 299,
+      "shop": "Legends Guild Shop of Useful Items",
+      "buyPrice": 100,
+      "flat": false
+    },
+    {
+      "itemId": 301,
+      "shop": "Tynan's Fishing Supplies",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 303,
+      "shop": "Tynan's Fishing Supplies",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 305,
+      "shop": "Tynan's Fishing Supplies",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 307,
+      "shop": "Fernahei's Fishing Hut",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 309,
+      "shop": "Fernahei's Fishing Hut",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 311,
+      "shop": "Tynan's Fishing Supplies",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 313,
+      "shop": "Elder Krill's Fishing Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 314,
+      "shop": "Elder Krill's Fishing Stall",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 317,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 321,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 327,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 329,
+      "shop": "Keepa Kettilon's store",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 331,
+      "shop": "Fernahei's Fishing Hut",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 333,
+      "shop": "Prifddinas Foodstuffs",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 335,
+      "shop": "Fernahei's Fishing Hut",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 339,
+      "shop": "Fishing Guild Shop",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 341,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 345,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 347,
+      "shop": "The Shrimp and Parrot",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 349,
+      "shop": "Fernahei's Fishing Hut",
+      "buyPrice": 16,
+      "flat": false
+    },
+    {
+      "itemId": 353,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 355,
+      "shop": "Fishing Guild Shop",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 359,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 38,
+      "flat": false
+    },
+    {
+      "itemId": 361,
+      "shop": "The Shrimp and Parrot",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 363,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 38,
+      "flat": false
+    },
+    {
+      "itemId": 365,
+      "shop": "Fishing Guild Shop",
+      "buyPrice": 28,
+      "flat": false
+    },
+    {
+      "itemId": 371,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 76,
+      "flat": false
+    },
+    {
+      "itemId": 373,
+      "shop": "The Shrimp and Parrot",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 377,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 66,
+      "flat": false
+    },
+    {
+      "itemId": 379,
+      "shop": "The Shrimp and Parrot",
+      "buyPrice": 52,
+      "flat": false
+    },
+    {
+      "itemId": 383,
+      "shop": "Frankie's Fishing Emporium",
+      "buyPrice": 161,
+      "flat": false
+    },
+    {
+      "itemId": 385,
+      "shop": "Keepa Kettilon's store",
+      "buyPrice": 119,
+      "flat": false
+    },
+    {
+      "itemId": 426,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 428,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 436,
+      "shop": "Ore seller",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 436,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 438,
+      "shop": "Ore seller",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 438,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 440,
+      "shop": "Ore seller",
+      "buyPrice": 6,
+      "flat": true
+    },
+    {
+      "itemId": 440,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 442,
+      "shop": "Ore seller",
+      "buyPrice": 30,
+      "flat": true
+    },
+    {
+      "itemId": 442,
+      "shop": "Silver Cog Silver Stall",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 444,
+      "shop": "Ore seller",
+      "buyPrice": 60,
+      "flat": true
+    },
+    {
+      "itemId": 444,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 105,
+      "flat": false
+    },
+    {
+      "itemId": 447,
+      "shop": "Ore seller",
+      "buyPrice": 64,
+      "flat": true
+    },
+    {
+      "itemId": 447,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 113,
+      "flat": false
+    },
+    {
+      "itemId": 449,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 280,
+      "flat": false
+    },
+    {
+      "itemId": 451,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 2240,
+      "flat": false
+    },
+    {
+      "itemId": 453,
+      "shop": "Ore seller",
+      "buyPrice": 18,
+      "flat": true
+    },
+    {
+      "itemId": 453,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 31,
+      "flat": false
+    },
+    {
+      "itemId": 554,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 555,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 556,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 557,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 558,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 559,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 560,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 90,
+      "flat": true
+    },
+    {
+      "itemId": 560,
+      "shop": "Aubury's Rune Shop",
+      "buyPrice": 108,
+      "flat": false
+    },
+    {
+      "itemId": 561,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 90,
+      "flat": true
+    },
+    {
+      "itemId": 561,
+      "shop": "Lundail's Arena-side Rune Shop",
+      "buyPrice": 108,
+      "flat": false
+    },
+    {
+      "itemId": 562,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 45,
+      "flat": true
+    },
+    {
+      "itemId": 562,
+      "shop": "Aubury's Rune Shop",
+      "buyPrice": 54,
+      "flat": false
+    },
+    {
+      "itemId": 563,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 120,
+      "flat": true
+    },
+    {
+      "itemId": 563,
+      "shop": "Lundail's Arena-side Rune Shop",
+      "buyPrice": 144,
+      "flat": false
+    },
+    {
+      "itemId": 564,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 25,
+      "flat": true
+    },
+    {
+      "itemId": 564,
+      "shop": "Lundail's Arena-side Rune Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 565,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 200,
+      "flat": true
+    },
+    {
+      "itemId": 565,
+      "shop": "Magic Guild Store (Runes and Staves)",
+      "buyPrice": 240,
+      "flat": false
+    },
+    {
+      "itemId": 566,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 150,
+      "flat": true
+    },
+    {
+      "itemId": 566,
+      "shop": "Magic Guild Store (Runes and Staves)",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 579,
+      "shop": "Betty's Magic Emporium",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 596,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 626,
+      "shop": "Fine Fashions",
+      "buyPrice": 110,
+      "flat": false
+    },
+    {
+      "itemId": 628,
+      "shop": "Fine Fashions",
+      "buyPrice": 110,
+      "flat": false
+    },
+    {
+      "itemId": 630,
+      "shop": "Fine Fashions",
+      "buyPrice": 110,
+      "flat": false
+    },
+    {
+      "itemId": 632,
+      "shop": "Fine Fashions",
+      "buyPrice": 110,
+      "flat": false
+    },
+    {
+      "itemId": 634,
+      "shop": "Fine Fashions",
+      "buyPrice": 110,
+      "flat": false
+    },
+    {
+      "itemId": 636,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 638,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 640,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 642,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 644,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 646,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 648,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 650,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 652,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 654,
+      "shop": "Fine Fashions",
+      "buyPrice": 99,
+      "flat": false
+    },
+    {
+      "itemId": 656,
+      "shop": "Fine Fashions",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 658,
+      "shop": "Fine Fashions",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 660,
+      "shop": "Fine Fashions",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 662,
+      "shop": "Fine Fashions",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 664,
+      "shop": "Fine Fashions",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 800,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 801,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 802,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 13,
+      "flat": false
+    },
+    {
+      "itemId": 803,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 35,
+      "flat": false
+    },
+    {
+      "itemId": 804,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 88,
+      "flat": false
+    },
+    {
+      "itemId": 805,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 220,
+      "flat": false
+    },
+    {
+      "itemId": 825,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 826,
+      "shop": "Authentic Throwing Weapons",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 827,
+      "shop": "Oobapohk's Javelin Store",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 828,
+      "shop": "Oobapohk's Javelin Store",
+      "buyPrice": 38,
+      "flat": false
+    },
+    {
+      "itemId": 829,
+      "shop": "Oobapohk's Javelin Store",
+      "buyPrice": 96,
+      "flat": false
+    },
+    {
+      "itemId": 830,
+      "shop": "Oobapohk's Javelin Store",
+      "buyPrice": 240,
+      "flat": false
+    },
+    {
+      "itemId": 837,
+      "shop": "Daryl's Ranging Surplus",
+      "buyPrice": 38,
+      "flat": false
+    },
+    {
+      "itemId": 839,
+      "shop": "Arcuani's Archery Supplies",
+      "buyPrice": 44,
+      "flat": false
+    },
+    {
+      "itemId": 841,
+      "shop": "Arcuani's Archery Supplies",
+      "buyPrice": 27,
+      "flat": false
+    },
+    {
+      "itemId": 843,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 65,
+      "flat": false
+    },
+    {
+      "itemId": 845,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 104,
+      "flat": false
+    },
+    {
+      "itemId": 847,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 208,
+      "flat": false
+    },
+    {
+      "itemId": 849,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 130,
+      "flat": false
+    },
+    {
+      "itemId": 851,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 416,
+      "flat": false
+    },
+    {
+      "itemId": 853,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 260,
+      "flat": false
+    },
+    {
+      "itemId": 855,
+      "shop": "Sian's Ranged Weaponry",
+      "buyPrice": 704,
+      "flat": false
+    },
+    {
+      "itemId": 857,
+      "shop": "Sian's Ranged Weaponry",
+      "buyPrice": 440,
+      "flat": false
+    },
+    {
+      "itemId": 863,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 865,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 880,
+      "shop": "Gulluck and Sons",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 884,
+      "shop": "Arcuani's Archery Supplies",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 886,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 888,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 20,
+      "flat": false
+    },
+    {
+      "itemId": 890,
+      "shop": "Brian's Archery Supplies",
+      "buyPrice": 52,
+      "flat": false
+    },
+    {
+      "itemId": 892,
+      "shop": "Arcuani's Archery Supplies",
+      "buyPrice": 220,
+      "flat": false
+    },
+    {
+      "itemId": 946,
+      "shop": "Bandit Bargains",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 948,
+      "shop": "Baraek",
+      "buyPrice": 20,
+      "flat": true
+    },
+    {
+      "itemId": 950,
+      "shop": "Anwen",
+      "buyPrice": 60,
+      "flat": true
+    },
+    {
+      "itemId": 952,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 954,
+      "shop": "Shantay Pass Shop",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 958,
+      "shop": "Baraek",
+      "buyPrice": 150,
+      "flat": true
+    },
+    {
+      "itemId": 970,
+      "shop": "Obli's General Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 973,
+      "shop": "Obli's General Store",
+      "buyPrice": 27,
+      "flat": false
+    },
+    {
+      "itemId": 975,
+      "shop": "Obli's General Store",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 981,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 1005,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1007,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1011,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1013,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1015,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1017,
+      "shop": "Betty's Magic Emporium",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1019,
+      "shop": "Shayzien Styles",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1021,
+      "shop": "Floria's Fashion",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 1023,
+      "shop": "Floria's Fashion",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 1027,
+      "shop": "Floria's Fashion",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 1059,
+      "shop": "Floria's Fashion",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1061,
+      "shop": "Floria's Fashion",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1063,
+      "shop": "Aaron's Archery Appendages",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 1065,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 1625,
+      "flat": false
+    },
+    {
+      "itemId": 1067,
+      "shop": "Louie's Armoured Legs Bazaar",
+      "buyPrice": 182,
+      "flat": false
+    },
+    {
+      "itemId": 1069,
+      "shop": "Louie's Armoured Legs Bazaar",
+      "buyPrice": 650,
+      "flat": false
+    },
+    {
+      "itemId": 1071,
+      "shop": "Armour Shop",
+      "buyPrice": 1820,
+      "flat": false
+    },
+    {
+      "itemId": 1073,
+      "shop": "Louie's Armoured Legs Bazaar",
+      "buyPrice": 4160,
+      "flat": false
+    },
+    {
+      "itemId": 1075,
+      "shop": "Louie's Armoured Legs Bazaar",
+      "buyPrice": 52,
+      "flat": false
+    },
+    {
+      "itemId": 1077,
+      "shop": "Louie's Armoured Legs Bazaar",
+      "buyPrice": 1248,
+      "flat": false
+    },
+    {
+      "itemId": 1079,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 41600,
+      "flat": false
+    },
+    {
+      "itemId": 1081,
+      "shop": "Ranael's Super Skirt Store",
+      "buyPrice": 182,
+      "flat": false
+    },
+    {
+      "itemId": 1083,
+      "shop": "Ranael's Super Skirt Store",
+      "buyPrice": 650,
+      "flat": false
+    },
+    {
+      "itemId": 1085,
+      "shop": "Armour Shop",
+      "buyPrice": 1820,
+      "flat": false
+    },
+    {
+      "itemId": 1087,
+      "shop": "Ranael's Super Skirt Store",
+      "buyPrice": 52,
+      "flat": false
+    },
+    {
+      "itemId": 1089,
+      "shop": "Ranael's Super Skirt Store",
+      "buyPrice": 1248,
+      "flat": false
+    },
+    {
+      "itemId": 1091,
+      "shop": "Ranael's Super Skirt Store",
+      "buyPrice": 4160,
+      "flat": false
+    },
+    {
+      "itemId": 1093,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 41600,
+      "flat": false
+    },
+    {
+      "itemId": 1095,
+      "shop": "Aaron's Archery Appendages",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 1097,
+      "shop": "Horvik's Armour Shop",
+      "buyPrice": 450,
+      "flat": false
+    },
+    {
+      "itemId": 1099,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 2535,
+      "flat": false
+    },
+    {
+      "itemId": 1101,
+      "shop": "Wayne's Chains! - Chainmail specialist",
+      "buyPrice": 136,
+      "flat": false
+    },
+    {
+      "itemId": 1103,
+      "shop": "Wayne's Chains! - Chainmail specialist",
+      "buyPrice": 39,
+      "flat": false
+    },
+    {
+      "itemId": 1105,
+      "shop": "Wayne's Chains! - Chainmail specialist",
+      "buyPrice": 487,
+      "flat": false
+    },
+    {
+      "itemId": 1107,
+      "shop": "Wayne's Chains! - Chainmail specialist",
+      "buyPrice": 936,
+      "flat": false
+    },
+    {
+      "itemId": 1109,
+      "shop": "Armour Shop",
+      "buyPrice": 1365,
+      "flat": false
+    },
+    {
+      "itemId": 1111,
+      "shop": "Wayne's Chains! - Chainmail specialist",
+      "buyPrice": 3120,
+      "flat": false
+    },
+    {
+      "itemId": 1113,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 32500,
+      "flat": false
+    },
+    {
+      "itemId": 1115,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 336,
+      "flat": false
+    },
+    {
+      "itemId": 1117,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 96,
+      "flat": false
+    },
+    {
+      "itemId": 1119,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 1200,
+      "flat": false
+    },
+    {
+      "itemId": 1121,
+      "shop": "Armour Shop",
+      "buyPrice": 3640,
+      "flat": false
+    },
+    {
+      "itemId": 1123,
+      "shop": "Aneirin's Armour",
+      "buyPrice": 9984,
+      "flat": false
+    },
+    {
+      "itemId": 1125,
+      "shop": "Horvik's Armour Shop",
+      "buyPrice": 2304,
+      "flat": false
+    },
+    {
+      "itemId": 1127,
+      "shop": "Armour store",
+      "buyPrice": 39000,
+      "flat": false
+    },
+    {
+      "itemId": 1129,
+      "shop": "Obli's General Store",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 1131,
+      "shop": "Aaron's Archery Appendages",
+      "buyPrice": 85,
+      "flat": false
+    },
+    {
+      "itemId": 1133,
+      "shop": "Horvik's Armour Shop",
+      "buyPrice": 510,
+      "flat": false
+    },
+    {
+      "itemId": 1135,
+      "shop": "Oziach (shop)",
+      "buyPrice": 3120,
+      "flat": false
+    },
+    {
+      "itemId": 1137,
+      "shop": "Blair's Armour",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 1139,
+      "shop": "Blair's Armour",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 1141,
+      "shop": "Blair's Armour",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 1143,
+      "shop": "Armour Shop",
+      "buyPrice": 546,
+      "flat": false
+    },
+    {
+      "itemId": 1145,
+      "shop": "Armour store",
+      "buyPrice": 1152,
+      "flat": false
+    },
+    {
+      "itemId": 1147,
+      "shop": "Armour store",
+      "buyPrice": 11520,
+      "flat": false
+    },
+    {
+      "itemId": 1151,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 374,
+      "flat": false
+    },
+    {
+      "itemId": 1153,
+      "shop": "Helmet Shop",
+      "buyPrice": 92,
+      "flat": false
+    },
+    {
+      "itemId": 1155,
+      "shop": "Helmet Shop",
+      "buyPrice": 26,
+      "flat": false
+    },
+    {
+      "itemId": 1157,
+      "shop": "Helmet Shop",
+      "buyPrice": 330,
+      "flat": false
+    },
+    {
+      "itemId": 1159,
+      "shop": "Armour Shop",
+      "buyPrice": 1001,
+      "flat": false
+    },
+    {
+      "itemId": 1161,
+      "shop": "Aneirin's Armour",
+      "buyPrice": 2112,
+      "flat": false
+    },
+    {
+      "itemId": 1163,
+      "shop": "Aneirin's Armour",
+      "buyPrice": 21120,
+      "flat": false
+    },
+    {
+      "itemId": 1165,
+      "shop": "Valaine's Shop of Champions",
+      "buyPrice": 422,
+      "flat": false
+    },
+    {
+      "itemId": 1167,
+      "shop": "Aaron's Archery Appendages",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 1169,
+      "shop": "Scavvo's Rune Store",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 1171,
+      "shop": "Cassie's Shield Shop",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 1173,
+      "shop": "Cam Torum Blacksmith",
+      "buyPrice": 28,
+      "flat": false
+    },
+    {
+      "itemId": 1175,
+      "shop": "Cam Torum Blacksmith",
+      "buyPrice": 100,
+      "flat": false
+    },
+    {
+      "itemId": 1177,
+      "shop": "Cam Torum Blacksmith",
+      "buyPrice": 360,
+      "flat": false
+    },
+    {
+      "itemId": 1181,
+      "shop": "Armour Shop",
+      "buyPrice": 1092,
+      "flat": false
+    },
+    {
+      "itemId": 1183,
+      "shop": "Armour store",
+      "buyPrice": 2304,
+      "flat": false
+    },
+    {
+      "itemId": 1185,
+      "shop": "Armour store",
+      "buyPrice": 23040,
+      "flat": false
+    },
+    {
+      "itemId": 1189,
+      "shop": "Cassie's Shield Shop",
+      "buyPrice": 40,
+      "flat": false
+    },
+    {
+      "itemId": 1191,
+      "shop": "Cassie's Shield Shop",
+      "buyPrice": 142,
+      "flat": false
+    },
+    {
+      "itemId": 1193,
+      "shop": "Seddu's Adventurer's Store",
+      "buyPrice": 552,
+      "flat": false
+    },
+    {
+      "itemId": 1195,
+      "shop": "Quality Armour Shop",
+      "buyPrice": 897,
+      "flat": false
+    },
+    {
+      "itemId": 1197,
+      "shop": "Armour Shop",
+      "buyPrice": 1547,
+      "flat": false
+    },
+    {
+      "itemId": 1199,
+      "shop": "Armour store",
+      "buyPrice": 3264,
+      "flat": false
+    },
+    {
+      "itemId": 1201,
+      "shop": "Armour store",
+      "buyPrice": 32640,
+      "flat": false
+    },
+    {
+      "itemId": 1203,
+      "shop": "Briget's Weapons",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 1205,
+      "shop": "Briget's Weapons",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 1207,
+      "shop": "Briget's Weapons",
+      "buyPrice": 75,
+      "flat": false
+    },
+    {
+      "itemId": 1209,
+      "shop": "Briget's Weapons",
+      "buyPrice": 195,
+      "flat": false
+    },
+    {
+      "itemId": 1211,
+      "shop": "Briget's Weapons",
+      "buyPrice": 480,
+      "flat": false
+    },
+    {
+      "itemId": 1213,
+      "shop": "Blades by Urbi",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 1215,
+      "shop": "Jukat (shop)",
+      "buyPrice": 18000,
+      "flat": false
+    },
+    {
+      "itemId": 1217,
+      "shop": "Briget's Weapons",
+      "buyPrice": 144,
+      "flat": false
+    },
+    {
+      "itemId": 1237,
+      "shop": "Elder Blunn's Spear and Shield Stall",
+      "buyPrice": 15,
+      "flat": false
+    },
+    {
+      "itemId": 1239,
+      "shop": "Elder Blunn's Spear and Shield Stall",
+      "buyPrice": 54,
+      "flat": false
+    },
+    {
+      "itemId": 1241,
+      "shop": "Elder Blunn's Spear and Shield Stall",
+      "buyPrice": 195,
+      "flat": false
+    },
+    {
+      "itemId": 1243,
+      "shop": "Elder Blunn's Spear and Shield Stall",
+      "buyPrice": 507,
+      "flat": false
+    },
+    {
+      "itemId": 1245,
+      "shop": "Elder Blunn's Spear and Shield Stall",
+      "buyPrice": 1248,
+      "flat": false
+    },
+    {
+      "itemId": 1247,
+      "shop": "Mount Karuulm Weapon Shop",
+      "buyPrice": 12480,
+      "flat": false
+    },
+    {
+      "itemId": 1267,
+      "shop": "Mistrock Mining Supplies",
+      "buyPrice": 98,
+      "flat": false
+    },
+    {
+      "itemId": 1269,
+      "shop": "Mistrock Mining Supplies",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 1271,
+      "shop": "Gwyn's Mining Emporium",
+      "buyPrice": 1920,
+      "flat": false
+    },
+    {
+      "itemId": 1273,
+      "shop": "Gwyn's Mining Emporium",
+      "buyPrice": 780,
+      "flat": false
+    },
+    {
+      "itemId": 1275,
+      "shop": "Gwyn's Mining Emporium",
+      "buyPrice": 19200,
+      "flat": false
+    },
+    {
+      "itemId": 1277,
+      "shop": "Briget's Weapons",
+      "buyPrice": 15,
+      "flat": false
+    },
+    {
+      "itemId": 1279,
+      "shop": "Briget's Weapons",
+      "buyPrice": 54,
+      "flat": false
+    },
+    {
+      "itemId": 1281,
+      "shop": "Briget's Weapons",
+      "buyPrice": 195,
+      "flat": false
+    },
+    {
+      "itemId": 1283,
+      "shop": "Briget's Weapons",
+      "buyPrice": 374,
+      "flat": false
+    },
+    {
+      "itemId": 1285,
+      "shop": "Briget's Weapons",
+      "buyPrice": 507,
+      "flat": false
+    },
+    {
+      "itemId": 1287,
+      "shop": "Briget's Weapons",
+      "buyPrice": 1248,
+      "flat": false
+    },
+    {
+      "itemId": 1289,
+      "shop": "Scavvo's Rune Store",
+      "buyPrice": 12480,
+      "flat": false
+    },
+    {
+      "itemId": 1291,
+      "shop": "Briget's Weapons",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 1293,
+      "shop": "Briget's Weapons",
+      "buyPrice": 84,
+      "flat": false
+    },
+    {
+      "itemId": 1295,
+      "shop": "Briget's Weapons",
+      "buyPrice": 300,
+      "flat": false
+    },
+    {
+      "itemId": 1297,
+      "shop": "Briget's Weapons",
+      "buyPrice": 576,
+      "flat": false
+    },
+    {
+      "itemId": 1299,
+      "shop": "Weapons galore",
+      "buyPrice": 910,
+      "flat": false
+    },
+    {
+      "itemId": 1301,
+      "shop": "Briget's Weapons",
+      "buyPrice": 1920,
+      "flat": false
+    },
+    {
+      "itemId": 1303,
+      "shop": "Scavvo's Rune Store",
+      "buyPrice": 19200,
+      "flat": false
+    },
+    {
+      "itemId": 1305,
+      "shop": "Jukat (shop)",
+      "buyPrice": 60000,
+      "flat": false
+    },
+    {
+      "itemId": 1307,
+      "shop": "Briget's Weapons",
+      "buyPrice": 48,
+      "flat": false
+    },
+    {
+      "itemId": 1309,
+      "shop": "Briget's Weapons",
+      "buyPrice": 168,
+      "flat": false
+    },
+    {
+      "itemId": 1311,
+      "shop": "Briget's Weapons",
+      "buyPrice": 600,
+      "flat": false
+    },
+    {
+      "itemId": 1313,
+      "shop": "Briget's Weapons",
+      "buyPrice": 1152,
+      "flat": false
+    },
+    {
+      "itemId": 1315,
+      "shop": "Weapons galore",
+      "buyPrice": 1820,
+      "flat": false
+    },
+    {
+      "itemId": 1317,
+      "shop": "Briget's Weapons",
+      "buyPrice": 3840,
+      "flat": false
+    },
+    {
+      "itemId": 1321,
+      "shop": "Briget's Weapons",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 1323,
+      "shop": "Briget's Weapons",
+      "buyPrice": 67,
+      "flat": false
+    },
+    {
+      "itemId": 1325,
+      "shop": "Briget's Weapons",
+      "buyPrice": 240,
+      "flat": false
+    },
+    {
+      "itemId": 1327,
+      "shop": "Briget's Weapons",
+      "buyPrice": 460,
+      "flat": false
+    },
+    {
+      "itemId": 1329,
+      "shop": "Briget's Weapons",
+      "buyPrice": 624,
+      "flat": false
+    },
+    {
+      "itemId": 1331,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 1536,
+      "flat": false
+    },
+    {
+      "itemId": 1333,
+      "shop": "Iorwerth's Arms",
+      "buyPrice": 6400,
+      "flat": false
+    },
+    {
+      "itemId": 1335,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 121,
+      "flat": false
+    },
+    {
+      "itemId": 1337,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 32,
+      "flat": false
+    },
+    {
+      "itemId": 1339,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 448,
+      "flat": false
+    },
+    {
+      "itemId": 1341,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 686,
+      "flat": false
+    },
+    {
+      "itemId": 1343,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 1162,
+      "flat": false
+    },
+    {
+      "itemId": 1345,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 2884,
+      "flat": false
+    },
+    {
+      "itemId": 1347,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 29050,
+      "flat": false
+    },
+    {
+      "itemId": 1349,
+      "shop": "Bob's Brilliant Axes",
+      "buyPrice": 33,
+      "flat": false
+    },
+    {
+      "itemId": 1351,
+      "shop": "Bandit Duty Free",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 1353,
+      "shop": "Bob's Brilliant Axes",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 1355,
+      "shop": "Perry's Chop-chop Shop",
+      "buyPrice": 312,
+      "flat": false
+    },
+    {
+      "itemId": 1357,
+      "shop": "Perry's Chop-chop Shop",
+      "buyPrice": 768,
+      "flat": false
+    },
+    {
+      "itemId": 1359,
+      "shop": "Perry's Chop-chop Shop",
+      "buyPrice": 7680,
+      "flat": false
+    },
+    {
+      "itemId": 1363,
+      "shop": "Bob's Brilliant Axes",
+      "buyPrice": 109,
+      "flat": false
+    },
+    {
+      "itemId": 1365,
+      "shop": "Bob's Brilliant Axes",
+      "buyPrice": 390,
+      "flat": false
+    },
+    {
+      "itemId": 1367,
+      "shop": "Brian's Battleaxe Bazaar",
+      "buyPrice": 686,
+      "flat": false
+    },
+    {
+      "itemId": 1369,
+      "shop": "Weapons galore",
+      "buyPrice": 1183,
+      "flat": false
+    },
+    {
+      "itemId": 1371,
+      "shop": "Mount Karuulm Weapon Shop",
+      "buyPrice": 2496,
+      "flat": false
+    },
+    {
+      "itemId": 1375,
+      "shop": "Brian's Battleaxe Bazaar",
+      "buyPrice": 28,
+      "flat": false
+    },
+    {
+      "itemId": 1377,
+      "shop": "Myths' Guild Weaponry",
+      "buyPrice": 120000,
+      "flat": false
+    },
+    {
+      "itemId": 1379,
+      "shop": "Filamina's Wares",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 1381,
+      "shop": "Filamina's Wares",
+      "buyPrice": 900,
+      "flat": false
+    },
+    {
+      "itemId": 1383,
+      "shop": "Filamina's Wares",
+      "buyPrice": 900,
+      "flat": false
+    },
+    {
+      "itemId": 1385,
+      "shop": "Filamina's Wares",
+      "buyPrice": 900,
+      "flat": false
+    },
+    {
+      "itemId": 1387,
+      "shop": "Filamina's Wares",
+      "buyPrice": 900,
+      "flat": false
+    },
+    {
+      "itemId": 1389,
+      "shop": "Filamina's Wares",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 1391,
+      "shop": "Magic Guild Store (Runes and Staves)",
+      "buyPrice": 4200,
+      "flat": false
+    },
+    {
+      "itemId": 1420,
+      "shop": "Briget's Weapons",
+      "buyPrice": 37,
+      "flat": false
+    },
+    {
+      "itemId": 1422,
+      "shop": "Briget's Weapons",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 1424,
+      "shop": "Briget's Weapons",
+      "buyPrice": 135,
+      "flat": false
+    },
+    {
+      "itemId": 1428,
+      "shop": "Briget's Weapons",
+      "buyPrice": 351,
+      "flat": false
+    },
+    {
+      "itemId": 1430,
+      "shop": "Briget's Weapons",
+      "buyPrice": 864,
+      "flat": false
+    },
+    {
+      "itemId": 1432,
+      "shop": "Iwan's Maces",
+      "buyPrice": 8640,
+      "flat": false
+    },
+    {
+      "itemId": 1434,
+      "shop": "Myths' Guild Weaponry",
+      "buyPrice": 30000,
+      "flat": false
+    },
+    {
+      "itemId": 1523,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 1539,
+      "shop": "Construction supplies",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 1540,
+      "shop": "Oziach (shop)",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 1550,
+      "shop": "Fortis Spice Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1592,
+      "shop": "Carefree Crafting Stall",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 1595,
+      "shop": "Artima's Crafting Supplies",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1597,
+      "shop": "Carefree Crafting Stall",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 1599,
+      "shop": "Dommik's Crafting Store",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1601,
+      "shop": "Ardougne Gem Stall",
+      "buyPrice": 1600,
+      "flat": false
+    },
+    {
+      "itemId": 1603,
+      "shop": "Ardougne Gem Stall",
+      "buyPrice": 800,
+      "flat": false
+    },
+    {
+      "itemId": 1605,
+      "shop": "Ardougne Gem Stall",
+      "buyPrice": 400,
+      "flat": false
+    },
+    {
+      "itemId": 1607,
+      "shop": "Ardougne Gem Stall",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 1617,
+      "shop": "Gem Trader",
+      "buyPrice": 140,
+      "flat": false
+    },
+    {
+      "itemId": 1619,
+      "shop": "Gem Trader",
+      "buyPrice": 70,
+      "flat": false
+    },
+    {
+      "itemId": 1621,
+      "shop": "Gem Trader",
+      "buyPrice": 35,
+      "flat": false
+    },
+    {
+      "itemId": 1623,
+      "shop": "Gem Trader",
+      "buyPrice": 17,
+      "flat": false
+    },
+    {
+      "itemId": 1635,
+      "shop": "Conara's Jewels",
+      "buyPrice": 245,
+      "flat": false
+    },
+    {
+      "itemId": 1637,
+      "shop": "Conara's Jewels",
+      "buyPrice": 630,
+      "flat": false
+    },
+    {
+      "itemId": 1639,
+      "shop": "Conara's Jewels",
+      "buyPrice": 892,
+      "flat": false
+    },
+    {
+      "itemId": 1641,
+      "shop": "Conara's Jewels",
+      "buyPrice": 1417,
+      "flat": false
+    },
+    {
+      "itemId": 1643,
+      "shop": "Conara's Jewels",
+      "buyPrice": 2467,
+      "flat": false
+    },
+    {
+      "itemId": 1654,
+      "shop": "Conara's Jewels",
+      "buyPrice": 315,
+      "flat": false
+    },
+    {
+      "itemId": 1656,
+      "shop": "Conara's Jewels",
+      "buyPrice": 735,
+      "flat": false
+    },
+    {
+      "itemId": 1658,
+      "shop": "Conara's Jewels",
+      "buyPrice": 997,
+      "flat": false
+    },
+    {
+      "itemId": 1660,
+      "shop": "Conara's Jewels",
+      "buyPrice": 1522,
+      "flat": false
+    },
+    {
+      "itemId": 1662,
+      "shop": "Conara's Jewels",
+      "buyPrice": 2572,
+      "flat": false
+    },
+    {
+      "itemId": 1692,
+      "shop": "Conara's Jewels",
+      "buyPrice": 245,
+      "flat": false
+    },
+    {
+      "itemId": 1694,
+      "shop": "Conara's Jewels",
+      "buyPrice": 630,
+      "flat": false
+    },
+    {
+      "itemId": 1696,
+      "shop": "Conara's Jewels",
+      "buyPrice": 892,
+      "flat": false
+    },
+    {
+      "itemId": 1698,
+      "shop": "Conara's Jewels",
+      "buyPrice": 1417,
+      "flat": false
+    },
+    {
+      "itemId": 1700,
+      "shop": "Conara's Jewels",
+      "buyPrice": 2467,
+      "flat": false
+    },
+    {
+      "itemId": 1714,
+      "shop": "Silver Cog Silver Stall",
+      "buyPrice": 160,
+      "flat": false
+    },
+    {
+      "itemId": 1718,
+      "shop": "Davon's Amulet Store",
+      "buyPrice": 300,
+      "flat": false
+    },
+    {
+      "itemId": 1725,
+      "shop": "Davon's Amulet Store",
+      "buyPrice": 2025,
+      "flat": false
+    },
+    {
+      "itemId": 1727,
+      "shop": "Davon's Amulet Store",
+      "buyPrice": 900,
+      "flat": false
+    },
+    {
+      "itemId": 1729,
+      "shop": "Davon's Amulet Store",
+      "buyPrice": 1275,
+      "flat": false
+    },
+    {
+      "itemId": 1731,
+      "shop": "Davon's Amulet Store",
+      "buyPrice": 3525,
+      "flat": false
+    },
+    {
+      "itemId": 1757,
+      "shop": "Floria's Fashion",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1759,
+      "shop": "Carefree Crafting Stall",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1763,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1765,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1767,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1769,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1771,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1773,
+      "shop": "Dyes to Die For",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1775,
+      "shop": "Fritz the Glassblower",
+      "buyPrice": 25,
+      "flat": true
+    },
+    {
+      "itemId": 1777,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 1785,
+      "shop": "Arnold's Eclectic Supplies",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1823,
+      "shop": "Bedabin Village Bartering",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 1831,
+      "shop": "Bedabin Village Bartering",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 1833,
+      "shop": "Raetul and Co's Cloth Store",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 1835,
+      "shop": "Raetul and Co's Cloth Store",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 1837,
+      "shop": "Raetul and Co's Cloth Store",
+      "buyPrice": 15,
+      "flat": false
+    },
+    {
+      "itemId": 1854,
+      "shop": "Shantay Pass Shop",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1887,
+      "shop": "Karamja General Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 1891,
+      "shop": "Ardougne Baker's Stall",
+      "buyPrice": 40,
+      "flat": false
+    },
+    {
+      "itemId": 1907,
+      "shop": "The Lighthouse Store",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1909,
+      "shop": "The Lighthouse Store",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1911,
+      "shop": "The Deeper Lode",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1913,
+      "shop": "The Deeper Lode",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1915,
+      "shop": "The Asp & Snake Bar",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1917,
+      "shop": "Arnold's Eclectic Supplies",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1919,
+      "shop": "The Deeper Lode",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1921,
+      "shop": "Bedabin Village Bartering",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1923,
+      "shop": "Bandit Bargains",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1925,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1927,
+      "shop": "Prifddinas Foodstuffs",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 1929,
+      "shop": "Bandit Bargains",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 1933,
+      "shop": "Food Store",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 1941,
+      "shop": "Seb's Shipyard Supplies",
+      "buyPrice": 15,
+      "flat": true
+    },
+    {
+      "itemId": 1941,
+      "shop": "Razmire Builders Merchants",
+      "buyPrice": 28,
+      "flat": false
+    },
+    {
+      "itemId": 1944,
+      "shop": "Sigmund the Merchant (shop)",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1947,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1949,
+      "shop": "Shayzien Styles",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1951,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1957,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 1963,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1965,
+      "shop": "Lunderwin",
+      "buyPrice": 100,
+      "flat": true
+    },
+    {
+      "itemId": 1971,
+      "shop": "The Deeper Lode",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1973,
+      "shop": "Ardougne Baker's Stall",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 1975,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1978,
+      "shop": "Ye olde Tea Shoppe",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 1980,
+      "shop": "Frenita's Cookery Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 1982,
+      "shop": "Greengrocer of Miscellania",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 1985,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2003,
+      "shop": "Tree (Draynor guard)",
+      "buyPrice": 30,
+      "flat": true
+    },
+    {
+      "itemId": 2007,
+      "shop": "Fortis Spice Stall",
+      "buyPrice": 161,
+      "flat": false
+    },
+    {
+      "itemId": 2015,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2017,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2019,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2021,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2025,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2028,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2030,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2032,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2034,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2036,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2038,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2040,
+      "shop": "Blurberry Bar",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 2102,
+      "shop": "Faustus' Fruit and Veg",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2108,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2114,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2120,
+      "shop": "Faustus' Fruit and Veg",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2126,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2128,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2130,
+      "shop": "Funch's Fine Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2142,
+      "shop": "Jiminua's Jungle Store",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2164,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 2165,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 2166,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 2167,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2169,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2171,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2219,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 2221,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 2223,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 2225,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 2227,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 2229,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 40,
+      "flat": false
+    },
+    {
+      "itemId": 2231,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 40,
+      "flat": false
+    },
+    {
+      "itemId": 2233,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 37,
+      "flat": false
+    },
+    {
+      "itemId": 2235,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 37,
+      "flat": false
+    },
+    {
+      "itemId": 2237,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 2239,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 2241,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 2243,
+      "shop": "Gianne's Restaurant",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 2283,
+      "shop": "Tony's Pizza Bases",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2289,
+      "shop": "Warrior Guild Food Shop",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 2309,
+      "shop": "Ardougne Baker's Stall",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 2313,
+      "shop": "Cam Torum General Store",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 2323,
+      "shop": "Legends Guild General Store",
+      "buyPrice": 16,
+      "flat": false
+    },
+    {
+      "itemId": 2325,
+      "shop": "Pie Shop",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 2327,
+      "shop": "Pie Shop",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 2349,
+      "shop": "Drogo's Mining Emporium",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 2351,
+      "shop": "Drogo's Mining Emporium",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 2355,
+      "shop": "Silver Cog Silver Stall",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 2357,
+      "shop": "Drogo's Mining Emporium",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 2368,
+      "shop": "Legends Guild Shop of Useful Items",
+      "buyPrice": 250000,
+      "flat": false
+    },
+    {
+      "itemId": 2520,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 2522,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 2524,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 2526,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 2862,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 2876,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 51,
+      "flat": false
+    },
+    {
+      "itemId": 2878,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 78,
+      "flat": false
+    },
+    {
+      "itemId": 2894,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2896,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2898,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2900,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2902,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2904,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2906,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2908,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2910,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2912,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2914,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2916,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2918,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2920,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2922,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2924,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2926,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2928,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2930,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2932,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2934,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2936,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2938,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2940,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2942,
+      "shop": "Barkers' Haberdashery",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 2961,
+      "shop": "Ivan's Supplies",
+      "buyPrice": 87,
+      "flat": true
+    },
+    {
+      "itemId": 2976,
+      "shop": "Dommik's Crafting Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 3095,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 3096,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 3097,
+      "shop": "Martin Thwait's Lost and Found",
+      "buyPrice": 105,
+      "flat": false
+    },
+    {
+      "itemId": 3099,
+      "shop": "Weapons galore",
+      "buyPrice": 332,
+      "flat": false
+    },
+    {
+      "itemId": 3142,
+      "shop": "Tiadeche's Karambwan Stall",
+      "buyPrice": 90,
+      "flat": false
+    },
+    {
+      "itemId": 3144,
+      "shop": "The Shrimp and Parrot",
+      "buyPrice": 187,
+      "flat": false
+    },
+    {
+      "itemId": 3157,
+      "shop": "Tiadeche's Karambwan Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 3188,
+      "shop": "Tamayu's Spear Stall",
+      "buyPrice": 51,
+      "flat": false
+    },
+    {
+      "itemId": 3190,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 48,
+      "flat": false
+    },
+    {
+      "itemId": 3192,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 168,
+      "flat": false
+    },
+    {
+      "itemId": 3194,
+      "shop": "Fortis Blacksmith",
+      "buyPrice": 600,
+      "flat": false
+    },
+    {
+      "itemId": 3196,
+      "shop": "Quartermaster's Stores",
+      "buyPrice": 768,
+      "flat": false
+    },
+    {
+      "itemId": 3198,
+      "shop": "Quartermaster's Stores",
+      "buyPrice": 1040,
+      "flat": false
+    },
+    {
+      "itemId": 3200,
+      "shop": "Quartermaster's Stores",
+      "buyPrice": 2560,
+      "flat": false
+    },
+    {
+      "itemId": 3202,
+      "shop": "Quartermaster's Stores",
+      "buyPrice": 25600,
+      "flat": false
+    },
+    {
+      "itemId": 3204,
+      "shop": "Quartermaster's Stores",
+      "buyPrice": 100000,
+      "flat": false
+    },
+    {
+      "itemId": 3211,
+      "shop": "Razmire Builders Merchants",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 3226,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 3363,
+      "shop": "Aurel's Supplies",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 3420,
+      "shop": "Razmire Builders Merchants",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 3422,
+      "shop": "Razmire General Store",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 3424,
+      "shop": "Rasolo the Wandering Merchant",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 3678,
+      "shop": "Razmire General Store",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 3749,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 42000,
+      "flat": false
+    },
+    {
+      "itemId": 3751,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 42000,
+      "flat": false
+    },
+    {
+      "itemId": 3753,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 42000,
+      "flat": false
+    },
+    {
+      "itemId": 3755,
+      "shop": "Skulgrimen's Battle Gear",
+      "buyPrice": 42000,
+      "flat": false
+    },
+    {
+      "itemId": 3759,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3761,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3763,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3765,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3767,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3769,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3771,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3773,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3775,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3777,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3779,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3781,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3783,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3785,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3787,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3789,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3791,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 3793,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 3795,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 3797,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 3799,
+      "shop": "Yrsa's Accoutrements",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 3801,
+      "shop": "Rellekka Longhall Bar",
+      "buyPrice": 175,
+      "flat": false
+    },
+    {
+      "itemId": 3803,
+      "shop": "Rellekka Longhall Bar",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 4012,
+      "shop": "Solihib's Food Stall",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 4014,
+      "shop": "Solihib's Food Stall",
+      "buyPrice": 25,
+      "flat": false
+    },
+    {
+      "itemId": 4016,
+      "shop": "Solihib's Food Stall",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 4089,
+      "shop": "Magic Guild Store (Mystic Robes)",
+      "buyPrice": 9000,
+      "flat": false
+    },
+    {
+      "itemId": 4091,
+      "shop": "Magic Guild Store (Mystic Robes)",
+      "buyPrice": 72000,
+      "flat": false
+    },
+    {
+      "itemId": 4093,
+      "shop": "Magic Guild Store (Mystic Robes)",
+      "buyPrice": 48000,
+      "flat": false
+    },
+    {
+      "itemId": 4095,
+      "shop": "Magic Guild Store (Mystic Robes)",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 4097,
+      "shop": "Magic Guild Store (Mystic Robes)",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 4156,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 3000,
+      "flat": false
+    },
+    {
+      "itemId": 4161,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 4162,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 300,
+      "flat": false
+    },
+    {
+      "itemId": 4164,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 4166,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 4168,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 4170,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 12600,
+      "flat": false
+    },
+    {
+      "itemId": 4315,
+      "shop": "William's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4317,
+      "shop": "Ian's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4319,
+      "shop": "Larry's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4321,
+      "shop": "Darren's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4323,
+      "shop": "Edward's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4325,
+      "shop": "Richard's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4327,
+      "shop": "Neil's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4329,
+      "shop": "Edmond's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4331,
+      "shop": "Simon's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4333,
+      "shop": "Sam's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4335,
+      "shop": "William's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4337,
+      "shop": "Ian's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4339,
+      "shop": "Larry's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4341,
+      "shop": "Darren's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4343,
+      "shop": "Edward's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4345,
+      "shop": "Richard's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4347,
+      "shop": "Neil's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4349,
+      "shop": "Edmond's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4351,
+      "shop": "Simon's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4353,
+      "shop": "Sam's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4355,
+      "shop": "William's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4357,
+      "shop": "Ian's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4359,
+      "shop": "Larry's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4361,
+      "shop": "Darren's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4363,
+      "shop": "Edward's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4365,
+      "shop": "Richard's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4367,
+      "shop": "Neil's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4369,
+      "shop": "Edmond's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4371,
+      "shop": "Simon's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4373,
+      "shop": "Sam's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4375,
+      "shop": "William's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4377,
+      "shop": "Ian's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4379,
+      "shop": "Larry's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4381,
+      "shop": "Darren's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4383,
+      "shop": "Edward's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4385,
+      "shop": "Richard's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4387,
+      "shop": "Neil's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4389,
+      "shop": "Edmond's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4391,
+      "shop": "Simon's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4393,
+      "shop": "Sam's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4395,
+      "shop": "William's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4397,
+      "shop": "Ian's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4399,
+      "shop": "Larry's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4401,
+      "shop": "Darren's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4403,
+      "shop": "Edward's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4405,
+      "shop": "Richard's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4407,
+      "shop": "Neil's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4409,
+      "shop": "Edmond's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4411,
+      "shop": "Simon's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4413,
+      "shop": "Sam's Wilderness Cape Shop",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4517,
+      "shop": "Hudo",
+      "buyPrice": 1000,
+      "flat": true
+    },
+    {
+      "itemId": 4522,
+      "shop": "Miltog's Lamps",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 4525,
+      "shop": "Darkmeyer Lantern Shop",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 4535,
+      "shop": "Darkmeyer Lantern Shop",
+      "buyPrice": 48,
+      "flat": false
+    },
+    {
+      "itemId": 4537,
+      "shop": "Miltog's Lamps",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 4546,
+      "shop": "Darkmeyer Lantern Shop",
+      "buyPrice": 160,
+      "flat": false
+    },
+    {
+      "itemId": 4548,
+      "shop": "Miltog's Lamps",
+      "buyPrice": 168,
+      "flat": false
+    },
+    {
+      "itemId": 4551,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 390,
+      "flat": false
+    },
+    {
+      "itemId": 4587,
+      "shop": "Daga's Scimitar Smithy",
+      "buyPrice": 50000,
+      "flat": false
+    },
+    {
+      "itemId": 4600,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 330,
+      "flat": false
+    },
+    {
+      "itemId": 4627,
+      "shop": "The Big Heist Lodge",
+      "buyPrice": 350,
+      "flat": false
+    },
+    {
+      "itemId": 4684,
+      "shop": "Raetul and Co's Cloth Store",
+      "buyPrice": 22,
+      "flat": false
+    },
+    {
+      "itemId": 4687,
+      "shop": "The Spice Is Right",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 4689,
+      "shop": "The Spice Is Right",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 4740,
+      "shop": "Ak-Haranu's Exotic Shop",
+      "buyPrice": 27,
+      "flat": false
+    },
+    {
+      "itemId": 4773,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 4778,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 4783,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 4788,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 21,
+      "flat": false
+    },
+    {
+      "itemId": 4793,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 30,
+      "flat": false
+    },
+    {
+      "itemId": 4798,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 57,
+      "flat": false
+    },
+    {
+      "itemId": 4803,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 270,
+      "flat": false
+    },
+    {
+      "itemId": 4819,
+      "shop": "Construction supplies",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 4820,
+      "shop": "Construction supplies",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 4827,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 108,
+      "flat": false
+    },
+    {
+      "itemId": 4844,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 4850,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 5014,
+      "shop": "Miltog's Lamps",
+      "buyPrice": 240,
+      "flat": false
+    },
+    {
+      "itemId": 5016,
+      "shop": "Nardok's Bone Weapons",
+      "buyPrice": 360,
+      "flat": false
+    },
+    {
+      "itemId": 5018,
+      "shop": "Nardok's Bone Weapons",
+      "buyPrice": 360,
+      "flat": false
+    },
+    {
+      "itemId": 5024,
+      "shop": "Vermundi's Clothes Stall",
+      "buyPrice": 275,
+      "flat": false
+    },
+    {
+      "itemId": 5026,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 343,
+      "flat": false
+    },
+    {
+      "itemId": 5028,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 357,
+      "flat": false
+    },
+    {
+      "itemId": 5030,
+      "shop": "Vermundi's Clothes Stall",
+      "buyPrice": 247,
+      "flat": false
+    },
+    {
+      "itemId": 5032,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 330,
+      "flat": false
+    },
+    {
+      "itemId": 5034,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 343,
+      "flat": false
+    },
+    {
+      "itemId": 5036,
+      "shop": "Vermundi's Clothes Stall",
+      "buyPrice": 302,
+      "flat": false
+    },
+    {
+      "itemId": 5038,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 385,
+      "flat": false
+    },
+    {
+      "itemId": 5040,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 412,
+      "flat": false
+    },
+    {
+      "itemId": 5042,
+      "shop": "Vermundi's Clothes Stall",
+      "buyPrice": 154,
+      "flat": false
+    },
+    {
+      "itemId": 5044,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 198,
+      "flat": false
+    },
+    {
+      "itemId": 5046,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 214,
+      "flat": false
+    },
+    {
+      "itemId": 5048,
+      "shop": "Vermundi's Clothes Stall",
+      "buyPrice": 192,
+      "flat": false
+    },
+    {
+      "itemId": 5050,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 302,
+      "flat": false
+    },
+    {
+      "itemId": 5052,
+      "shop": "Agmundi Quality Clothes",
+      "buyPrice": 343,
+      "flat": false
+    },
+    {
+      "itemId": 5096,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5097,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 5305,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5306,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 5307,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5308,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5309,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 5310,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 5311,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 5318,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5319,
+      "shop": "Port Roberts Veg Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 5320,
+      "shop": "Port Roberts Veg Stall",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 5321,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 33,
+      "flat": false
+    },
+    {
+      "itemId": 5322,
+      "shop": "Port Roberts Veg Stall",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 5323,
+      "shop": "Amelia's Seed Shop",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 5324,
+      "shop": "Port Roberts Veg Stall",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 5325,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 5329,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 5331,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 5341,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 5343,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 5504,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 5523,
+      "shop": "Artima's Crafting Supplies",
+      "buyPrice": 65,
+      "flat": false
+    },
+    {
+      "itemId": 5574,
+      "shop": "Initiate Temple Knight Armoury",
+      "buyPrice": 3000,
+      "flat": true
+    },
+    {
+      "itemId": 5575,
+      "shop": "Initiate Temple Knight Armoury",
+      "buyPrice": 5000,
+      "flat": true
+    },
+    {
+      "itemId": 5576,
+      "shop": "Initiate Temple Knight Armoury",
+      "buyPrice": 4000,
+      "flat": true
+    },
+    {
+      "itemId": 5763,
+      "shop": "The Esoterican Arms",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 5931,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 5970,
+      "shop": "The Spice Is Right",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 5972,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 44,
+      "flat": false
+    },
+    {
+      "itemId": 5974,
+      "shop": "Cobado's Groceries",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 5982,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 33,
+      "flat": false
+    },
+    {
+      "itemId": 5986,
+      "shop": "Port Roberts Veg Stall",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 5994,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 5996,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 5998,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 6000,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 7,
+      "flat": false
+    },
+    {
+      "itemId": 6002,
+      "shop": "Alice's Farming shop",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 6006,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 6032,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 6036,
+      "shop": "Agelus' Farm Shop",
+      "buyPrice": 28,
+      "flat": false
+    },
+    {
+      "itemId": 6297,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 27,
+      "flat": false
+    },
+    {
+      "itemId": 6299,
+      "shop": "Grand Tree Groceries",
+      "buyPrice": 22,
+      "flat": false
+    },
+    {
+      "itemId": 6382,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 6384,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 6386,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 13,
+      "flat": false
+    },
+    {
+      "itemId": 6388,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 6390,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 13,
+      "flat": false
+    },
+    {
+      "itemId": 6392,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 6394,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 6396,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 22,
+      "flat": false
+    },
+    {
+      "itemId": 6398,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 6400,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 6402,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 6404,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 22,
+      "flat": false
+    },
+    {
+      "itemId": 6406,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 6408,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 220,
+      "flat": false
+    },
+    {
+      "itemId": 6410,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 220,
+      "flat": false
+    },
+    {
+      "itemId": 6412,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 440,
+      "flat": false
+    },
+    {
+      "itemId": 6414,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 440,
+      "flat": false
+    },
+    {
+      "itemId": 6416,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 660,
+      "flat": false
+    },
+    {
+      "itemId": 6418,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 880,
+      "flat": false
+    },
+    {
+      "itemId": 6420,
+      "shop": "Ali's Discount Wares",
+      "buyPrice": 880,
+      "flat": false
+    },
+    {
+      "itemId": 6587,
+      "shop": "White Knight Armoury",
+      "buyPrice": 360,
+      "flat": true
+    },
+    {
+      "itemId": 6589,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1248,
+      "flat": true
+    },
+    {
+      "itemId": 6591,
+      "shop": "White Knight Armoury",
+      "buyPrice": 240,
+      "flat": true
+    },
+    {
+      "itemId": 6599,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1920,
+      "flat": true
+    },
+    {
+      "itemId": 6601,
+      "shop": "White Knight Armoury",
+      "buyPrice": 432,
+      "flat": true
+    },
+    {
+      "itemId": 6603,
+      "shop": "White Knight Armoury",
+      "buyPrice": 200,
+      "flat": true
+    },
+    {
+      "itemId": 6605,
+      "shop": "White Knight Armoury",
+      "buyPrice": 624,
+      "flat": true
+    },
+    {
+      "itemId": 6607,
+      "shop": "White Knight Armoury",
+      "buyPrice": 960,
+      "flat": true
+    },
+    {
+      "itemId": 6609,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1920,
+      "flat": true
+    },
+    {
+      "itemId": 6611,
+      "shop": "White Knight Armoury",
+      "buyPrice": 768,
+      "flat": true
+    },
+    {
+      "itemId": 6613,
+      "shop": "White Knight Armoury",
+      "buyPrice": 980,
+      "flat": true
+    },
+    {
+      "itemId": 6615,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1440,
+      "flat": true
+    },
+    {
+      "itemId": 6617,
+      "shop": "White Knight Armoury",
+      "buyPrice": 3840,
+      "flat": true
+    },
+    {
+      "itemId": 6619,
+      "shop": "White Knight Armoury",
+      "buyPrice": 576,
+      "flat": true
+    },
+    {
+      "itemId": 6621,
+      "shop": "White Knight Armoury",
+      "buyPrice": 576,
+      "flat": true
+    },
+    {
+      "itemId": 6623,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1056,
+      "flat": true
+    },
+    {
+      "itemId": 6625,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1920,
+      "flat": true
+    },
+    {
+      "itemId": 6627,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1920,
+      "flat": true
+    },
+    {
+      "itemId": 6629,
+      "shop": "White Knight Armoury",
+      "buyPrice": 6,
+      "flat": true
+    },
+    {
+      "itemId": 6631,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1152,
+      "flat": true
+    },
+    {
+      "itemId": 6633,
+      "shop": "White Knight Armoury",
+      "buyPrice": 1632,
+      "flat": true
+    },
+    {
+      "itemId": 6697,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 6705,
+      "shop": "Warrior Guild Food Shop",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 6794,
+      "shop": "Rok's Chocs Box",
+      "buyPrice": 19,
+      "flat": false
+    },
+    {
+      "itemId": 6814,
+      "shop": "Baraek",
+      "buyPrice": 20,
+      "flat": true
+    },
+    {
+      "itemId": 7051,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 78,
+      "flat": false
+    },
+    {
+      "itemId": 7110,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 7112,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 7114,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 7116,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 7122,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 7124,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 7126,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 7128,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 7130,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 7132,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 7134,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 180,
+      "flat": false
+    },
+    {
+      "itemId": 7136,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 7138,
+      "shop": "Dodgy Mike's Second Hand Clothing",
+      "buyPrice": 210,
+      "flat": false
+    },
+    {
+      "itemId": 7159,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 7162,
+      "shop": "Pie Shop",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 7170,
+      "shop": "Pie Shop",
+      "buyPrice": 29,
+      "flat": false
+    },
+    {
+      "itemId": 7178,
+      "shop": "Pie Shop",
+      "buyPrice": 13,
+      "flat": false
+    },
+    {
+      "itemId": 7188,
+      "shop": "Pie Shop",
+      "buyPrice": 55,
+      "flat": false
+    },
+    {
+      "itemId": 7198,
+      "shop": "Pie Shop",
+      "buyPrice": 170,
+      "flat": false
+    },
+    {
+      "itemId": 7208,
+      "shop": "Pie Shop",
+      "buyPrice": 100,
+      "flat": false
+    },
+    {
+      "itemId": 7218,
+      "shop": "Pie Shop",
+      "buyPrice": 77,
+      "flat": false
+    },
+    {
+      "itemId": 7433,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 7435,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 20,
+      "flat": false
+    },
+    {
+      "itemId": 7437,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 130,
+      "flat": false
+    },
+    {
+      "itemId": 7439,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 768,
+      "flat": false
+    },
+    {
+      "itemId": 7441,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 664,
+      "flat": false
+    },
+    {
+      "itemId": 7443,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 1280,
+      "flat": false
+    },
+    {
+      "itemId": 7445,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 5760,
+      "flat": false
+    },
+    {
+      "itemId": 7447,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 3200,
+      "flat": false
+    },
+    {
+      "itemId": 7449,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 16600,
+      "flat": false
+    },
+    {
+      "itemId": 7451,
+      "shop": "Culinaromancer's Chest",
+      "buyPrice": 10240,
+      "flat": false
+    },
+    {
+      "itemId": 7919,
+      "shop": "Wine Shop",
+      "buyPrice": 300,
+      "flat": false
+    },
+    {
+      "itemId": 7936,
+      "shop": "Jiminua's Jungle Store",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 7944,
+      "shop": "Arnold's Eclectic Supplies",
+      "buyPrice": 126,
+      "flat": false
+    },
+    {
+      "itemId": 7946,
+      "shop": "Arnold's Eclectic Supplies",
+      "buyPrice": 126,
+      "flat": false
+    },
+    {
+      "itemId": 8417,
+      "shop": "Garden Centre",
+      "buyPrice": 400,
+      "flat": false
+    },
+    {
+      "itemId": 8419,
+      "shop": "Garden Centre",
+      "buyPrice": 800,
+      "flat": false
+    },
+    {
+      "itemId": 8421,
+      "shop": "Garden Centre",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 8423,
+      "shop": "Garden Centre",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 8425,
+      "shop": "Garden Centre",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 8427,
+      "shop": "Garden Centre",
+      "buyPrice": 8000,
+      "flat": false
+    },
+    {
+      "itemId": 8429,
+      "shop": "Garden Centre",
+      "buyPrice": 20000,
+      "flat": false
+    },
+    {
+      "itemId": 8431,
+      "shop": "Garden Centre",
+      "buyPrice": 400,
+      "flat": false
+    },
+    {
+      "itemId": 8433,
+      "shop": "Garden Centre",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 8435,
+      "shop": "Garden Centre",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 8437,
+      "shop": "Garden Centre",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 8439,
+      "shop": "Garden Centre",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 8441,
+      "shop": "Garden Centre",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 8443,
+      "shop": "Garden Centre",
+      "buyPrice": 8000,
+      "flat": false
+    },
+    {
+      "itemId": 8445,
+      "shop": "Garden Centre",
+      "buyPrice": 10000,
+      "flat": false
+    },
+    {
+      "itemId": 8447,
+      "shop": "Garden Centre",
+      "buyPrice": 20000,
+      "flat": false
+    },
+    {
+      "itemId": 8449,
+      "shop": "Garden Centre",
+      "buyPrice": 40000,
+      "flat": false
+    },
+    {
+      "itemId": 8451,
+      "shop": "Garden Centre",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 8453,
+      "shop": "Garden Centre",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 8455,
+      "shop": "Garden Centre",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 8457,
+      "shop": "Garden Centre",
+      "buyPrice": 2000,
+      "flat": false
+    },
+    {
+      "itemId": 8459,
+      "shop": "Garden Centre",
+      "buyPrice": 4000,
+      "flat": false
+    },
+    {
+      "itemId": 8461,
+      "shop": "Garden Centre",
+      "buyPrice": 6000,
+      "flat": false
+    },
+    {
+      "itemId": 8784,
+      "shop": "Keldagrim Stonemason",
+      "buyPrice": 50000,
+      "flat": false
+    },
+    {
+      "itemId": 8786,
+      "shop": "Keldagrim Stonemason",
+      "buyPrice": 125000,
+      "flat": false
+    },
+    {
+      "itemId": 8788,
+      "shop": "Keldagrim Stonemason",
+      "buyPrice": 375000,
+      "flat": false
+    },
+    {
+      "itemId": 8790,
+      "shop": "Construction supplies",
+      "buyPrice": 250,
+      "flat": true
+    },
+    {
+      "itemId": 8794,
+      "shop": "Construction supplies",
+      "buyPrice": 5,
+      "flat": true
+    },
+    {
+      "itemId": 8872,
+      "shop": "Nardok's Bone Weapons",
+      "buyPrice": 1200,
+      "flat": false
+    },
+    {
+      "itemId": 8880,
+      "shop": "Nardok's Bone Weapons",
+      "buyPrice": 1200,
+      "flat": false
+    },
+    {
+      "itemId": 8882,
+      "shop": "Nardok's Bone Weapons",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 9003,
+      "shop": "Moon Clan General Store",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 9075,
+      "shop": "Baba Yaga's Magic Shop",
+      "buyPrice": 27,
+      "flat": false
+    },
+    {
+      "itemId": 9140,
+      "shop": "Daryl's Ranging Surplus",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 9174,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 43,
+      "flat": false
+    },
+    {
+      "itemId": 9177,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 94,
+      "flat": false
+    },
+    {
+      "itemId": 9179,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 216,
+      "flat": false
+    },
+    {
+      "itemId": 9181,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 469,
+      "flat": false
+    },
+    {
+      "itemId": 9183,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 1060,
+      "flat": false
+    },
+    {
+      "itemId": 9185,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 9720,
+      "flat": false
+    },
+    {
+      "itemId": 9420,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 9423,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 42,
+      "flat": false
+    },
+    {
+      "itemId": 9425,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 9427,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 390,
+      "flat": false
+    },
+    {
+      "itemId": 9429,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 960,
+      "flat": false
+    },
+    {
+      "itemId": 9431,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 9600,
+      "flat": false
+    },
+    {
+      "itemId": 9434,
+      "shop": "Artima's Crafting Supplies",
+      "buyPrice": 16,
+      "flat": false
+    },
+    {
+      "itemId": 9440,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 12,
+      "flat": false
+    },
+    {
+      "itemId": 9442,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 16,
+      "flat": false
+    },
+    {
+      "itemId": 9444,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 31,
+      "flat": false
+    },
+    {
+      "itemId": 9446,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 46,
+      "flat": false
+    },
+    {
+      "itemId": 9448,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 60,
+      "flat": false
+    },
+    {
+      "itemId": 9450,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 79,
+      "flat": false
+    },
+    {
+      "itemId": 9452,
+      "shop": "Crossbow Shop (Keldagrim)",
+      "buyPrice": 100,
+      "flat": false
+    },
+    {
+      "itemId": 9629,
+      "shop": "Trader Stan's Trading Post",
+      "buyPrice": 82,
+      "flat": false
+    },
+    {
+      "itemId": 9634,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 9636,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 9638,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 200,
+      "flat": false
+    },
+    {
+      "itemId": 9640,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 9642,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 9644,
+      "shop": "Trader Sven's Black-market Goods",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 9666,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 12500,
+      "flat": true
+    },
+    {
+      "itemId": 9668,
+      "shop": "Initiate Temple Knight Armoury",
+      "buyPrice": 10000,
+      "flat": true
+    },
+    {
+      "itemId": 9670,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 12500,
+      "flat": true
+    },
+    {
+      "itemId": 9672,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 4000,
+      "flat": true
+    },
+    {
+      "itemId": 9674,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 6000,
+      "flat": true
+    },
+    {
+      "itemId": 9676,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 5000,
+      "flat": true
+    },
+    {
+      "itemId": 9678,
+      "shop": "Proselyte Temple Knight Armoury",
+      "buyPrice": 5000,
+      "flat": true
+    },
+    {
+      "itemId": 9735,
+      "shop": "Supplies's Supplies",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 10006,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 10008,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 22,
+      "flat": false
+    },
+    {
+      "itemId": 10010,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 14,
+      "flat": false
+    },
+    {
+      "itemId": 10025,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 420,
+      "flat": false
+    },
+    {
+      "itemId": 10029,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 35,
+      "flat": false
+    },
+    {
+      "itemId": 10031,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 10,
+      "flat": false
+    },
+    {
+      "itemId": 10087,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 8,
+      "flat": false
+    },
+    {
+      "itemId": 10088,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 10089,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 10090,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 5,
+      "flat": false
+    },
+    {
+      "itemId": 10091,
+      "shop": "Fancy Clothes Store",
+      "buyPrice": 6,
+      "flat": false
+    },
+    {
+      "itemId": 10093,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 57,
+      "flat": false
+    },
+    {
+      "itemId": 10095,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 76,
+      "flat": false
+    },
+    {
+      "itemId": 10097,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 85,
+      "flat": false
+    },
+    {
+      "itemId": 10099,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 114,
+      "flat": false
+    },
+    {
+      "itemId": 10101,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 114,
+      "flat": false
+    },
+    {
+      "itemId": 10103,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 152,
+      "flat": false
+    },
+    {
+      "itemId": 10117,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 10119,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 13,
+      "flat": false
+    },
+    {
+      "itemId": 10121,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 11,
+      "flat": false
+    },
+    {
+      "itemId": 10123,
+      "shop": "Ardougne Fur Stall",
+      "buyPrice": 16,
+      "flat": false
+    },
+    {
+      "itemId": 10150,
+      "shop": "Aleck's Hunter Emporium",
+      "buyPrice": 2,
+      "flat": false
+    },
+    {
+      "itemId": 10156,
+      "shop": "Leon's Prototype Crossbow",
+      "buyPrice": 260,
+      "flat": false
+    },
+    {
+      "itemId": 10814,
+      "shop": "Contraband yak produce",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 10816,
+      "shop": "Contraband yak produce",
+      "buyPrice": 1,
+      "flat": false
+    },
+    {
+      "itemId": 10818,
+      "shop": "Contraband yak produce",
+      "buyPrice": 35,
+      "flat": false
+    },
+    {
+      "itemId": 10820,
+      "shop": "Contraband yak produce",
+      "buyPrice": 70,
+      "flat": false
+    },
+    {
+      "itemId": 10927,
+      "shop": "~ Uglug's stuffsies ~",
+      "buyPrice": 144,
+      "flat": false
+    },
+    {
+      "itemId": 10952,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 90,
+      "flat": false
+    },
+    {
+      "itemId": 10954,
+      "shop": "Reldak's Leather Armour",
+      "buyPrice": 400,
+      "flat": false
+    },
+    {
+      "itemId": 10956,
+      "shop": "Reldak's Leather Armour",
+      "buyPrice": 360,
+      "flat": false
+    },
+    {
+      "itemId": 10958,
+      "shop": "Reldak's Leather Armour",
+      "buyPrice": 80,
+      "flat": false
+    },
+    {
+      "itemId": 10973,
+      "shop": "Miltog's Lamps",
+      "buyPrice": 140,
+      "flat": false
+    },
+    {
+      "itemId": 11065,
+      "shop": "Artima's Crafting Supplies",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 11069,
+      "shop": "Conara's Jewels",
+      "buyPrice": 385,
+      "flat": false
+    },
+    {
+      "itemId": 11072,
+      "shop": "Conara's Jewels",
+      "buyPrice": 805,
+      "flat": false
+    },
+    {
+      "itemId": 11076,
+      "shop": "Conara's Jewels",
+      "buyPrice": 1067,
+      "flat": false
+    },
+    {
+      "itemId": 11085,
+      "shop": "Conara's Jewels",
+      "buyPrice": 1627,
+      "flat": false
+    },
+    {
+      "itemId": 11092,
+      "shop": "Conara's Jewels",
+      "buyPrice": 2677,
+      "flat": false
+    },
+    {
+      "itemId": 11874,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 33,
+      "flat": false
+    },
+    {
+      "itemId": 11876,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 33,
+      "flat": false
+    },
+    {
+      "itemId": 13431,
+      "shop": "Tynan's Fishing Supplies",
+      "buyPrice": 76,
+      "flat": false
+    },
+    {
+      "itemId": 13573,
+      "shop": "Thirus Urkar's Fine Dynamite Store",
+      "buyPrice": 25,
+      "flat": false
+    },
+    {
+      "itemId": 13658,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 50,
+      "flat": false
+    },
+    {
+      "itemId": 21754,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 22097,
+      "shop": "Myths' Guild Armoury",
+      "buyPrice": 600000,
+      "flat": false
+    },
+    {
+      "itemId": 23037,
+      "shop": "Slayer Equipment (shop)",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 24003,
+      "shop": "Lliann's Wares",
+      "buyPrice": 5500,
+      "flat": false
+    },
+    {
+      "itemId": 24006,
+      "shop": "Lliann's Wares",
+      "buyPrice": 5500,
+      "flat": false
+    },
+    {
+      "itemId": 24009,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24012,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24015,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24018,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24021,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24024,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 24027,
+      "shop": "Lliann's Wares",
+      "buyPrice": 2750,
+      "flat": false
+    },
+    {
+      "itemId": 25826,
+      "shop": "The Cloak and Stagger",
+      "buyPrice": 3,
+      "flat": false
+    },
+    {
+      "itemId": 26266,
+      "shop": "Keldagrim Stonemason",
+      "buyPrice": 4000000,
+      "flat": false
+    },
+    {
+      "itemId": 29163,
+      "shop": "Fortis Fur Stall",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 29174,
+      "shop": "Fortis Fur Stall",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 29177,
+      "shop": "Fortis Fur Stall",
+      "buyPrice": 9,
+      "flat": false
+    },
+    {
+      "itemId": 29218,
+      "shop": "Fortis Fur Stall",
+      "buyPrice": 76,
+      "flat": false
+    },
+    {
+      "itemId": 29292,
+      "shop": "Pellem's Fur Store",
+      "buyPrice": 3600,
+      "flat": false
+    },
+    {
+      "itemId": 29415,
+      "shop": "Moonrise Wines",
+      "buyPrice": 700,
+      "flat": true
+    },
+    {
+      "itemId": 29900,
+      "shop": "Emelio's Kebab Shop",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 29944,
+      "shop": "Moonrise Wines",
+      "buyPrice": 210,
+      "flat": true
+    },
+    {
+      "itemId": 29947,
+      "shop": "Moonrise Wines",
+      "buyPrice": 280,
+      "flat": true
+    },
+    {
+      "itemId": 29952,
+      "shop": "Moonrise Wines",
+      "buyPrice": 70,
+      "flat": true
+    },
+    {
+      "itemId": 29955,
+      "shop": "Moonrise Wines",
+      "buyPrice": 350,
+      "flat": true
+    },
+    {
+      "itemId": 29958,
+      "shop": "Moonrise Wines",
+      "buyPrice": 420,
+      "flat": true
+    },
+    {
+      "itemId": 29963,
+      "shop": "Moonrise Wines",
+      "buyPrice": 70,
+      "flat": true
+    },
+    {
+      "itemId": 29966,
+      "shop": "Moonrise Wines",
+      "buyPrice": 280,
+      "flat": true
+    },
+    {
+      "itemId": 29993,
+      "shop": "Mixology Rewards",
+      "buyPrice": 100,
+      "flat": true
+    },
+    {
+      "itemId": 30002,
+      "shop": "Mixology Rewards",
+      "buyPrice": 1000,
+      "flat": true
+    },
+    {
+      "itemId": 31716,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 24,
+      "flat": false
+    },
+    {
+      "itemId": 31719,
+      "shop": "Deepfin Point Ore Exchange",
+      "buyPrice": 280,
+      "flat": false
+    },
+    {
+      "itemId": 31906,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 1,
+      "flat": true
+    },
+    {
+      "itemId": 31908,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 2,
+      "flat": true
+    },
+    {
+      "itemId": 31910,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 30,
+      "flat": true
+    },
+    {
+      "itemId": 31912,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 90,
+      "flat": true
+    },
+    {
+      "itemId": 31914,
+      "shop": "Port Roberts Cannonball Stall",
+      "buyPrice": 700,
+      "flat": true
+    },
+    {
+      "itemId": 31964,
+      "shop": "Seb's Shipyard Supplies",
+      "buyPrice": 75,
+      "flat": true
+    },
+    {
+      "itemId": 33074,
+      "shop": "Seb's Shipyard Supplies",
+      "buyPrice": 28846,
+      "flat": true
+    },
+    {
+      "itemId": 33836,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33839,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33842,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33845,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33848,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33851,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33854,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 15000,
+      "flat": false
+    },
+    {
+      "itemId": 33857,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33860,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33863,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33866,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33869,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33872,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33875,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 12000,
+      "flat": false
+    },
+    {
+      "itemId": 33878,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 3000,
+      "flat": false
+    },
+    {
+      "itemId": 33881,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 3000,
+      "flat": false
+    },
+    {
+      "itemId": 33884,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33887,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33890,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33893,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33896,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33899,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33902,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33905,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33908,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33911,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33914,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33917,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33920,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33923,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33926,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33929,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33932,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33935,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33938,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33941,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33944,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33947,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33950,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33953,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33956,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33959,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33962,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33965,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33968,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 150,
+      "flat": false
+    },
+    {
+      "itemId": 33971,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33974,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33977,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33980,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33983,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33986,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33989,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33992,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33995,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 33998,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34001,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34004,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34007,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34010,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34013,
+      "shop": "Where Wyrmscraig's Wear Wares Were",
+      "buyPrice": 120,
+      "flat": false
+    },
+    {
+      "itemId": 34017,
+      "shop": "Supplies's Supplies",
+      "buyPrice": 4,
+      "flat": false
+    },
+    {
+      "itemId": 34766,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 15,
+      "flat": false
+    },
+    {
+      "itemId": 34769,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 15,
+      "flat": false
+    },
+    {
+      "itemId": 34772,
+      "shop": "Diango's Toy Store",
+      "buyPrice": 15,
+      "flat": false
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { SKILL_IDS } from '../lib/skills';
 import {
   addProfile,
   addRecentItem,
+  isWatched,
+  setWatched,
   clearRecentItems,
   MAX_RECENT_ITEMS,
   normalize,
@@ -293,6 +295,48 @@ describe('profiles', () => {
     expect(getActiveProfile().diaries).toEqual({ 'ardougne-hard': true });
     setQuestDone("Cook's Assistant", false);
     expect(getActiveProfile().quests).toEqual({});
+  });
+});
+
+describe('Bot watch watchlist', () => {
+  it('loads older saves with an empty list and drops malformed entries', () => {
+    const s = defaultState();
+    const id = s.activeProfileId;
+    const raw = JSON.parse(JSON.stringify(s)) as {
+      profiles: Record<string, { watchlist?: unknown }>;
+    };
+    delete raw.profiles[id]!.watchlist;
+    expect(normalize(raw).profiles[id]!.watchlist).toEqual([]);
+    raw.profiles[id]!.watchlist = [
+      { kind: 'NPC', id: 'Green dragon', name: 'Green dragon' },
+      { kind: 'BOSS', id: 'Zulrah', name: 'Zulrah' },
+      { kind: 'NPC', id: 'Green dragon', name: 'Green dragon' },
+      { kind: 'ACTIVITY', id: '', name: 'x' },
+      null,
+    ];
+    expect(normalize(raw).profiles[id]!.watchlist).toEqual([
+      { kind: 'NPC', id: 'Green dragon', name: 'Green dragon' },
+    ]);
+  });
+
+  it('stars and unstars per profile, keyed by kind and id', () => {
+    const chin = {
+      kind: 'ACTIVITY' as const,
+      id: 'Black chinchompa (Hunter)',
+      name: 'Black chinchompa (Hunter)',
+    };
+    setWatched(chin, true);
+    setWatched(chin, true);
+    setWatched({ kind: 'NPC', id: 'Black chinchompa (Hunter)', name: 'x' }, true);
+    expect(getActiveProfile().watchlist).toHaveLength(2);
+    expect(isWatched(getActiveProfile(), 'ACTIVITY', chin.id)).toBe(true);
+    setWatched(chin, false);
+    expect(isWatched(getActiveProfile(), 'ACTIVITY', chin.id)).toBe(false);
+    expect(isWatched(getActiveProfile(), 'NPC', chin.id)).toBe(true);
+    const first = getState().activeProfileId;
+    addProfile();
+    expect(getActiveProfile().watchlist).toEqual([]);
+    setActiveProfile(first);
   });
 });
 

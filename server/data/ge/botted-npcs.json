@@ -1,0 +1,145 @@
+{
+  "writtenAt": "2026-12-15",
+  "npcs": [
+    {
+      "wikiPage": "Revenant imp",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant goblin",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant pyrefiend",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant hobgoblin",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant cyclops",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant hellhound",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant demon",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant ork",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant dark beast",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant knight",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant dragon",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Revenant maledictus",
+      "evidence": "Jagex says the Revenant Caves' hotspots are often occupied by gold farmers or nigh-unkillable bots.",
+      "sourceUrl": "https://secure.runescape.com/m=news/game-jam-vii?oldschool=1",
+      "sourceDate": "2026-02-10",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Zulrah",
+      "evidence": "Jagex says accounts farming Zulrah partly explain the Toxic blowpipe's low price, and that BotWatch has heuristics aimed at bosses like Zulrah.",
+      "sourceUrl": "https://secure.runescape.com/m=news/equipment-rebalance-ranged-meta?oldschool=1",
+      "sourceDate": "2021-04-20",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Artio",
+      "evidence": "Jagex calls the Wilderness bosses an anti-cheating hotspot and gated their singles versions behind the Medium Wilderness Diary to keep bots out.",
+      "sourceUrl": "https://secure.runescape.com/m=news/poll-80-wilderness-tombs-of-amascut--more?oldschool=1",
+      "sourceDate": "2023-07-18",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Calvar'ion",
+      "evidence": "Jagex calls the Wilderness bosses an anti-cheating hotspot and gated their singles versions behind the Medium Wilderness Diary to keep bots out.",
+      "sourceUrl": "https://secure.runescape.com/m=news/poll-80-wilderness-tombs-of-amascut--more?oldschool=1",
+      "sourceDate": "2023-07-18",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Spindel",
+      "evidence": "Jagex calls the Wilderness bosses an anti-cheating hotspot and gated their singles versions behind the Medium Wilderness Diary to keep bots out.",
+      "sourceUrl": "https://secure.runescape.com/m=news/poll-80-wilderness-tombs-of-amascut--more?oldschool=1",
+      "sourceDate": "2023-07-18",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Cow",
+      "evidence": "Mod Ash, quoted on the Wiki, lists cow hides among items commonly botted in free-to-play, so new accounts cannot sell them.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Account",
+      "sourceDate": "2018-10-17",
+      "estimated": false
+    },
+    {
+      "wikiPage": "Zombie pirate",
+      "evidence": "Bots flocked to zombie pirates after their 2024 release because they were easy, profitable Wilderness kills.",
+      "sourceUrl": "https://www.gamesradar.com/games/mmo/old-school-runescape-devs-face-loot-hungry-mmo-players-after-an-endgame-quest-spits-out-worse-items-than-an-easy-mob-so-profitable-it-became-a-bot-farm/",
+      "sourceDate": "2024-07-12",
+      "estimated": true
+    },
+    {
+      "wikiPage": "Green dragon",
+      "evidence": "Names the Wilderness green dragons as a bot-farming hotspot that emptied after Jagex's 2026 ban waves.",
+      "sourceUrl": "https://www.notebookcheck.net/Old-School-RuneScape-finally-feels-fair-again-as-Jagex-bans-6-2-Million-bots.1313053.0.html",
+      "sourceDate": "2026-06-02",
+      "estimated": true
+    },
+    {
+      "wikiPage": "Chaos druid",
+      "evidence": "The Wiki names chaos druids as a safe, monotonous target for macroers, which pushes herb prices down.",
+      "sourceUrl": "https://oldschool.runescape.wiki/w/Botting",
+      "sourceDate": null,
+      "estimated": true
+    }
+  ]
+}

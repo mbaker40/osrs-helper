@@ -1,0 +1,235 @@
+{
+  "writtenAt": "2026-12-15",
+  "banWaves": [
+    {
+      "date": "2024-02-22",
+      "title": "Jagex: bots, bans and appeals update",
+      "sourceUrl": "https://secure.runescape.com/m=news/bots-bans-and-appeals-an-update?oldschool=1",
+      "estimated": false
+    },
+    {
+      "date": "2025-09-16",
+      "title": "Jagex RWT statement amid ban waves",
+      "sourceUrl": "https://secure.runescape.com/m=news/a-message-about-real-world-trading?oldschool=1",
+      "estimated": false
+    },
+    {
+      "date": "2026-05-29",
+      "title": "Press: 8T bot gold removed in April",
+      "sourceUrl": "https://www.gamesradar.com/games/mmo/13-years-in-old-school-runescape-is-winning-the-war-against-mmo-bots/",
+      "estimated": true
+    }
+  ],
+  "caseStudies": [
+    {
+      "title": "Red chins dip every weekend",
+      "date": "2016-03-02",
+      "items": [
+        "Red chinchompa"
+      ],
+      "activity": "Chinchompa hunter bots",
+      "whatHappened": "A self-declared botter said bots sell before Monday bans; he saw red chins go 1,700 to 1,350 and back by Tuesday. The Wiki's daily guide price shows a shallower dip, so the cycle needs intraday data.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/48npuc/tip_to_make_a_buttload_on_the_ge_this_weekend/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Nature runes bought at the bottom, no rebound",
+      "date": "2023-03-03",
+      "items": [
+        "Nature rune",
+        "Blood rune",
+        "Law rune",
+        "Cosmic rune"
+      ],
+      "activity": "Runecrafting bots",
+      "whatHappened": "A player blamed runecrafting bots for runes falling from September 2022 and bought 200k nature runes near 100 gp. Wiki guide price: 180 (Aug 2022), 111 (Jan 2023), 94 (Jun 2023): no recovery.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/11gvtdh/how_are_weeds_more_valuable_than_law_runes/jarjlyj/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Elf-thieving seeds: rebound fades after a wave",
+      "date": "2023-09",
+      "items": [
+        "Enhanced crystal teleport seed"
+      ],
+      "activity": "Prifddinas elf pickpocketing bots",
+      "whatHappened": "After the September 2023 wave, bots were gone for 2–3 weeks and then returned. Wiki guide price: 2.24m (Sep 15), 2.37m (Oct 15), 1.63m (Dec 29).",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/18tw143/elve_thieving_bots_are_out_of_control/kfhauzg/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Raw sharks bought during a minnow-bot glut",
+      "date": "2024-06-10",
+      "items": [
+        "Raw shark"
+      ],
+      "activity": "Minnow fishing bots",
+      "whatHappened": "A player saw about 1,000 minnow bots, bought raw sharks under 300 gp and says he sold near 1,100. Wiki: 283 (Oct 2023), 1,111 (May 2024). The rise came before the May 2024 wave.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1dcmxgf/how_did_you_make_your_first_100m/l80cibw/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "May 2024 wave: thieving and rune outputs hit records",
+      "date": "2024-05",
+      "items": [
+        "Blood shard",
+        "Enhanced crystal teleport seed",
+        "Death rune"
+      ],
+      "activity": "Vyre and elf thieving bots, runecrafting bots",
+      "whatHappened": "Two months after the wave, blood shards roughly doubled and enhanced seeds hit record highs. Wiki: blood shard 5.88m (May 15) to 13.67m (Jul 15, 2024), back to 6.13m by January 2026.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1e4u56p/toa_bots_are_destroying_the_economy/ldhfoiu/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "May 2024 wave: Zulrah and Vorkath drops re-rate",
+      "date": "2024-05",
+      "items": [
+        "Zulrah's scales",
+        "Superior dragon bones"
+      ],
+      "activity": "Zulrah and Vorkath bots",
+      "whatHappened": "A commenter says scales tripled within months and never returned to their lows. Wiki: scales 112 (May 15) to 337 (Dec 15, 2024); superior dragon bones 8.8k to 27.8k.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1tzyoer/was_there_just_a_gigantic_bot_bust_or_something/oqgy2ij/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Volume collapse marks the wave",
+      "date": "2024-06",
+      "items": [
+        "Superior dragon bones",
+        "Zulrah's scales"
+      ],
+      "activity": "Vorkath and Zulrah bots",
+      "whatHappened": "Players saw fewer Vorkath bots as superior dragon bones volume fell. Wiki volume: 4.3M a day (Apr 15) to 0.9M (May 15, 2024); Zulrah's scales 190M to 35M.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1hevp4y/do_the_jmods_ever_go_to_f2p_worlds_this_is_insane/m273i49/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Unfinished dragon bolts climb about 6x",
+      "date": "2024-05",
+      "items": [
+        "Dragon bolts (unf)",
+        "Dragon arrowtips"
+      ],
+      "activity": "Vorkath bots",
+      "whatHappened": "After the mid-2024 wave, unfinished dragon bolts rose for a year. Wiki: 632 (May 2024) to 4,305 (Jun 2025), then 2,375 (Dec 2026).",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1v8q4tz/zaff_battlestaves_profit_margins_gone/p0awkm8/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Granite maul: bans or a Bounty Hunter update?",
+      "date": "2024-10",
+      "items": [
+        "Granite maul"
+      ],
+      "activity": "Gargoyle bots",
+      "whatHappened": "One commenter credits a Gargoyle bot wave; others credit Bounty Hunter changes. Wiki: 236k (Aug 1) to 721k (Oct 3, 2024), 65k by Dec 2026. Check update dates before calling a move bot-driven.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1g5winp/if_jagex_removed_all_bots_tomorrow_would_this_be/lseb58j/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Blood runes after the September 2025 wave",
+      "date": "2025-09",
+      "items": [
+        "Blood rune"
+      ],
+      "activity": "Runecrafting bots",
+      "whatHappened": "A widely upvoted thread reported crashed prices jumping. Wiki: 203 (Sep 7), 252 (Oct 15), 207 (Dec 1, 2025). One commenter bought 800m at 204: about 20% at the peak before tax, gone by December.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1n9c3df/thank_you_jagex_for_finally_clearing_the_clankers/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Elf seeds bounce, then crash, after September 2025",
+      "date": "2025-10-18",
+      "items": [
+        "Enhanced crystal teleport seed"
+      ],
+      "activity": "Elf thieving and Revenant bots",
+      "whatHappened": "Players found elves and Revenants empty after the wave; bots were back about a week later. Wiki: 2.03m (Sep 5), 2.72m (Sep 25), 1.99m (Dec 1).",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1oa4mrb/jagex_please_dont_stop_the_bot_bans/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Dragon bones barely moved in September 2025",
+      "date": "2025-09",
+      "items": [
+        "Dragon bones"
+      ],
+      "activity": "Wilderness and dragon bots",
+      "whatHappened": "A commenter says the year's biggest wave moved dragon bones only from about 2,100 to 2,400, and prices usually revert in 2–3 weeks. Wiki: 2,053 (Sep 1), 2,304 (Sep 20), 1,460 (Dec 22).",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1qh9zl2/psa_train_prayer_before_they_nuke_the_bots/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "Wilderness bot items at all-time lows",
+      "date": "2025-12-22",
+      "items": [
+        "Voidwaker blade",
+        "Dragon bones",
+        "Zombie pirate key",
+        "Black chinchompa"
+      ],
+      "activity": "Wilderness bosses, zombie pirates, black chin bots",
+      "whatHappened": "A poster listed Wilderness-botted items at all-time lows, with zombie pirate key volume tripled in two months. Wiki: dragon bones 1,460 (Dec 22), 2,921 (Jun 2026) after the 2026 crackdown.",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1psuybo/multiple_items_are_at_an_all_time_lows_since_osrs/",
+      "sourceKind": "reddit",
+      "estimated": true
+    },
+    {
+      "title": "2026 crackdown: dragon bones nearly double",
+      "date": "2026-01",
+      "items": [
+        "Dragon bones"
+      ],
+      "activity": "Wilderness and dragon bots",
+      "whatHappened": "Wiki guide price for dragon bones went from 1,573 (Jan 15) to 2,921 (Jun 1, 2026) as Jagex reported record bans. Not every botted item rose: yew logs fell over the same months.",
+      "sourceUrl": "https://api.weirdgloop.org/exchange/history/osrs/all?id=536",
+      "sourceKind": "wiki",
+      "estimated": false
+    },
+    {
+      "title": "Press: botted resources 'skyrocketed' in 2026",
+      "date": "2026-05-29",
+      "items": [],
+      "activity": "Bots in general",
+      "whatHappened": "GamesRadar, citing FlippingOldSchool, says several heavily botted resources rose sharply, and quotes Jagex removing over 8 trillion gold in April 2026. It names no items.",
+      "sourceUrl": "https://www.gamesradar.com/games/mmo/13-years-in-old-school-runescape-is-winning-the-war-against-mmo-bots/",
+      "sourceKind": "news",
+      "estimated": true
+    },
+    {
+      "title": "Herbs fall when the bots buying them are banned",
+      "date": "2026-07-12",
+      "items": [
+        "Grimy ranarr weed",
+        "Grimy avantoe"
+      ],
+      "activity": "Mastering Mixology bots (buyers)",
+      "whatHappened": "Herbs hit all-time lows in July 2026; a commenter blames bans removing Mixology bots that consumed them. Wiki: grimy ranarr 7,575 (Aug 2025) to 4,820 (Dec 2026).",
+      "sourceUrl": "https://www.reddit.com/r/2007scape/comments/1utne3q/what_happened_to_herb_prices/owzuj35/",
+      "sourceKind": "reddit",
+      "estimated": true
+    }
+  ],
+  "patterns": [
+    "Raw resources from low-requirement bots (seeds, runes, dragon bones, sharks) rose 12–35% within 1–3 weeks of a wave and gave most of it back within 3–8 weeks as bots returned.",
+    "Stackable drops behind high-requirement bosses (Zulrah's scales, superior dragon bones, unfinished dragon bolts) re-rated 2.7–6.8x over months, because banned accounts take long to replace.",
+    "Volume leads: a bot glut shows as rising volume while price falls, and a wave shows as volume collapsing while price rises.",
+    "Bans remove bot buyers too: herbs, blood essence and bonds fell when the bots consuming them were banned, so tell bot outputs apart from bot inputs.",
+    "Items pinned near the high-alchemy floor barely respond, and game updates often explain moves blamed on bots.",
+    "Both documented buy-the-dip attempts (nature runes in 2023, blood runes in 2025) made little or nothing after the GE tax."
+  ]
+}
