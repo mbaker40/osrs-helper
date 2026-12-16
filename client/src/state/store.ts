@@ -17,7 +17,7 @@ export const ACCOUNT_TYPES: readonly AccountType[] = [
   'ULTIMATE_IRONMAN',
 ];
 
-export type Track = 'fast' | 'afk' | 'profit';
+export type Track = 'fast' | 'afk' | 'profit' | 'tick';
 
 export interface SkillState {
   level: number;
@@ -77,6 +77,15 @@ export interface WatchedSource {
 export const MAX_WATCHED_SOURCES = 50;
 const WATCH_KINDS: readonly WatchedSource['kind'][] = ['NPC', 'ACTIVITY'];
 
+/**
+ * What next page preferences. `tick`: let the guides' tick-manipulation track compete in the
+ * active ranking. Off by default; saves from before it existed read as off.
+ */
+export interface WhatNextPrefs {
+  strategy: WhatNextStrategy;
+  tick: boolean;
+}
+
 /** How the What next page picks a skill. */
 export type WhatNextStrategy = 'goals' | 'milestone' | 'lowest' | 'xphr';
 export const WHAT_NEXT_STRATEGIES: readonly WhatNextStrategy[] = [
@@ -134,7 +143,7 @@ export interface Profile {
    */
   runs?: Record<string, RunTimer>;
   /** What next page preferences. Optional: older saves lack it. */
-  whatNext?: { strategy: WhatNextStrategy };
+  whatNext?: WhatNextPrefs;
 }
 
 export interface SavedState {
@@ -210,7 +219,7 @@ export function emptyProfile(id: string = newId()): Profile {
     recentItems: [],
     watchlist: [],
     runs: {},
-    whatNext: { strategy: 'goals' },
+    whatNext: { strategy: 'goals', tick: false },
   };
 }
 
@@ -231,9 +240,12 @@ function normalizeRuns(raw: unknown): Record<string, RunTimer> {
   return out;
 }
 
-function normalizeWhatNext(raw: unknown): { strategy: WhatNextStrategy } {
+export function normalizeWhatNext(raw: unknown): WhatNextPrefs {
   const strategy = isObject(raw) ? (raw.strategy as WhatNextStrategy) : undefined;
-  return { strategy: strategy && WHAT_NEXT_STRATEGIES.includes(strategy) ? strategy : 'goals' };
+  return {
+    strategy: strategy && WHAT_NEXT_STRATEGIES.includes(strategy) ? strategy : 'goals',
+    tick: isObject(raw) && raw.tick === true,
+  };
 }
 
 function normalizeRecentItems(raw: unknown): RecentItem[] {
@@ -626,7 +638,11 @@ export function clearRun(runId: string) {
 }
 
 export function setWhatNextStrategy(strategy: WhatNextStrategy) {
-  updateProfile({ whatNext: { strategy } });
+  updateProfile((p) => ({ whatNext: { ...normalizeWhatNext(p.whatNext), strategy } }));
+}
+
+export function setWhatNextTick(tick: boolean) {
+  updateProfile((p) => ({ whatNext: { ...normalizeWhatNext(p.whatNext), tick } }));
 }
 
 export function clearRecentItems() {

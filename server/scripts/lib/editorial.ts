@@ -71,10 +71,45 @@ function checkRates(
     errors.push(`${where}: requirements must be an array of non-empty strings`);
 }
 
+function checkStep(where: string, s: GuideStep, errors: string[]) {
+  if (!Number.isInteger(s.fromLevel) || !Number.isInteger(s.toLevel) || s.fromLevel >= s.toLevel)
+    errors.push(`${where}: fromLevel must be below toLevel`);
+  if (typeof s.method !== 'string' || !s.method.trim()) errors.push(`${where}: method is empty`);
+  else if (words(s.method) > MAX_METHOD_WORDS)
+    errors.push(`${where}: method is over ${MAX_METHOD_WORDS} words`);
+  checkRates(where, s, errors);
+}
+
+/**
+ * The optional tick-manipulation track. Unlike the other tracks it may have gaps (only bands
+ * where a tick method is sourced), but bands still run upward from level 1 to 99 without
+ * overlapping, and every one needs a stated rate: a tick method is only listed for its speed.
+ */
+function validateTickTrack(steps: unknown, errors: string[]) {
+  if (steps === undefined) return;
+  if (!Array.isArray(steps)) {
+    errors.push('tick: must be an array when present');
+    return;
+  }
+  if (steps.length > MAX_STEPS)
+    errors.push(`tick: ${steps.length} steps, the limit is ${MAX_STEPS}`);
+  let floor = 1;
+  (steps as GuideStep[]).forEach((s, i) => {
+    const where = `tick[${i}]`;
+    checkStep(where, s, errors);
+    if (s.fromLevel < floor)
+      errors.push(`${where}: starts at ${s.fromLevel}, before ${floor} (overlap or out of order)`);
+    if (s.toLevel > 99) errors.push(`${where}: ends at ${s.toLevel}, past 99`);
+    if (s.xpPerHourLow === null) errors.push(`${where}: a tick method needs a stated XP/hr`);
+    floor = s.toLevel;
+  });
+}
+
 export function validateGuide(guide: GuideSnapshot, skill: SkillId): string[] {
   const errors: string[] = [];
   if (guide.skill !== skill) errors.push(`skill is "${guide.skill}", expected "${skill}"`);
   if (!isDate(guide.writtenAt)) errors.push('writtenAt must be an ISO date');
+  validateTickTrack(guide.tracks?.tick, errors);
   for (const track of TRACKS) {
     const steps = guide.tracks?.[track];
     if (!Array.isArray(steps) || steps.length === 0) {
@@ -86,22 +121,12 @@ export function validateGuide(guide: GuideSnapshot, skill: SkillId): string[] {
     let expected = 1;
     steps.forEach((s, i) => {
       const where = `${track}[${i}]`;
-      if (
-        !Number.isInteger(s.fromLevel) ||
-        !Number.isInteger(s.toLevel) ||
-        s.fromLevel >= s.toLevel
-      )
-        errors.push(`${where}: fromLevel must be below toLevel`);
+      checkStep(where, s, errors);
       if (s.fromLevel !== expected)
         errors.push(
           `${where}: starts at ${s.fromLevel}, expected ${expected} (no gaps or overlaps)`,
         );
       expected = s.toLevel;
-      if (typeof s.method !== 'string' || !s.method.trim())
-        errors.push(`${where}: method is empty`);
-      else if (words(s.method) > MAX_METHOD_WORDS)
-        errors.push(`${where}: method is over ${MAX_METHOD_WORDS} words`);
-      checkRates(where, s, errors);
     });
     if (expected !== 99) errors.push(`${track}: ends at ${expected}, must end at 99`);
   }

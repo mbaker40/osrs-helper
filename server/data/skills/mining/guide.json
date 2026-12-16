@@ -1,6 +1,6 @@
 {
   "skill": "mining",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -181,6 +181,44 @@
         "notes": "Runite ore from level 75 makes most of the profit.",
         "estimated": true,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Blast_mining"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 45,
+        "toLevel": 65,
+        "method": "3-tick mine granite",
+        "requirements": [],
+        "xpPerHourLow": 87000,
+        "xpPerHourHigh": 103000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar in the Bandit Camp quarry, with protection from the desert heat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 65,
+        "toLevel": 85,
+        "method": "3-tick mine granite",
+        "requirements": [],
+        "xpPerHourLow": 103000,
+        "xpPerHourHigh": 114000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar in the Bandit Camp quarry, with protection from the desert heat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "3-tick mine granite",
+        "requirements": [],
+        "xpPerHourLow": 114000,
+        "xpPerHourHigh": 126000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar in the Bandit Camp quarry, with protection from the desert heat.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Mining_training"
       }
     ]
   }

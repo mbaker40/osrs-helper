@@ -64,6 +64,9 @@ export const SkillHubQuery = graphql(`
       profit {
         ...GuideStepFields
       }
+      tick {
+        ...GuideStepFields
+      }
     }
     combatMethods {
       id

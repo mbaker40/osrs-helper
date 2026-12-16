@@ -11,6 +11,7 @@ import {
   TRACKS,
   TrackSwitcher,
   formatRate,
+  hasTickTrack,
   playerSkill,
   trackFor,
 } from './shared';
@@ -18,12 +19,13 @@ import classes from './tabs.module.css';
 
 type Step = NonNullable<SkillHub['guide']>['fast'][number];
 
-/** The three researched tracks as level bands, with the player's band marked. */
+/** The researched tracks as level bands, with the player's band marked. */
 export default function TrainingTab({ hub, profile }: HubTabProps) {
   const id = hub.skill.id;
   const name = hub.skill.name;
   const me = playerSkill(profile, id);
-  const track = trackFor(profile, id);
+  const hasTick = hasTickTrack(hub.guide);
+  const track = trackFor(profile, id, hasTick);
   const trackLabel = TRACKS.find((t) => t.value === track)!.label;
   const steps = useMemo(
     () => [...(hub.guide?.[track] ?? [])].sort((a, b) => a.fromLevel - b.fromLevel),
@@ -120,11 +122,17 @@ export default function TrainingTab({ hub, profile }: HubTabProps) {
       {!me.known && <LevelUnknownNotice skill={name} />}
 
       <div className={classes.toolbar}>
-        <TrackSwitcher profile={profile} skillId={id} />
+        <TrackSwitcher profile={profile} skillId={id} hasTick={hasTick} />
         <p className={`${classes.count} ${classes.toolbarEnd}`}>
           Editorial: researched, not generated from data. Written {formatDate(hub.guide.writtenAt)}.
         </p>
       </div>
+      {track === 'tick' && (
+        <p className={classes.muted}>
+          Tick manipulation: faster than the Fast track where listed, but it takes constant,
+          precise clicking. Only levels with a sourced tick method are listed.
+        </p>
+      )}
 
       {me.known && steps.length > 0 && (
         <Panel title="You are here" emphasis>

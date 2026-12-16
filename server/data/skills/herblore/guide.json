@@ -1,6 +1,6 @@
 {
   "skill": "herblore",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -294,6 +294,56 @@
         "notes": "Combine super attack, super strength, super defence and torstol, 7 of each per trip.",
         "estimated": true,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Making_super_combat_potions_(with_prescription_goggles)"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 77,
+        "toLevel": 84,
+        "method": "1-tick stamina potions",
+        "requirements": [],
+        "xpPerHourLow": 535500,
+        "xpPerHourHigh": 535500,
+        "gpPerHour": null,
+        "notes": "Use stackable secondaries and hold space with All selected; the rate is from Super energy(4).",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Herblore_training"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 87,
+        "method": "1-tick extended antifires",
+        "requirements": [],
+        "xpPerHourLow": 577500,
+        "xpPerHourHigh": 577500,
+        "gpPerHour": null,
+        "notes": "Use stackable secondaries and hold space with All selected.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Herblore_training"
+      },
+      {
+        "fromLevel": 87,
+        "toLevel": 98,
+        "method": "1-tick anti-venoms",
+        "requirements": [],
+        "xpPerHourLow": 630000,
+        "xpPerHourHigh": 630000,
+        "gpPerHour": null,
+        "notes": "Use stackable secondaries and hold space with All selected; the rate is from Antidote++(4).",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Herblore_training"
+      },
+      {
+        "fromLevel": 98,
+        "toLevel": 99,
+        "method": "1-tick extended super antifires",
+        "requirements": [],
+        "xpPerHourLow": 840000,
+        "xpPerHourHigh": 840000,
+        "gpPerHour": null,
+        "notes": "Use stackable secondaries and hold space with All selected.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Herblore_training"
       }
     ]
   }

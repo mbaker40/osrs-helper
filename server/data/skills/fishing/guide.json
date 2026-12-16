@@ -1,6 +1,6 @@
 {
   "skill": "fishing",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -245,6 +245,50 @@
         "notes": "The profit and top rate assume 99 Fishing and 99 Hunter.",
         "estimated": true,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Aerial_fishing"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 20,
+        "toLevel": 58,
+        "method": "3-tick fly fishing trout and salmon",
+        "requirements": [],
+        "xpPerHourLow": 23000,
+        "xpPerHourHigh": 61000,
+        "gpPerHour": null,
+        "notes": "Drop the fish between catches; rates are without the angler outfit.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 58,
+        "toLevel": 71,
+        "method": "3-tick Barbarian Fishing",
+        "requirements": [
+          "Agility 30",
+          "Strength 30",
+          "Barbarian Training (fishing)"
+        ],
+        "xpPerHourLow": 68000,
+        "xpPerHourHigh": 90000,
+        "gpPerHour": null,
+        "notes": "Also gives Strength, Agility and Cooking XP; the rate is Fishing only.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
+      },
+      {
+        "fromLevel": 71,
+        "toLevel": 99,
+        "method": "2-tick harpoon swordfish and tuna",
+        "requirements": [
+          "Dragon harpoon"
+        ],
+        "xpPerHourLow": 91000,
+        "xpPerHourHigh": 120000,
+        "gpPerHour": null,
+        "notes": "Lure two rats with an unloaded shortbow at Port Piscarilius; a crystal harpoon gives 101,800–132,800.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fishing_training"
       }
     ]
   }

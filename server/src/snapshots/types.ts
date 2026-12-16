@@ -105,7 +105,12 @@ export interface GuideStep {
 export interface GuideSnapshot {
   skill: SkillId;
   writtenAt: string;
-  tracks: Record<TrackId, GuideStep[]>;
+  /**
+   * `tick` is optional and holds tick-manipulation methods (1t karambwan, 3t granite) kept out
+   * of `fast`. Unlike the other tracks it may have gaps: only bands where a tick method is
+   * sourced.
+   */
+  tracks: Record<TrackId, GuideStep[]> & { tick?: GuideStep[] };
 }
 
 /** Combat hubs: one row per training method, including cross-style ones. */

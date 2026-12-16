@@ -1,6 +1,6 @@
 {
   "skill": "cooking",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -205,6 +205,62 @@
         "notes": "Wear the gauntlets in the Hosidius Kitchen; the profit assumes no burns, which takes level 84.",
         "estimated": true,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Cooking_raw_sharks"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "1-tick raw karambwan into poison karambwan",
+        "requirements": [],
+        "xpPerHourLow": 172800,
+        "xpPerHourHigh": 172800,
+        "gpPerHour": null,
+        "notes": "Buy at least 500 raw karambwan, since most burn at low levels.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 30,
+        "toLevel": 60,
+        "method": "1-tick cook karambwan",
+        "requirements": [
+          "Tai Bwo Wannai Trio"
+        ],
+        "xpPerHourLow": 464000,
+        "xpPerHourHigh": 672000,
+        "gpPerHour": null,
+        "notes": "Use the Rogues' Den fire beside the banker; the Hosidius Kitchen is 10–20% slower.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 60,
+        "toLevel": 80,
+        "method": "1-tick cook karambwan",
+        "requirements": [
+          "Tai Bwo Wannai Trio"
+        ],
+        "xpPerHourLow": 672000,
+        "xpPerHourHigh": 813000,
+        "gpPerHour": null,
+        "notes": "Use the Rogues' Den fire beside the banker; the Hosidius Kitchen is 10–20% slower.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "1-tick cook karambwan",
+        "requirements": [
+          "Tai Bwo Wannai Trio"
+        ],
+        "xpPerHourLow": 813000,
+        "xpPerHourHigh": 950000,
+        "gpPerHour": null,
+        "notes": "Use the Rogues' Den fire beside the banker; the Hosidius Kitchen is 10–20% slower.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Cooking_training"
       }
     ]
   }

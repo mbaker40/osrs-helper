@@ -60,17 +60,32 @@ export const TRACKS: { value: Track; label: string }[] = [
   { value: 'fast', label: 'Fast' },
   { value: 'afk', label: 'AFK' },
   { value: 'profit', label: 'Profit' },
+  { value: 'tick', label: 'Tick' },
 ];
 
-export const trackFor = (profile: Profile, skillId: string): Track =>
-  profile.track[skillId] ?? 'fast';
+/** The tick track is offered only when the guide has one; a saved choice of it falls back to fast. */
+export const trackFor = (profile: Profile, skillId: string, hasTick: boolean): Track => {
+  const t = profile.track[skillId] ?? 'fast';
+  return t === 'tick' && !hasTick ? 'fast' : t;
+};
 
-export function TrackSwitcher({ profile, skillId }: { profile: Profile; skillId: string }) {
+export const hasTickTrack = (guide: { tick?: readonly unknown[] } | null | undefined) =>
+  (guide?.tick?.length ?? 0) > 0;
+
+export function TrackSwitcher({
+  profile,
+  skillId,
+  hasTick,
+}: {
+  profile: Profile;
+  skillId: string;
+  hasTick: boolean;
+}) {
   return (
     <SegmentedControl
       aria-label="Training track"
-      data={TRACKS}
-      value={trackFor(profile, skillId)}
+      data={hasTick ? TRACKS : TRACKS.filter((t) => t.value !== 'tick')}
+      value={trackFor(profile, skillId, hasTick)}
       onChange={(v) => updateProfile((p) => ({ track: { ...p.track, [skillId]: v as Track } }))}
     />
   );

@@ -254,6 +254,54 @@ describe('rankSkills', () => {
     expect(r.picks[1]!.reason).toMatch(/locked/);
   });
 
+  it('lets the tick band covering the level compete in an active session when asked', () => {
+    const cooking: SkillPlanLike = {
+      skill: { id: 'cooking', name: 'Cooking' },
+      guide: {
+        fast: [
+          step(35, 99, 'Make jugs of wine', { xpPerHourLow: 470_000, xpPerHourHigh: 490_000 }),
+        ],
+        afk: [step(1, 99, 'Cook karambwan', { xpPerHourLow: 141_000 })],
+        profit: [],
+        tick: [
+          step(1, 30, '1t poison karambwan', { xpPerHourLow: 172_800, xpPerHourHigh: 172_800 }),
+          step(30, 99, '1t karambwan', {
+            requirements: ['Tai Bwo Wannai Trio'],
+            xpPerHourLow: 663_600,
+            xpPerHourHigh: 808_000,
+          }),
+        ],
+      },
+      combatMethods: [],
+    };
+    // A quest name the app knows, so the requirement is checked rather than left to the player.
+    const p = { ...only({ cooking: 75 }), questNames: new Set([...QUESTS, 'Tai Bwo Wannai Trio']) };
+    const name = (pl: Player, mode: 'active' | 'afk', tick?: boolean) =>
+      rankSkills([cooking], pl, mode, 'xphr', { ...extra, tick }).picks[0]!.method.name;
+    // Off by default, and never in an AFK session.
+    expect(name(p, 'active')).toBe('Make jugs of wine');
+    expect(name(p, 'afk', true)).toBe('Cook karambwan');
+    // On, but the quest is not ticked: the open fast band still wins, nothing is listed blocked.
+    const locked = rankSkills([cooking], p, 'active', 'xphr', { ...extra, tick: true });
+    expect(locked.picks[0]!.method.name).toBe('Make jugs of wine');
+    expect(locked.blocked).toEqual([]);
+    const quest = { ...p, questsDone: { 'Tai Bwo Wannai Trio': true } } as Player;
+    const pick = rankSkills([cooking], quest, 'active', 'xphr', { ...extra, tick: true }).picks[0]!;
+    expect(pick.method).toMatchObject({ name: '1t karambwan', source: 'tick' });
+    expect(pick.fallback).toBe(false);
+    // An earlier tick band is never a stand-in: in a gap there is no tick option.
+    const gap: SkillPlanLike = {
+      ...cooking,
+      guide: {
+        ...cooking.guide!,
+        tick: [step(1, 30, '1t poison karambwan', { xpPerHourLow: 1e6 })],
+      },
+    };
+    expect(
+      rankSkills([gap], p, 'active', 'xphr', { ...extra, tick: true }).picks[0]!.method.name,
+    ).toBe('Make jugs of wine');
+  });
+
   it('skips skills at their goal under the goals strategy only', () => {
     const p = only({ fishing: 90 });
     p.skills = p.skills.map((s) => (s.id === 'fishing' ? { ...s, goal: 90 } : s));

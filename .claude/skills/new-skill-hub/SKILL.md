@@ -58,6 +58,16 @@ overlaps:
   low-effort one.
 - `profit`: methods that make money or break even while still giving reasonable XP.
 
+Plus an optional fourth track, `tick`: tick-manipulation methods (1t, 1.5t, 2t, 3t) kept out
+of `fast`. The What next page lets them compete only when the player switches tick
+manipulation on, and the hub shows a Tick track only when it has rows. Unlike the others it
+may have gaps: list only bands where the Wiki or Wise Old Man names a tick method and states
+its XP/hr (no row without a rate). Bands still run upward without overlapping, at most 10.
+Sources: the tick bands of the Wise Old Man rates that step 2 below skips, and every method
+the Wiki training guide calls tick manipulation (1-tick, 3-tick, "tick manip."). Where both
+give one for a level, use the Wiki's per-level table. Leave out methods the guide only calls
+tick-precise, and ones that need a second account. Omit `tick` when the skill has none.
+
 Sources, in this order of trust:
 
 1. `actions.json` for level requirements and method names. A method named in a step must be
@@ -182,6 +192,9 @@ says those quests reach, and the next step starts there.
 - `afk`: rows with `attention: afk`.
 - `profit`: rows whose source states profit or break-even; repeat the fast step where none
   exists and say so in `notes`.
+- `tick`: rows that are tick manipulation, fastest per level; a band's low rate is the
+  source's figure at `fromLevel` and its high rate the figure at `toLevel` (or the last one
+  stated inside the band).
 
 Copy requirements, rates, `estimated` and `sourceUrl` from the row unchanged. A row with null
 rates may be a step.

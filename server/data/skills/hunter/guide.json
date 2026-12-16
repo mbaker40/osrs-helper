@@ -1,6 +1,6 @@
 {
   "skill": "hunter",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -285,6 +285,51 @@
         "notes": "East Avium Savannah; fletch the antlers into sunlight antler bolts as you go.",
         "estimated": false,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Hunting_sunlight_antelopes"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 63,
+        "toLevel": 73,
+        "method": "Tick-manipulate carnivorous chinchompas",
+        "requirements": [
+          "Eagles' Peak (partial)",
+          "Children of the Sun"
+        ],
+        "xpPerHourLow": 85000,
+        "xpPerHourHigh": 100000,
+        "gpPerHour": null,
+        "notes": "Hunt in the Tlati Rainforest; it takes more effort and accurate clicks.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 73,
+        "toLevel": 85,
+        "method": "Tick-manipulate black chinchompas",
+        "requirements": [
+          "Eagles' Peak (partial)"
+        ],
+        "xpPerHourLow": 145000,
+        "xpPerHourHigh": 182000,
+        "gpPerHour": null,
+        "notes": "Wilderness levels 32–36 draw player killers; the rate is solo.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
+      },
+      {
+        "fromLevel": 85,
+        "toLevel": 99,
+        "method": "Tick-manipulate black chinchompas",
+        "requirements": [
+          "Eagles' Peak (partial)"
+        ],
+        "xpPerHourLow": 182000,
+        "xpPerHourHigh": 225000,
+        "gpPerHour": null,
+        "notes": "Wilderness levels 32–36 draw player killers; the rate is solo.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Hunter_training"
       }
     ]
   }

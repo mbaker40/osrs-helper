@@ -1,6 +1,6 @@
 {
   "skill": "woodcutting",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -208,6 +208,62 @@
         "notes": "Near the Ruined Village in Vampyrium; treat redwood logs with the sap and fletch seeking dragon arrows to sell.",
         "estimated": false,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Chopping_the_engorged_bloodwood_tree"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 15,
+        "toLevel": 35,
+        "method": "2-tick cut and drop oak logs",
+        "requirements": [],
+        "xpPerHourLow": 56000,
+        "xpPerHourHigh": 56000,
+        "gpPerHour": null,
+        "notes": "Wise Old Man's average rate; the Wiki gives no figure for it.",
+        "estimated": false,
+        "sourceUrl": "https://api.wiseoldman.net/v2/efficiency/rates?metric=ehp&type=main"
+      },
+      {
+        "fromLevel": 35,
+        "toLevel": 61,
+        "method": "1.5-tick teaks on Fossil Island",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 93000,
+        "xpPerHourHigh": 173000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar on teaks planted in the Fossil Island hardwood patches.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 61,
+        "toLevel": 80,
+        "method": "1.5-tick teaks on Fossil Island",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 173000,
+        "xpPerHourHigh": 208000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar on teaks planted in the Fossil Island hardwood patches.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
+      },
+      {
+        "fromLevel": 80,
+        "toLevel": 99,
+        "method": "1.5-tick teaks on Fossil Island",
+        "requirements": [
+          "Bone Voyage"
+        ],
+        "xpPerHourLow": 208000,
+        "xpPerHourHigh": 235000,
+        "gpPerHour": null,
+        "notes": "Use herb and tar on teaks planted in the Fossil Island hardwood patches.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Woodcutting_training"
       }
     ]
   }

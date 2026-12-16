@@ -17,6 +17,7 @@ import {
   TRACKS,
   TrackSwitcher,
   formatRate,
+  hasTickTrack,
   levelOf,
   playerSkill,
   trackFor,
@@ -49,7 +50,8 @@ function StepFacts({ step }: { step: Step }) {
 function DoThisNow({ hub, profile, me }: HubTabProps & { me: PlayerSkill }) {
   const id = hub.skill.id;
   const name = hub.skill.name;
-  const track = trackFor(profile, id);
+  const hasTick = hasTickTrack(hub.guide);
+  const track = trackFor(profile, id, hasTick);
   const trackLabel = TRACKS.find((t) => t.value === track)!.label;
   const steps = hub.guide?.[track] ?? [];
   const index = currentBandIndex(steps, me.level);
@@ -75,7 +77,7 @@ function DoThisNow({ hub, profile, me }: HubTabProps & { me: PlayerSkill }) {
     <Panel
       title="Do this now"
       emphasis
-      actions={hub.guide ? <TrackSwitcher profile={profile} skillId={id} /> : undefined}
+      actions={hub.guide ? <TrackSwitcher profile={profile} skillId={id} hasTick={hasTick} /> : undefined}
     >
       {!hub.guide ? (
         bestMethod ? (

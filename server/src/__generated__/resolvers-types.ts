@@ -1846,6 +1846,8 @@ export type Guide = {
   afk: Array<GuideStep>;
   fast: Array<GuideStep>;
   profit: Array<GuideStep>;
+  /** Tick-manipulation methods, kept out of fast. May have gaps; empty when none is sourced. */
+  tick: Array<GuideStep>;
   writtenAt: Scalars['String']['output'];
 };
 
@@ -5936,6 +5938,7 @@ export type GuideResolvers<ContextType = Context, ParentType extends ResolversPa
   afk?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   fast?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   profit?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
+  tick?: Resolver<Array<ResolversTypes['GuideStep']>, ParentType, ContextType>;
   writtenAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 

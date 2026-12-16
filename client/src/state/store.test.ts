@@ -5,6 +5,7 @@ import {
   addRecentItem,
   clearRun,
   setWhatNextStrategy,
+  setWhatNextTick,
   startRun,
   isWatched,
   setWatched,
@@ -361,7 +362,7 @@ describe('What next: run timers and strategy', () => {
     delete raw.profiles[id]!.whatNext;
     expect(normalize(raw).profiles[id]).toMatchObject({
       runs: {},
-      whatNext: { strategy: 'goals' },
+      whatNext: { strategy: 'goals', tick: false },
     });
     raw.profiles[id]!.runs = {
       herb: HERB,
@@ -373,7 +374,12 @@ describe('What next: run timers and strategy', () => {
     raw.profiles[id]!.whatNext = { strategy: 'fastest' };
     const p = normalize(raw).profiles[id]!;
     expect(p.runs).toEqual({ herb: HERB });
-    expect(p.whatNext).toEqual({ strategy: 'goals' });
+    expect(p.whatNext).toEqual({ strategy: 'goals', tick: false });
+    // A save from before the tick toggle keeps its strategy and reads the toggle as off.
+    raw.profiles[id]!.whatNext = { strategy: 'xphr' };
+    expect(normalize(raw).profiles[id]!.whatNext).toEqual({ strategy: 'xphr', tick: false });
+    raw.profiles[id]!.whatNext = { strategy: 'xphr', tick: 'yes' };
+    expect(normalize(raw).profiles[id]!.whatNext).toEqual({ strategy: 'xphr', tick: false });
   });
 
   it('starts, restarts and clears timers per profile, and survives a backup code', () => {
@@ -394,11 +400,12 @@ describe('What next: run timers and strategy', () => {
         label: 'Bird house run',
       },
     });
+    setWhatNextTick(true);
     setWhatNextStrategy('milestone');
     const restored = importCode(exportCode());
     expect(restored.profiles[restored.activeProfileId]).toMatchObject({
       runs: { herb: HERB },
-      whatNext: { strategy: 'milestone' },
+      whatNext: { strategy: 'milestone', tick: true },
     });
     clearRun('herb');
     expect(Object.keys(getActiveProfile().runs!)).toEqual(['birdhouse']);

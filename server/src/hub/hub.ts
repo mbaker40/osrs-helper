@@ -202,6 +202,8 @@ export interface GuideModel {
   fast: GuideStep[];
   afk: GuideStep[];
   profit: GuideStep[];
+  /** Tick-manipulation bands; may have gaps, empty when none. */
+  tick: GuideStep[];
 }
 
 export type Attention = 'AFK' | 'LOW' | 'MEDIUM' | 'HIGH';
@@ -315,6 +317,7 @@ export const toGuide = (g: GuideSnapshot): GuideModel => ({
   fast: g.tracks.fast ?? [],
   afk: g.tracks.afk ?? [],
   profit: g.tracks.profit ?? [],
+  tick: g.tracks.tick ?? [],
 });
 
 const needs = (reqs: { skill: SkillId }[], skill: SkillId) => reqs.some((r) => r.skill === skill);

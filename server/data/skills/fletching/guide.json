@@ -1,6 +1,6 @@
 {
   "skill": "fletching",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -249,6 +249,104 @@
         "notes": "Buy diamond bolt tips and ascension bolts; one hour uses about 27,000 of each.",
         "estimated": true,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Money_making_guide/Crafting_diamond_ascension_bolts"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 3,
+        "toLevel": 17,
+        "method": "1-tick bronze javelins",
+        "requirements": [],
+        "xpPerHourLow": 90000,
+        "xpPerHourHigh": 90000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 17,
+        "toLevel": 32,
+        "method": "1-tick iron javelins",
+        "requirements": [],
+        "xpPerHourLow": 180000,
+        "xpPerHourHigh": 180000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 32,
+        "toLevel": 47,
+        "method": "1-tick steel javelins",
+        "requirements": [],
+        "xpPerHourLow": 450000,
+        "xpPerHourHigh": 450000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 47,
+        "toLevel": 62,
+        "method": "1-tick mithril javelins",
+        "requirements": [],
+        "xpPerHourLow": 720000,
+        "xpPerHourHigh": 720000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 62,
+        "toLevel": 77,
+        "method": "1-tick adamant javelins",
+        "requirements": [],
+        "xpPerHourLow": 900000,
+        "xpPerHourHigh": 900000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 77,
+        "toLevel": 84,
+        "method": "1-tick rune javelins",
+        "requirements": [],
+        "xpPerHourLow": 1116000,
+        "xpPerHourHigh": 1116000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 84,
+        "toLevel": 92,
+        "method": "1-tick amethyst javelins",
+        "requirements": [],
+        "xpPerHourLow": 1215000,
+        "xpPerHourHigh": 1215000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
+      },
+      {
+        "fromLevel": 92,
+        "toLevel": 99,
+        "method": "1-tick dragon javelins",
+        "requirements": [],
+        "xpPerHourLow": 1350000,
+        "xpPerHourHigh": 1350000,
+        "gpPerHour": null,
+        "notes": "Restart the cycle after each set; some javelin heads trade in low volume.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Fletching_training"
       }
     ]
   }

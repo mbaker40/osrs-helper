@@ -303,6 +303,8 @@ type Guide {
   fast: [GuideStep!]!
   afk: [GuideStep!]!
   profit: [GuideStep!]!
+  "Tick-manipulation methods, kept out of fast. May have gaps; empty when none is sourced."
+  tick: [GuideStep!]!
 }
 
 type GuideStep {

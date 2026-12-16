@@ -21,6 +21,9 @@ export const PlannerQuery = graphql(`
           profit {
             ...GuideStepFields
           }
+          tick {
+            ...GuideStepFields
+          }
         }
         combatMethods {
           id

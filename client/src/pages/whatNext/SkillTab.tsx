@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { Button, SegmentedControl } from '@mantine/core';
+import { Button, SegmentedControl, Switch } from '@mantine/core';
 import { useMediaQuery } from '@mantine/hooks';
 import { useFetchLevels } from '../../app/useFetchLevels';
 import { skillPath } from '../../app/navigation';
@@ -24,7 +24,12 @@ import {
   type Player,
   type SkillPick,
 } from '../../lib/whatNext';
-import { setWhatNextStrategy, type Profile, type WhatNextStrategy } from '../../state/store';
+import {
+  setWhatNextStrategy,
+  setWhatNextTick,
+  type Profile,
+  type WhatNextStrategy,
+} from '../../state/store';
 import { FetchMessage } from '../FetchMessage';
 import shared from '../pages.module.css';
 import type { PlannerData } from './usePlanner';
@@ -50,6 +55,7 @@ const STRATEGY_HELP: Record<WhatNextStrategy, string> = {
 export function bandLabel(m: Pick<MethodOption, 'source' | 'fromLevel' | 'toLevel'>) {
   if (m.source === 'earlier') return `From the guide’s level ${m.fromLevel}–${m.toLevel} band`;
   if (m.source === 'profit') return `From the profit track, levels ${m.fromLevel}–${m.toLevel}`;
+  if (m.source === 'tick') return 'Tick manipulation';
   return null;
 }
 
@@ -163,6 +169,7 @@ export function SkillTab({
   const fetch = useFetchLevels();
   const narrow = useMediaQuery('(max-width: 639px)');
   const rates = useEfficiencyRates(profile.accountType);
+  const tick = mode === 'active' && (profile.whatNext?.tick ?? false);
   const ranking = useMemo(
     () =>
       rankSkills(data.planner.skills, player, mode, strategy, {
@@ -170,8 +177,9 @@ export function SkillTab({
         diaries: data.diaries,
         makers: data.planner.moneyMakers,
         effortHours: (skill, from, to) => hoursBetween(rates.bySkill[skill] ?? [], from, to),
+        tick,
       }),
-    [data, player, mode, strategy, rates.bySkill],
+    [data, player, mode, strategy, rates.bySkill, tick],
   );
   const [top, ...rest] = ranking.picks;
   const shortlist = rest.slice(0, 5);
@@ -231,12 +239,24 @@ export function SkillTab({
             label: STRATEGY_LABEL[s],
           }))}
         />
+        {mode === 'active' && (
+          <Switch
+            size="md"
+            label="Include tick manipulation"
+            checked={tick}
+            onChange={(e) => setWhatNextTick(e.currentTarget.checked)}
+          />
+        )}
       </div>
       <p className={shared.note}>
         {STRATEGY_HELP[strategy]} Methods come from each skill’s{' '}
         {mode === 'active' ? 'fast' : 'AFK'} training track
         {mode === 'active' ? ' and medium or high attention' : ' and AFK or low attention'} combat
         methods, limited to what your levels, ticked quests and diaries allow.
+        {mode === 'active' &&
+          (tick
+            ? ' Tick-manipulation methods (1-tick karambwans, 3-tick granite) compete too: much faster in some skills, but they take constant precise clicking.'
+            : ' Tick-manipulation methods are left out; switch them on to compare.')}
       </p>
 
       <FetchMessage notice={fetch.notice} />

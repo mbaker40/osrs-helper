@@ -62,6 +62,7 @@ for (const skill of skills.sort()) {
     const g = guide!.tracks;
     console.log(
       `${skill}: ok (fast ${g.fast.length}, afk ${g.afk.length}, profit ${g.profit.length}` +
+        (g.tick?.length ? `, tick ${g.tick.length}` : '') +
         (methods ? `, methods ${methods.methods.length})` : ')'),
     );
   }

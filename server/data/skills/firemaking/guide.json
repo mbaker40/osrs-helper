@@ -1,6 +1,6 @@
 {
   "skill": "firemaking",
-  "writtenAt": "2026-12-15",
+  "writtenAt": "2026-12-16",
   "tracks": {
     "fast": [
       {
@@ -365,6 +365,22 @@
         "notes": "Same method; the Wiki gives no GP figure for the loot.",
         "estimated": false,
         "sourceUrl": "https://oldschool.runescape.wiki/w/Wintertodt/Strategies"
+      }
+    ],
+    "tick": [
+      {
+        "fromLevel": 1,
+        "toLevel": 30,
+        "method": "1-tick redwood or rosewood pyre logs",
+        "requirements": [
+          "Shades of Mort'ton"
+        ],
+        "xpPerHourLow": 92000,
+        "xpPerHourHigh": 92000,
+        "gpPerHour": null,
+        "notes": "Use sacred oil on the logs; check the pyre logs' trade volume before buying.",
+        "estimated": false,
+        "sourceUrl": "https://oldschool.runescape.wiki/w/Pay-to-play_Firemaking_training"
       }
     ]
   }

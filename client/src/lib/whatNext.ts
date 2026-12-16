@@ -48,6 +48,8 @@ export interface SkillPlanLike {
     fast: readonly StepLike[];
     afk: readonly StepLike[];
     profit: readonly StepLike[];
+    /** Tick-manipulation bands; may have gaps. */
+    tick?: readonly StepLike[];
   } | null;
   combatMethods: readonly CombatMethodLike[];
 }
@@ -197,9 +199,10 @@ export interface MethodOption {
   style: string | null;
   /**
    * Where it comes from: the guide band for the player's level, an earlier band of the same
-   * track, a band of the profit track, or a combat method.
+   * track, a band of the profit track, the tick-manipulation band for the level, or a combat
+   * method.
    */
-  source: 'current' | 'earlier' | 'profit' | 'combat';
+  source: 'current' | 'earlier' | 'profit' | 'tick' | 'combat';
   fromLevel: number;
   /** Last level of the guide band; null for combat methods. */
   toLevel: number | null;
@@ -225,7 +228,8 @@ export function rateOf(o: { xpPerHourLow: number | null; xpPerHourHigh: number |
 /**
  * The options a skill offers at a level in a mode.
  * - primary: the band of the guide's fast (active) or AFK track the level falls in, and the
- *   combat methods of the right attention. These compete on XP/hr.
+ *   combat methods of the right attention. These compete on XP/hr. With `tick` on, an active
+ *   session also lets the tick-manipulation band covering the level compete.
  * - fallbacks: earlier bands of that track, and for an active session the profit track. Only
  *   used when nothing primary is open: an earlier band's rate and notes are for lower levels.
  */
@@ -235,6 +239,7 @@ export function optionsAt(
   mode: Mode,
   player: Player,
   diaryIds: ReadonlySet<string>,
+  tick = false,
 ): { current: MethodOption | null; primary: MethodOption[]; fallbacks: MethodOption[] } {
   const bands = (track: readonly StepLike[] | undefined, name: string) =>
     [...(track ?? [])]
@@ -244,7 +249,7 @@ export function optionsAt(
         key: `${name}-${s.fromLevel}-${i}`,
         name: s.method,
         style: null,
-        source: name === 'profit' ? 'profit' : i === 0 ? 'current' : 'earlier',
+        source: name === 'profit' || name === 'tick' ? name : i === 0 ? 'current' : 'earlier',
         fromLevel: s.fromLevel,
         toLevel: s.toLevel,
         xpPerHourLow: s.xpPerHourLow ?? null,
@@ -259,6 +264,11 @@ export function optionsAt(
     mode === 'active' ? bands(plan.guide?.fast, 'fast') : bands(plan.guide?.afk, 'afk');
   // The profit track is hands-on too, so an active session can fall back to it.
   const profit = mode === 'active' ? bands(plan.guide?.profit, 'profit') : [];
+  // The tick track has gaps, so only a band that covers the level counts: never an earlier one.
+  const [tickBand = null] =
+    mode === 'active' && tick
+      ? bands(plan.guide?.tick, 'tick').filter((o) => level < o.toLevel!)
+      : [];
   const attention = mode === 'active' ? ACTIVE : AFK;
   const combat = plan.combatMethods
     .filter((m) => m.fromLevel <= level && attention.has(m.attention))
@@ -279,7 +289,7 @@ export function optionsAt(
     }));
   return {
     current,
-    primary: current ? [current, ...combat] : combat,
+    primary: [...(current ? [current] : []), ...(tickBand ? [tickBand] : []), ...combat],
     fallbacks: [...earlier, ...profit],
   };
 }
@@ -377,13 +387,14 @@ export function nextMilestone(
   quests: readonly QuestRow[],
   diaries: readonly DiaryRow[],
   makers: readonly MoneyMakerLike[],
+  tick = false,
 ): Milestone | null {
   let best: Milestone | null = null;
   const offer = (lvl: number, label: string) => {
     if (lvl <= level || lvl > MAX_LEVEL) return;
     if (!best || lvl < best.level) best = { level: lvl, label };
   };
-  for (const track of ['fast', 'afk'] as const) {
+  for (const track of tick ? (['fast', 'afk', 'tick'] as const) : (['fast', 'afk'] as const)) {
     for (const s of plan?.guide?.[track] ?? []) offer(s.fromLevel, s.method);
   }
   const onlyThisSkill = (
@@ -423,6 +434,8 @@ export function rankSkills(
     makers: readonly MoneyMakerLike[];
     /** Hours between two XP figures at max efficiency for a skill (Wise Old Man); null if unknown. */
     effortHours?: (skill: string, fromXp: number, toXp: number) => number | null;
+    /** Let tick-manipulation methods compete in an active session. */
+    tick?: boolean;
   },
 ): SkillRanking {
   const diaryIds = new Set(extra.diaries.map((d) => d.id));
@@ -442,7 +455,7 @@ export function rankSkills(
     const skill = { ...s, level: s.level };
     const plan = byId.get(s.id);
     const options = plan
-      ? optionsAt(plan, s.level, mode, player, diaryIds)
+      ? optionsAt(plan, s.level, mode, player, diaryIds, extra.tick)
       : { current: null, primary: [], fallbacks: [] };
     const { current } = options;
     if (current && !current.check.met) blocked.push({ skill, method: current });
@@ -457,7 +470,16 @@ export function rankSkills(
       rate != null && rate > 0 ? Math.max(0, xpForLevel(lvl) - xp) / rate : null;
     const milestone =
       strategy === 'milestone'
-        ? nextMilestone(s.id, s.level, plan, player, extra.quests, extra.diaries, extra.makers)
+        ? nextMilestone(
+            s.id,
+            s.level,
+            plan,
+            player,
+            extra.quests,
+            extra.diaries,
+            extra.makers,
+            mode === 'active' && extra.tick,
+          )
         : null;
     const hoursToGoal = hoursTo(target);
     const hoursToMilestone = milestone ? hoursTo(milestone.level) : null;
