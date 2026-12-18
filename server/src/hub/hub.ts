@@ -453,6 +453,10 @@ export const DATA_SOURCES: DataSource[] = [
   },
   { label: 'Wise Old Man (efficiency rates and XP history)', url: 'https://wiseoldman.net/' },
   {
+    label: 'Jagex Old School news feed (dated events on the Price jumps page)',
+    url: 'https://secure.runescape.com/m=news/archive?oldschool=1',
+  },
+  {
     label: 'Weird Gloop exchange API (Grand Exchange guide-price history)',
     url: 'https://api.weirdgloop.org/#/exchange',
   },

@@ -4,9 +4,14 @@ export class TtlCache<T> {
   private entries = new Map<string, { value: T; expires: number }>();
   private inflight = new Map<string, Promise<T>>();
 
+  /**
+   * @param maxEntries Keep at most this many values, dropping the oldest first. For caches
+   *   keyed by time (one entry per hour or day), which would otherwise grow forever.
+   */
   constructor(
     private ttlMs: number,
     private now: () => number = Date.now,
+    private maxEntries = Infinity,
   ) {}
 
   async get(key: string, load: () => Promise<T>): Promise<T> {
@@ -16,7 +21,13 @@ export class TtlCache<T> {
     if (pending) return pending;
     const p = load()
       .then((value) => {
+        this.entries.delete(key);
         this.entries.set(key, { value, expires: this.now() + this.ttlMs });
+        while (this.entries.size > this.maxEntries) {
+          const oldest = this.entries.keys().next().value;
+          if (oldest === undefined) break;
+          this.entries.delete(oldest);
+        }
         return value;
       })
       .finally(() => this.inflight.delete(key));

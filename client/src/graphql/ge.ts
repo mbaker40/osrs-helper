@@ -253,3 +253,98 @@ export const BotMarketHistoryQuery = graphql(`
     }
   }
 `);
+
+export const PriceJumpsQuery = graphql(`
+  query PriceJumps(
+    $window: JumpWindow
+    $direction: JumpDirection
+    $minChange: Float
+    $minDailyVolume: Int
+    $minPrice: Float
+  ) {
+    priceJumps(
+      window: $window
+      direction: $direction
+      minChange: $minChange
+      minDailyVolume: $minDailyVolume
+      minPrice: $minPrice
+    ) {
+      window
+      direction
+      buckets
+      bucketSeconds
+      recentStart
+      baselineFrom
+      baselineTo
+      total
+      newsAvailable
+      sourcesSyncedAt
+      rows {
+        itemId
+        name
+        members
+        limit
+        price
+        baselinePrice
+        change
+        current
+        latestHigh
+        latestLow
+        spread
+        dailyVolume
+        baselineDailyVolume
+        volumeRatio
+        startedAt
+        startedBefore
+        peakPrice
+        peakAt
+        kept
+        state
+        cause
+        signals
+        sparkline
+        sources {
+          kind
+          id
+          name
+          rarity
+          botted
+        }
+        sourceCount
+        sourceMove {
+          source {
+            kind
+            id
+            name
+          }
+          movers {
+            itemId
+            name
+            change
+          }
+          moved
+          traded
+        }
+        events {
+          ...JumpEventFields
+        }
+      }
+      events {
+        ...JumpEventFields
+      }
+      sources {
+        label
+        url
+      }
+    }
+  }
+
+  fragment JumpEventFields on JumpEvent {
+    kind
+    date
+    title
+    url
+    category
+    estimated
+  }
+`);

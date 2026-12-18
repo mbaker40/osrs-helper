@@ -57,6 +57,21 @@ type Query {
   botWatchHistory(itemIds: [Int!]!): [BotHistorySignals!]!
   "Researched ban waves (chart markers) and documented price moves after bans."
   botMarketHistory: BotMarketHistory!
+  """
+  Grand Exchange Price jumps: items whose price moved sharply against the week before, when the
+  move started, and readings of why (volume, spread, buy limit, botted sources, items moving
+  together, Jagex news and ban waves). Readings are hints, not proof.
+  """
+  priceJumps(
+    window: JumpWindow = DAY
+    direction: JumpDirection = UP
+    "Minimum move against the baseline week, as a fraction (0.1 is 10%)."
+    minChange: Float = 0.1
+    "Minimum units traded a day over the recent window."
+    minDailyVolume: Int = 50
+    "Minimum price over the recent window, in gp."
+    minPrice: Float = 100
+  ): PriceJumps!
   "NPCs and gathering activities whose name contains the query (two characters or more)."
   botWatchSearch(query: String!, limit: Int = 20): [BotWatchSourceRef!]!
   "When each snapshot was synced, and where the data comes from."
@@ -3567,4 +3582,175 @@ type GuidePricePoint {
   price: Float!
   "Units traded that day as Jagex reports it. Null before Jagex published volumes."
   volume: Float
+}
+
+"The recent window Price jumps compares with the seven days before it."
+enum JumpWindow {
+  "The last complete hour, on a 24-hour timeline."
+  HOUR
+  "The last 24 complete hours."
+  DAY
+  "The last seven complete UTC days, on a 14-day timeline."
+  WEEK
+}
+
+enum JumpDirection {
+  UP
+  DOWN
+}
+
+"The single most likely reading of a move. A hint, not proof."
+enum JumpCause {
+  "Up on rising volume: more buying than usual."
+  DEMAND_SURGE
+  "Up on falling volume: fewer sellers, as when bots supplying it are banned."
+  SUPPLY_CUT
+  "Down on rising volume: heavy selling."
+  DUMP
+  "Down on falling volume: buyers stepped away."
+  BUYERS_GONE
+  "Too few trades for volume to mean much: one player can move the price."
+  THIN_MARKET
+  "Volume about as usual: the market settled on a new price."
+  REPRICED
+}
+
+"Evidence about why a price moved."
+enum JumpSignal {
+  "Units a day are at least 1.5 times the baseline week's."
+  VOLUME_SURGE
+  "Units a day are at most two thirds of the baseline week's."
+  VOLUME_DRY
+  "The baseline week traded fewer a day than one player may buy in four hours (or under 25 without a limit)."
+  THIN_MARKET
+  "Instant buy is at least 5% above instant sell."
+  WIDE_SPREAD
+  "An hour (or day) in the window traded at twice its median price or more, or half or less: a few extreme offers."
+  SPIKY_TRADES
+  "An NPC or activity on the researched botted list gives it."
+  BOTTED_SOURCE
+  "At least two items from the same NPC or activity, and a quarter of its traded ones, moved the same way."
+  SOURCE_MOVE
+  "The move started within 14 days after a researched ban wave."
+  AFTER_BAN_WAVE
+  "The move started on the day of a Jagex Game Updates post or the day after."
+  AFTER_UPDATE
+}
+
+"Where the current price sits between the baseline and the peak."
+enum JumpState {
+  "At or past the peak bucket's price."
+  BUILDING
+  "Keeps at least 60% of the move."
+  HOLDING
+  "Has given back more than 40% of the move."
+  REVERTING
+}
+
+enum JumpEventKind {
+  GAME_UPDATE
+  NEWS
+  BAN_WAVE
+}
+
+"A dated event that may explain a move: a Jagex news post or a researched ban wave."
+type JumpEvent {
+  kind: JumpEventKind!
+  "YYYY-MM-DD."
+  date: String!
+  title: String!
+  url: String!
+  "Jagex's category for a news post; null for a ban wave."
+  category: String
+  "True when a ban wave rests on community reports rather than a Jagex statement."
+  estimated: Boolean!
+}
+
+type RelatedMover {
+  itemId: Int!
+  name: String!
+  change: Float!
+}
+
+"Other items from one NPC or activity that moved the same way."
+type SourceMove {
+  source: BotWatchSourceRef!
+  "Biggest move first, at most six."
+  movers: [RelatedMover!]!
+  "Items from the source that moved, this one included."
+  moved: Int!
+  "Items from the source that traded in both windows."
+  traded: Int!
+}
+
+type PriceJumpRow {
+  itemId: Int!
+  name: String!
+  members: Boolean!
+  "Grand Exchange buy limit per 4 hours."
+  limit: Int
+  "Median of the recent window's hourly (or daily) mid prices, in gp: a few extreme trades do not move it."
+  price: Float!
+  "Median of the baseline week's daily mid prices, in gp."
+  baselinePrice: Float!
+  "price / baselinePrice - 1."
+  change: Float!
+  "Mid of the latest 5-minute average, else of the latest instant prices, in gp."
+  current: Float
+  latestHigh: Float
+  latestLow: Float
+  "latestHigh / latestLow - 1."
+  spread: Float
+  "Units a day over the recent window."
+  dailyVolume: Float!
+  baselineDailyVolume: Float!
+  "dailyVolume / baselineDailyVolume. Null when the baseline did not trade."
+  volumeRatio: Float
+  "Start (unix seconds) of the bucket the move started in: the latest run past halfway to the recent price."
+  startedAt: Int
+  "True when the move was already under way at the start of the timeline."
+  startedBefore: Boolean!
+  "The most extreme bucket price since the move started, in gp."
+  peakPrice: Float
+  peakAt: Int
+  "Share of the move to the peak the current price keeps (1 is at the peak)."
+  kept: Float
+  state: JumpState
+  cause: JumpCause!
+  signals: [JumpSignal!]!
+  "Mid price per timeline bucket; null where it did not trade."
+  sparkline: [Float]!
+  "Up to three NPCs or activities that give it, botted ones first."
+  sources: [BotWatchSource!]!
+  sourceCount: Int!
+  sourceMove: SourceMove
+  "The dated events behind AFTER_UPDATE and AFTER_BAN_WAVE."
+  events: [JumpEvent!]!
+}
+
+type PriceJumps {
+  window: JumpWindow!
+  direction: JumpDirection!
+  minChange: Float!
+  minDailyVolume: Int!
+  minPrice: Float!
+  "Timeline bucket starts (unix seconds), oldest first; sparklines line up with them."
+  buckets: [Int!]!
+  "3600 for the hour and 24-hour windows, 86400 for the week."
+  bucketSeconds: Int!
+  "Start of the recent window (unix seconds)."
+  recentStart: Int!
+  "First and last day (YYYY-MM-DD, UTC) of the baseline week."
+  baselineFrom: String!
+  baselineTo: String!
+  "Items that matched; rows holds the 250 with the most gp traded a day, in that order."
+  total: Int!
+  rows: [PriceJumpRow!]!
+  "Jagex news from the last three weeks and researched ban waves from the last 90 days, newest first."
+  events: [JumpEvent!]!
+  "False when the Jagex news feed could not be read."
+  newsAvailable: Boolean!
+  "When the drops and skilling snapshots were synced. Null before sync:drops."
+  sourcesSyncedAt: String
+  sources: [DataSource!]!
 }
