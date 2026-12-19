@@ -2,6 +2,7 @@ import type { SnapshotLoaders } from './hub/hub.js';
 import { SailingWikiSource } from './skills/sailing/index.js';
 import { ExchangeHistorySource } from './sources/exchange.js';
 import { HiscoresSource } from './sources/hiscores.js';
+import { NewsSource } from './sources/news.js';
 import type { Fetch } from './sources/http.js';
 import { PricesSource } from './sources/prices.js';
 import { WomSource } from './sources/wom.js';
@@ -11,6 +12,7 @@ export interface Sources {
   prices: PricesSource;
   exchange: ExchangeHistorySource;
   wom: WomSource;
+  news: NewsSource;
   sailingWiki: SailingWikiSource;
 }
 
@@ -27,6 +29,7 @@ export function createSources(fetchImpl: Fetch = fetch): Sources {
     prices: new PricesSource(fetchImpl),
     exchange: new ExchangeHistorySource(fetchImpl),
     wom: new WomSource(fetchImpl),
+    news: new NewsSource(fetchImpl),
     sailingWiki: new SailingWikiSource(fetchImpl),
   };
 }

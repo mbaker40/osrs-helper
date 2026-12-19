@@ -10,6 +10,7 @@ import {
 } from './hub/hub.js';
 import { BOT_WATCH_DATA_INFO, botWatch, botWatchSource, searchSources } from './ge/botWatch.js';
 import { botWatchHistory } from './ge/history.js';
+import { PRICE_JUMPS_DATA_INFO, priceJumps } from './ge/priceJumps.js';
 import { buildPlanner } from './hub/planner.js';
 import { GEAR_DATA_INFO, gearFor } from './hub/gear.js';
 import { gpPerXp, moneyMakerGpPerHour, netCost } from './hub/pricing.js';
@@ -94,6 +95,19 @@ export const resolvers: Resolvers = {
         patterns: h?.patterns ?? [],
       };
     },
+    priceJumps: (_p, { window, direction, minChange, minDailyVolume, minPrice }, ctx) =>
+      priceJumps(
+        {
+          window: window ?? 'DAY',
+          direction: direction ?? 'UP',
+          minChange: Math.max(0, minChange ?? 0.1),
+          minDailyVolume: Math.max(0, minDailyVolume ?? 50),
+          minPrice: Math.max(0, minPrice ?? 100),
+        },
+        ctx.snapshots,
+        ctx.sources.prices,
+        ctx.sources.news,
+      ),
     botWatchSearch: (_p, { query, limit }, ctx) => searchSources(query, limit ?? 20, ctx.snapshots),
     dataInfo: async (_p, _a, ctx) => ({
       // Loader order: per-skill actions in skill-tab order, then the shared snapshots.
@@ -128,6 +142,7 @@ export const resolvers: Resolvers = {
         ...THIEVING_DATA_INFO.notes,
         ...FARMING_DATA_INFO.notes,
         ...BOT_WATCH_DATA_INFO.notes,
+        ...PRICE_JUMPS_DATA_INFO.notes,
       ],
     }),
     sailingPlan: (_p, { input }, ctx) => sailingPlan(input, ctx.sources.sailingWiki),

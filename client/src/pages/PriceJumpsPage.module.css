@@ -1,0 +1,130 @@
+/* Price jumps. Signal, change and list styles come from BotWatchPage.module.css. */
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tag[data-tone='success'] {
+  color: var(--color-success-emphasis);
+}
+.tag[data-tone='danger'] {
+  color: var(--color-danger-emphasis);
+}
+.tag[data-tone='info'] {
+  color: var(--color-info-emphasis);
+}
+.tag[data-tone='warning'] {
+  color: var(--color-warning-emphasis);
+}
+.tag[data-tone='muted'] {
+  color: var(--color-text-muted);
+}
+
+/* The swatch beside a cause name in the chart legend: the name carries the meaning. */
+.swatch {
+  display: inline-block;
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: var(--radius-2);
+  background: currentColor;
+}
+
+.signals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-8);
+  margin-top: var(--space-2);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+
+.itemCell {
+  display: grid;
+  gap: var(--space-2);
+}
+.itemMeta {
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+
+.spark {
+  display: block;
+  overflow: visible;
+}
+.sparkLine {
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+.spark[data-direction='up'] .sparkLine {
+  stroke: var(--color-success-emphasis);
+}
+.spark[data-direction='down'] .sparkLine {
+  stroke: var(--color-danger-emphasis);
+}
+.sparkBase {
+  stroke: var(--color-text-muted);
+  stroke-width: 1;
+  stroke-dasharray: 2 2;
+}
+.sparkOnset {
+  stroke: var(--color-accent);
+  stroke-width: 1;
+}
+.noLine {
+  font-size: var(--type-small-size);
+  color: var(--color-text-muted);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-16);
+  margin: 0 0 var(--space-8);
+  padding: 0;
+  list-style: none;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+}
+.legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.events {
+  display: grid;
+  gap: var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.events li {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: var(--space-8);
+  align-items: baseline;
+}
+.eventDate {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+  font-size: var(--type-small-size);
+}
+
+.groupItems {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-12);
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+}

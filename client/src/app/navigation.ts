@@ -41,7 +41,12 @@ export const GE_SECTION: NavSection = {
       to: '/ge',
       label: 'Item prices',
       keywords: ['ge', 'grand exchange', 'market'],
-      exclude: ['/ge/bot-watch'],
+      exclude: ['/ge/bot-watch', '/ge/jumps'],
+    },
+    {
+      to: '/ge/jumps',
+      label: 'Price jumps',
+      keywords: ['spikes', 'rising', 'crash', 'flipping', 'movers', 'why', 'news', 'ban wave'],
     },
     {
       to: '/ge/bot-watch',

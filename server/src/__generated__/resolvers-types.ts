@@ -2104,6 +2104,83 @@ export type ItemQty = {
   quantity: Scalars['Float']['output'];
 };
 
+/** The single most likely reading of a move. A hint, not proof. */
+export type JumpCause =
+  /** Down on falling volume: buyers stepped away. */
+  | 'BUYERS_GONE'
+  /** Up on rising volume: more buying than usual. */
+  | 'DEMAND_SURGE'
+  /** Down on rising volume: heavy selling. */
+  | 'DUMP'
+  /** Volume about as usual: the market settled on a new price. */
+  | 'REPRICED'
+  /** Up on falling volume: fewer sellers, as when bots supplying it are banned. */
+  | 'SUPPLY_CUT'
+  /** Too few trades for volume to mean much: one player can move the price. */
+  | 'THIN_MARKET';
+
+export type JumpDirection =
+  | 'DOWN'
+  | 'UP';
+
+/** A dated event that may explain a move: a Jagex news post or a researched ban wave. */
+export type JumpEvent = {
+  __typename?: 'JumpEvent';
+  /** Jagex's category for a news post; null for a ban wave. */
+  category?: Maybe<Scalars['String']['output']>;
+  /** YYYY-MM-DD. */
+  date: Scalars['String']['output'];
+  /** True when a ban wave rests on community reports rather than a Jagex statement. */
+  estimated: Scalars['Boolean']['output'];
+  kind: JumpEventKind;
+  title: Scalars['String']['output'];
+  url: Scalars['String']['output'];
+};
+
+export type JumpEventKind =
+  | 'BAN_WAVE'
+  | 'GAME_UPDATE'
+  | 'NEWS';
+
+/** Evidence about why a price moved. */
+export type JumpSignal =
+  /** The move started within 14 days after a researched ban wave. */
+  | 'AFTER_BAN_WAVE'
+  /** The move started on the day of a Jagex Game Updates post or the day after. */
+  | 'AFTER_UPDATE'
+  /** An NPC or activity on the researched botted list gives it. */
+  | 'BOTTED_SOURCE'
+  /** At least two items from the same NPC or activity, and a quarter of its traded ones, moved the same way. */
+  | 'SOURCE_MOVE'
+  /** An hour (or day) in the window traded at twice its median price or more, or half or less: a few extreme offers. */
+  | 'SPIKY_TRADES'
+  /** The baseline week traded fewer a day than one player may buy in four hours (or under 25 without a limit). */
+  | 'THIN_MARKET'
+  /** Units a day are at most two thirds of the baseline week's. */
+  | 'VOLUME_DRY'
+  /** Units a day are at least 1.5 times the baseline week's. */
+  | 'VOLUME_SURGE'
+  /** Instant buy is at least 5% above instant sell. */
+  | 'WIDE_SPREAD';
+
+/** Where the current price sits between the baseline and the peak. */
+export type JumpState =
+  /** At or past the peak bucket's price. */
+  | 'BUILDING'
+  /** Keeps at least 60% of the move. */
+  | 'HOLDING'
+  /** Has given back more than 40% of the move. */
+  | 'REVERTING';
+
+/** The recent window Price jumps compares with the seven days before it. */
+export type JumpWindow =
+  /** The last 24 complete hours. */
+  | 'DAY'
+  /** The last complete hour, on a 24-hour timeline. */
+  | 'HOUR'
+  /** The last seven complete UTC days, on a 14-day timeline. */
+  | 'WEEK';
+
 export type LevelReq = {
   __typename?: 'LevelReq';
   level: Scalars['Int']['output'];
@@ -2427,6 +2504,80 @@ export type PriceAverage = {
   lowVolume?: Maybe<Scalars['Float']['output']>;
 };
 
+export type PriceJumpRow = {
+  __typename?: 'PriceJumpRow';
+  baselineDailyVolume: Scalars['Float']['output'];
+  /** Median of the baseline week's daily mid prices, in gp. */
+  baselinePrice: Scalars['Float']['output'];
+  cause: JumpCause;
+  /** price / baselinePrice - 1. */
+  change: Scalars['Float']['output'];
+  /** Mid of the latest 5-minute average, else of the latest instant prices, in gp. */
+  current?: Maybe<Scalars['Float']['output']>;
+  /** Units a day over the recent window. */
+  dailyVolume: Scalars['Float']['output'];
+  /** The dated events behind AFTER_UPDATE and AFTER_BAN_WAVE. */
+  events: Array<JumpEvent>;
+  itemId: Scalars['Int']['output'];
+  /** Share of the move to the peak the current price keeps (1 is at the peak). */
+  kept?: Maybe<Scalars['Float']['output']>;
+  latestHigh?: Maybe<Scalars['Float']['output']>;
+  latestLow?: Maybe<Scalars['Float']['output']>;
+  /** Grand Exchange buy limit per 4 hours. */
+  limit?: Maybe<Scalars['Int']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  peakAt?: Maybe<Scalars['Int']['output']>;
+  /** The most extreme bucket price since the move started, in gp. */
+  peakPrice?: Maybe<Scalars['Float']['output']>;
+  /** Median of the recent window's hourly (or daily) mid prices, in gp: a few extreme trades do not move it. */
+  price: Scalars['Float']['output'];
+  signals: Array<JumpSignal>;
+  sourceCount: Scalars['Int']['output'];
+  sourceMove?: Maybe<SourceMove>;
+  /** Up to three NPCs or activities that give it, botted ones first. */
+  sources: Array<BotWatchSource>;
+  /** Mid price per timeline bucket; null where it did not trade. */
+  sparkline: Array<Maybe<Scalars['Float']['output']>>;
+  /** latestHigh / latestLow - 1. */
+  spread?: Maybe<Scalars['Float']['output']>;
+  /** Start (unix seconds) of the bucket the move started in: the latest run past halfway to the recent price. */
+  startedAt?: Maybe<Scalars['Int']['output']>;
+  /** True when the move was already under way at the start of the timeline. */
+  startedBefore: Scalars['Boolean']['output'];
+  state?: Maybe<JumpState>;
+  /** dailyVolume / baselineDailyVolume. Null when the baseline did not trade. */
+  volumeRatio?: Maybe<Scalars['Float']['output']>;
+};
+
+export type PriceJumps = {
+  __typename?: 'PriceJumps';
+  /** First and last day (YYYY-MM-DD, UTC) of the baseline week. */
+  baselineFrom: Scalars['String']['output'];
+  baselineTo: Scalars['String']['output'];
+  /** 3600 for the hour and 24-hour windows, 86400 for the week. */
+  bucketSeconds: Scalars['Int']['output'];
+  /** Timeline bucket starts (unix seconds), oldest first; sparklines line up with them. */
+  buckets: Array<Scalars['Int']['output']>;
+  direction: JumpDirection;
+  /** Jagex news from the last three weeks and researched ban waves from the last 90 days, newest first. */
+  events: Array<JumpEvent>;
+  minChange: Scalars['Float']['output'];
+  minDailyVolume: Scalars['Int']['output'];
+  minPrice: Scalars['Float']['output'];
+  /** False when the Jagex news feed could not be read. */
+  newsAvailable: Scalars['Boolean']['output'];
+  /** Start of the recent window (unix seconds). */
+  recentStart: Scalars['Int']['output'];
+  rows: Array<PriceJumpRow>;
+  sources: Array<DataSource>;
+  /** When the drops and skilling snapshots were synced. Null before sync:drops. */
+  sourcesSyncedAt?: Maybe<Scalars['String']['output']>;
+  /** Items that matched; rows holds the 250 with the most gp traded a day, in that order. */
+  total: Scalars['Int']['output'];
+  window: JumpWindow;
+};
+
 export type PricePoint = {
   __typename?: 'PricePoint';
   avgHigh?: Maybe<Scalars['Float']['output']>;
@@ -2506,6 +2657,12 @@ export type Query = {
   planner: Planner;
   /** Prayer unique tabs: bones and altars, prayers, and ensouled heads. */
   prayerHub: PrayerHub;
+  /**
+   * Grand Exchange Price jumps: items whose price moved sharply against the week before, when the
+   * move started, and readings of why (volume, spread, buy limit, botted sources, items moving
+   * together, Jagex news and ban waves). Readings are hints, not proof.
+   */
+  priceJumps: PriceJumps;
   /** Latest prices for the given item names. */
   prices: Array<ItemPrice>;
   /** Every quest with skill and quest requirements and XP rewards. */
@@ -2674,6 +2831,22 @@ export type QueryItemSearchArgs = {
 export type QueryItemSeriesArgs = {
   id: Scalars['Int']['input'];
   lookback?: InputMaybe<Lookback>;
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryPriceJumpsArgs = {
+  direction?: InputMaybe<JumpDirection>;
+  minChange?: InputMaybe<Scalars['Float']['input']>;
+  minDailyVolume?: InputMaybe<Scalars['Int']['input']>;
+  minPrice?: InputMaybe<Scalars['Float']['input']>;
+  window?: InputMaybe<JumpWindow>;
 };
 
 
@@ -2868,6 +3041,13 @@ export type RateMethod = {
   rate: Scalars['Float']['output'];
   startLevel: Scalars['Int']['output'];
   startXp: Scalars['Float']['output'];
+};
+
+export type RelatedMover = {
+  __typename?: 'RelatedMover';
+  change: Scalars['Float']['output'];
+  itemId: Scalars['Int']['output'];
+  name: Scalars['String']['output'];
 };
 
 export type RiftReward = {
@@ -3541,6 +3721,18 @@ export type SnapshotInfo = {
 export type SourceKind =
   | 'ACTIVITY'
   | 'NPC';
+
+/** Other items from one NPC or activity that moved the same way. */
+export type SourceMove = {
+  __typename?: 'SourceMove';
+  /** Items from the source that moved, this one included. */
+  moved: Scalars['Int']['output'];
+  /** Biggest move first, at most six. */
+  movers: Array<RelatedMover>;
+  source: BotWatchSourceRef;
+  /** Items from the source that traded in both windows. */
+  traded: Scalars['Int']['output'];
+};
 
 /** Dragon battleaxe special: flat + floor(sum of floor(level × drainPercent / 100) × sharePercent / 100). */
 export type StrengthBattleaxe = {
@@ -4265,6 +4457,13 @@ export type ResolversTypes = ResolversObject<{
   Item: ResolverTypeWrapper<Item>;
   ItemPrice: ResolverTypeWrapper<ItemPrice>;
   ItemQty: ResolverTypeWrapper<ItemQty>;
+  JumpCause: JumpCause;
+  JumpDirection: JumpDirection;
+  JumpEvent: ResolverTypeWrapper<JumpEvent>;
+  JumpEventKind: JumpEventKind;
+  JumpSignal: JumpSignal;
+  JumpState: JumpState;
+  JumpWindow: JumpWindow;
   LevelReq: ResolverTypeWrapper<LevelReq>;
   Lookback: Lookback;
   MagicAlchemy: ResolverTypeWrapper<MagicAlchemy>;
@@ -4292,6 +4491,8 @@ export type ResolversTypes = ResolversObject<{
   PrayerRemainsMethod: ResolverTypeWrapper<RemainsXpModel>;
   PrayerUnlock: ResolverTypeWrapper<PrayerUnlock>;
   PriceAverage: ResolverTypeWrapper<PriceAverage>;
+  PriceJumpRow: ResolverTypeWrapper<PriceJumpRow>;
+  PriceJumps: ResolverTypeWrapper<PriceJumps>;
   PricePoint: ResolverTypeWrapper<PricePoint>;
   Query: ResolverTypeWrapper<Record<PropertyKey, never>>;
   QuestInfo: ResolverTypeWrapper<QuestInfo>;
@@ -4307,6 +4508,7 @@ export type ResolversTypes = ResolversObject<{
   RangedWeapon: ResolverTypeWrapper<RangedWeapon>;
   RangedWeaponType: RangedWeaponType;
   RateMethod: ResolverTypeWrapper<RateMethod>;
+  RelatedMover: ResolverTypeWrapper<RelatedMover>;
   RiftReward: ResolverTypeWrapper<RiftReward>;
   RiftSection: ResolverTypeWrapper<RiftSection>;
   RumourCreature: ResolverTypeWrapper<RumourCreature>;
@@ -4366,6 +4568,7 @@ export type ResolversTypes = ResolversObject<{
   SmithingSmithables: ResolverTypeWrapper<SmithingSmithables>;
   SnapshotInfo: ResolverTypeWrapper<SnapshotInfo>;
   SourceKind: SourceKind;
+  SourceMove: ResolverTypeWrapper<SourceMove>;
   StrengthBattleaxe: ResolverTypeWrapper<StrengthBattleaxe>;
   StrengthBoost: ResolverTypeWrapper<StrengthBoost>;
   StrengthEffect: ResolverTypeWrapper<StrengthEffect>;
@@ -4566,6 +4769,7 @@ export type ResolversParentTypes = ResolversObject<{
   Item: Item;
   ItemPrice: ItemPrice;
   ItemQty: ItemQty;
+  JumpEvent: JumpEvent;
   LevelReq: LevelReq;
   MagicAlchemy: MagicAlchemy;
   MagicAlchemyItem: MagicAlchemyItem;
@@ -4592,6 +4796,8 @@ export type ResolversParentTypes = ResolversObject<{
   PrayerRemainsMethod: RemainsXpModel;
   PrayerUnlock: PrayerUnlock;
   PriceAverage: PriceAverage;
+  PriceJumpRow: PriceJumpRow;
+  PriceJumps: PriceJumps;
   PricePoint: PricePoint;
   Query: Record<PropertyKey, never>;
   QuestInfo: QuestInfo;
@@ -4605,6 +4811,7 @@ export type ResolversParentTypes = ResolversObject<{
   RangedSkillReq: RangedSkillReq;
   RangedWeapon: RangedWeapon;
   RateMethod: RateMethod;
+  RelatedMover: RelatedMover;
   RiftReward: RiftReward;
   RiftSection: RiftSection;
   RumourCreature: RumourCreature;
@@ -4658,6 +4865,7 @@ export type ResolversParentTypes = ResolversObject<{
   SmithingRange: SmithingRange;
   SmithingSmithables: SmithingSmithables;
   SnapshotInfo: SnapshotInfo;
+  SourceMove: SourceMove;
   StrengthBattleaxe: StrengthBattleaxe;
   StrengthBoost: StrengthBoost;
   StrengthEffect: StrengthEffect;
@@ -6112,6 +6320,15 @@ export type ItemQtyResolvers<ContextType = Context, ParentType extends Resolvers
   quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
+export type JumpEventResolvers<ContextType = Context, ParentType extends ResolversParentTypes['JumpEvent'] = ResolversParentTypes['JumpEvent']> = ResolversObject<{
+  category?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  date?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  estimated?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  kind?: Resolver<ResolversTypes['JumpEventKind'], ParentType, ContextType>;
+  title?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  url?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type LevelReqResolvers<ContextType = Context, ParentType extends ResolversParentTypes['LevelReq'] = ResolversParentTypes['LevelReq']> = ResolversObject<{
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   skill?: Resolver<ResolversTypes['ID'], ParentType, ContextType>;
@@ -6344,6 +6561,55 @@ export type PriceAverageResolvers<ContextType = Context, ParentType extends Reso
   lowVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
 }>;
 
+export type PriceJumpRowResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PriceJumpRow'] = ResolversParentTypes['PriceJumpRow']> = ResolversObject<{
+  baselineDailyVolume?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  baselinePrice?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  cause?: Resolver<ResolversTypes['JumpCause'], ParentType, ContextType>;
+  change?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  current?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  dailyVolume?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  events?: Resolver<Array<ResolversTypes['JumpEvent']>, ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  kept?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  latestHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  latestLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  limit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  peakAt?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  peakPrice?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  price?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  signals?: Resolver<Array<ResolversTypes['JumpSignal']>, ParentType, ContextType>;
+  sourceCount?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sourceMove?: Resolver<Maybe<ResolversTypes['SourceMove']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['BotWatchSource']>, ParentType, ContextType>;
+  sparkline?: Resolver<Array<Maybe<ResolversTypes['Float']>>, ParentType, ContextType>;
+  spread?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  startedAt?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  startedBefore?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  state?: Resolver<Maybe<ResolversTypes['JumpState']>, ParentType, ContextType>;
+  volumeRatio?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
+export type PriceJumpsResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PriceJumps'] = ResolversParentTypes['PriceJumps']> = ResolversObject<{
+  baselineFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  baselineTo?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  bucketSeconds?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  buckets?: Resolver<Array<ResolversTypes['Int']>, ParentType, ContextType>;
+  direction?: Resolver<ResolversTypes['JumpDirection'], ParentType, ContextType>;
+  events?: Resolver<Array<ResolversTypes['JumpEvent']>, ParentType, ContextType>;
+  minChange?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  minDailyVolume?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  minPrice?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  newsAvailable?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  recentStart?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rows?: Resolver<Array<ResolversTypes['PriceJumpRow']>, ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  sourcesSyncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  total?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  window?: Resolver<ResolversTypes['JumpWindow'], ParentType, ContextType>;
+}>;
+
 export type PricePointResolvers<ContextType = Context, ParentType extends ResolversParentTypes['PricePoint'] = ResolversParentTypes['PricePoint']> = ResolversObject<{
   avgHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   avgLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
@@ -6381,6 +6647,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   magicHub?: Resolver<ResolversTypes['MagicHub'], ParentType, ContextType>;
   planner?: Resolver<ResolversTypes['Planner'], ParentType, ContextType>;
   prayerHub?: Resolver<ResolversTypes['PrayerHub'], ParentType, ContextType>;
+  priceJumps?: Resolver<ResolversTypes['PriceJumps'], ParentType, ContextType, RequireFields<QueryPriceJumpsArgs, 'direction' | 'minChange' | 'minDailyVolume' | 'minPrice' | 'window'>>;
   prices?: Resolver<Array<ResolversTypes['ItemPrice']>, ParentType, ContextType, RequireFields<QueryPricesArgs, 'itemNames'>>;
   quests?: Resolver<Array<ResolversTypes['QuestInfo']>, ParentType, ContextType>;
   rangedHub?: Resolver<ResolversTypes['RangedHub'], ParentType, ContextType>;
@@ -6491,6 +6758,12 @@ export type RateMethodResolvers<ContextType = Context, ParentType extends Resolv
   rate?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
   startLevel?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   startXp?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type RelatedMoverResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RelatedMover'] = ResolversParentTypes['RelatedMover']> = ResolversObject<{
+  change?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
 export type RiftRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['RiftReward'] = ResolversParentTypes['RiftReward']> = ResolversObject<{
@@ -6949,6 +7222,13 @@ export type SnapshotInfoResolvers<ContextType = Context, ParentType extends Reso
   name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
   rows?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   syncedAt?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
+export type SourceMoveResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SourceMove'] = ResolversParentTypes['SourceMove']> = ResolversObject<{
+  moved?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  movers?: Resolver<Array<ResolversTypes['RelatedMover']>, ParentType, ContextType>;
+  source?: Resolver<ResolversTypes['BotWatchSourceRef'], ParentType, ContextType>;
+  traded?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
 export type StrengthBattleaxeResolvers<ContextType = Context, ParentType extends ResolversParentTypes['StrengthBattleaxe'] = ResolversParentTypes['StrengthBattleaxe']> = ResolversObject<{
@@ -7441,6 +7721,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Item?: ItemResolvers<ContextType>;
   ItemPrice?: ItemPriceResolvers<ContextType>;
   ItemQty?: ItemQtyResolvers<ContextType>;
+  JumpEvent?: JumpEventResolvers<ContextType>;
   LevelReq?: LevelReqResolvers<ContextType>;
   MagicAlchemy?: MagicAlchemyResolvers<ContextType>;
   MagicAlchemyItem?: MagicAlchemyItemResolvers<ContextType>;
@@ -7467,6 +7748,8 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   PrayerRemainsMethod?: PrayerRemainsMethodResolvers<ContextType>;
   PrayerUnlock?: PrayerUnlockResolvers<ContextType>;
   PriceAverage?: PriceAverageResolvers<ContextType>;
+  PriceJumpRow?: PriceJumpRowResolvers<ContextType>;
+  PriceJumps?: PriceJumpsResolvers<ContextType>;
   PricePoint?: PricePointResolvers<ContextType>;
   Query?: QueryResolvers<ContextType>;
   QuestInfo?: QuestInfoResolvers<ContextType>;
@@ -7480,6 +7763,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   RangedSkillReq?: RangedSkillReqResolvers<ContextType>;
   RangedWeapon?: RangedWeaponResolvers<ContextType>;
   RateMethod?: RateMethodResolvers<ContextType>;
+  RelatedMover?: RelatedMoverResolvers<ContextType>;
   RiftReward?: RiftRewardResolvers<ContextType>;
   RiftSection?: RiftSectionResolvers<ContextType>;
   RumourCreature?: RumourCreatureResolvers<ContextType>;
@@ -7532,6 +7816,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   SmithingRange?: SmithingRangeResolvers<ContextType>;
   SmithingSmithables?: SmithingSmithablesResolvers<ContextType>;
   SnapshotInfo?: SnapshotInfoResolvers<ContextType>;
+  SourceMove?: SourceMoveResolvers<ContextType>;
   StrengthBattleaxe?: StrengthBattleaxeResolvers<ContextType>;
   StrengthBoost?: StrengthBoostResolvers<ContextType>;
   StrengthEffect?: StrengthEffectResolvers<ContextType>;

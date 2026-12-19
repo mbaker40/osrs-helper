@@ -473,7 +473,7 @@ const sourceOrder = (catalog: Catalog) => (a: Supply, b: Supply) =>
   (b.chance ?? -1) - (a.chance ?? -1) ||
   (a.source < b.source ? -1 : a.source > b.source ? 1 : 0);
 
-function sourceModel(catalog: Catalog, s: Supply): BotWatchSourceModel {
+export function sourceModel(catalog: Catalog, s: Supply): BotWatchSourceModel {
   const src = catalog.sources.get(s.source);
   const ref = src
     ? sourceRef(src)
@@ -564,7 +564,11 @@ export function evidenceModels(
 const isoDay = (unix: number) => new Date(unix * 1000).toISOString().slice(0, 10);
 
 /** Runs `fn` over `items` with at most `limit` calls in flight. */
-async function mapLimited<T, R>(items: T[], limit: number, fn: (t: T) => Promise<R>): Promise<R[]> {
+export async function mapLimited<T, R>(
+  items: T[],
+  limit: number,
+  fn: (t: T) => Promise<R>,
+): Promise<R[]> {
   const out: R[] = new Array(items.length);
   let next = 0;
   const worker = async () => {

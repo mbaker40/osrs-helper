@@ -53,6 +53,7 @@ export interface MarketItem {
 }
 
 export const DAY_SECONDS = 86_400;
+export const HOUR_SECONDS = 3_600;
 
 export type Lookback = 'SIX_HOURS' | 'DAY' | 'WEEK' | 'MONTH' | 'YEAR';
 export type Window = '5m' | '1h';
@@ -189,7 +190,9 @@ export class PricesSource {
   private timeseries = new TtlCache<PricePoint[]>(5 * 60_000);
   /** A year of daily points changes once a day; long-run signals read many of them. */
   private yearly = new TtlCache<PricePoint[]>(6 * 60 * 60_000);
-  private days = new TtlCache<Map<number, PriceAverage>>(30 * DAY_SECONDS * 1000);
+  private days = new TtlCache<Map<number, PriceAverage>>(30 * DAY_SECONDS * 1000, Date.now, 64);
+  /** An hour that has ended never changes; two days of them cover every Price jumps window. */
+  private hours = new TtlCache<Map<number, PriceAverage>>(2 * DAY_SECONDS * 1000, Date.now, 60);
 
   constructor(private fetchImpl: Fetch = fetch) {}
 
@@ -262,6 +265,33 @@ export class PricesSource {
     return this.averages.get(window, async () =>
       parseAverages(await getJson(this.fetchImpl, `${PRICES_API}/${window}`)),
     );
+  }
+
+  /** Every item's latest instant prices, by id. Throws when the API is down. */
+  async latestAll(): Promise<Map<number, LatestEntry>> {
+    return this.getLatest();
+  }
+
+  /** Every item's latest 5-minute or 1-hour average. Throws when the API is down. */
+  async averagesAll(window: Window): Promise<Map<number, PriceAverage>> {
+    return this.getAverages(window);
+  }
+
+  /**
+   * Every item's average over the hour starting at `hourStart` (unix seconds, a multiple of
+   * 3600). Throws when the API is down or has nothing for that hour yet, so an hour that is not
+   * published is fetched again next time rather than cached empty.
+   */
+  async hourly(hourStart: number): Promise<Map<number, PriceAverage>> {
+    if (!Number.isInteger(hourStart) || hourStart % HOUR_SECONDS !== 0)
+      throw new Error(`hourly(): ${hourStart} is not the start of an hour`);
+    return this.hours.get(String(hourStart), async () => {
+      const out = parseAverages(
+        await getJson(this.fetchImpl, `${PRICES_API}/1h?timestamp=${hourStart}`),
+      );
+      if (!out.size) throw new Error(`No hourly prices for ${hourStart} yet`);
+      return out;
+    });
   }
 
   /** The 5-minute or 1-hour average for one item. Null when it did not trade or the API is down. */
