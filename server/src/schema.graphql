@@ -72,6 +72,19 @@ type Query {
     "Minimum price over the recent window, in gp."
     minPrice: Float = 100
   ): PriceJumps!
+  """
+  Grand Exchange Watchlist: liquid items with reasons their price could move next (place in a
+  three-year range, moves building or fading, volume against a typical day, related items from
+  recipes, seasonal windows, botted sources). The score is tailwinds minus headwinds, one each:
+  a list to look into, not a forecast.
+  """
+  watchlist(
+    view: WatchView = TAILWINDS
+    "Minimum units traded a day this week."
+    minDailyVolume: Int = 500
+    "Minimum price, in gp."
+    minPrice: Float = 100
+  ): Watchlist!
   "NPCs and gathering activities whose name contains the query (two characters or more)."
   botWatchSearch(query: String!, limit: Int = 20): [BotWatchSourceRef!]!
   "When each snapshot was synced, and where the data comes from."
@@ -3752,5 +3765,121 @@ type PriceJumps {
   newsAvailable: Boolean!
   "When the drops and skilling snapshots were synced. Null before sync:drops."
   sourcesSyncedAt: String
+  sources: [DataSource!]!
+}
+
+"Which Watchlist rows: more tailwinds than headwinds, or the reverse."
+enum WatchView {
+  TAILWINDS
+  HEADWINDS
+}
+
+"One reason on the Watchlist. Tailwinds count +1, headwinds -1."
+enum WatchReason {
+  "Tailwind: at or below the 15th percentile of the last three years, after the whole market's drift is taken out."
+  LOW_IN_RANGE
+  "Tailwind: up at least 5% on the day or week, and still near its high."
+  RISING
+  "Tailwind: this week's volume is at most half a typical day while the price holds or rises."
+  SUPPLY_GONE
+  "Tailwind: items it is made from, made into or made alongside rose 10% or more this week; it has not."
+  RELATED_RISING
+  "Tailwind: in almost every recent year it beat the market over the coming weeks."
+  SEASONAL_TAILWIND
+  "Tailwind: a source on the researched botted lists, the price falling and in the lowest quarter of its range. A ban wave would cut supply."
+  BOTTED_DIP
+  "Headwind: at or above the 90th percentile of the last three years, after the market's drift."
+  HIGH_IN_RANGE
+  "Headwind: down at least 5% on the day or week, and still near its low."
+  FALLING
+  "Headwind: up 20% or more in a day, or 30% in a week: buying now is chasing."
+  ALREADY_JUMPED
+  "Headwind: rose at least 5% but has given most of it back."
+  FADING
+  "Headwind: this week's volume is at least twice a typical day while the price falls."
+  VOLUME_GLUT
+  "Headwind: related items fell 10% or more this week; it has not."
+  RELATED_FALLING
+  "Headwind: in almost every recent year it trailed the market over the coming weeks."
+  SEASONAL_HEADWIND
+}
+
+"One year of a seasonal window."
+type SeasonYear {
+  year: Int!
+  "Log move against the market's median move (0.1 is about 10%)."
+  excess: Float!
+}
+
+"A calendar window in which an item moved the same way against the market in almost every recent year."
+type SeasonalWindow {
+  "First day of the window, MM-DD."
+  start: String!
+  "Mean log move against the market (0.1 is about 10%)."
+  meanExcess: Float!
+  "Years it moved the same way as meanExcess."
+  agreeing: Int!
+  years: Int!
+  perYear: [SeasonYear!]!
+}
+
+type WatchRow {
+  itemId: Int!
+  name: String!
+  members: Boolean!
+  limit: Int
+  "Latest mid price, in gp."
+  price: Float!
+  "This week's median daily price against the week before."
+  weekChange: Float!
+  "The last 24 hours against the week before. Null without hourly data."
+  dayChange: Float
+  "Units traded a day this week."
+  dailyVolume: Float!
+  "Median units traded a day over the year to the history sync."
+  normalDailyVolume: Float
+  "dailyVolume / normalDailyVolume."
+  volumeVsNormal: Float
+  "0 (three-year low) to 1 (three-year high), in gp. Null under two years of history."
+  rangePosition: Float
+  "The same once the whole market's drift is taken out. The reasons use this one."
+  relativePosition: Float
+  rangeLow: Float
+  rangeHigh: Float
+  latestHigh: Float
+  latestLow: Float
+  spread: Float
+  "Tailwinds minus headwinds."
+  score: Int!
+  reasons: [WatchReason!]!
+  "Linked items that moved 10% or more this week, biggest move first."
+  related: [RelatedMover!]!
+  "The seasonal window starting within a week of today, if any."
+  season: SeasonalWindow
+  "Daily median prices over the last two weeks, oldest first."
+  sparkline: [Float]!
+  "The week before last, in gp."
+  baselinePrice: Float!
+  "From a source on the researched botted lists."
+  botted: Boolean!
+}
+
+type Watchlist {
+  view: WatchView!
+  minDailyVolume: Int!
+  minPrice: Float!
+  "Rows passing the filters (at most 200 are returned)."
+  total: Int!
+  rows: [WatchRow!]!
+  "Today's typical price against each item's three-year median (0.8: 20% below). Null without history."
+  marketLevel: Float
+  "When pnpm sync:history last ran. Null before the first run."
+  historySyncedAt: String
+  historyItems: Int!
+  "Days in every seasonal window."
+  seasonDays: Int!
+  "First and last day (YYYY-MM-DD) of the week judged."
+  weekFrom: String!
+  weekTo: String!
   sources: [DataSource!]!
 }

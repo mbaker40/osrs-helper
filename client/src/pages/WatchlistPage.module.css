@@ -1,0 +1,56 @@
+/* Watchlist. Tag tones, the item cell and sparkline come from PriceJumpsPage.module.css. */
+
+.reasons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-8);
+  margin-top: var(--space-2);
+}
+
+.score {
+  font-weight: 600;
+}
+.score[data-tone='success'] {
+  color: var(--color-success-emphasis);
+}
+.score[data-tone='danger'] {
+  color: var(--color-danger-emphasis);
+}
+
+/* Three-year range: a track with a marker at today's price; the percentile is printed too. */
+.range {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: end;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  white-space: nowrap;
+}
+.track {
+  position: relative;
+  width: var(--space-64);
+  height: var(--space-4);
+  border-radius: var(--radius-2);
+  background: var(--color-surface-3);
+}
+.marker {
+  position: absolute;
+  top: calc(var(--space-2) * -1);
+  width: var(--space-2);
+  height: var(--space-8);
+  margin-left: calc(var(--space-2) * -0.5);
+  background: var(--color-accent);
+}
+
+.why {
+  display: grid;
+  min-width: calc(var(--space-64) * 4);
+  gap: var(--space-2);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+.why strong {
+  color: var(--color-text);
+  font-weight: 600;
+}

@@ -2810,3 +2810,60 @@ export interface ShopFloorsSnapshot {
   /** At most two rows per item: the best flat shop and the best shop overall, if different. */
   floors: ShopFloor[];
 }
+
+/* ---------- Grand Exchange: long-run price history (written by `pnpm sync:history`, never by hand) ---------- */
+
+/**
+ * A calendar window in which an item has moved the same way against the market in almost every
+ * past year. Only windows that pass the thresholds in PriceHistorySnapshot are stored.
+ */
+export interface SeasonalWindow {
+  /** First day of the window, "MM-DD". Windows start on the 1st and the 16th of each month. */
+  start: string;
+  /** Mean log move against the market's median move over the window, per year (0.1 is about 10%). */
+  meanExcess: number;
+  /** Years the item moved the same way as meanExcess. */
+  agreeing: number;
+  /** Years with prices across the whole window. */
+  years: number;
+  /** Excess move per year, oldest first. */
+  perYear: { year: number; excess: number }[];
+}
+
+/** One item's long-run price summary. */
+export interface PriceHistoryItem {
+  itemId: number;
+  name: string;
+  /** First day (YYYY-MM-DD) of Jagex's guide price for the item. */
+  firstDate: string;
+  /**
+   * Guide price quantiles over the last three years: 0%, 5%, ..., 100% (21 values). Null when the
+   * history is shorter than two years.
+   */
+  quantiles: number[] | null;
+  /**
+   * The same over the market index (the typical item's price against its own three-year median,
+   * each day): where the item sits once the whole market's drift is taken out. Null without
+   * quantiles.
+   */
+  relativeQuantiles: number[] | null;
+  /** Median units traded a day over the year before the sync, from the Wiki's daily series. */
+  medianDailyVolume: number | null;
+  seasons: SeasonalWindow[];
+}
+
+export interface PriceHistorySnapshot {
+  syncedAt: string;
+  sources: SnapshotSource[];
+  /** Days in every seasonal window. */
+  seasonDays: number;
+  /** Seasonal windows kept: at least this many years of prices... */
+  seasonMinYears: number;
+  /** ...all but at most this many moving the same way... */
+  seasonMaxAgainst: number;
+  /** ...the most recent three of them included... */
+  seasonRecentYears: number;
+  /** ...by at least this much on average. */
+  seasonMinMove: number;
+  items: PriceHistoryItem[];
+}

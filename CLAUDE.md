@@ -37,6 +37,7 @@ pnpm sync:fletching            # refresh Fletching's Bows, Projectiles and Vale 
 pnpm sync:thieving             # refresh Thieving's Pickpocketing, Stalls and chests and Pyramid Plunder tabs
 pnpm sync:farming              # refresh Farming's Run setup, Crops, Patches and Tithe Farm and contracts tabs
 pnpm sync:drops                # refresh the NPC drops, skilling sources and shop buy prices behind the Grand Exchange Bot watch page
+pnpm sync:history              # refresh the three-year ranges, typical volumes and seasonal windows behind the Grand Exchange Watchlist page
 pnpm validate:editorial [id]   # check guide.json / methods.json
 ```
 

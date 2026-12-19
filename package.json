@@ -41,6 +41,7 @@
     "sync:thieving": "pnpm --filter server sync:thieving",
     "sync:farming": "pnpm --filter server sync:farming",
     "sync:drops": "pnpm --filter server sync:drops",
+    "sync:history": "pnpm --filter server sync:history",
     "validate:editorial": "pnpm --filter server validate:editorial"
   },
   "devDependencies": {

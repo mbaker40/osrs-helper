@@ -25,6 +25,7 @@ const SkillHubPage = page(() => import('../hubs/SkillHubPage'), 'SkillHubPage');
 const GePage = page(() => import('../pages/GePage'), 'GePage');
 const BotWatchPage = page(() => import('../pages/BotWatchPage'), 'BotWatchPage');
 const PriceJumpsPage = page(() => import('../pages/PriceJumpsPage'), 'PriceJumpsPage');
+const WatchlistPage = page(() => import('../pages/WatchlistPage'), 'WatchlistPage');
 const BotWatchSourcePage = page(() => import('../pages/BotWatchSourcePage'), 'BotWatchSourcePage');
 const GeItemPage = page(() => import('../pages/GeItemPage'), 'GeItemPage');
 const SettingsPage = page(() => import('../pages/SettingsPage'), 'SettingsPage');
@@ -48,6 +49,7 @@ export const router = createBrowserRouter([
           { path: 'ge', element: <GePage /> },
           { path: 'ge/bot-watch', element: <BotWatchPage /> },
           { path: 'ge/jumps', element: <PriceJumpsPage /> },
+          { path: 'ge/watchlist', element: <WatchlistPage /> },
           { path: 'ge/bot-watch/:kind/:id', element: <BotWatchSourcePage /> },
           { path: 'ge/item/:itemId', element: <GeItemPage /> },
           { path: 'settings', element: <SettingsPage /> },

@@ -63,6 +63,7 @@ import {
   type BottedActivitiesSnapshot,
   type BotMarketHistorySnapshot,
   type ShopFloorsSnapshot,
+  type PriceHistorySnapshot,
   type BottedNpcsSnapshot,
   type HunterAreasSnapshot,
   type HunterBirdhousesSnapshot,
@@ -272,6 +273,11 @@ export function loadBotMarketHistory(): BotMarketHistorySnapshot | null {
 /** Shop buy prices per item, written by `pnpm sync:drops`. */
 export function loadShopFloors(): ShopFloorsSnapshot | null {
   return read<ShopFloorsSnapshot>('shared/shops.json');
+}
+
+/** Three-year ranges, volumes and seasonal windows, written by `pnpm sync:history`. */
+export function loadPriceHistory(): PriceHistorySnapshot | null {
+  return read<PriceHistorySnapshot>('shared/price-history.json');
 }
 
 export function loadGear(): GearSnapshot | null {
@@ -771,5 +777,12 @@ export function listSnapshots(): SnapshotInfo[] {
     out.push({ name: 'shared/shops', syncedAt: shops.syncedAt, rows: shops.floors.length });
   const gear = loadGear();
   if (gear) out.push({ name: 'shared/gear', syncedAt: gear.syncedAt, rows: gear.items.length });
+  const history = loadPriceHistory();
+  if (history)
+    out.push({
+      name: 'shared/price-history',
+      syncedAt: history.syncedAt,
+      rows: history.items.length,
+    });
   return out;
 }

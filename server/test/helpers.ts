@@ -41,6 +41,7 @@ export const emptyLoaders = (over: Partial<SnapshotLoaders> = {}): SnapshotLoade
   loadBottedActivities: () => null,
   loadBotMarketHistory: () => null,
   loadShopFloors: () => null,
+  loadPriceHistory: () => null,
   loadDefenceArmour: () => null,
   loadDefenceMilestones: () => null,
   loadRunecraftRunes: () => null,

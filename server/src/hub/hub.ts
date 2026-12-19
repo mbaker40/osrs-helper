@@ -20,6 +20,7 @@ import type {
   BottedActivitiesSnapshot,
   BotMarketHistorySnapshot,
   ShopFloorsSnapshot,
+  PriceHistorySnapshot,
   QuestSnapshotRow,
   QuestsSnapshot,
   RunecraftPouchesSnapshot,
@@ -107,6 +108,7 @@ export interface SnapshotLoaders {
   loadBottedActivities(): MaybePromise<BottedActivitiesSnapshot | null>;
   loadBotMarketHistory(): MaybePromise<BotMarketHistorySnapshot | null>;
   loadShopFloors(): MaybePromise<ShopFloorsSnapshot | null>;
+  loadPriceHistory(): MaybePromise<PriceHistorySnapshot | null>;
   loadDefenceArmour(): MaybePromise<DefenceArmourSnapshot | null>;
   loadDefenceMilestones(): MaybePromise<DefenceMilestonesSnapshot | null>;
   loadRunecraftRunes(): MaybePromise<RunecraftRunesSnapshot | null>;

@@ -2685,6 +2685,13 @@ export type Query = {
   strengthHub: StrengthHub;
   /** Thieving unique tabs: pickpocket targets, stalls and chests, and Pyramid Plunder. */
   thievingHub: ThievingHub;
+  /**
+   * Grand Exchange Watchlist: liquid items with reasons their price could move next (place in a
+   * three-year range, moves building or fading, volume against a typical day, related items from
+   * recipes, seasonal windows, botted sources). The score is tailwinds minus headwinds, one each:
+   * a list to look into, not a forecast.
+   */
+  watchlist: Watchlist;
   /** Woodcutting unique tabs: axes, the Forestry shop and trees. */
   woodcuttingHub: WoodcuttingHub;
   /** XP over time for one skill from Wise Old Man snapshots. Empty if the player is not tracked. */
@@ -2883,6 +2890,20 @@ export type QuerySailingPlanArgs = {
  */
 export type QuerySkillHubArgs = {
   skill: Scalars['ID']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryWatchlistArgs = {
+  minDailyVolume?: InputMaybe<Scalars['Int']['input']>;
+  minPrice?: InputMaybe<Scalars['Float']['input']>;
+  view?: InputMaybe<WatchView>;
 };
 
 
@@ -3231,6 +3252,27 @@ export type SailingPlanInput = {
   /** How many levels ahead the shopping list looks. Defaults to 10. */
   lookahead?: InputMaybe<Scalars['Int']['input']>;
   sailing: Scalars['Int']['input'];
+};
+
+/** One year of a seasonal window. */
+export type SeasonYear = {
+  __typename?: 'SeasonYear';
+  /** Log move against the market's median move (0.1 is about 10%). */
+  excess: Scalars['Float']['output'];
+  year: Scalars['Int']['output'];
+};
+
+/** A calendar window in which an item moved the same way against the market in almost every recent year. */
+export type SeasonalWindow = {
+  __typename?: 'SeasonalWindow';
+  /** Years it moved the same way as meanExcess. */
+  agreeing: Scalars['Int']['output'];
+  /** Mean log move against the market (0.1 is about 10%). */
+  meanExcess: Scalars['Float']['output'];
+  perYear: Array<SeasonYear>;
+  /** First day of the window, MM-DD. */
+  start: Scalars['String']['output'];
+  years: Scalars['Int']['output'];
 };
 
 export type SepulchreReward = {
@@ -4141,6 +4183,103 @@ export type ValeTotemReward = {
   wikiUrl: Scalars['String']['output'];
 };
 
+/** One reason on the Watchlist. Tailwinds count +1, headwinds -1. */
+export type WatchReason =
+  /** Headwind: up 20% or more in a day, or 30% in a week: buying now is chasing. */
+  | 'ALREADY_JUMPED'
+  /** Tailwind: a source on the researched botted lists, the price falling and in the lowest quarter of its range. A ban wave would cut supply. */
+  | 'BOTTED_DIP'
+  /** Headwind: rose at least 5% but has given most of it back. */
+  | 'FADING'
+  /** Headwind: down at least 5% on the day or week, and still near its low. */
+  | 'FALLING'
+  /** Headwind: at or above the 90th percentile of the last three years, after the market's drift. */
+  | 'HIGH_IN_RANGE'
+  /** Tailwind: at or below the 15th percentile of the last three years, after the whole market's drift is taken out. */
+  | 'LOW_IN_RANGE'
+  /** Headwind: related items fell 10% or more this week; it has not. */
+  | 'RELATED_FALLING'
+  /** Tailwind: items it is made from, made into or made alongside rose 10% or more this week; it has not. */
+  | 'RELATED_RISING'
+  /** Tailwind: up at least 5% on the day or week, and still near its high. */
+  | 'RISING'
+  /** Headwind: in almost every recent year it trailed the market over the coming weeks. */
+  | 'SEASONAL_HEADWIND'
+  /** Tailwind: in almost every recent year it beat the market over the coming weeks. */
+  | 'SEASONAL_TAILWIND'
+  /** Tailwind: this week's volume is at most half a typical day while the price holds or rises. */
+  | 'SUPPLY_GONE'
+  /** Headwind: this week's volume is at least twice a typical day while the price falls. */
+  | 'VOLUME_GLUT';
+
+export type WatchRow = {
+  __typename?: 'WatchRow';
+  /** The week before last, in gp. */
+  baselinePrice: Scalars['Float']['output'];
+  /** From a source on the researched botted lists. */
+  botted: Scalars['Boolean']['output'];
+  /** Units traded a day this week. */
+  dailyVolume: Scalars['Float']['output'];
+  /** The last 24 hours against the week before. Null without hourly data. */
+  dayChange?: Maybe<Scalars['Float']['output']>;
+  itemId: Scalars['Int']['output'];
+  latestHigh?: Maybe<Scalars['Float']['output']>;
+  latestLow?: Maybe<Scalars['Float']['output']>;
+  limit?: Maybe<Scalars['Int']['output']>;
+  members: Scalars['Boolean']['output'];
+  name: Scalars['String']['output'];
+  /** Median units traded a day over the year to the history sync. */
+  normalDailyVolume?: Maybe<Scalars['Float']['output']>;
+  /** Latest mid price, in gp. */
+  price: Scalars['Float']['output'];
+  rangeHigh?: Maybe<Scalars['Float']['output']>;
+  rangeLow?: Maybe<Scalars['Float']['output']>;
+  /** 0 (three-year low) to 1 (three-year high), in gp. Null under two years of history. */
+  rangePosition?: Maybe<Scalars['Float']['output']>;
+  reasons: Array<WatchReason>;
+  /** Linked items that moved 10% or more this week, biggest move first. */
+  related: Array<RelatedMover>;
+  /** The same once the whole market's drift is taken out. The reasons use this one. */
+  relativePosition?: Maybe<Scalars['Float']['output']>;
+  /** Tailwinds minus headwinds. */
+  score: Scalars['Int']['output'];
+  /** The seasonal window starting within a week of today, if any. */
+  season?: Maybe<SeasonalWindow>;
+  /** Daily median prices over the last two weeks, oldest first. */
+  sparkline: Array<Maybe<Scalars['Float']['output']>>;
+  spread?: Maybe<Scalars['Float']['output']>;
+  /** dailyVolume / normalDailyVolume. */
+  volumeVsNormal?: Maybe<Scalars['Float']['output']>;
+  /** This week's median daily price against the week before. */
+  weekChange: Scalars['Float']['output'];
+};
+
+/** Which Watchlist rows: more tailwinds than headwinds, or the reverse. */
+export type WatchView =
+  | 'HEADWINDS'
+  | 'TAILWINDS';
+
+export type Watchlist = {
+  __typename?: 'Watchlist';
+  historyItems: Scalars['Int']['output'];
+  /** When pnpm sync:history last ran. Null before the first run. */
+  historySyncedAt?: Maybe<Scalars['String']['output']>;
+  /** Today's typical price against each item's three-year median (0.8: 20% below). Null without history. */
+  marketLevel?: Maybe<Scalars['Float']['output']>;
+  minDailyVolume: Scalars['Int']['output'];
+  minPrice: Scalars['Float']['output'];
+  rows: Array<WatchRow>;
+  /** Days in every seasonal window. */
+  seasonDays: Scalars['Int']['output'];
+  sources: Array<DataSource>;
+  /** Rows passing the filters (at most 200 are returned). */
+  total: Scalars['Int']['output'];
+  view: WatchView;
+  /** First and last day (YYYY-MM-DD) of the week judged. */
+  weekFrom: Scalars['String']['output'];
+  weekTo: Scalars['String']['output'];
+};
+
 export type WoodcuttingAxes = {
   __typename?: 'WoodcuttingAxes';
   /** In the Wiki's order: standard, felling, then other axes, each lowest level first. */
@@ -4524,6 +4663,8 @@ export type ResolversTypes = ResolversObject<{
   RunecraftRunes: ResolverTypeWrapper<RunecraftRunes>;
   SailingPlan: ResolverTypeWrapper<SailingPlan>;
   SailingPlanInput: SailingPlanInput;
+  SeasonYear: ResolverTypeWrapper<SeasonYear>;
+  SeasonalWindow: ResolverTypeWrapper<SeasonalWindow>;
   SepulchreReward: ResolverTypeWrapper<SepulchreReward>;
   ShoppingLine: ResolverTypeWrapper<ShoppingLine>;
   ShoppingList: ResolverTypeWrapper<ShoppingList>;
@@ -4603,6 +4744,10 @@ export type ResolversTypes = ResolversObject<{
   ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
   ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
   ValeTotemReward: ResolverTypeWrapper<ValeTotemReward>;
+  WatchReason: WatchReason;
+  WatchRow: ResolverTypeWrapper<WatchRow>;
+  WatchView: WatchView;
+  Watchlist: ResolverTypeWrapper<Watchlist>;
   WoodcuttingAxes: ResolverTypeWrapper<WoodcuttingAxes>;
   WoodcuttingForestry: ResolverTypeWrapper<WoodcuttingForestry>;
   WoodcuttingHub: ResolverTypeWrapper<WoodcuttingHub>;
@@ -4827,6 +4972,8 @@ export type ResolversParentTypes = ResolversObject<{
   RunecraftRunes: RunecraftRunes;
   SailingPlan: SailingPlan;
   SailingPlanInput: SailingPlanInput;
+  SeasonYear: SeasonYear;
+  SeasonalWindow: SeasonalWindow;
   SepulchreReward: SepulchreReward;
   ShoppingLine: ShoppingLine;
   ShoppingList: ShoppingList;
@@ -4899,6 +5046,8 @@ export type ResolversParentTypes = ResolversObject<{
   ValeTotem: ValeTotemModel;
   ValeTotemDecoration: ValeTotemDecoration;
   ValeTotemReward: ValeTotemReward;
+  WatchRow: WatchRow;
+  Watchlist: Watchlist;
   WoodcuttingAxes: WoodcuttingAxes;
   WoodcuttingForestry: WoodcuttingForestry;
   WoodcuttingHub: WoodcuttingHub;
@@ -6659,6 +6808,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   smithingHub?: Resolver<ResolversTypes['SmithingHub'], ParentType, ContextType>;
   strengthHub?: Resolver<ResolversTypes['StrengthHub'], ParentType, ContextType>;
   thievingHub?: Resolver<ResolversTypes['ThievingHub'], ParentType, ContextType>;
+  watchlist?: Resolver<ResolversTypes['Watchlist'], ParentType, ContextType, RequireFields<QueryWatchlistArgs, 'minDailyVolume' | 'minPrice' | 'view'>>;
   woodcuttingHub?: Resolver<ResolversTypes['WoodcuttingHub'], ParentType, ContextType>;
   xpHistory?: Resolver<ResolversTypes['XpHistory'], ParentType, ContextType, RequireFields<QueryXpHistoryArgs, 'period' | 'skill' | 'username'>>;
 }>;
@@ -6888,6 +7038,19 @@ export type SailingPlanResolvers<ContextType = Context, ParentType extends Resol
   crew?: Resolver<ResolversTypes['CrewPlan'], ParentType, ContextType>;
   level?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
   shopping?: Resolver<ResolversTypes['ShoppingList'], ParentType, ContextType>;
+}>;
+
+export type SeasonYearResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SeasonYear'] = ResolversParentTypes['SeasonYear']> = ResolversObject<{
+  excess?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  year?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+}>;
+
+export type SeasonalWindowResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SeasonalWindow'] = ResolversParentTypes['SeasonalWindow']> = ResolversObject<{
+  agreeing?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  meanExcess?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  perYear?: Resolver<Array<ResolversTypes['SeasonYear']>, ParentType, ContextType>;
+  start?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  years?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
 }>;
 
 export type SepulchreRewardResolvers<ContextType = Context, ParentType extends ResolversParentTypes['SepulchreReward'] = ResolversParentTypes['SepulchreReward']> = ResolversObject<{
@@ -7519,6 +7682,48 @@ export type ValeTotemRewardResolvers<ContextType = Context, ParentType extends R
   wikiUrl?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
 }>;
 
+export type WatchRowResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WatchRow'] = ResolversParentTypes['WatchRow']> = ResolversObject<{
+  baselinePrice?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  botted?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  dailyVolume?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  dayChange?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  latestHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  latestLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  limit?: Resolver<Maybe<ResolversTypes['Int']>, ParentType, ContextType>;
+  members?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  name?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  normalDailyVolume?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  price?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  rangeHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  rangeLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  rangePosition?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  reasons?: Resolver<Array<ResolversTypes['WatchReason']>, ParentType, ContextType>;
+  related?: Resolver<Array<ResolversTypes['RelatedMover']>, ParentType, ContextType>;
+  relativePosition?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  score?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  season?: Resolver<Maybe<ResolversTypes['SeasonalWindow']>, ParentType, ContextType>;
+  sparkline?: Resolver<Array<Maybe<ResolversTypes['Float']>>, ParentType, ContextType>;
+  spread?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  volumeVsNormal?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  weekChange?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+}>;
+
+export type WatchlistResolvers<ContextType = Context, ParentType extends ResolversParentTypes['Watchlist'] = ResolversParentTypes['Watchlist']> = ResolversObject<{
+  historyItems?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  historySyncedAt?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  marketLevel?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  minDailyVolume?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  minPrice?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
+  rows?: Resolver<Array<ResolversTypes['WatchRow']>, ParentType, ContextType>;
+  seasonDays?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
+  total?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  view?: Resolver<ResolversTypes['WatchView'], ParentType, ContextType>;
+  weekFrom?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+  weekTo?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
+}>;
+
 export type WoodcuttingAxesResolvers<ContextType = Context, ParentType extends ResolversParentTypes['WoodcuttingAxes'] = ResolversParentTypes['WoodcuttingAxes']> = ResolversObject<{
   axes?: Resolver<Array<ResolversTypes['Axe']>, ParentType, ContextType>;
   sources?: Resolver<Array<ResolversTypes['DataSource']>, ParentType, ContextType>;
@@ -7778,6 +7983,8 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   RunecraftRift?: RunecraftRiftResolvers<ContextType>;
   RunecraftRunes?: RunecraftRunesResolvers<ContextType>;
   SailingPlan?: SailingPlanResolvers<ContextType>;
+  SeasonYear?: SeasonYearResolvers<ContextType>;
+  SeasonalWindow?: SeasonalWindowResolvers<ContextType>;
   SepulchreReward?: SepulchreRewardResolvers<ContextType>;
   ShoppingLine?: ShoppingLineResolvers<ContextType>;
   ShoppingList?: ShoppingListResolvers<ContextType>;
@@ -7849,6 +8056,8 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   ValeTotem?: ValeTotemResolvers<ContextType>;
   ValeTotemDecoration?: ValeTotemDecorationResolvers<ContextType>;
   ValeTotemReward?: ValeTotemRewardResolvers<ContextType>;
+  WatchRow?: WatchRowResolvers<ContextType>;
+  Watchlist?: WatchlistResolvers<ContextType>;
   WoodcuttingAxes?: WoodcuttingAxesResolvers<ContextType>;
   WoodcuttingForestry?: WoodcuttingForestryResolvers<ContextType>;
   WoodcuttingHub?: WoodcuttingHubResolvers<ContextType>;

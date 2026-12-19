@@ -357,6 +357,8 @@ export interface PriceJumpsInputs {
   catalogs: Catalog[];
   banWaves: BanWave[];
   news: NewsPost[];
+  /** Most rows returned (default MAX_ROWS). */
+  maxRows?: number;
 }
 
 interface Measured {
@@ -565,7 +567,7 @@ export function buildJumps(input: PriceJumpsInputs): {
   // a 500% move in a 100 gp item that traded twice. The page re-sorts on request.
   const gpPerDay = (r: PriceJumpRowModel) => r.price * r.dailyVolume;
   rows.sort((a, b) => gpPerDay(b) - gpPerDay(a) || a.itemId - b.itemId);
-  return { total: rows.length, rows: rows.slice(0, MAX_ROWS) };
+  return { total: rows.length, rows: rows.slice(0, input.maxRows ?? MAX_ROWS) };
 }
 
 /** News from the last NEWS_DAYS and ban waves from the last BAN_WAVE_LIST_DAYS, newest first. */
@@ -609,6 +611,8 @@ export async function priceJumps(
   prices: PricesSource,
   news: NewsSource,
   nowMs: number = Date.now(),
+  /** Most rows returned; MAX_ROWS for the page, more for callers that read every mover. */
+  maxRows: number = MAX_ROWS,
 ): Promise<PriceJumpsModel> {
   const market = await prices.market();
   if (!market) throw unavailable();
@@ -648,6 +652,7 @@ export async function priceJumps(
     catalogs: [npc.catalog, activity.catalog],
     banWaves,
     news: posts ?? [],
+    maxRows,
   });
   const lastBucket = plan.buckets[plan.buckets.length - 1]!;
   return {

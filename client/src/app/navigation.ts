@@ -41,7 +41,12 @@ export const GE_SECTION: NavSection = {
       to: '/ge',
       label: 'Item prices',
       keywords: ['ge', 'grand exchange', 'market'],
-      exclude: ['/ge/bot-watch', '/ge/jumps'],
+      exclude: ['/ge/bot-watch', '/ge/jumps', '/ge/watchlist'],
+    },
+    {
+      to: '/ge/watchlist',
+      label: 'Watchlist',
+      keywords: ['invest', 'investment', 'buy', 'opportunities', 'seasonal', 'flipping', 'score'],
     },
     {
       to: '/ge/jumps',

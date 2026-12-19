@@ -348,3 +348,63 @@ export const PriceJumpsQuery = graphql(`
     estimated
   }
 `);
+
+export const WatchlistQuery = graphql(`
+  query Watchlist($view: WatchView, $minDailyVolume: Int, $minPrice: Float) {
+    watchlist(view: $view, minDailyVolume: $minDailyVolume, minPrice: $minPrice) {
+      view
+      minDailyVolume
+      minPrice
+      total
+      marketLevel
+      historySyncedAt
+      historyItems
+      seasonDays
+      weekFrom
+      weekTo
+      sources {
+        label
+        url
+      }
+      rows {
+        itemId
+        name
+        members
+        limit
+        price
+        weekChange
+        dayChange
+        dailyVolume
+        normalDailyVolume
+        volumeVsNormal
+        rangePosition
+        relativePosition
+        rangeLow
+        rangeHigh
+        latestHigh
+        latestLow
+        spread
+        score
+        reasons
+        related {
+          itemId
+          name
+          change
+        }
+        season {
+          start
+          meanExcess
+          agreeing
+          years
+          perYear {
+            year
+            excess
+          }
+        }
+        sparkline
+        baselinePrice
+        botted
+      }
+    }
+  }
+`);
