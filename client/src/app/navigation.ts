@@ -68,13 +68,6 @@ export const TOOLS_SECTION: NavSection = {
   ],
 };
 
-export const SKILL_CATEGORIES = [
-  { id: 'COMBAT', label: 'Combat' },
-  { id: 'GATHERING', label: 'Gathering' },
-  { id: 'ARTISAN', label: 'Artisan' },
-  { id: 'SUPPORT', label: 'Support' },
-] as const;
-
 export const skillPath = (skillId: string, tab?: string) =>
   tab && tab !== 'overview' ? `/skills/${skillId}/${tab}` : `/skills/${skillId}`;
 

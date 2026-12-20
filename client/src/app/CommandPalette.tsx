@@ -25,7 +25,9 @@ export function CommandPalette() {
       })),
     });
     // The static list keeps all 24 skills reachable before (or without) the server.
-    const list = skills ?? SKILLS.map((s) => ({ ...s, hasHub: true }));
+    const list = [...(skills ?? SKILLS.map((s) => ({ ...s, hasHub: true })))].sort((a, b) =>
+      a.name.localeCompare(b.name),
+    );
     const player = pages(PLAYER_SECTION);
     // A view of the Quests & diaries page rather than a page of its own, so not in the sidebar.
     player.actions.push({
@@ -46,6 +48,7 @@ export function CommandPalette() {
     }
     return [
       player,
+      ge,
       {
         group: 'Skills',
         actions: list.map((s) => ({
@@ -57,7 +60,6 @@ export function CommandPalette() {
           onClick: () => void navigate(skillPath(s.id)),
         })),
       },
-      ge,
       pages(TOOLS_SECTION),
     ];
   }, [navigate, skills, profile.skills, profile.recentItems]);

@@ -6,7 +6,6 @@ import {
   GE_SECTION,
   isCurrentPage,
   PLAYER_SECTION,
-  SKILL_CATEGORIES,
   skillPath,
   TOOLS_SECTION,
   type NavSection,
@@ -66,43 +65,33 @@ function SkillsSection() {
         </div>
       ) : (
         <>
-          {SKILL_CATEGORIES.map((cat) => {
-            const inCat = skills.filter((s) => s.category === cat.id);
-            if (inCat.length === 0) return null;
-            const id = `nav-skills-${cat.id.toLowerCase()}`;
-            return (
-              <div key={cat.id}>
-                <p className={classes.groupTitle} id={id}>
-                  {cat.label}
-                </p>
-                <ul className={classes.list} aria-labelledby={id}>
-                  {inCat.map((s) => (
-                    <li key={s.id}>
-                      <NavLink
-                        to={skillPath(s.id)}
-                        className={classes.item}
-                        data-no-hub={s.hasHub ? undefined : true}
-                        title={s.hasHub ? undefined : `${s.name}: hub not generated yet`}
-                      >
-                        <SkillIcon skill={s.id} alt="" />
-                        <span className={classes.label}>{s.name}</span>
-                        {!s.hasHub && (
-                          <span className={classes.noHub}>
-                            <span aria-hidden="true">◇</span>
-                            <span className="visually-hidden">, hub not generated yet</span>
-                          </span>
-                        )}
-                        <span className={classes.level}>
-                          <span className="visually-hidden">, level </span>
-                          {profile.skills[s.id]?.level ?? 1}
-                        </span>
-                      </NavLink>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
+          <ul className={classes.list} aria-labelledby="nav-skills">
+            {[...skills]
+              .sort((a, b) => a.name.localeCompare(b.name))
+              .map((s) => (
+                <li key={s.id}>
+                  <NavLink
+                    to={skillPath(s.id)}
+                    className={classes.item}
+                    data-no-hub={s.hasHub ? undefined : true}
+                    title={s.hasHub ? undefined : `${s.name}: hub not generated yet`}
+                  >
+                    <SkillIcon skill={s.id} alt="" />
+                    <span className={classes.label}>{s.name}</span>
+                    {!s.hasHub && (
+                      <span className={classes.noHub}>
+                        <span aria-hidden="true">◇</span>
+                        <span className="visually-hidden">, hub not generated yet</span>
+                      </span>
+                    )}
+                    <span className={classes.level}>
+                      <span className="visually-hidden">, level </span>
+                      {profile.skills[s.id]?.level ?? 1}
+                    </span>
+                  </NavLink>
+                </li>
+              ))}
+          </ul>
           {skills.some((s) => !s.hasHub) && (
             <p className={classes.legend} aria-hidden="true">
               ◇ hub not generated yet
@@ -119,8 +108,8 @@ export function Sidebar({ touch }: { touch?: boolean }) {
   return (
     <nav className={classes.nav} aria-label="Main" data-touch={touch || undefined}>
       <PageSection section={PLAYER_SECTION} />
-      <SkillsSection />
       <PageSection section={GE_SECTION} />
+      <SkillsSection />
       <PageSection section={TOOLS_SECTION} />
     </nav>
   );

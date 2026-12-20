@@ -21,15 +21,6 @@
   color: var(--color-accent);
   text-shadow: 1px 1px 0 #000;
 }
-.groupTitle {
-  padding: var(--space-8) var(--space-16) var(--space-2);
-  font-size: var(--type-small-size);
-  line-height: var(--type-small-lh);
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
-}
 
 .list {
   margin: 0;
