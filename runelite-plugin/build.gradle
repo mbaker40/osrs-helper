@@ -40,6 +40,12 @@ tasks.register('run', JavaExec) {
 	description = 'Starts RuneLite with this plugin loaded (developer mode).'
 	classpath = sourceSets.test.runtimeClasspath
 	mainClass = 'com.osrshelper.export.OsrsHelperExportPluginTest'
-	jvmArgs '-ea'
+	// The same module flags the RuneLite launcher passes; without them the client fails at
+	// startup on macOS (OSXFullScreenAdapter needs com.apple.eawt).
+	jvmArgs '-ea', '-Xss2m',
+		'--add-opens=java.base/java.net=ALL-UNNAMED',
+		'--add-opens=java.base/java.io=ALL-UNNAMED',
+		'--add-exports=java.desktop/com.apple.eawt=ALL-UNNAMED',
+		'--add-opens=java.desktop/com.apple.eawt=ALL-UNNAMED'
 	args '--developer-mode'
 }
