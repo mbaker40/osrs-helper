@@ -3,3 +3,5 @@ pnpm-lock.yaml
 client/src/gql/**
 dist
 server/data/**
+runelite-plugin/build
+runelite-plugin/.gradle

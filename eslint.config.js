@@ -5,7 +5,7 @@ import globals from 'globals';
 
 export default tseslint.config(
   {
-    ignores: ['**/dist/**', '**/node_modules/**', '**/__generated__/**', 'client/src/gql/**'],
+    ignores: ['**/dist/**', 'runelite-plugin/**', '**/node_modules/**', '**/__generated__/**', 'client/src/gql/**'],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

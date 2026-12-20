@@ -6,6 +6,8 @@ pages, and Grand Exchange pages. pnpm workspace, Node 26.
 - `server/`: Apollo Server (GraphQL). Serves committed snapshots plus live Hiscores, Wiki
   prices and Wise Old Man data.
 - `client/`: Vite, React 19, Mantine 9, Apollo Client, react-router.
+- `runelite-plugin/`: a RuneLite plugin (Java 11, Gradle) that copies quest and diary
+  completion as JSON for the Quests page's Import from RuneLite. Not part of the pnpm build.
 
 ## Commands
 
@@ -92,7 +94,9 @@ An unranked Hiscores row means the level is unknown, not level 1.
 - Send a descriptive `User-Agent` on every Wiki, prices and Wise Old Man request (the helpers
   do). Default library agents are blocked.
 - Never use WikiSync (`sync.runescape.wiki`); the Wiki forbids third-party use. Quest and
-  diary completion is ticked by hand.
+  diary completion is ticked by hand or pasted in from our own RuneLite plugin
+  (`runelite-plugin/`, read by `client/src/lib/runeliteImport.ts`). Change the export's shape
+  only with a `version` bump on both sides.
 - Wise Old Man allows 20 requests a minute without a key. Cache; never fan out per skill.
 - Wiki text and data are CC BY-NC-SA 3.0; skill icons are Jagex's, used under fair use. Keep
   the attribution in Settings.

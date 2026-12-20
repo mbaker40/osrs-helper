@@ -34,6 +34,7 @@ import {
 import { SKILL_IDS, skillName } from '../lib/skills';
 import { setDiaryDone, setQuestDone, useActiveProfile } from '../state/store';
 import { knownLevels } from './player';
+import { RuneliteImport } from './RuneliteImport';
 import shared from './pages.module.css';
 
 type Quest = QuestsResult['quests'][number];
@@ -261,7 +262,7 @@ function QuestsView({
             label="Quests done"
             value={loading ? '—' : doneCount}
             unit={loading ? undefined : `/ ${rows.length}`}
-            hint="Ticked by you; not read from the game"
+            hint="Ticked by you or imported from RuneLite"
           />
         </div>
         <StatTile
@@ -450,7 +451,7 @@ function DiariesView({ ctx }: { ctx: Omit<PlayerContext, 'questNames'> }) {
             label="Diary tiers done"
             value={count('done')}
             unit={`/ ${diaries.length}`}
-            hint="Ticked by you; not read from the game"
+            hint="Ticked by you or imported from RuneLite"
           />
         </div>
         <StatTile
@@ -530,6 +531,7 @@ export function QuestsPage() {
       <PageHeader
         title="Quests & diaries"
         description="Tick what you have done; status is worked out from your levels and ticked quests."
+        actions={<RuneliteImport />}
       />
       <Tabs
         value={view}
