@@ -4,6 +4,7 @@ import java.awt.BorderLayout;
 import java.awt.Toolkit;
 import java.awt.datatransfer.StringSelection;
 import javax.swing.BorderFactory;
+import javax.swing.Box;
 import javax.swing.BoxLayout;
 import javax.swing.JButton;
 import javax.swing.JLabel;
@@ -49,9 +50,9 @@ class ExportPanel extends PluginPanel
 		status.setAlignmentX(LEFT_ALIGNMENT);
 
 		body.add(intro);
-		body.add(javax.swing.Box.createVerticalStrut(10));
+		body.add(Box.createVerticalStrut(10));
 		body.add(copy);
-		body.add(javax.swing.Box.createVerticalStrut(10));
+		body.add(Box.createVerticalStrut(10));
 		body.add(status);
 		add(body, BorderLayout.NORTH);
 	}

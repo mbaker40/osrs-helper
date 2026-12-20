@@ -8,6 +8,8 @@ pages, and Grand Exchange pages. pnpm workspace, Node 26.
 - `client/`: Vite, React 19, Mantine 9, Apollo Client, react-router.
 - `runelite-plugin/`: a RuneLite plugin (Java 11, Gradle) that copies quest and diary
   completion as JSON for the Quests page's Import from RuneLite. Not part of the pnpm build.
+  This folder is the source; the Plugin Hub builds it from its own repo, published with
+  `git subtree split --prefix=runelite-plugin -b runelite-plugin-export`.
 
 ## Commands
 
