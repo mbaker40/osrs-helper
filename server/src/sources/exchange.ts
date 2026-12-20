@@ -4,7 +4,7 @@
  * https://api.weirdgloop.org/#/exchange
  */
 import { GraphQLError } from 'graphql';
-import { TtlCache } from './cache.js';
+import { MAX_KEYED_ENTRIES, TtlCache } from './cache.js';
 import { asArray, asRecord, getJson, numOrNull, type Fetch } from './http.js';
 
 export const EXCHANGE_API = 'https://api.weirdgloop.org/exchange/history/osrs';
@@ -32,7 +32,7 @@ export function parseGuideHistory(raw: unknown, id: number): GuidePricePoint[] {
 
 export class ExchangeHistorySource {
   /** Guide prices change once a day. */
-  private cache = new TtlCache<GuidePricePoint[]>(6 * 60 * 60_000);
+  private cache = new TtlCache<GuidePricePoint[]>(6 * 60 * 60_000, Date.now, MAX_KEYED_ENTRIES);
 
   constructor(private fetchImpl: Fetch = fetch) {}
 

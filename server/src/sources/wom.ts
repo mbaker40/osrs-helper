@@ -2,7 +2,7 @@ import { GraphQLError } from 'graphql';
 import { isSkillId } from '../skills/registry.js';
 import { SKILL_IDS, type SkillId } from '../snapshots/types.js';
 import { levelForXp } from '../xp.js';
-import { TtlCache } from './cache.js';
+import { MAX_KEYED_ENTRIES, TtlCache } from './cache.js';
 import {
   asArray,
   getJson,
@@ -120,7 +120,7 @@ const unavailable = () =>
  */
 export class WomSource {
   private rates = new TtlCache<SkillRates[]>(24 * 60 * 60_000);
-  private history = new TtlCache<XpHistory>(10 * 60_000);
+  private history = new TtlCache<XpHistory>(10 * 60_000, Date.now, MAX_KEYED_ENTRIES);
 
   constructor(
     private fetchImpl: Fetch = fetch,

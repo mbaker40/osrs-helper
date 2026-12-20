@@ -4,6 +4,7 @@ import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { HeaderMap, type ApolloServer, type BaseContext } from '@apollo/server';
 import { ApolloServerPluginDrainHttpServer } from '@apollo/server/plugin/drainHttpServer';
+import { COMMON_HEADERS, CONTENT_SECURITY_POLICY } from './security.js';
 
 /**
  * One HTTP server for GraphQL and, once `pnpm --filter client build` has run, the built client.
@@ -48,6 +49,7 @@ export async function startHttpServer<TContext extends BaseContext>(
   const servesClient = existsSync(join(CLIENT_DIST, 'index.html'));
 
   const handle = async (req: IncomingMessage, res: ServerResponse): Promise<void> => {
+    for (const [key, value] of Object.entries(COMMON_HEADERS)) res.setHeader(key, value);
     const url = new URL(req.url ?? '/', 'http://localhost');
     if (url.pathname === GRAPHQL_PATH) return handleGraphQL(req, res, url);
     if (servesClient) return serveClient(req, res, url.pathname);
@@ -156,7 +158,7 @@ function serveClient(req: IncomingMessage, res: ServerResponse, pathname: string
 
   res.statusCode = 200;
   res.setHeader('Content-Type', CONTENT_TYPES[extname(file)] ?? 'application/octet-stream');
-  res.setHeader('X-Content-Type-Options', 'nosniff');
+  if (extname(file) === '.html') res.setHeader('Content-Security-Policy', CONTENT_SECURITY_POLICY);
   // Vite fingerprints everything under assets/; everything else must revalidate.
   res.setHeader(
     'Cache-Control',

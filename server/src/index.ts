@@ -6,6 +6,7 @@ import { createSources, type Context } from './context.js';
 import { startHttpServer } from './httpServer.js';
 import type { SnapshotLoaders } from './hub/hub.js';
 import { resolvers } from './resolvers.js';
+import { hardenedApolloOptions } from './security.js';
 import {
   listSnapshots,
   loadActions,
@@ -80,7 +81,11 @@ import {
 
 const typeDefs = readFileSync(new URL('./schema.graphql', import.meta.url), 'utf8');
 
-const server = new ApolloServer<Context>({ typeDefs, resolvers });
+const server = new ApolloServer<Context>({
+  typeDefs,
+  resolvers,
+  ...hardenedApolloOptions(process.env.NODE_ENV === 'production'),
+});
 const sources = createSources();
 const snapshots: SnapshotLoaders = {
   loadActions,

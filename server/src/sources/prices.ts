@@ -1,5 +1,5 @@
 import { GraphQLError } from 'graphql';
-import { TtlCache } from './cache.js';
+import { MAX_KEYED_ENTRIES, TtlCache } from './cache.js';
 import { asArray, asRecord, getJson, isRecord, numOrNull, strOrNull, type Fetch } from './http.js';
 
 export const PRICES_API = 'https://prices.runescape.wiki/api/v2/osrs';
@@ -187,9 +187,9 @@ export class PricesSource {
   private mapping = new TtlCache<Mapping>(24 * 60 * 60_000);
   private latest = new TtlCache<Map<number, LatestEntry>>(60_000);
   private averages = new TtlCache<Map<number, PriceAverage>>(60_000);
-  private timeseries = new TtlCache<PricePoint[]>(5 * 60_000);
+  private timeseries = new TtlCache<PricePoint[]>(5 * 60_000, Date.now, MAX_KEYED_ENTRIES);
   /** A year of daily points changes once a day; long-run signals read many of them. */
-  private yearly = new TtlCache<PricePoint[]>(6 * 60 * 60_000);
+  private yearly = new TtlCache<PricePoint[]>(6 * 60 * 60_000, Date.now, MAX_KEYED_ENTRIES);
   private days = new TtlCache<Map<number, PriceAverage>>(30 * DAY_SECONDS * 1000, Date.now, 64);
   /** An hour that has ended never changes; two days of them cover every Price jumps window. */
   private hours = new TtlCache<Map<number, PriceAverage>>(2 * DAY_SECONDS * 1000, Date.now, 60);

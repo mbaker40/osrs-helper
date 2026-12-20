@@ -1,3 +1,9 @@
+/**
+ * Cap for caches keyed by something a visitor picks (a player name, an item id), so a stream of
+ * distinct keys cannot grow memory without bound.
+ */
+export const MAX_KEYED_ENTRIES = 2_000;
+
 /** Small in-memory TTL cache that also shares in-flight requests, so ten resolvers asking for
  * prices at once trigger one network call. */
 export class TtlCache<T> {

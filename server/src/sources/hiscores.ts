@@ -1,5 +1,5 @@
 import { GraphQLError } from 'graphql';
-import { TtlCache } from './cache.js';
+import { MAX_KEYED_ENTRIES, TtlCache } from './cache.js';
 import {
   asArray,
   asRecord,
@@ -92,7 +92,7 @@ export function parseHiscores(
 
 export class HiscoresSource {
   // Hiscores update when a player logs out; five minutes keeps repeat lookups cheap.
-  private cache = new TtlCache<HiscoresResult>(5 * 60_000);
+  private cache = new TtlCache<HiscoresResult>(5 * 60_000, Date.now, MAX_KEYED_ENTRIES);
 
   constructor(private fetchImpl: Fetch = fetch) {}
 
