@@ -40,6 +40,7 @@ import {
 } from '../lib/priceJumps';
 import { Change } from './botWatchShared';
 import { JumpSparkline } from './JumpSparkline';
+import { ratingColumn, RatingKey, useItemRatings } from './ratingShared';
 import bw from './BotWatchPage.module.css';
 import classes from './PriceJumpsPage.module.css';
 import shared from './pages.module.css';
@@ -277,6 +278,7 @@ export function PriceJumpsPage() {
         : allRows,
     [allRows, steady],
   );
+  const ratings = useItemRatings(useMemo(() => allRows.map((r) => r.itemId), [allRows]));
   const groups = useMemo(() => sourceGroups(rows), [rows]);
   const causeCounts = useMemo(() => {
     const out = new Map<JumpCause, number>();
@@ -293,6 +295,7 @@ export function PriceJumpsPage() {
         accessor: (r) => r.name,
         render: (r) => <ItemCell row={r} />,
       },
+      ratingColumn(ratings, (r) => r.itemId),
       {
         id: 'line',
         header: 'Price line',
@@ -404,7 +407,7 @@ export function PriceJumpsPage() {
         render: (r) => <Gp value={flip(r)?.perLimit} />,
       },
     ],
-    [data, up, w.span, nowMs],
+    [data, up, w.span, nowMs, ratings],
   );
 
   const toolbar = (
@@ -516,7 +519,7 @@ export function PriceJumpsPage() {
           loading={!data}
           skeletonRows={10}
           maxHeight="70vh"
-          minWidth={1640}
+          minWidth={1920}
           pageSize={50}
           empty={
             <EmptyState
@@ -667,6 +670,10 @@ export function PriceJumpsPage() {
             )}
           </Panel>
         </div>
+
+        <Panel title="How ratings work">
+          <RatingKey />
+        </Panel>
 
         <Panel title="How to read it">
           <dl className={bw.definitions}>

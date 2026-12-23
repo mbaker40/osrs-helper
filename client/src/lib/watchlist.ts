@@ -101,7 +101,7 @@ export function seasonSpan(start: string, days: number): string {
 }
 
 /** "+8.3% vs market, 9 of 10 years". */
-export function seasonSummary(s: Season): string {
+export function seasonSummary(s: Omit<Season, 'perYear'>): string {
   return `${formatPercent(fromLog(s.meanExcess), true)} vs market, ${s.agreeing} of ${s.years} years`;
 }
 
@@ -116,7 +116,9 @@ export function percentileLabel(position: number): string {
 
 /** One line of evidence for a reason on a row, or null when the label says it all. */
 export function reasonDetail(
-  row: WatchRow,
+  row: Pick<WatchRow, 'volumeVsNormal' | 'related'> & {
+    season?: Omit<Season, 'perYear'> | null;
+  },
   reason: WatchReason,
   seasonDays: number,
 ): string | null {

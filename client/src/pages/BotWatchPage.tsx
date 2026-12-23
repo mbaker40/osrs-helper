@@ -36,6 +36,7 @@ import {
   useItemHistory,
   withHistory,
 } from './botWatchShared';
+import { ratingColumn, RatingKey, useItemRatings } from './ratingShared';
 import classes from './BotWatchPage.module.css';
 import shared from './pages.module.css';
 
@@ -233,7 +234,9 @@ export function BotWatchPage() {
 
   // Long-run signals cost two history requests per item, so only the top rows get them.
   const baseRows = useMemo(() => data?.rows ?? [], [data?.rows]);
-  const history = useItemHistory(useMemo(() => baseRows.map((r) => r.itemId), [baseRows]));
+  const itemIds = useMemo(() => baseRows.map((r) => r.itemId), [baseRows]);
+  const history = useItemHistory(itemIds);
+  const ratings = useItemRatings(itemIds);
   const rows = useMemo<Row[]>(
     () =>
       baseRows.map((r) => {
@@ -250,6 +253,7 @@ export function BotWatchPage() {
   const columns = useMemo<DataTableColumn<Row>[]>(
     () => [
       { id: 'name', header: 'Item', sortable: true, accessor: (r) => r.name },
+      ratingColumn(ratings, (r) => r.itemId),
       {
         id: 'price',
         header: 'Price (gp)',
@@ -315,7 +319,7 @@ export function BotWatchPage() {
       },
       { id: 'sources', header: copy.sourcesHeader, render: (r) => <Sources row={r} /> },
     ],
-    [days, copy.sourcesHeader],
+    [days, copy.sourcesHeader, ratings],
   );
 
   const toolbar = (
@@ -407,7 +411,7 @@ export function BotWatchPage() {
           loading={!data}
           skeletonRows={10}
           maxHeight="70vh"
-          minWidth={1320}
+          minWidth={1600}
           pageSize={50}
           empty={
             <EmptyState
@@ -514,6 +518,10 @@ export function BotWatchPage() {
             </div>
           </Tabs.Panel>
         </Tabs>
+
+        <Panel title="How ratings work">
+          <RatingKey />
+        </Panel>
 
         <Panel title="After past ban waves">
           <CaseStudies />

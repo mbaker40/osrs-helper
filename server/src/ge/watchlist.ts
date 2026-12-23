@@ -14,6 +14,7 @@ import type { DataSource, SnapshotLoaders } from '../hub/hub.js';
 import {
   SKILL_IDS,
   type ActionsSnapshot,
+  type PriceHistoryItem,
   type PriceHistorySnapshot,
   type SeasonalWindow,
 } from '../snapshots/types.js';
@@ -200,6 +201,7 @@ export interface WatchRowModel {
   latestLow: number | null;
   spread: number | null;
   score: number;
+  rating: Rating;
   reasons: WatchReason[];
   /** Linked items that moved at least RELATED_MOVE this week, biggest move first. */
   related: RelatedMoverModel[];
@@ -223,7 +225,7 @@ export interface WatchlistInputs {
   nowMs: number;
 }
 
-const steady = (r: PriceJumpRowModel) =>
+export const steady = (r: PriceJumpRowModel) =>
   !r.signals.includes('THIN_MARKET') && !r.signals.includes('SPIKY_TRADES');
 
 const isUp = (r: PriceJumpRowModel | undefined) =>
@@ -256,96 +258,157 @@ export function marketLevel(
   );
 }
 
+/** Everything the reasons for one item are read from. */
+export interface MarketReadings {
+  weekById: ReadonlyMap<number, PriceJumpRowModel>;
+  dayById: ReadonlyMap<number, PriceJumpRowModel>;
+  links: ReadonlyMap<number, ReadonlyMap<number, LinkKind>>;
+  /** Today's market level (see marketLevel). */
+  level: number | null;
+  nowMs: number;
+}
+
+export function marketReadings(input: Omit<WatchlistInputs, 'args'>): MarketReadings {
+  const weekById = new Map(input.week.map((r) => [r.itemId, r]));
+  const priceOf = (id: number) => {
+    const r = weekById.get(id);
+    return r ? (r.current ?? r.price) : null;
+  };
+  return {
+    weekById,
+    dayById: new Map(input.day.map((r) => [r.itemId, r])),
+    links: input.links,
+    level: marketLevel(input.history, priceOf),
+    nowMs: input.nowMs,
+  };
+}
+
+export interface Assessment {
+  price: number;
+  dayChange: number | null;
+  volumeVsNormal: number | null;
+  rangePosition: number | null;
+  relativePosition: number | null;
+  related: RelatedMoverModel[];
+  season: SeasonalWindow | null;
+  reasons: WatchReason[];
+  /** Tailwinds minus headwinds. */
+  score: number;
+}
+
+/**
+ * Pure: one item's reasons and score. Without history the range, volume and seasonal reasons
+ * cannot fire: only moves over the last day and week and related items count.
+ */
+export function assess(
+  week: PriceJumpRowModel,
+  h: PriceHistoryItem | undefined,
+  { weekById, dayById, links, level, nowMs }: MarketReadings,
+): Assessment {
+  const day = dayById.get(week.itemId);
+  const price = week.current ?? week.price;
+  const rawPosition = h?.quantiles ? rangePosition(h.quantiles, price) : null;
+  const position =
+    h?.relativeQuantiles && level ? rangePosition(h.relativeQuantiles, price / level) : null;
+  const volumeVsNormal = h?.medianDailyVolume ? week.dailyVolume / h.medianDailyVolume : null;
+  const related = [...(links.get(week.itemId)?.keys() ?? [])]
+    .flatMap((id) => {
+      const r = weekById.get(id);
+      return r && steady(r) && Math.abs(r.change) >= RELATED_MOVE
+        ? [{ itemId: id, name: r.name, change: r.change }]
+        : [];
+    })
+    .sort((a, b) => Math.abs(b.change) - Math.abs(a.change) || a.itemId - b.itemId);
+  const relatedUp = related.filter((r) => r.change > 0).length;
+  const relatedDown = related.length - relatedUp;
+  const season = nearSeason(h?.seasons ?? [], nowMs);
+  const dayReading = day && steady(day) ? day : undefined;
+
+  const reasons: WatchReason[] = [];
+  if (position != null && position <= LOW_SHARE) reasons.push('LOW_IN_RANGE');
+  if (isUp(week) || isUp(dayReading)) reasons.push('RISING');
+  if (volumeVsNormal != null && volumeVsNormal <= GONE_RATIO && week.change >= 0)
+    reasons.push('SUPPLY_GONE');
+  if (relatedUp > relatedDown && week.change <= RELATED_LAG) reasons.push('RELATED_RISING');
+  if (season && season.meanExcess > 0) reasons.push('SEASONAL_TAILWIND');
+  if (
+    week.signals.includes('BOTTED_SOURCE') &&
+    position != null &&
+    position <= BOTTED_DIP_SHARE &&
+    week.change <= 0
+  )
+    reasons.push('BOTTED_DIP');
+  if (position != null && position >= HIGH_SHARE) reasons.push('HIGH_IN_RANGE');
+  if (isDown(week) || isDown(dayReading)) reasons.push('FALLING');
+  if ((dayReading?.change ?? 0) >= JUMPED_DAY || week.change >= JUMPED_WEEK)
+    reasons.push('ALREADY_JUMPED');
+  if (!reasons.includes('RISING') && (isFading(week) || isFading(dayReading)))
+    reasons.push('FADING');
+  if (volumeVsNormal != null && volumeVsNormal >= GLUT_RATIO && week.change < 0)
+    reasons.push('VOLUME_GLUT');
+  if (relatedDown > relatedUp && week.change >= -RELATED_LAG) reasons.push('RELATED_FALLING');
+  if (season && season.meanExcess < 0) reasons.push('SEASONAL_HEADWIND');
+
+  const tail = reasons.filter((r) => TAILWINDS.has(r)).length;
+  return {
+    price,
+    dayChange: day?.change ?? null,
+    volumeVsNormal,
+    rangePosition: rawPosition,
+    relativePosition: position,
+    related: related.slice(0, MAX_RELATED),
+    season,
+    reasons,
+    score: tail - (reasons.length - tail),
+  };
+}
+
+export type Rating = 'STRONG_BUY' | 'BUY' | 'HOLD' | 'SELL' | 'STRONG_SELL';
+
+/** Buy or Sell from this score either way: one reason alone is a Hold. */
+export const RATING_MIN = 2;
+/** Strong buy or Strong sell from this score either way. */
+export const RATING_STRONG = 3;
+
+export function ratingFor(score: number): Rating {
+  if (score >= RATING_STRONG) return 'STRONG_BUY';
+  if (score >= RATING_MIN) return 'BUY';
+  if (score <= -RATING_STRONG) return 'STRONG_SELL';
+  if (score <= -RATING_MIN) return 'SELL';
+  return 'HOLD';
+}
+
 /** Pure: every item's reasons and score, filtered and sorted for the view. */
 export function buildWatchlist(input: WatchlistInputs): {
   total: number;
   rows: WatchRowModel[];
   marketLevel: number | null;
 } {
-  const { args, history, links, nowMs } = input;
-  const weekById = new Map(input.week.map((r) => [r.itemId, r]));
-  const dayById = new Map(input.day.map((r) => [r.itemId, r]));
-  const priceOf = (id: number) => {
-    const r = weekById.get(id);
-    return r ? (r.current ?? r.price) : null;
-  };
-  const level = marketLevel(history, priceOf);
+  const { args, history } = input;
+  const readings = marketReadings(input);
 
   const rows: WatchRowModel[] = [];
   for (const h of history.items) {
-    const week = weekById.get(h.itemId);
+    const week = readings.weekById.get(h.itemId);
     if (!week || !steady(week)) continue;
-    const day = dayById.get(h.itemId);
-    const price = week.current ?? week.price;
-    if (week.dailyVolume < args.minDailyVolume || price < args.minPrice) continue;
-
-    const rawPosition = h.quantiles ? rangePosition(h.quantiles, price) : null;
-    const position =
-      h.relativeQuantiles && level ? rangePosition(h.relativeQuantiles, price / level) : null;
-    const volumeVsNormal = h.medianDailyVolume ? week.dailyVolume / h.medianDailyVolume : null;
-    const related = [...(links.get(h.itemId)?.keys() ?? [])]
-      .flatMap((id) => {
-        const r = weekById.get(id);
-        return r && steady(r) && Math.abs(r.change) >= RELATED_MOVE
-          ? [{ itemId: id, name: r.name, change: r.change }]
-          : [];
-      })
-      .sort((a, b) => Math.abs(b.change) - Math.abs(a.change) || a.itemId - b.itemId);
-    const relatedUp = related.filter((r) => r.change > 0).length;
-    const relatedDown = related.length - relatedUp;
-    const season = nearSeason(h.seasons, nowMs);
-    const dayReading = day && steady(day) ? day : undefined;
-
-    const reasons: WatchReason[] = [];
-    if (position != null && position <= LOW_SHARE) reasons.push('LOW_IN_RANGE');
-    if (isUp(week) || isUp(dayReading)) reasons.push('RISING');
-    if (volumeVsNormal != null && volumeVsNormal <= GONE_RATIO && week.change >= 0)
-      reasons.push('SUPPLY_GONE');
-    if (relatedUp > relatedDown && week.change <= RELATED_LAG) reasons.push('RELATED_RISING');
-    if (season && season.meanExcess > 0) reasons.push('SEASONAL_TAILWIND');
-    if (
-      week.signals.includes('BOTTED_SOURCE') &&
-      position != null &&
-      position <= BOTTED_DIP_SHARE &&
-      week.change <= 0
-    )
-      reasons.push('BOTTED_DIP');
-    if (position != null && position >= HIGH_SHARE) reasons.push('HIGH_IN_RANGE');
-    if (isDown(week) || isDown(dayReading)) reasons.push('FALLING');
-    if ((dayReading?.change ?? 0) >= JUMPED_DAY || week.change >= JUMPED_WEEK)
-      reasons.push('ALREADY_JUMPED');
-    if (!reasons.includes('RISING') && (isFading(week) || isFading(dayReading)))
-      reasons.push('FADING');
-    if (volumeVsNormal != null && volumeVsNormal >= GLUT_RATIO && week.change < 0)
-      reasons.push('VOLUME_GLUT');
-    if (relatedDown > relatedUp && week.change >= -RELATED_LAG) reasons.push('RELATED_FALLING');
-    if (season && season.meanExcess < 0) reasons.push('SEASONAL_HEADWIND');
-
-    const tail = reasons.filter((r) => TAILWINDS.has(r)).length;
-    const score = tail - (reasons.length - tail);
-    if (args.view === 'TAILWINDS' ? score <= 0 : score >= 0) continue;
+    const a = assess(week, h, readings);
+    if (week.dailyVolume < args.minDailyVolume || a.price < args.minPrice) continue;
+    if (args.view === 'TAILWINDS' ? a.score <= 0 : a.score >= 0) continue;
     rows.push({
+      ...a,
       itemId: h.itemId,
       name: week.name,
       members: week.members,
       limit: week.limit,
-      price,
       weekChange: week.change,
-      dayChange: day?.change ?? null,
       dailyVolume: week.dailyVolume,
       normalDailyVolume: h.medianDailyVolume,
-      volumeVsNormal,
-      rangePosition: rawPosition,
-      relativePosition: position,
       rangeLow: h.quantiles?.[0] ?? null,
       rangeHigh: h.quantiles?.[h.quantiles.length - 1] ?? null,
       latestHigh: week.latestHigh,
       latestLow: week.latestLow,
       spread: week.spread,
-      score,
-      reasons,
-      related: related.slice(0, MAX_RELATED),
-      season,
+      rating: ratingFor(a.score),
       sparkline: week.sparkline,
       baselinePrice: week.baselinePrice,
       botted: week.signals.includes('BOTTED_SOURCE'),
@@ -356,7 +419,7 @@ export function buildWatchlist(input: WatchlistInputs): {
   rows.sort(
     (a, b) => sign * (a.score - b.score) || gpPerDay(b) - gpPerDay(a) || a.itemId - b.itemId,
   );
-  return { total: rows.length, rows: rows.slice(0, MAX_ROWS), marketLevel: level };
+  return { total: rows.length, rows: rows.slice(0, MAX_ROWS), marketLevel: readings.level };
 }
 
 export interface WatchlistModel extends WatchArgs {
@@ -393,6 +456,24 @@ async function readings(
   return { rows: [...up!.rows, ...down!.rows.filter((r) => !seen.has(r.itemId))], model: up! };
 }
 
+/** The history snapshot, the week and day readings of every item, and the recipe links. */
+export async function loadReadings(
+  loaders: SnapshotLoaders,
+  prices: PricesSource,
+  news: NewsSource,
+  nowMs: number,
+) {
+  const history = await loaders.loadPriceHistory();
+  const week = await readings('WEEK', loaders, prices, news, nowMs);
+  const day = await readings('DAY', loaders, prices, news, nowMs).catch(() => null);
+  const market = (await prices.market()) ?? [];
+  const idByName = new Map(market.map((m) => [m.item.name.toLowerCase(), m.item.id]));
+  const actions = (await Promise.all(SKILL_IDS.map((s) => loaders.loadActions(s)))).flatMap((a) =>
+    a ? [a] : [],
+  );
+  return { history, week, day: day?.rows ?? [], links: recipeLinks(actions, idByName) };
+}
+
 export async function watchlist(
   args: WatchArgs,
   loaders: SnapshotLoaders,
@@ -400,26 +481,10 @@ export async function watchlist(
   news: NewsSource,
   nowMs: number = Date.now(),
 ): Promise<WatchlistModel> {
-  const history = await loaders.loadPriceHistory();
-  const week = await readings('WEEK', loaders, prices, news, nowMs);
-  const day = await readings('DAY', loaders, prices, news, nowMs).catch(() => null);
-  const empty = { total: 0, rows: [] as WatchRowModel[], marketLevel: null };
-  let built: ReturnType<typeof buildWatchlist> = empty;
-  if (history) {
-    const market = (await prices.market()) ?? [];
-    const idByName = new Map(market.map((m) => [m.item.name.toLowerCase(), m.item.id]));
-    const actions = (await Promise.all(SKILL_IDS.map((s) => loaders.loadActions(s)))).flatMap(
-      (a) => (a ? [a] : []),
-    );
-    built = buildWatchlist({
-      args,
-      history,
-      week: week.rows,
-      day: day?.rows ?? [],
-      links: recipeLinks(actions, idByName),
-      nowMs,
-    });
-  }
+  const { history, week, day, links } = await loadReadings(loaders, prices, news, nowMs);
+  const built: ReturnType<typeof buildWatchlist> = history
+    ? buildWatchlist({ args, history, week: week.rows, day, links, nowMs })
+    : { total: 0, rows: [], marketLevel: null };
   const weekTo = new Date(week.model.buckets[week.model.buckets.length - 1]! * 1000)
     .toISOString()
     .slice(0, 10);
@@ -440,6 +505,6 @@ export async function watchlist(
 
 export const WATCHLIST_DATA_INFO = {
   notes: [
-    'Watchlist counts reasons an item could rise or fall next: its place in a three-year range of Jagex guide prices (Weird Gloop), moves building or fading on the Wiki prices API, volume against its typical day, related items from skill recipes, seasonal windows from ten years of guide prices, and botted sources from Bot watch. The score is tailwinds minus headwinds, not a forecast.',
+    'Watchlist counts reasons an item could rise or fall next: its place in a three-year range of Jagex guide prices (Weird Gloop), moves building or fading on the Wiki prices API, volume against its typical day, related items from skill recipes, seasonal windows from ten years of guide prices, and botted sources from Bot watch. The score is tailwinds minus headwinds, not a forecast. The Strong buy to Strong sell ratings on the Grand Exchange pages are that score in five bands.',
   ],
 };

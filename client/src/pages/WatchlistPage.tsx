@@ -19,6 +19,7 @@ import type { WatchReason, WatchView } from '../gql/graphql';
 import { WatchlistQuery } from '../graphql/ge';
 import { abbreviateGp, formatDate, formatNumber, formatPercent } from '../lib/format';
 import { flip } from '../lib/priceJumps';
+import { ratingSummary } from '../lib/ratings';
 import {
   fromLog,
   percentileLabel,
@@ -32,6 +33,7 @@ import {
 } from '../lib/watchlist';
 import { Change } from './botWatchShared';
 import { JumpSparkline } from './JumpSparkline';
+import { RatingKey, RatingTag } from './ratingShared';
 import bw from './BotWatchPage.module.css';
 import pj from './PriceJumpsPage.module.css';
 import classes from './WatchlistPage.module.css';
@@ -167,6 +169,18 @@ export function WatchlistPage() {
         sortable: true,
         accessor: (r) => r.name,
         render: (r) => <ItemCell row={r} />,
+      },
+      {
+        id: 'rating',
+        header: 'Rating',
+        sortable: true,
+        accessor: (r) => r.score,
+        render: (r) => (
+          <span className={classes.rating}>
+            <RatingTag rating={r.rating} />
+            <span>{ratingSummary(r)}</span>
+          </span>
+        ),
       },
       {
         id: 'score',
@@ -338,7 +352,7 @@ export function WatchlistPage() {
           loading={!data}
           skeletonRows={10}
           maxHeight="70vh"
-          minWidth={1600}
+          minWidth={1760}
           pageSize={50}
           empty={
             <EmptyState
@@ -453,6 +467,10 @@ export function WatchlistPage() {
             </p>
           </Panel>
         </div>
+
+        <Panel title="How ratings work">
+          <RatingKey />
+        </Panel>
 
         <Panel title="Sources">
           <p className={shared.small}>

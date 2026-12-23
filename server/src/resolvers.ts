@@ -11,6 +11,7 @@ import {
 import { BOT_WATCH_DATA_INFO, botWatch, botWatchSource, searchSources } from './ge/botWatch.js';
 import { botWatchHistory } from './ge/history.js';
 import { PRICE_JUMPS_DATA_INFO, priceJumps } from './ge/priceJumps.js';
+import { itemRatings } from './ge/ratings.js';
 import { WATCHLIST_DATA_INFO, watchlist } from './ge/watchlist.js';
 import { buildPlanner } from './hub/planner.js';
 import { GEAR_DATA_INFO, gearFor } from './hub/gear.js';
@@ -120,6 +121,8 @@ export const resolvers: Resolvers = {
         ctx.sources.prices,
         ctx.sources.news,
       ),
+    itemRatings: (_p, { itemIds }, ctx) =>
+      itemRatings(itemIds, ctx.snapshots, ctx.sources.prices, ctx.sources.news),
     botWatchSearch: (_p, { query, limit }, ctx) => searchSources(query, limit ?? 20, ctx.snapshots),
     dataInfo: async (_p, _a, ctx) => ({
       // Loader order: per-skill actions in skill-tab order, then the shared snapshots.

@@ -1,4 +1,4 @@
-import { useRef, type KeyboardEvent } from 'react';
+import { useMemo, useRef, type KeyboardEvent } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
 import { useQuery } from '@apollo/client/react';
 import { Button, TextInput } from '@mantine/core';
@@ -18,6 +18,7 @@ import {
 import type { ItemSearchQuery as ItemSearchResult } from '../gql/graphql';
 import { ItemSearchQuery } from '../graphql/ge';
 import { clearRecentItems, useActiveProfile } from '../state/store';
+import { ratingColumn, useItemRatings } from './ratingShared';
 import classes from './GePage.module.css';
 import shared from './pages.module.css';
 
@@ -25,7 +26,7 @@ type Result = ItemSearchResult['itemSearch'][number];
 const MIN_QUERY = 2;
 const LIMIT = 25;
 
-const columns: DataTableColumn<Result>[] = [
+const baseColumns: DataTableColumn<Result>[] = [
   { id: 'name', header: 'Item', accessor: (r) => r.name },
   {
     id: 'members',
@@ -65,6 +66,11 @@ export function GePage() {
 
   // While a new query loads, the previous results stay on screen instead of flashing a skeleton.
   const items = active ? (q.data ?? q.previousData)?.itemSearch : undefined;
+  const ratings = useItemRatings(useMemo(() => (items ?? []).map((r) => r.id), [items]));
+  const columns = useMemo(
+    () => [...baseColumns, ratingColumn<Result>(ratings, (r) => r.id)],
+    [ratings],
+  );
   const links = () => [...(results.current?.querySelectorAll<HTMLAnchorElement>('tbody a') ?? [])];
 
   const onInputKey = (e: KeyboardEvent) => {
@@ -141,7 +147,7 @@ export function GePage() {
                   rowHref={(r) => itemPath(r.id)}
                   loading={!items}
                   skeletonRows={6}
-                  minWidth={440}
+                  minWidth={720}
                   empty={
                     <EmptyState
                       headingLevel={3}

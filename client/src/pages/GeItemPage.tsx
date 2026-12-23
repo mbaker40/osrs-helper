@@ -20,6 +20,7 @@ import { ItemQuery, ItemSeriesQuery } from '../graphql/ge';
 import { abbreviateGp, formatNumber } from '../lib/format';
 import { GE_TAX_CAP, GE_TAX_RATE, isTaxExempt, margins, summarizeSeries, timeAgo } from '../lib/ge';
 import { addRecentItem } from '../state/store';
+import { RatingPanel } from './ratingShared';
 import classes from './GePage.module.css';
 import shared from './pages.module.css';
 
@@ -478,6 +479,7 @@ export function GeItemPage() {
       />
       <div className={shared.stack}>
         <PriceTiles item={item} />
+        <RatingPanel itemId={item.id} />
         <History key={item.id} itemId={item.id} name={item.name} />
         <Averages item={item} />
         <p className={shared.note}>

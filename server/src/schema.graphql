@@ -85,6 +85,11 @@ type Query {
     "Minimum price, in gp."
     minPrice: Float = 100
   ): Watchlist!
+  """
+  Strong buy to Strong sell for up to 5,000 items, with the reasons: the Watchlist score in five
+  bands. A summary of the evidence, not a forecast.
+  """
+  itemRatings(itemIds: [Int!]!): [ItemRating!]!
   "NPCs and gathering activities whose name contains the query (two characters or more)."
   botWatchSearch(query: String!, limit: Int = 20): [BotWatchSourceRef!]!
   "When each snapshot was synced, and where the data comes from."
@@ -3804,6 +3809,46 @@ enum WatchReason {
   SEASONAL_HEADWIND
 }
 
+"The Watchlist score in five bands: +3 or more, +2, +1 to -1, -2, -3 or less."
+enum Rating {
+  STRONG_BUY
+  BUY
+  HOLD
+  SELL
+  STRONG_SELL
+}
+
+"Why an item has no rating."
+enum UnratedReason {
+  "No trades in the last seven days or in the week before."
+  NOT_TRADED
+  "The week before traded fewer a day than one buy limit: one player can move the price."
+  THIN_MARKET
+  "A day this week traded at twice its typical price or more, or half or less."
+  SPIKY_TRADES
+}
+
+type ItemRating {
+  itemId: Int!
+  "Null when the item cannot be rated; unrated says why."
+  rating: Rating
+  unrated: UnratedReason
+  "Tailwinds minus headwinds. 0 when unrated."
+  score: Int!
+  reasons: [WatchReason!]!
+  "False when there is no three-year range, so only recent moves and related items were read."
+  hasRange: Boolean!
+  "This week's median daily price against the week before."
+  weekChange: Float
+  dayChange: Float
+  volumeVsNormal: Float
+  relativePosition: Float
+  related: [RelatedMover!]!
+  season: SeasonalWindow
+  "Days in every seasonal window."
+  seasonDays: Int!
+}
+
 "One year of a seasonal window."
 type SeasonYear {
   year: Int!
@@ -3851,6 +3896,8 @@ type WatchRow {
   spread: Float
   "Tailwinds minus headwinds."
   score: Int!
+  "The score in five bands."
+  rating: Rating!
   reasons: [WatchReason!]!
   "Linked items that moved 10% or more this week, biggest move first."
   related: [RelatedMover!]!

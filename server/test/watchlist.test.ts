@@ -14,10 +14,12 @@ import {
   type DayPrices,
 } from '../scripts/lib/priceHistory.js';
 import type { PriceJumpRowModel } from '../src/ge/priceJumps.js';
+import { rater } from '../src/ge/ratings.js';
 import {
   buildWatchlist,
   nearSeason,
   rangePosition,
+  ratingFor,
   recipeLinks,
   type WatchArgs,
 } from '../src/ge/watchlist.js';
@@ -396,6 +398,56 @@ describe('watchlist', () => {
     });
     expect(alone.rows[0]!.reasons).toEqual(['LOW_IN_RANGE']);
     expect(alone.rows[0]!.rangePosition).toBe(0.1);
+  });
+
+  it('bands scores into ratings', () => {
+    expect([4, 3, 2, 1, 0, -1, -2, -3, -4].map(ratingFor)).toEqual([
+      'STRONG_BUY',
+      'STRONG_BUY',
+      'BUY',
+      'HOLD',
+      'HOLD',
+      'HOLD',
+      'SELL',
+      'STRONG_SELL',
+      'STRONG_SELL',
+    ]);
+  });
+
+  it('rates any item, and says why one is unrated', () => {
+    const input = {
+      history: snapshot([hist(1), ...fillers]),
+      week: [
+        reading(1, { current: 110, change: 0.1, state: 'BUILDING' }),
+        reading(2, { change: -0.1, state: 'BUILDING' }),
+        reading(3, { signals: ['THIN_MARKET'] }),
+        reading(4, { signals: ['SPIKY_TRADES'] }),
+        ...fillerWeek(),
+      ],
+      day: [],
+      links: new Map(),
+      nowMs: NOW,
+    };
+    const rate = rater(input);
+    expect(rate(1)).toMatchObject({
+      rating: 'BUY',
+      score: 2,
+      reasons: ['LOW_IN_RANGE', 'RISING'],
+      hasRange: true,
+    });
+    // Outside the history snapshot: recent moves only.
+    expect(rate(2)).toMatchObject({ rating: 'HOLD', reasons: ['FALLING'], hasRange: false });
+    expect(rate(3)).toMatchObject({ rating: null, unrated: 'THIN_MARKET', reasons: [] });
+    expect(rate(4)).toMatchObject({ rating: null, unrated: 'SPIKY_TRADES' });
+    expect(rate(999)).toMatchObject({ rating: null, unrated: 'NOT_TRADED' });
+    // The same score and rating as the Watchlist row.
+    const row = buildWatchlist({ args, ...input }).rows.find((r) => r.itemId === 1)!;
+    expect([row.rating, row.score]).toEqual(['BUY', 2]);
+    // Before the first sync:history, moves still rate.
+    expect(rater({ ...input, history: null })(1)).toMatchObject({
+      rating: 'HOLD',
+      reasons: ['RISING'],
+    });
   });
 
   it('reads a botted dip and a related fall', () => {

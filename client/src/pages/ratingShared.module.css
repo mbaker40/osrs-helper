@@ -1,0 +1,65 @@
+/* Ratings. Tag tones come from PriceJumpsPage.module.css. */
+
+/* The rating reads one size above its reasons; Hold is plain text, not dimmed. */
+.tag.tag {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-lh);
+}
+.tag.tag[data-tone='muted'] {
+  color: var(--color-text);
+}
+
+.cell {
+  display: grid;
+  min-width: calc(var(--space-64) * 4);
+  gap: var(--space-2);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+
+.panel {
+  display: grid;
+  gap: var(--space-16);
+}
+
+/* Five steps, worst to best. The current one is filled, bold and marked aria-current. */
+.scale {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.scale li {
+  display: grid;
+  place-items: center;
+  min-height: var(--control-height);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-2);
+  text-align: center;
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}
+.scale li[data-on] {
+  border-color: var(--color-text-muted);
+  background: var(--color-surface-3);
+  color: var(--color-text);
+  font-weight: 600;
+}
+.scale li[data-on][data-tone='success'] {
+  border-color: var(--color-success);
+  background: var(--color-success-muted);
+}
+.scale li[data-on][data-tone='danger'] {
+  border-color: var(--color-danger);
+  background: var(--color-danger-muted);
+}
+
+.summary {
+  min-height: var(--space-24);
+  cursor: pointer;
+}

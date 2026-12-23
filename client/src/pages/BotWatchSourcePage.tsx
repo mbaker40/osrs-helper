@@ -42,6 +42,13 @@ import {
   withHistory,
   type BotHistorySignals,
 } from './botWatchShared';
+import {
+  RatingCell,
+  ratingColumn,
+  RatingKey,
+  useItemRatings,
+  type ItemRatings,
+} from './ratingShared';
 import classes from './BotWatchPage.module.css';
 import shared from './pages.module.css';
 
@@ -83,11 +90,13 @@ function ItemCard({
   kind,
   markers,
   nowMs,
+  ratings,
 }: {
   item: Item;
   kind: SourceKind;
   markers: readonly ChartMarker[];
   nowMs: number;
+  ratings: ItemRatings;
 }) {
   const per = kind === 'NPC' ? 'kill' : 'action';
   return (
@@ -102,6 +111,7 @@ function ItemCard({
         </h3>
         <span className={shared.small}>{item.botted ? 'Botted here' : ''}</span>
       </div>
+      <RatingCell ratings={ratings} itemId={item.itemId} />
       <SignalList signals={item.signals} />
       <dl className={classes.facts}>
         <div>
@@ -218,6 +228,7 @@ export function BotWatchSourcePage() {
     [charted, d],
   );
   const longRun = useItemHistory(historyIds);
+  const ratings = useItemRatings(historyIds);
   const withLongRun = (i: Detail['items'][number]): Item => {
     const h = longRun.byId.get(i.itemId);
     return { ...i, history: h, signals: withHistory(i.signals, h) };
@@ -226,6 +237,7 @@ export function BotWatchSourcePage() {
   const columns = useMemo<DataTableColumn<Item>[]>(
     () => [
       { id: 'name', header: 'Item', sortable: true, accessor: (r) => r.name },
+      ratingColumn(ratings, (r) => r.itemId),
       { id: 'rate', header: 'Rate', sortable: true, accessor: (r) => r.chance, render: rate },
       { id: 'qty', header: 'Quantity', accessor: (r) => r.quantity },
       {
@@ -294,7 +306,7 @@ export function BotWatchSourcePage() {
     ],
     // chartedIds is derived from `charted`.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [per, charted],
+    [per, charted, ratings],
   );
 
   if (kind == null || !id) {
@@ -432,6 +444,7 @@ export function BotWatchSourcePage() {
                   kind={d.kind}
                   markers={markers}
                   nowMs={nowMs}
+                  ratings={ratings}
                 />
               ))}
             </div>
@@ -445,7 +458,7 @@ export function BotWatchSourcePage() {
             rows={d.items.map(withLongRun)}
             rowKey={(r) => r.itemId}
             maxHeight="70vh"
-            minWidth={980}
+            minWidth={1260}
             pageSize={50}
             empty={
               <EmptyState
@@ -469,6 +482,10 @@ export function BotWatchSourcePage() {
             ))}
             .
           </p>
+        </Panel>
+
+        <Panel title="How ratings work">
+          <RatingKey />
         </Panel>
       </div>
     </>

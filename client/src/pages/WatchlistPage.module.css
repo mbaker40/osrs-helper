@@ -54,3 +54,12 @@
   color: var(--color-text);
   font-weight: 600;
 }
+
+.rating {
+  display: grid;
+  min-width: calc(var(--space-64) * 2);
+  gap: var(--space-2);
+  font-size: var(--type-small-size);
+  line-height: var(--type-small-lh);
+  color: var(--color-text-muted);
+}

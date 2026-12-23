@@ -385,6 +385,7 @@ export const WatchlistQuery = graphql(`
         latestLow
         spread
         score
+        rating
         reasons
         related {
           itemId
@@ -405,6 +406,35 @@ export const WatchlistQuery = graphql(`
         baselinePrice
         botted
       }
+    }
+  }
+`);
+
+export const ItemRatingsQuery = graphql(`
+  query ItemRatings($itemIds: [Int!]!) {
+    itemRatings(itemIds: $itemIds) {
+      itemId
+      rating
+      unrated
+      score
+      reasons
+      hasRange
+      weekChange
+      dayChange
+      volumeVsNormal
+      relativePosition
+      related {
+        itemId
+        name
+        change
+      }
+      season {
+        start
+        meanExcess
+        agreeing
+        years
+      }
+      seasonDays
     }
   }
 `);

@@ -2104,6 +2104,28 @@ export type ItemQty = {
   quantity: Scalars['Float']['output'];
 };
 
+export type ItemRating = {
+  __typename?: 'ItemRating';
+  dayChange?: Maybe<Scalars['Float']['output']>;
+  /** False when there is no three-year range, so only recent moves and related items were read. */
+  hasRange: Scalars['Boolean']['output'];
+  itemId: Scalars['Int']['output'];
+  /** Null when the item cannot be rated; unrated says why. */
+  rating?: Maybe<Rating>;
+  reasons: Array<WatchReason>;
+  related: Array<RelatedMover>;
+  relativePosition?: Maybe<Scalars['Float']['output']>;
+  /** Tailwinds minus headwinds. 0 when unrated. */
+  score: Scalars['Int']['output'];
+  season?: Maybe<SeasonalWindow>;
+  /** Days in every seasonal window. */
+  seasonDays: Scalars['Int']['output'];
+  unrated?: Maybe<UnratedReason>;
+  volumeVsNormal?: Maybe<Scalars['Float']['output']>;
+  /** This week's median daily price against the week before. */
+  weekChange?: Maybe<Scalars['Float']['output']>;
+};
+
 /** The single most likely reading of a move. A hint, not proof. */
 export type JumpCause =
   /** Down on falling volume: buyers stepped away. */
@@ -2647,6 +2669,11 @@ export type Query = {
   item?: Maybe<Item>;
   /** Jagex's guide price for one item, about weekly, back to 2015 (Weird Gloop). */
   itemGuideHistory: Array<GuidePricePoint>;
+  /**
+   * Strong buy to Strong sell for up to 5,000 items, with the reasons: the Watchlist score in five
+   * bands. A summary of the evidence, not a forecast.
+   */
+  itemRatings: Array<ItemRating>;
   /** Grand Exchange items whose name contains the query. */
   itemSearch: Array<Item>;
   /** Price time series for one item. */
@@ -2812,6 +2839,18 @@ export type QueryItemArgs = {
  */
 export type QueryItemGuideHistoryArgs = {
   id: Scalars['Int']['input'];
+};
+
+
+/**
+ * osrs-helper GraphQL schema. This file is the single source of truth: `pnpm codegen`
+ * generates server resolver types and client operation types from it.
+ *
+ * Hub data (actions, quests, money makers) comes from committed snapshots in server/data/.
+ * Hiscores, prices and Wise Old Man are fetched live and cached.
+ */
+export type QueryItemRatingsArgs = {
+  itemIds: Array<Scalars['Int']['input']>;
 };
 
 
@@ -3063,6 +3102,14 @@ export type RateMethod = {
   startLevel: Scalars['Int']['output'];
   startXp: Scalars['Float']['output'];
 };
+
+/** The Watchlist score in five bands: +3 or more, +2, +1 to -1, -2, -3 or less. */
+export type Rating =
+  | 'BUY'
+  | 'HOLD'
+  | 'SELL'
+  | 'STRONG_BUY'
+  | 'STRONG_SELL';
 
 export type RelatedMover = {
   __typename?: 'RelatedMover';
@@ -4139,6 +4186,15 @@ export type TrendLookback =
   /** The week starting 90 days ago. */
   | 'QUARTER';
 
+/** Why an item has no rating. */
+export type UnratedReason =
+  /** No trades in the last seven days or in the week before. */
+  | 'NOT_TRADED'
+  /** A day this week traded at twice its typical price or more, or half or less. */
+  | 'SPIKY_TRADES'
+  /** The week before traded fewer a day than one buy limit: one player can move the price. */
+  | 'THIN_MARKET';
+
 /** One wood a totem can be made of: one log, plus decorations of the same wood. */
 export type ValeTotem = {
   __typename?: 'ValeTotem';
@@ -4236,6 +4292,8 @@ export type WatchRow = {
   rangeLow?: Maybe<Scalars['Float']['output']>;
   /** 0 (three-year low) to 1 (three-year high), in gp. Null under two years of history. */
   rangePosition?: Maybe<Scalars['Float']['output']>;
+  /** The score in five bands. */
+  rating: Rating;
   reasons: Array<WatchReason>;
   /** Linked items that moved 10% or more this week, biggest move first. */
   related: Array<RelatedMover>;
@@ -4596,6 +4654,7 @@ export type ResolversTypes = ResolversObject<{
   Item: ResolverTypeWrapper<Item>;
   ItemPrice: ResolverTypeWrapper<ItemPrice>;
   ItemQty: ResolverTypeWrapper<ItemQty>;
+  ItemRating: ResolverTypeWrapper<ItemRating>;
   JumpCause: JumpCause;
   JumpDirection: JumpDirection;
   JumpEvent: ResolverTypeWrapper<JumpEvent>;
@@ -4647,6 +4706,7 @@ export type ResolversTypes = ResolversObject<{
   RangedWeapon: ResolverTypeWrapper<RangedWeapon>;
   RangedWeaponType: RangedWeaponType;
   RateMethod: ResolverTypeWrapper<RateMethod>;
+  Rating: Rating;
   RelatedMover: ResolverTypeWrapper<RelatedMover>;
   RiftReward: ResolverTypeWrapper<RiftReward>;
   RiftSection: ResolverTypeWrapper<RiftSection>;
@@ -4741,6 +4801,7 @@ export type ResolversTypes = ResolversObject<{
   Tier: ResolverTypeWrapper<Tier>;
   TimedRun: ResolverTypeWrapper<TimedRun>;
   TrendLookback: TrendLookback;
+  UnratedReason: UnratedReason;
   ValeTotem: ResolverTypeWrapper<ValeTotemModel>;
   ValeTotemDecoration: ResolverTypeWrapper<ValeTotemDecoration>;
   ValeTotemReward: ResolverTypeWrapper<ValeTotemReward>;
@@ -4914,6 +4975,7 @@ export type ResolversParentTypes = ResolversObject<{
   Item: Item;
   ItemPrice: ItemPrice;
   ItemQty: ItemQty;
+  ItemRating: ItemRating;
   JumpEvent: JumpEvent;
   LevelReq: LevelReq;
   MagicAlchemy: MagicAlchemy;
@@ -6469,6 +6531,22 @@ export type ItemQtyResolvers<ContextType = Context, ParentType extends Resolvers
   quantity?: Resolver<ResolversTypes['Float'], ParentType, ContextType>;
 }>;
 
+export type ItemRatingResolvers<ContextType = Context, ParentType extends ResolversParentTypes['ItemRating'] = ResolversParentTypes['ItemRating']> = ResolversObject<{
+  dayChange?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  hasRange?: Resolver<ResolversTypes['Boolean'], ParentType, ContextType>;
+  itemId?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  rating?: Resolver<Maybe<ResolversTypes['Rating']>, ParentType, ContextType>;
+  reasons?: Resolver<Array<ResolversTypes['WatchReason']>, ParentType, ContextType>;
+  related?: Resolver<Array<ResolversTypes['RelatedMover']>, ParentType, ContextType>;
+  relativePosition?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  score?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  season?: Resolver<Maybe<ResolversTypes['SeasonalWindow']>, ParentType, ContextType>;
+  seasonDays?: Resolver<ResolversTypes['Int'], ParentType, ContextType>;
+  unrated?: Resolver<Maybe<ResolversTypes['UnratedReason']>, ParentType, ContextType>;
+  volumeVsNormal?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  weekChange?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+}>;
+
 export type JumpEventResolvers<ContextType = Context, ParentType extends ResolversParentTypes['JumpEvent'] = ResolversParentTypes['JumpEvent']> = ResolversObject<{
   category?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   date?: Resolver<ResolversTypes['String'], ParentType, ContextType>;
@@ -6791,6 +6869,7 @@ export type QueryResolvers<ContextType = Context, ParentType extends ResolversPa
   hunterHub?: Resolver<ResolversTypes['HunterHub'], ParentType, ContextType>;
   item?: Resolver<Maybe<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemArgs, 'id'>>;
   itemGuideHistory?: Resolver<Array<ResolversTypes['GuidePricePoint']>, ParentType, ContextType, RequireFields<QueryItemGuideHistoryArgs, 'id'>>;
+  itemRatings?: Resolver<Array<ResolversTypes['ItemRating']>, ParentType, ContextType, RequireFields<QueryItemRatingsArgs, 'itemIds'>>;
   itemSearch?: Resolver<Array<ResolversTypes['Item']>, ParentType, ContextType, RequireFields<QueryItemSearchArgs, 'limit' | 'query'>>;
   itemSeries?: Resolver<Array<ResolversTypes['PricePoint']>, ParentType, ContextType, RequireFields<QueryItemSeriesArgs, 'id' | 'lookback'>>;
   magicHub?: Resolver<ResolversTypes['MagicHub'], ParentType, ContextType>;
@@ -7698,6 +7777,7 @@ export type WatchRowResolvers<ContextType = Context, ParentType extends Resolver
   rangeHigh?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   rangeLow?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
   rangePosition?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
+  rating?: Resolver<ResolversTypes['Rating'], ParentType, ContextType>;
   reasons?: Resolver<Array<ResolversTypes['WatchReason']>, ParentType, ContextType>;
   related?: Resolver<Array<ResolversTypes['RelatedMover']>, ParentType, ContextType>;
   relativePosition?: Resolver<Maybe<ResolversTypes['Float']>, ParentType, ContextType>;
@@ -7926,6 +8006,7 @@ export type Resolvers<ContextType = Context> = ResolversObject<{
   Item?: ItemResolvers<ContextType>;
   ItemPrice?: ItemPriceResolvers<ContextType>;
   ItemQty?: ItemQtyResolvers<ContextType>;
+  ItemRating?: ItemRatingResolvers<ContextType>;
   JumpEvent?: JumpEventResolvers<ContextType>;
   LevelReq?: LevelReqResolvers<ContextType>;
   MagicAlchemy?: MagicAlchemyResolvers<ContextType>;
